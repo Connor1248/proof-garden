@@ -1,0 +1,123 @@
+{
+  "courses": [
+    {
+      "id": "complex-analysis",
+      "title": "Complex Analysis",
+      "code": "1B",
+      "profile": "pure",
+      "style": "pure",
+      "source": "C:/Users/conno/Downloads/ib future courses/complex analysis/Complex-Analysis-Lecture-Notes.pdf",
+      "sheets": [
+        "C:/Users/conno/Downloads/ib future courses/complex analysis/CxAnalysis-IB-2026-Sheet1.pdf",
+        "C:/Users/conno/Downloads/ib future courses/complex analysis/CxAnalysis-IB-2026-Sheet2.pdf",
+        "C:/Users/conno/Downloads/ib future courses/complex analysis/CxAnalysis-IB-2026-Sheet3.pdf"
+      ]
+    },
+    {
+      "id": "complex-methods",
+      "title": "Complex Methods",
+      "code": "1B",
+      "profile": "methods",
+      "style": "methods",
+      "source": "C:/Users/conno/Downloads/ib future courses/complex methods/CM.pdf",
+      "sheets": [
+        "C:/Users/conno/Downloads/ib future courses/complex methods/B7a.pdf",
+        "C:/Users/conno/Downloads/ib future courses/complex methods/B7b.pdf",
+        "C:/Users/conno/Downloads/ib future courses/complex methods/B7c.pdf"
+      ]
+    },
+    {
+      "id": "electromagnetism",
+      "title": "Electromagnetism",
+      "code": "1B",
+      "profile": "applied",
+      "style": "applied",
+      "source": "C:/Users/conno/Downloads/ib future courses/electromagnetism/EM.pdf",
+      "sheets": [
+        "C:/Users/conno/Downloads/ib future courses/electromagnetism/B10a.pdf",
+        "C:/Users/conno/Downloads/ib future courses/electromagnetism/B10b.pdf",
+        "C:/Users/conno/Downloads/ib future courses/electromagnetism/B10c.pdf"
+      ]
+    },
+    {
+      "id": "fluid-dynamics",
+      "title": "Fluid Dynamics",
+      "code": "1B",
+      "profile": "applied",
+      "style": "applied",
+      "source": "C:/Users/conno/Downloads/ib future courses/fluid dynamics/FD.pdf",
+      "sheets": [
+        "C:/Users/conno/Downloads/ib future courses/fluid dynamics/B12a.pdf",
+        "C:/Users/conno/Downloads/ib future courses/fluid dynamics/B12b.pdf",
+        "C:/Users/conno/Downloads/ib future courses/fluid dynamics/B12c.pdf"
+      ]
+    },
+    {
+      "id": "geometry",
+      "title": "Geometry",
+      "code": "1B",
+      "profile": "pure",
+      "style": "pure",
+      "source": "C:/Users/conno/Downloads/ib future courses/geometry/Geom.pdf",
+      "sheets": [
+        "C:/Users/conno/Downloads/ib future courses/geometry/GeometryIB-Lent2025-Sheet1.pdf",
+        "C:/Users/conno/Downloads/ib future courses/geometry/GeometryIB-Lent2025-Sheet2.pdf",
+        "C:/Users/conno/Downloads/ib future courses/geometry/GeometryIB-Lent2025-Sheet3.pdf",
+        "C:/Users/conno/Downloads/ib future courses/geometry/GeometryIB-Lent2025-Sheet4.pdf"
+      ]
+    },
+    {
+      "id": "groups-rings-modules",
+      "title": "Groups, Rings and Modules",
+      "code": "1B",
+      "profile": "pure",
+      "style": "pure",
+      "source": "C:/Users/conno/Downloads/ib future courses/groups rings and modules/Groups-Rings-and-Modules-Lecture-Notes.pdf",
+      "sheets": [
+        "C:/Users/conno/Downloads/ib future courses/groups rings and modules/Sheet1 26.pdf",
+        "C:/Users/conno/Downloads/ib future courses/groups rings and modules/Sheet2 26.pdf",
+        "C:/Users/conno/Downloads/ib future courses/groups rings and modules/Sheet3 26.pdf",
+        "C:/Users/conno/Downloads/ib future courses/groups rings and modules/Sheet4 26.pdf"
+      ]
+    },
+    {
+      "id": "numerical-analysis",
+      "title": "Numerical Analysis",
+      "code": "1B",
+      "profile": "methods",
+      "style": "methods",
+      "source": "C:/Users/conno/Downloads/ib future courses/numerical analysis/numana.pdf",
+      "sheets": [
+        "C:/Users/conno/Downloads/ib future courses/numerical analysis/B13a.pdf",
+        "C:/Users/conno/Downloads/ib future courses/numerical analysis/B13b.pdf",
+        "C:/Users/conno/Downloads/ib future courses/numerical analysis/B13c.pdf"
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "Statistics",
+      "code": "1B",
+      "profile": "applied",
+      "style": "applied",
+      "source": "C:/Users/conno/Downloads/ib future courses/statistics/Statistics.pdf",
+      "sheets": [
+        "C:/Users/conno/Downloads/ib future courses/statistics/Qu1.pdf",
+        "C:/Users/conno/Downloads/ib future courses/statistics/Qu2.pdf",
+        "C:/Users/conno/Downloads/ib future courses/statistics/Qu3.pdf"
+      ]
+    },
+    {
+      "id": "topological-spaces",
+      "title": "Topological Spaces",
+      "code": "1B",
+      "profile": "pure",
+      "style": "pure",
+      "source": "C:/Users/conno/Downloads/ib future courses/topological spaces/TopSp.pdf",
+      "sheets": [
+        "C:/Users/conno/Downloads/ib future courses/topological spaces/Sheet1.pdf",
+        "C:/Users/conno/Downloads/ib future courses/topological spaces/Sheet2.pdf",
+        "C:/Users/conno/Downloads/ib future courses/topological spaces/Sheet3.pdf"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "analysis-ii",
+    "title": "Analysis II",
+    "code": "1B",
+    "data": "analysis-ii.json"
+  },
+  {
+    "id": "methods",
+    "title": "Methods",
+    "code": "1B",
+    "data": "methods.json"
+  },
+  {
+    "id": "variational-principles",
+    "title": "Variational Principles",
+    "code": "1B",
+    "data": "variational-principles.json"
+  },
+  {
+    "id": "quantum-mechanics",
+    "title": "Quantum Mechanics",
+    "code": "1B",
+    "data": "quantum-mechanics.json"
+  },
+  {
+    "id": "linear-algebra",
+    "title": "Linear Algebra",
+    "code": "1B",
+    "data": "linear-algebra.json"
+  },
+  {
+    "id": "markov-chains",
+    "title": "Markov Chains",
+    "code": "1B",
+    "data": "markov-chains.json"
+  },
+  {
+    "id": "optimisation",
+    "title": "Optimisation",
+    "code": "1B",
+    "data": "optimisation.json"
+  },
+  {
+    "id": "analysis-i",
+    "title": "Analysis I",
+    "code": "1A",
+    "data": "analysis-i.json"
+  },
+  {
+    "id": "differential-equations",
+    "title": "Differential Equations",
+    "code": "1A",
+    "data": "differential-equations.json"
+  },
+  {
+    "id": "dynamics-relativity",
+    "title": "Dynamics and Relativity",
+    "code": "1A",
+    "data": "dynamics-relativity.json"
+  },
+  {
+    "id": "groups",
+    "title": "Groups",
+    "code": "1A",
+    "data": "groups.json"
+  },
+  {
+    "id": "numbers-sets",
+    "title": "Numbers and Sets",
+    "code": "1A",
+    "data": "numbers-sets.json"
+  },
+  {
+    "id": "probability",
+    "title": "Probability",
+    "code": "1A",
+    "data": "probability.json"
+  },
+  {
+    "id": "vector-calculus",
+    "title": "Vector Calculus",
+    "code": "1A",
+    "data": "vector-calculus.json"
+  },
+  {
+    "id": "vectors-matrices",
+    "title": "Vectors and Matrices",
+    "code": "1A",
+    "data": "vectors-matrices.json"
+  },
+  {
+    "id": "complex-analysis",
+    "title": "Complex Analysis",
+    "code": "1B",
+    "data": "complex-analysis.json"
+  },
+  {
+    "id": "complex-methods",
+    "title": "Complex Methods",
+    "code": "1B",
+    "data": "complex-methods.json"
+  },
+  {
+    "id": "electromagnetism",
+    "title": "Electromagnetism",
+    "code": "1B",
+    "data": "electromagnetism.json"
+  },
+  {
+    "id": "fluid-dynamics",
+    "title": "Fluid Dynamics",
+    "code": "1B",
+    "data": "fluid-dynamics.json"
+  },
+  {
+    "id": "geometry",
+    "title": "Geometry",
+    "code": "1B",
+    "data": "geometry.json"
+  },
+  {
+    "id": "groups-rings-modules",
+    "title": "Groups, Rings and Modules",
+    "code": "1B",
+    "data": "groups-rings-modules.json"
+  },
+  {
+    "id": "numerical-analysis",
+    "title": "Numerical Analysis",
+    "code": "1B",
+    "data": "numerical-analysis.json"
+  },
+  {
+    "id": "statistics",
+    "title": "Statistics",
+    "code": "1B",
+    "data": "statistics.json"
+  },
+  {
+    "id": "topological-spaces",
+    "title": "Topological Spaces",
+    "code": "1B",
+    "data": "topological-spaces.json"
+  }
+]

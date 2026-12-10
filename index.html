@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ec">
+  <meta name="description" content="A free, offline-friendly study space for Cambridge mathematics notes.">
+  <title>Proof Garden — Cambridge Maths</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Site navigation">
+      <a class="brand" href="#roadmap" id="brand-home" aria-label="Proof Garden roadmap"><span class="brand-mark">∫</span><span>proof garden<small>Cambridge maths, carefully learned</small></span></a>
+      <div class="course-picker"><span class="eyebrow">YOUR LIBRARY</span><div class="course-name"><span class="course-dot"></span><span id="library-label">All courses</span></div></div>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-item roadmap-nav active" data-view="roadmap"><span>⌘</span> Course roadmap</button>
+        <button class="nav-item course-only" data-view="home"><span>⌂</span> Overview</button>
+        <button class="nav-item course-only" data-view="learn"><span>▤</span> Learn the notes</button>
+        <button class="nav-item course-only" data-view="results" aria-label="Study index, total available entries"><span>◇</span> Study index <b id="result-count">0</b> total</button>
+        <button class="nav-item course-only" data-view="custom-cards"><span>✎</span> Custom cards</button>
+        <button class="nav-item course-only" data-view="sheets"><span>▧</span> Example sheets</button>
+        <button class="nav-item course-only" data-view="past-questions"><span>▣</span> Past questions</button>
+        <button class="nav-item course-only" data-view="review"><span>↻</span> Recall practice</button>
+        <button class="nav-item course-only" data-view="custom-session"><span>⌁</span> Custom session</button>
+      </nav>
+      <div class="side-section course-only"><span class="eyebrow">CHAPTER MAP</span><div id="chapter-nav" class="chapter-nav"></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">☰</button>
+        <div class="breadcrumb">MY LIBRARY <span>/</span> <b id="active-course">ALL COURSES</b></div>
+        <div class="top-actions">
+          <span class="streak" id="streak-label">🔥 0 day streak</span><span class="xp-pill" id="xp-label">✦ 0 XP</span>
+          <button type="button" class="account-entry" id="account-entry" aria-haspopup="dialog" disabled>Sign in</button>
+          <div class="profile-wrap">
+            <button class="avatar" id="profile-button" aria-label="Study profile" title="Study profile" aria-expanded="false" aria-controls="profile-menu">∫</button>
+            <div class="profile-menu" id="profile-menu" hidden>
+              <div class="profile-details">
+                <strong id="profile-name">Guest</strong>
+                <span id="profile-sync">Progress stays in this browser.</span>
+              </div>
+              <label class="profile-year-setting" for="study-year"><span>Current year</span><select id="study-year" aria-label="Current year"><option value="ia">Part IA · Year 1</option><option value="ib">Part IB · Year 2</option><option value="ii">Part II · Year 3</option></select></label>
+              <label class="profile-setting" for="text-size-setting"><span>Text size</span><select id="text-size-setting"><option value="default">Default</option><option value="large">Large</option></select></label>
+              <label class="profile-setting" for="reader-width-setting"><span>Reader width</span><select id="reader-width-setting"><option value="standard">Standard</option><option value="wide">Wide</option><option value="compact">Compact</option></select></label>
+              <label class="profile-check-setting"><input type="checkbox" id="contrast-setting"> Higher contrast</label>
+              <button type="button" class="profile-menu-item" id="import-guest-study" hidden>Copy all browser progress</button>
+              <button type="button" class="profile-menu-item" id="reset-progress">Reset progress</button>
+              <button type="button" class="profile-menu-item" id="account-signout" hidden>Sign out</button>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="account-sync-banner" id="account-sync-banner" hidden>
+        <p id="account-sync-message" role="status"></p>
+        <button type="button" class="secondary-button" id="account-sync-retry" hidden>Try again</button>
+      </div>
+      <div id="view-root" class="view-root"></div>
+    </main>
+  </div>
+  <dialog id="reset-dialog"><form method="dialog" class="dialog-card" id="reset-form"><button type="button" class="dialog-close" id="reset-close" aria-label="Close">×</button><span class="eyebrow">STUDY PROGRESS</span><h2>Reset progress</h2><label class="reset-label" for="reset-scope">Choose what to reset</label><select id="reset-scope" class="reset-scope"><option value="course">This course</option><option value="all">All courses</option></select><p id="reset-description" class="reset-description"></p><div class="reset-actions"><button type="button" class="secondary-button" id="reset-cancel">Cancel</button><button type="submit" class="danger-button" id="reset-confirm">Reset this course</button></div></form></dialog>
+  <dialog id="account-dialog" aria-labelledby="account-title" aria-describedby="account-description">
+    <form class="dialog-card account-card" id="account-form">
+      <button type="button" class="dialog-close" id="account-close" aria-label="Close">×</button>
+      <span class="eyebrow">PROOF GARDEN · STUDY ACCOUNT</span>
+      <h2 id="account-title">Sign in</h2>
+      <p id="account-description">Pick up all your progress, study year, exam plan, and custom cards on any device.</p>
+      <label id="account-email-label" for="account-email">Email</label>
+      <input id="account-email" type="email" autocomplete="email" required>
+      <label id="account-password-label" for="account-password">Password</label>
+      <input id="account-password" type="password" autocomplete="current-password" required>
+      <p class="account-message" id="account-message" role="status" hidden></p>
+      <button type="submit" class="primary-button" id="account-submit">Sign in</button>
+      <div class="account-links">
+        <button type="button" class="account-link" id="account-switch">Create account</button>
+        <button type="button" class="account-link" id="account-forgot">Forgot password?</button>
+      </div>
+    </form>
+  </dialog>
+  <style>
+    .profile-setting{display:grid;gap:5px;padding:7px 11px;color:#687066;font:10px Consolas,monospace}.profile-setting select{width:100%;padding:6px 7px;border:1px solid #e8e6de;border-radius:5px;background:#fffefa;color:#232720;font-size:11px}.profile-check-setting{display:flex;align-items:center;gap:6px;padding:7px 11px;color:#687066;font:10px Consolas,monospace}.profile-check-setting input{accent-color:#426b4b}
+    body.access-large-text{font-size:16px}body.access-large-text .nav-item,body.access-large-text .past-question-row{font-size:15px}body.access-high-contrast{--muted:#50574d;--line:#c9cec4;--paper:#f7f7f3;--white:#fff}body[data-reader-width="wide"] .chapter-paper-card,body[data-reader-width="wide"] .recall-card{max-width:1000px}body[data-reader-width="compact"] .chapter-paper-card,body[data-reader-width="compact"] .recall-card{max-width:680px}
+    .topic-heatmap{margin:0 0 25px}.topic-heatmap .section-heading{margin-bottom:12px}.topic-heatmap-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.topic-heatmap-item{display:grid;gap:4px;padding:10px;border:1px solid #d9e2d4;border-radius:7px;background:#f3f7f1}.topic-heatmap-item strong{font:600 11px Segoe UI,Arial,sans-serif}.topic-heatmap-item span{font:600 14px Georgia,serif;color:#426b4b}.topic-heatmap-item small{color:#7b8277;font-size:9px}.topic-heatmap-item.mid{background:#faf6e9;border-color:#eadfc9}.topic-heatmap-item.mid span{color:#99794a}.topic-heatmap-item.weak{background:#faeee8;border-color:#efd0c4}.topic-heatmap-item.weak span{color:#a45242}.topic-heatmap-item.unscored{background:#f7f7f2;border-color:#e8e6de}.topic-heatmap-item.unscored span{color:#777c72}@media(max-width:900px){.topic-heatmap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.topic-heatmap-grid{grid-template-columns:1fr}}
+    .playlist-bar{display:flex;align-items:end;flex-wrap:wrap;gap:7px;margin:0 0 12px;padding:9px;border:1px solid #dfe6da;border-radius:7px;background:#f7faf5}.playlist-bar label{display:grid;gap:4px;color:#667062;font:9px Consolas,monospace}.playlist-bar input,.playlist-bar select{padding:7px 8px;border:1px solid #d6dfd1;border-radius:5px;background:#fffefa;color:#232720;font-size:10px}.playlist-check{display:grid;place-items:center;flex:0 0 18px}.playlist-check input{position:absolute;opacity:0}.playlist-check span{width:17px;height:17px;display:grid;place-items:center;border:1px solid #b9cbb2;border-radius:4px;background:#f3f7f1;color:#557051;font-weight:700}.playlist-check input:checked+span{background:#dcebd7;border-color:#77996f}.playlist-bar .primary-button,.playlist-bar .secondary-button{padding:8px 10px;font-size:10px}
+  </style>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

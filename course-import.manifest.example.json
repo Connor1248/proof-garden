@@ -1,0 +1,15 @@
+{
+  "courses": [
+    {
+      "id": "new-ib-course",
+      "title": "New IB Course",
+      "code": "1B",
+      "profile": "pure",
+      "style": "pure",
+      "source": "incoming/New IB Course notes.pdf",
+      "sheets": [
+        "incoming/New IB Course examples.pdf"
+      ]
+    }
+  ]
+}
