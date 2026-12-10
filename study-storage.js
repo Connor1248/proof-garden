@@ -48,7 +48,8 @@ async function readRemote(session) {
     .from('study_progress')
     .select('data')
     .eq('user_id', session.user.id)
-    .maybeSingle();
+    .maybeSingle()
+    .abortSignal(AbortSignal.timeout(10000));
   if (error) throw error;
   return data?.data ?? {};
 }
@@ -58,7 +59,7 @@ async function writeRemote(session, values) {
     user_id: session.user.id,
     data: values,
     updated_at: new Date().toISOString()
-  });
+  }).abortSignal(AbortSignal.timeout(10000));
   if (error) throw error;
 }
 
@@ -100,9 +101,11 @@ export async function setStudyAccount(user) {
     displayStudy(true);
     return true;
   }
-  active.cache = readCache(active);
+  active.cache = { ...readCache(active), ready: true };
   displayStudy(true);
-  return syncStudy({ refresh: true });
+  // Do not block the app while a cloud request is slow or unavailable.
+  void syncStudy({ refresh: true });
+  return true;
 }
 
 export async function syncStudy({ refresh = false } = {}) {
@@ -124,6 +127,7 @@ export async function syncStudy({ refresh = false } = {}) {
       displayStudy(true);
       return true;
     } catch (error) {
+      console.error('Study progress sync failed:', error);
       session.status = session.savedLocally ? 'offline' : 'unsaved';
       displayStudy();
       return false;
