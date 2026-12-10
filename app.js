@@ -1,5 +1,6 @@
 import { initializeAccounts } from './account-ui.js';
 import { accountId, getStudyItem, setStudyItem } from './study-storage.js';
+import { RECALL_VERSION, RECALL_ERROR_TAGS, normalizeCourseData, recallCardStats } from './recall-reform.js';
 
 const state = {
   catalog: [], data: null, courseId: null, view: 'roadmap', chapter: null,
@@ -7,7 +8,8 @@ const state = {
   showAnswer: false, readerMode: 'pdf', sheetLibrary: {}, selectedSheetId: null, sectionLibrary: {}, pastQuestions: {},
   studyYear: 'ia',
   customCards: [], customSession: null, customSessionIndex: 0, customShowAnswer: false, customEditingId: null,
-  courseSession: null, courseSessionIndex: 0, courseSessionShowAnswer: false, courseSessionComplete: false, sessionTopics: [], sessionMissedLimit: '10', examSession: null, examIndex: 0, examStartedAt: 0, examQuestionStartedAt: 0, examDuration: 45, examTimer: null, examMixed: false, examPlan: null, confidenceRating: 3
+  courseSession: null, courseSessionIndex: 0, courseSessionShowAnswer: false, courseSessionComplete: false, sessionTopics: [], sessionMissedLimit: '10', examSession: null, examIndex: 0, examStartedAt: 0, examQuestionStartedAt: 0, examDuration: 45, examTimer: null, examMixed: false, examPlan: null, confidenceRating: 3,
+  reviewResponse: '', reviewRubric: [], reviewErrorTags: [], reviewHistory: [], recallMigrationNotice: false, crossCourseMode: false, crossCourseCards: [], allCourseData: {}
 };
 const root = document.querySelector('#view-root');
 let progress = {};
@@ -22,7 +24,10 @@ const accessibilityStorageKey = 'proof-garden:accessibility';
 const errorTypes = [
   ['method', 'Did not recognise the method'],
   ['definition', 'Misunderstood a definition'],
+  ['hypothesis', 'Missed a hypothesis'],
+  ['justification', 'Missing justification'],
   ['algebra', 'Algebra or calculation error'],
+  ['sign-index', 'Sign or index error'],
   ['setup', 'Poor setup or modelling'],
   ['explanation', 'Lost marks through explanation'],
   ['time', 'Time pressure'],
@@ -31,12 +36,13 @@ const errorTypes = [
 let game = loadGameState();
 const $ = (selector, element = document) => element.querySelector(selector);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const unique = values => [...new Set((values || []).filter(Boolean))];
 const chapter = id => state.data.chapters.find(item => item.id === id);
-const entries = () => [...state.data.items, ...(state.data.examples || []), ...(state.data.methods || []), ...(state.data.derivations || [])];
+const entries = () => state.data.recallCards || [...state.data.items, ...(state.data.examples || []), ...(state.data.methods || []), ...(state.data.derivations || [])];
 const storageKey = name => `proof-garden:${state.courseId}:${name}`;
 const pdfURL = page => `${state.data.course.source}#page=${page}&view=FitH`;
 const safeText = value => esc(value || '').replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" target="_blank" rel="noreferrer">$1</a>');
-const routeViews = new Set(['home','learn','results','custom-cards','sheets','past-questions','review','custom-session','exam-mode']);
+const routeViews = new Set(['home','learn','results','custom-cards','sheets','past-questions','review','custom-session','exam-mode','foundation-dashboard']);
 const studyYears = {ia:{label:'Part IA', rank:1}, ib:{label:'Part IB', rank:2}, ii:{label:'Part II', rank:3}};
 
 function loadStudyYear() {
@@ -105,6 +111,26 @@ function setActiveNav(view) {
 function readStorage(key) {
   try { return JSON.parse(getStudyItem(key) || '{}'); }
   catch { return {}; }
+}
+function recallStorageKey(name, courseId = state.courseId) { return `proof-garden:${courseId}:recall-v${RECALL_VERSION}-${name}`; }
+function ensureRecallMigration(courseId) {
+  const base = `proof-garden:${courseId}`;
+  const version = Number(getStudyItem(`${base}:recall-version`) || 0);
+  if (version >= RECALL_VERSION) return false;
+  const legacy = {
+    progress: readStorage(`${base}:progress`),
+    schedule: readStorage(`${base}:schedule`),
+    mistakes: readStorage(`${base}:mistakes`)
+  };
+  if (Object.values(legacy).some(value => Object.keys(value).length)) {
+    setStudyItem(`${base}:legacy-recall-v1`, {archivedAt: Date.now(), ...legacy});
+  }
+  setStudyItem(`${base}:recall-v${RECALL_VERSION}-progress`, {});
+  setStudyItem(`${base}:recall-v${RECALL_VERSION}-schedule`, {});
+  setStudyItem(`${base}:recall-v${RECALL_VERSION}-mistakes`, {});
+  setStudyItem(`${base}:recall-v${RECALL_VERSION}-history`, []);
+  setStudyItem(`${base}:recall-version`, RECALL_VERSION);
+  return true;
 }
 function emptyGameState() { return {xp:0,rewards:[],studyDays:[],lastStudyDay:null,currentStreak:0,longestStreak:0,graceAvailable:true,needsPractice:{}}; }
 function loadGameState() {
@@ -243,18 +269,20 @@ function clearTrickyItem(item) {
 function mistakeCount(item) { const record=mistakes[item.id]; return Math.max(0,Number(typeof record==='number'?record:record?.count)||0); }
 function recordMistake(item) {
   const count=mistakeCount(item)+1;
-  mistakes[item.id]={count,lastAt:Date.now()};
-  setStudyItem(storageKey('mistakes'), mistakes);
+  mistakes[item.id]={...(mistakes[item.id] || {}),count,lastAt:Date.now()};
+  setStudyItem(recallStorageKey('mistakes'), mistakes);
   return count;
 }
-function saveProgress() { setStudyItem(storageKey('progress'), progress); }
+function saveProgress() { setStudyItem(recallStorageKey('progress'), progress); }
 function saveChapters() { setStudyItem(storageKey('read-chapters'), readChapters); }
 function resetSavedProgress(scope) {
   const ids = scope === 'all' ? state.catalog.map(course => course.id) : [state.courseId];
   for (const id of ids) {
-    for (const key of ['progress', 'schedule', 'read-chapters', 'mistakes', 'past-questions', 'question-playlists']) {
+    for (const key of ['read-chapters', 'past-questions', 'question-playlists']) {
       setStudyItem(`proof-garden:${id}:${key}`, null);
     }
+    for (const key of ['progress', 'schedule', 'mistakes', 'history']) setStudyItem(`proof-garden:${id}:recall-v${RECALL_VERSION}-${key}`, null);
+    setStudyItem(`proof-garden:${id}:recall-version`, RECALL_VERSION);
   }
   if (scope === 'all') { game=emptyGameState(); saveGameState(); setStudyItem(roadmapPracticeStorageKey, null); }
   else {
@@ -267,6 +295,7 @@ function resetSavedProgress(scope) {
   mistakes = {};
   state.recall = []; state.recallIndex = 0; state.showAnswer = false;
   state.confidenceRating = 3;
+  state.reviewResponse = ''; state.reviewRubric = []; state.reviewErrorTags = []; state.reviewHistory = [];
   state.courseSession = null; state.courseSessionIndex = 0; state.courseSessionShowAnswer = false; state.courseSessionComplete = false;
   const first = state.data.chapters[0];
   goto('home', {chapter:first?.id || null, page:first?.range[0] || 1});
@@ -294,35 +323,40 @@ function reviewStage(item) {
   return Math.max(0, Math.min(5, Number(record?.streak || 0) - 1));
 }
 function pickRecallSet(ready) {
-  const applied = state.data.course.reviewProfile === 'methods' || state.data.course.reviewProfile === 'applied';
-  const quotas = applied
-    ? [['Method',5],['Derivation',3],['Example',2],['formal',2]]
-    : [['formal',6],['Example',3],['Method',2],['Derivation',1]];
-  const rank = (a,b) => ((schedule[a.id]?.due || 0) - (schedule[b.id]?.due || 0)) || (mistakeCount(b)-mistakeCount(a)) || Math.random() - .5;
-  const group = key => ready.filter(item => key === 'formal'
-    ? ['Definition','Theorem','Lemma','Proposition','Corollary'].includes(item.kind)
-    : item.kind === key).sort(rank);
-  const remaining = new Map(quotas.map(([key]) => [key,group(key)]));
+  const now = Date.now();
+  const rank = item => {
+    const record = schedule[item.id] || {};
+    const due = !record.due ? 850 : Math.max(0, now - Number(record.due));
+    const misses = mistakeCount(item) * 160;
+    const confidence = Array.isArray(record.confidenceHistory) && record.confidenceHistory.length
+      ? Math.max(...record.confidenceHistory.slice(-3).map(entry => 6 - Number(entry.confidence || 3))) * 30 : 0;
+    const stale = record.lastReviewed ? Math.min(120, (now - Number(record.lastReviewed)) / 86400000 * 12) : 80;
+    const examBoost = final14Mode() ? (item.difficulty >= 3 ? 65 : 15) : 0;
+    return due + misses + confidence + stale + examBoost;
+  };
+  const groups = new Map();
+  ready.forEach(item => {
+    const key = item.outcomeId || item.recallRole || item.kind;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(item);
+  });
+  groups.forEach(items => items.sort((a, b) => rank(b) - rank(a)));
   const chosen = [];
-  while ([...remaining.values()].some(items => items.length)) {
-    let added = false;
-    for (const [key, quota] of quotas) {
-      const items = remaining.get(key);
-      const batch = items.splice(0, quota);
-      if (batch.length) { chosen.push(...batch); added = true; }
-    }
-    if (!added) break;
+  while ([...groups.values()].some(items => items.length)) {
+    const round = [...groups.entries()].sort(([, a], [, b]) => (rank(b[0]) - rank(a[0])));
+    for (const [, items] of round) if (items.length) chosen.push(items.shift());
   }
-  const used = new Set(chosen.map(item => item.id));
-  chosen.push(...ready.filter(item => !used.has(item.id)).sort(rank));
   return chosen;
 }
 
 function loadCourseStudy() {
-  progress = readStorage(storageKey('progress'));
-  schedule = readStorage(storageKey('schedule'));
+  state.recallMigrationNotice = ensureRecallMigration(state.courseId);
+  progress = readStorage(recallStorageKey('progress'));
+  schedule = readStorage(recallStorageKey('schedule'));
   readChapters = readStorage(storageKey('read-chapters'));
-  mistakes = readStorage(storageKey('mistakes'));
+  mistakes = readStorage(recallStorageKey('mistakes'));
+  state.reviewHistory = readStorage(recallStorageKey('history'));
+  if (!Array.isArray(state.reviewHistory)) state.reviewHistory = [];
   try { state.customCards = JSON.parse(getStudyItem(storageKey('custom-cards')) || '[]'); }
   catch { state.customCards = []; }
   if (!Array.isArray(state.customCards)) state.customCards = [];
@@ -330,6 +364,7 @@ function loadCourseStudy() {
   state.courseSession = null; state.courseSessionIndex = 0; state.courseSessionShowAnswer = false; state.courseSessionComplete = false; state.sessionTopics = [];
   state.recall = []; state.recallIndex = 0; state.showAnswer = false;
   state.confidenceRating = 3;
+  state.reviewResponse = ''; state.reviewRubric = []; state.reviewErrorTags = [];
   state.examPlan = loadExamPlan();
   clearInterval(state.examTimer); state.examSession = null;
 }
@@ -339,7 +374,9 @@ async function loadCourse(id, {syncUrl = true} = {}) {
   if (!course) return;
   const response = await fetch(course.data);
   if (!response.ok) throw new Error(`Could not load ${course.title}`);
-  state.data = await response.json();
+  const rawData = await response.json();
+  state.data = normalizeCourseData(rawData, course, pastQuestionRowsForCourse(course.id));
+  state.allCourseData[course.id] = state.data;
   state.courseId = course.id;
   loadCourseStudy();
   state.view = 'home'; state.chapter = state.data.chapters[0]?.id || null;
@@ -380,6 +417,7 @@ function openSidebar() {
 
 function goto(view, extras = {}) {
   state.view = view; Object.assign(state, extras); state.query = '';
+  if (view !== 'review') { state.crossCourseMode = false; state.crossCourseCards = []; }
   setActiveNav(view);
   closeSidebar();
   syncRoute();
@@ -746,7 +784,8 @@ function home() {
   const week = Array.from({length:7},(_,i) => {const d=new Date(today);d.setHours(12,0,0,0);d.setDate(d.getDate()-6+i);return {key:localDateKey(d),label:d.toLocaleDateString(undefined,{weekday:'short'}),done:studied.has(localDateKey(d))};});
   const level = Math.floor(game.xp/100)+1, levelProgress = game.xp%100;
   const trickyChapters = state.data.chapters.map(ch => ({chapter:ch,count:game.needsPractice[trickyKey(state.courseId,ch.id)]?.itemIds?.length||0})).filter(x=>x.count);
-  root.innerHTML = `<div class="welcome"><div><span class="eyebrow green">${esc(term || 'CAMBRIDGE MATHEMATICS')}</span><h1>Welcome back.</h1><p>Your ${esc(course.title)} world is ready. ${previousYearCourse ? 'This is a previous-year course, so every chapter is already unlocked. ' : ''}${studyEmphasis}</p></div><button class="primary-button" id="continue">Continue exploring <span>→</span></button></div>${examCommandCentreMarkup()}
+  const migrationNotice = state.recallMigrationNotice ? `<section class="recall-migration-notice" role="status"><div><span class="eyebrow green">RECALL REFORM · VERSION ${RECALL_VERSION}</span><h2>Your foundation deck has been refreshed.</h2><p>Legacy recall history is archived on this device. The new cards start from a clean schedule so your readiness reflects the reformed exam-focused prompts.</p></div><button class="secondary-button" id="dismiss-recall-migration">Understood</button></section>` : '';
+  root.innerHTML = `<div class="welcome"><div><span class="eyebrow green">${esc(term || 'CAMBRIDGE MATHEMATICS')}</span><h1>Welcome back.</h1><p>Your ${esc(course.title)} world is ready. ${previousYearCourse ? 'This is a previous-year course, so every chapter is already unlocked. ' : ''}${studyEmphasis}</p></div><button class="primary-button" id="continue">Continue exploring <span>→</span></button></div>${migrationNotice}${examCommandCentreMarkup()}
     <section class="hero"><div class="hero-copy"><span class="eyebrow green">YOUR LEARNING PATH</span><h2>Explore a topic.<br>Build your skills.</h2><p>${studyEmphasis} Completed areas stay open so you can revisit anything that needs another look.</p><button class="secondary-button" id="start">Review due cards&nbsp; →</button></div><div class="progress-ring" style="--progress:${pct}%"><div><strong>${pct}%</strong><span>CARDS RECALLED</span></div></div></section>
     <section class="momentum-panel"><div class="momentum-main"><div><span class="eyebrow green">YOUR MOMENTUM</span><h2>${streakNow} day${streakNow===1?'':'s'} in a row</h2><p>Study days recorded: <strong>${game.studyDays.length}</strong> · Longest streak: <strong>${game.longestStreak}</strong></p></div><div class="streak-shield ${game.graceAvailable?'ready':''}"><span>${game.graceAvailable?'◈':'◇'}</span><div><strong>${game.graceAvailable?'Streak safety net ready':'Safety net recharges at 7 days'}</strong><small>${game.graceAvailable?'One missed day can be covered.':'A missed day will be covered again after a 7-day streak.'}</small></div></div></div><div class="activity-week" aria-label="Study activity during the last seven days">${week.map(day=>`<div class="activity-day ${day.done?'studied':''}" aria-label="${esc(day.label)}: ${day.done?'studied':'no study recorded'}"><span>${esc(day.label)}</span><i aria-hidden="true">${day.done?'✓':''}</i></div>`).join('')}</div></section>
      <div class="stats-row game-stats"><div class="stat"><span>Effort XP</span><strong>${game.xp.toLocaleString()} ✦</strong><small>Level ${level} · ${100-levelProgress} XP to next</small><div class="xp-track"><i style="width:${levelProgress}%"></i></div></div><div class="stat"><span>Study days</span><strong>${game.studyDays.length}</strong><small>Distinct days you studied</small></div><div class="stat"><span>Topics explored</span><strong>${availableChapterCount} / ${state.data.chapters.length}</strong><small>${previousYearCourse ? 'Previous-year notes fully unlocked' : 'Completed areas stay open to revisit'}</small></div><div class="stat"><span>Study prompts</span><strong>${total}</strong><small>Definitions, proofs, methods & examples</small></div></div>
@@ -760,6 +799,7 @@ function home() {
   const nextAction = final14Mode() ? {type:'past-questions',eyebrow:'FINAL EXAM PUSH',title:'Do a timed mixed session',detail:'Prioritise independent marks, pace, and repair of the errors already in your log.',button:'Open timed practice →'} : dueCount ? {type:'review',eyebrow:'REVIEW IS READY',title:'Review your due cards',detail:`${dueCount} card${dueCount === 1 ? '' : 's'} are ready for scheduled recall.` ,button:'Start recall practice →'} : nextUnread ? {type:'learn',eyebrow:'NEXT ON YOUR ROADMAP',title:`Read ${nextUnread.name}`,detail:'Finish the next chapter to unlock its definitions, results, proofs, and methods.',button:'Open the chapter →'} : {type:'past-questions',eyebrow:'KEEP APPLYING',title:'Attempt today’s past question',detail:'Your chapters are complete. Use a short or long Tripos question to keep the material active.',button:'Open today’s questions →'};
   $('.two-col').insertAdjacentHTML('beforebegin', `<section class="next-action-panel"><div class="next-action-icon">✦</div><div class="next-action-copy"><span class="eyebrow green">RECOMMENDED NEXT ACTION · ${esc(nextAction.eyebrow)}</span><h2>${esc(nextAction.title)}</h2><p>${esc(nextAction.detail)}</p></div><button class="primary-button" id="recommended-next-action">${esc(nextAction.button)}</button></section>`);
   $('#recommended-next-action')?.addEventListener('click', () => nextAction.type === 'review' ? goto('review') : nextAction.type === 'past-questions' ? goto('past-questions') : goto('learn',{chapter:nextUnread.id,page:nextUnread.range[0]}));
+  $('#dismiss-recall-migration')?.addEventListener('click', () => { state.recallMigrationNotice = false; home(); });
    const qMetrics=questionAnalytics(), qRows=qMetrics.rows, qDone=qMetrics.complete, qHard=qMetrics.hard, readCount=availableChapterCount, recallMastery=total?Math.round(doneCount()/total*100):0, syllabus=Math.round(readCount/Math.max(1,state.data.chapters.length)*100), ready=readinessScore(qMetrics,recallMastery,syllabus), calibration=reviewCalibration();
   $('.stats-row').insertAdjacentHTML('afterend', `<section class="course-readiness"><div><span class="eyebrow green">COURSE READINESS</span><h2>${ready}% prepared</h2><p>Readiness blends syllabus coverage, recall, independent questions, marks, timed pace, and confidence calibration.</p></div><div class="readiness-metrics"><span class="readiness-metric"><b>${syllabus}%</b><small>syllabus coverage</small></span><span class="readiness-metric"><b>${recallMastery}%</b><small>recall mastery</small></span><span class="readiness-metric"><b>${qMetrics.independent === null ? '—' : `${qMetrics.independent}%`}</b><small>independent success</small></span><span class="readiness-metric"><b>${qMetrics.marks === null ? '—' : `${qMetrics.marks}%`}</b><small>average marks</small></span><span class="readiness-metric"><b>${qMetrics.timed === null ? '—' : `${qMetrics.timed}%`}</b><small>timed on pace</small></span><span class="readiness-metric"><b>${calibration === null ? '—' : `${calibration}%`}</b><small>confidence calibration</small></span><span class="readiness-metric"><b>${qDone}/${qRows.length}</b><small>questions logged</small></span><span class="readiness-metric"><b>${qHard}</b><small>weak questions</small></span></div></section>`);
   const topics=topicPerformance(), repairCoverage=weakTopicCoverage();
@@ -844,6 +884,58 @@ function roadmap() {
   $('#generate-roadmap-trio')?.addEventListener('click', generateAnotherRoadmapTrio);
   document.querySelectorAll('[data-roadmap-complete]').forEach(button => button.onclick = () => completeRoadmapPractice(button.dataset.roadmapComplete));
   root.querySelectorAll('[data-course]').forEach(button => button.onclick = () => { closeSidebar(); loadCourse(button.dataset.course).catch(showLoadError); });
+}
+async function loadAllCourseData() {
+  await Promise.all(state.catalog.map(async course => {
+    if (state.allCourseData[course.id]) return;
+    const response = await fetch(course.data);
+    if (!response.ok) throw new Error(`Could not load ${course.title}`);
+    const raw = await response.json();
+    state.allCourseData[course.id] = normalizeCourseData(raw, course, pastQuestionRowsForCourse(course.id));
+    ensureRecallMigration(course.id);
+  }));
+}
+function mixedFoundationCards() {
+  const now = Date.now(), byCourse = [];
+  state.catalog.forEach(course => {
+    const data = state.allCourseData[course.id], store = reviewStore(course.id);
+    const candidates = (data?.recallCards || []).filter(card => !store.schedule[card.id] || store.schedule[card.id].due <= now || Number(store.mistakes[card.id]?.count || store.mistakes[card.id] || 0) > 0).sort((a, b) => {
+      const score = card => (!store.schedule[card.id] ? 1000 : Math.max(0, now - Number(store.schedule[card.id].due || 0))) + Number(store.mistakes[card.id]?.count || store.mistakes[card.id] || 0) * 220;
+      return score(b) - score(a);
+    });
+    byCourse.push({course, data, candidates});
+  });
+  const cards = [], maxPerCourse = Math.max(1, Math.ceil(24 / Math.max(1, byCourse.length)));
+  for (let index = 0; index < maxPerCourse; index++) byCourse.forEach(({course, data, candidates}) => { const card = candidates[index]; if (card) cards.push({...card, courseId:course.id, courseData:data}); });
+  if (cards.length < 12) {
+    for (const {course, data} of byCourse) for (const card of data.recallCards || []) if (!cards.some(item => item.courseId === course.id && item.id === card.id)) cards.push({...card, courseId:course.id, courseData:data});
+  }
+  return cards.slice(0, 24);
+}
+function startMixedFoundationExam() {
+  const previous = state.examPlan?.prioritizedCourses || [];
+  state.examPlan = {...(state.examPlan || emptyExamPlan()), prioritizedCourses:state.catalog.map(course => course.id)};
+  startExamSession(2, 2, true);
+  state.examPlan.prioritizedCourses = previous;
+}
+function foundationDashboard() {
+  if (Object.keys(state.allCourseData).length < state.catalog.length) {
+    root.innerHTML = `<div class="recall-wrap"><div class="recall-intro"><span class="eyebrow green">FOUNDATION DASHBOARD</span><h1>Loading every course.</h1><p>Preparing your cross-course foundation map and review queue…</p></div></div>`;
+    loadAllCourseData().then(() => foundationDashboard()).catch(showLoadError);
+    return;
+  }
+  const courseRows = state.catalog.map(course => {
+    const data = state.allCourseData[course.id], store = reviewStore(course.id), stats = recallCardStats(data.recallCards || [], store.progress, store.schedule, store.mistakes);
+    return {course, data, store, stats};
+  });
+  const totalCards = courseRows.reduce((sum, row) => sum + row.stats.total, 0), mastered = courseRows.reduce((sum, row) => sum + row.stats.mastered, 0), due = courseRows.reduce((sum, row) => sum + row.stats.due, 0), weak = courseRows.reduce((sum, row) => sum + row.stats.weak, 0);
+  const outcomes = new Map();
+  courseRows.forEach(row => row.stats.outcomes.forEach(outcome => { const current = outcomes.get(outcome.id) || {...outcome, courseIds:[]}; current.total += outcome.total; current.mastered += outcome.mastered; current.due += outcome.due; current.weak += outcome.weak; current.courseIds.push(row.course.id); outcomes.set(outcome.id, current); }));
+  const weakOutcomes = [...outcomes.values()].sort((a, b) => (b.weak - a.weak) || ((a.mastered / Math.max(1, a.total)) - (b.mastered / Math.max(1, b.total)))).slice(0, 8);
+  root.innerHTML = `<div class="learn-head foundation-dashboard-head"><div><span class="eyebrow green">CROSS-COURSE EXAM PREPARATION</span><h1>Foundation dashboard</h1><p>See the definitions, hypotheses, proofs, methods, and derivations that are most important to repair across your whole course library.</p></div><div class="foundation-dashboard-actions"><button class="primary-button" id="start-mixed-foundation">Start mixed foundation review →</button><button class="secondary-button" id="start-mixed-exam">Timed mixed questions</button></div></div><section class="foundation-summary"><div><span class="eyebrow">ALL COURSES</span><strong>${courseRows.length}</strong><small>loaded into the exam map</small></div><div><span class="eyebrow">FOUNDATIONS MASTERED</span><strong>${totalCards ? Math.round(mastered / totalCards * 100) : 0}%</strong><small>${mastered} of ${totalCards} cards</small></div><div><span class="eyebrow">DUE TODAY</span><strong>${due}</strong><small>scheduled recall cards</small></div><div><span class="eyebrow">NEEDS REPAIR</span><strong>${weak}</strong><small>cards with recorded errors</small></div></section><section class="foundation-layout"><section class="panel foundation-course-panel"><div class="section-heading"><div><span class="eyebrow green">COURSE READINESS</span><h2>Every course</h2></div><span class="text-button">Fresh reform baseline · v${RECALL_VERSION}</span></div><div class="foundation-course-list">${courseRows.map(row => { const pct=row.stats.mastery; return `<article class="foundation-course-row"><div class="foundation-course-copy"><span class="eyebrow">${esc(row.course.code || 'COURSE')}</span><h3>${esc(row.course.title)}</h3><p>${row.stats.due} due · ${row.stats.weak} needing repair · ${row.stats.total} foundation cards</p></div><div class="foundation-course-progress"><strong>${pct}%</strong><i><b style="width:${pct}%"></b></i><small>${row.stats.mastered}/${row.stats.total} mastered</small></div><button class="secondary-button" data-dashboard-course="${esc(row.course.id)}">Open course →</button></article>`; }).join('')}</div></section><aside class="panel weak-outcome-panel"><div class="section-heading"><div><span class="eyebrow green">WEAK OUTCOMES</span><h2>Repair next</h2></div></div>${weakOutcomes.length ? `<div class="weak-outcome-list">${weakOutcomes.map(outcome => `<div class="weak-outcome-row"><div><strong>${esc(outcome.label)}</strong><small>${outcome.weak} weak · ${outcome.due} due · ${Math.round(outcome.mastered / Math.max(1, outcome.total) * 100)}% mastered</small></div><span>${Math.round(outcome.mastered / Math.max(1, outcome.total) * 100)}%</span></div>`).join('')}</div>` : '<p class="empty-state">Complete a few cards to build outcome-level repair advice.</p>'}</aside></section>`;
+  $('#start-mixed-foundation').onclick = () => { const cards = mixedFoundationCards(); if (cards.length) beginCrossCourseReview(cards); };
+  $('#start-mixed-exam').onclick = startMixedFoundationExam;
+  document.querySelectorAll('[data-dashboard-course]').forEach(button => button.onclick = () => loadCourse(button.dataset.dashboardCourse).catch(showLoadError));
 }
 function pageTitle(page) {
   const lines = (page.text || '').split('\n').map(line => line.trim()).filter(Boolean);
@@ -1147,7 +1239,7 @@ function sheets() {
   });
 }
 
-function review() {
+function legacyReview() {
   if (!state.recall.length) {
     const now = Date.now();
     const pauseNewCards = examDaysRemaining() !== null && examDaysRemaining() <= 5;
@@ -1207,19 +1299,139 @@ function review() {
     else { previous.stage = Math.max(0, oldStage - 1); recordMistake(item); markTrickyItem(item); awardXP(4,'tricky',state.courseId,item.id,true); }
     previous.due = now + intervals[previous.stage];
     schedule[item.id] = previous; saveProgress();
-    setStudyItem(storageKey('schedule'), schedule);
+    setStudyItem(recallStorageKey('schedule'), schedule);
     state.recallIndex += 1; state.showAnswer = false; review();
+  });
+}
+
+function reviewStore(courseId) {
+  ensureRecallMigration(courseId);
+  const history = readStorage(recallStorageKey('history', courseId));
+  return {
+    progress: readStorage(recallStorageKey('progress', courseId)),
+    schedule: readStorage(recallStorageKey('schedule', courseId)),
+    mistakes: readStorage(recallStorageKey('mistakes', courseId)),
+    history: Array.isArray(history) ? history : []
+  };
+}
+function saveReviewStore(courseId, store) {
+  setStudyItem(recallStorageKey('progress', courseId), store.progress);
+  setStudyItem(recallStorageKey('schedule', courseId), store.schedule);
+  setStudyItem(recallStorageKey('mistakes', courseId), store.mistakes);
+  setStudyItem(recallStorageKey('history', courseId), store.history.slice(-2000));
+}
+function reviewStageFor(item, storeSchedule) {
+  const record = storeSchedule[item.id];
+  if (!record) return -1;
+  if (Number.isInteger(record.stage)) return record.stage;
+  return Math.max(0, Math.min(5, Number(record.streak || 0) - 1));
+}
+function courseDataForCard(item) {
+  return item.courseData || state.allCourseData[item.courseId] || state.data;
+}
+function beginCrossCourseReview(cards) {
+  state.crossCourseMode = true;
+  state.crossCourseCards = cards;
+  state.recall = cards;
+  state.recallIndex = 0;
+  state.showAnswer = false;
+  state.reviewResponse = '';
+  state.reviewRubric = [];
+  state.reviewErrorTags = [];
+  state.view = 'review';
+  setActiveNav('review');
+  syncRoute();
+  render();
+  window.scrollTo(0, 0);
+}
+function reviewCompletion() {
+  const mixed = state.crossCourseMode;
+  state.crossCourseMode = false;
+  state.crossCourseCards = [];
+  root.innerHTML = `<div class="recall-wrap"><div class="recall-intro"><span class="eyebrow green">${mixed ? 'MIXED FOUNDATION REVIEW COMPLETE' : 'DUE CARDS COMPLETE'}</span><h1>${mixed ? 'Foundations are getting stronger.' : 'Keep the rhythm going.'}</h1><p>${mixed ? 'Your typed attempts, rubric checks, confidence, and error tags were saved against their courses. Use the dashboard to repair the weakest outcomes or start a timed question session.' : 'You have finished every card that was due when this review run began. Check again for any cards whose review time has arrived.'}</p><button class="primary-button" id="review-complete-dashboard">${mixed ? 'Open foundation dashboard →' : 'Check for due cards →'}</button><button class="secondary-button" id="review-complete-home" style="margin-left:9px">${mixed ? 'Return to course roadmap' : 'Course roadmap'}</button></div></div>`;
+  $('#review-complete-dashboard').onclick = () => mixed ? goto('foundation-dashboard') : (() => { state.recall = []; state.recallIndex = 0; review(); })();
+  $('#review-complete-home').onclick = () => goto('roadmap');
+}
+function review() {
+  if (!state.recall.length && !state.crossCourseMode) {
+    const now = Date.now();
+    const pauseNewCards = examDaysRemaining() !== null && examDaysRemaining() <= 5;
+    const eligible = unlockedEntries().filter(item => !pauseNewCards || schedule[item.id]);
+    if (!eligible.length) {
+      const nextChapter = state.data.chapters.find(ch => canOpenChapter(ch.id));
+      root.innerHTML = `<div class="recall-wrap"><div class="recall-intro"><span class="eyebrow green">READ TO UNLOCK</span><h1>Your recall path starts with a chapter.</h1><p>Read the first available chapter to unlock its cards. Each finished chapter adds its cards to continuous review.</p><button class="primary-button" id="read-first">Read ${esc(nextChapter?.name || 'the next chapter')} →</button></div></div>`;
+      $('#read-first').onclick = () => nextChapter && goto('learn', {chapter:nextChapter.id,page:nextChapter.range[0]});
+      return;
+    }
+    const ready = eligible.filter(item => !schedule[item.id] || schedule[item.id].due <= now);
+    state.recall = pickRecallSet(ready);
+    if (!state.recall.length) {
+      const dueDates = eligible.map(item => schedule[item.id]?.due || Infinity).filter(time => time > now);
+      const next = dueDates.length ? new Date(Math.min(...dueDates)).toLocaleString() : 'later';
+      root.innerHTML = `<div class="recall-wrap"><div class="recall-intro"><span class="eyebrow green">REVIEWS UP TO DATE</span><h1>Good work.</h1><p>All available cards have been reviewed. Your next scheduled review is ${esc(next)}.${pauseNewCards ? ' New cards are paused for the final exam push; use timed questions and weak-topic repair.' : ' Newly unlocked chapter cards join this same review queue.'}</p><button class="primary-button" id="home-button">Return to overview →</button></div></div>`;
+      $('#home-button').onclick = () => goto('home');
+      return;
+    }
+  }
+  const item = state.recall[state.recallIndex];
+  if (!item) { reviewCompletion(); return; }
+  const itemCourseId = item.courseId || state.courseId;
+  const itemData = courseDataForCard(item);
+  const itemCourse = itemData.course || state.data.course;
+  const owner = itemData.chapters?.find(ch => item.page >= ch.range[0] && item.page <= ch.range[1]);
+  const store = state.crossCourseMode ? reviewStore(itemCourseId) : {progress, schedule, mistakes, history: state.reviewHistory};
+  const stage = reviewStageFor(item, store.schedule);
+  const finalIntervals = final14Mode();
+  const intervalNames = finalIntervals ? ['15 minutes','6 hours','1 day','2 days','4 days','7 days'] : ['30 minutes','1 day','2 days','7 days','14 days','1 month'];
+  const againStage = Math.max(0, stage - 1), gotStage = Math.min(stage + 1, intervalNames.length - 1);
+  const blocks = ['method','derivation','worked-example'].includes(item.recallRole) || ['Method','Example','Derivation'].includes(item.kind) ? (item.blocks || []) : (item.statementBlocks || item.blocks || []);
+  const hasProof = ['Definition','Theorem','Lemma','Proposition','Corollary'].includes(item.kind) && (item.proofBlocks || []).length > 0;
+  const title = item.title || item.recallCue || 'Recall card';
+  const prompt = item.recallPrompt || item.recallCue || `Explain ${title} from memory.`;
+  const checkedRubric = new Set(state.reviewRubric);
+  const checkedErrors = new Set(state.reviewErrorTags);
+  const rubricMarkup = (item.rubric || []).map((criterion, index) => `<label class="rubric-check"><input type="checkbox" data-review-rubric="${index}" ${checkedRubric.has(index) ? 'checked' : ''}><span>${esc(criterion)}</span></label>`).join('');
+  const errorMarkup = RECALL_ERROR_TAGS.filter(([key]) => (item.commonErrorTags || []).includes(key)).map(([key, label]) => `<label class="error-tag-check"><input type="checkbox" data-review-error="${key}" ${checkedErrors.has(key) ? 'checked' : ''}><span>${esc(label)}</span></label>`).join('');
+  const answerMarkup = `<div class="flashcard-answer"><div class="typed-response-review"><span class="eyebrow">YOUR TYPED ATTEMPT</span><p>${state.reviewResponse.trim() ? safeText(state.reviewResponse) : '<em>No response entered.</em>'}</p></div><section class="statement-block"><h3>${item.recallRole === 'method' ? 'Method guide' : item.recallRole === 'derivation' ? 'Derivation' : item.recallRole === 'worked-example' ? 'Worked example' : 'Model answer'}</h3>${renderBlocks(blocks)}${['Method','Example','Derivation','Definition'].includes(item.kind) ? '' : `<p class="answer-status">${esc(item.proofNote || '')}</p>`}</section>${hasProof ? `<details class="proof-reveal"><summary>Reveal source proof</summary>${renderBlocks(item.proofBlocks)}</details>` : ''}${item.supplementBlocks?.length ? `<details class="proof-reveal supplement-reveal"><summary>Supplementary proof</summary>${renderBlocks(item.supplementBlocks)}</details>` : ''}<div class="rubric-panel"><div class="rubric-heading"><span class="eyebrow">SELF-CHECK RUBRIC</span><small>Tick every point your answer earned.</small></div><div class="rubric-list">${rubricMarkup}</div></div>${errorMarkup ? `<div class="error-tag-panel"><div class="rubric-heading"><span class="eyebrow">ERROR TAGS</span><small>Record what needs repair.</small></div><div class="error-tag-list">${errorMarkup}</div></div>` : ''}<a class="source-link" href="${esc(itemCourse.source)}#page=${item.page}&view=FitH" target="_blank">View source PDF page ${item.page} ↗</a></div>`;
+  const links = (item.examQuestionLinks || []).length ? `<div class="recall-links"><span class="eyebrow">EXAM CONNECTIONS</span><a class="text-button" href="${esc(routeHash('past-questions', itemCourseId))}">Review linked past-paper questions (${item.examQuestionLinks.length}) →</a></div>` : '';
+  const prerequisiteLinks = (item.prerequisiteIds || []).map(id => id.split(':').slice(1).join(':')).filter(Boolean).map(id => `<button class="text-button" data-review-prereq="${esc(id)}">Prerequisite notes →</button>`).join('');
+  root.innerHTML = `<div class="recall-wrap ${state.crossCourseMode ? 'mixed-review-wrap' : ''}"><div class="recall-intro"><span class="eyebrow green">${state.crossCourseMode ? 'MIXED FOUNDATION REVIEW' : 'ACTIVE RECALL'} · ${esc(itemCourse.title.toUpperCase())}</span><h1>${state.crossCourseMode ? 'Build transferable fluency.' : 'Build mathematical fluency.'}</h1><p>${state.recall.length - state.recallIndex} card${state.recall.length - state.recallIndex === 1 ? '' : 's'} remain · ${esc(item.outcomeLabel || owner?.name || 'Course foundation')} · ${esc(item.recallRole || item.kind)} · about ${item.expectedSeconds || 60}s</p></div><article class="recall-card reform-recall-card"><div class="reform-card-meta"><span class="recall-progress">CARD ${state.recallIndex + 1} OF ${state.recall.length}</span><span class="recall-kind">${esc(item.responseType || 'short-answer')} · DIFFICULTY ${item.difficulty || 3}/5</span></div><h2>${esc(title)}</h2><p class="reform-prompt">${esc(prompt)}</p>${state.showAnswer ? answerMarkup : `<label class="typed-response-label" for="review-response"><span>Type your response before revealing the model answer.</span><textarea id="review-response" rows="${item.responseType === 'proof-outline' || item.responseType === 'worked-method' ? 7 : 4}" placeholder="Write the answer, proof skeleton, formula, or method…">${esc(state.reviewResponse)}</textarea></label>`}<div class="recall-controls">${state.showAnswer ? `<div class="rating-row"><button data-rate="again">Again · ${intervalNames[againStage]} <small>Needs repair</small></button><button data-rate="hard">Unsure · ${intervalNames[Math.max(0,stage)]} <small>Keep interval</small></button><button data-rate="got">Got it · ${intervalNames[gotStage]}</button></div>` : `<label class="confidence-prompt" for="review-confidence">Before revealing, confidence<select id="review-confidence">${[1,2,3,4,5].map(value => `<option value="${value}" ${Number(state.confidenceRating) === value ? 'selected' : ''}>${value}/5</option>`).join('')}</select></label><button class="show-answer" id="submit-review">Submit attempt · reveal answer</button>`}</div><div class="recall-support-links">${prerequisiteLinks}${links}<button class="text-button" id="revisit-topic">Open source notes →</button></div></article><p class="review-footnote">Self-checking is intentional: compare your typed work with the rubric, then record the error type that should shape your next repair session.</p></div>`;
+  $('#review-response')?.addEventListener('input', event => { state.reviewResponse = event.target.value; });
+  $('#review-confidence')?.addEventListener('change', event => { state.confidenceRating = Number(event.target.value) || 3; });
+  $('#submit-review')?.addEventListener('click', () => { state.reviewResponse = $('#review-response')?.value || ''; state.showAnswer = true; awardXP(5, 'practice', itemCourseId, item.id, true); review(); });
+  $('#revisit-topic')?.addEventListener('click', () => { const go = () => goto('learn', {chapter: owner?.id || null, page: owner?.range?.[0] || item.page}); if (state.crossCourseMode && itemCourseId !== state.courseId) loadCourse(itemCourseId).then(go).catch(showLoadError); else go(); });
+  document.querySelectorAll('[data-review-prereq]').forEach(button => button.onclick = () => { const go = () => goto('learn', {chapter: button.dataset.reviewPrereq, page: itemData.chapters.find(ch => ch.id === button.dataset.reviewPrereq)?.range?.[0] || item.page}); if (state.crossCourseMode && itemCourseId !== state.courseId) loadCourse(itemCourseId).then(go).catch(showLoadError); else go(); });
+  document.querySelectorAll('[data-review-rubric]').forEach(input => input.onchange = () => { state.reviewRubric = [...document.querySelectorAll('[data-review-rubric]:checked')].map(box => Number(box.dataset.reviewRubric)); });
+  document.querySelectorAll('[data-review-error]').forEach(input => input.onchange = () => { state.reviewErrorTags = [...document.querySelectorAll('[data-review-error]:checked')].map(box => box.dataset.reviewError); });
+  document.querySelectorAll('[data-rate]').forEach(button => button.onclick = () => {
+    const now = Date.now(), rubric = [...document.querySelectorAll('[data-review-rubric]:checked')].map(box => Number(box.dataset.reviewRubric)), errors = [...document.querySelectorAll('[data-review-error]:checked')].map(box => box.dataset.reviewError);
+    const current = state.crossCourseMode ? reviewStore(itemCourseId) : {progress, schedule, mistakes, history: state.reviewHistory};
+    const previous = current.schedule[item.id] || {}, oldStage = reviewStageFor(item, current.schedule), correct = button.dataset.rate === 'got';
+    const rubricComplete = !item.rubric?.length || rubric.length === item.rubric.length;
+    const confidence = Number(state.confidenceRating) || 3;
+    const effectiveCorrect = correct && rubricComplete && confidence >= 3;
+    const record = {...previous, confidenceHistory: Array.isArray(previous.confidenceHistory) ? previous.confidenceHistory : [], errorTags: unique([...(previous.errorTags || []), ...errors]), lastReviewed: now, lastResponse: state.reviewResponse, lastRubricScore: rubric.length, rubricTotal: item.rubric?.length || 0};
+    record.confidenceHistory.push({confidence, correct: effectiveCorrect, at: now});
+    record.confidenceHistory = record.confidenceHistory.slice(-30);
+    if (effectiveCorrect) { current.progress[item.id] = true; record.stage = Math.min(oldStage + 1, examAwareIntervals().length - 1); }
+    else { record.stage = button.dataset.rate === 'hard' ? Math.max(0, oldStage) : Math.max(0, oldStage - 1); current.mistakes[item.id] = {...(current.mistakes[item.id] || {}), count: Number(current.mistakes[item.id]?.count || current.mistakes[item.id] || 0) + 1, lastAt: now, tags: unique([...(current.mistakes[item.id]?.tags || []), ...errors])}; }
+    record.due = now + examAwareIntervals()[record.stage];
+    current.schedule[item.id] = record;
+    current.history.push({cardId:item.id, courseId:itemCourseId, outcomeId:item.outcomeId, correct:effectiveCorrect, confidence, rubricScore:rubric.length, rubricTotal:item.rubric?.length || 0, errors, at:now});
+    saveReviewStore(itemCourseId, current);
+    if (!state.crossCourseMode) { progress=current.progress; schedule=current.schedule; mistakes=current.mistakes; state.reviewHistory=current.history; }
+    state.reviewResponse = ''; state.reviewRubric = []; state.reviewErrorTags = []; state.confidenceRating = 3; state.showAnswer = false; state.recallIndex += 1; review();
   });
 }
 
 function render() {
   if (!state.data) { root.innerHTML = '<div class="loading">Loading your course…</div>'; return; }
   document.querySelector('.app-shell').classList.toggle('is-roadmap', state.view === 'roadmap');
-  $('#active-course').textContent = state.view === 'roadmap' ? 'ALL COURSES' : state.data.course.title.toUpperCase();
+  $('#active-course').textContent = ['roadmap', 'foundation-dashboard'].includes(state.view) ? 'ALL COURSES' : state.data.course.title.toUpperCase();
   updateGamificationHeader();
   if (state.view !== 'roadmap') chapterNav();
   $('#result-count').textContent = indexCount();
-  ({roadmap,home,learn,results,sheets,'past-questions':pastQuestions,'exam-mode':examMode,review,'custom-cards':customCards,'custom-session':customSession}[state.view] || roadmap)();
+  ({roadmap,home,learn,results,sheets,'past-questions':pastQuestions,'exam-mode':examMode,review,'custom-cards':customCards,'custom-session':customSession,'foundation-dashboard':foundationDashboard}[state.view] || roadmap)();
 }
 
 window.addEventListener('message', event => { if (event.origin !== location.origin || event.data?.type !== 'pg-page-size') return; const frame = [...document.querySelectorAll('.typeset-viewer')].find(item => item.contentWindow === event.source); if (frame && Number.isFinite(event.data.height)) frame.style.height = `${Math.ceil(event.data.height)}px`; });
@@ -1301,9 +1513,15 @@ function showLoadError(error) { root.innerHTML = `<div class="panel"><h2>Course 
 async function applyLocationRoute() {
   if (!state.catalog.length) return;
   const route = readRoute();
-  if (route.view === 'roadmap' || !route.courseId) {
-    state.view = 'roadmap';
-    setActiveNav('roadmap');
+  if (route.view === 'foundation-dashboard' && !route.courseId) {
+    state.view = 'foundation-dashboard';
+    setActiveNav('foundation-dashboard');
+    render();
+    return;
+  }
+  if (route.view === 'roadmap' || (!route.courseId && route.view !== 'foundation-dashboard')) {
+    state.view = route.view === 'foundation-dashboard' ? 'foundation-dashboard' : 'roadmap';
+    setActiveNav(state.view);
     render();
     return;
   }

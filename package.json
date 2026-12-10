@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/publish.mjs"
+    "build": "node scripts/publish.mjs",
+    "validate:recall": "node scripts/validate_recall_reform.mjs"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
