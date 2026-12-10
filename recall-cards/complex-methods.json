@@ -28,6 +28,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1:definition-about-trigonometric-and-hyperbolic-functions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -84,12 +85,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Denote Cm(Ω) the set of functions f : Ω⊂Rn →R whose partial derivatives up to order m exist and are continuous. Note. Partial derivatives don’t mean much. For example, consider f(x, y) =      x y = 0 y x = 0 arbitrary otherwise This gives ∂f ∂x(0, 0) = 1 = ∂f ∂y(0, 0), but f is not even continuous at (0, 0)."
+              "text": "Denote Cm(Ω) the set of functions f : Ω⊂Rn →R whose partial derivatives up to order m exist and are continuous. "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2:definition-about-calculus-of-real-functions-in-more-than-one-variables",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -152,6 +154,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3:definition-about-calculus-of-real-functions-in-more-than-one-variables",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -214,6 +217,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:4:definition-about-calculus-of-real-functions-in-more-than-one-variables",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -276,6 +280,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:6:definition-about-complex-differentiation-and-analytic-functions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -405,6 +410,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:8:definition-about-complex-differentiation-and-analytic-functions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -469,6 +475,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:9:definition-about-complex-differentiation-and-analytic-functions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -598,6 +605,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:11:proposition-about-complex-differentiation-and-analytic-functions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -663,6 +671,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:11:proposition-about-complex-differentiation-and-analytic-functions",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -729,6 +738,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:12:proposition-about-complex-differentiation-and-analytic-functions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -794,6 +804,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:12:proposition-about-complex-differentiation-and-analytic-functions",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -860,6 +871,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:13:product-rule",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -925,6 +937,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:13:product-rule",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -991,6 +1004,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:14:chain-rule",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1056,6 +1070,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:14:chain-rule",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1122,6 +1137,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:18:definition-about-single-branch-cuts",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1186,6 +1202,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:19:definition-about-single-branch-cuts",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1250,6 +1267,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:21:proposition-about-single-branch-cuts",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1315,6 +1333,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:21:proposition-about-single-branch-cuts",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1381,6 +1400,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:23:definition-about-single-branch-cuts",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1445,6 +1465,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:27:proposition-about-mobius-maps",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1510,6 +1531,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:27:proposition-about-mobius-maps",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1641,6 +1663,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:29:definition-about-mobius-maps",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1770,6 +1793,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:31:definition-about-simple-operations-in-complex-plane",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1834,6 +1858,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:32:proposition-about-simple-operations-in-complex-plane",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1899,6 +1924,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:32:proposition-about-simple-operations-in-complex-plane",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1965,6 +1991,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:33:proposition-about-simple-operations-in-complex-plane",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2030,6 +2057,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:33:proposition-about-simple-operations-in-complex-plane",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2096,6 +2124,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:34:proposition-about-simple-operations-in-complex-plane",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2161,6 +2190,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:34:proposition-about-simple-operations-in-complex-plane",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2227,6 +2257,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:36:definition-about-conformal-maps",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2291,6 +2322,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:37:proposition-about-conformal-maps",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2356,6 +2388,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:37:proposition-about-conformal-maps",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2487,6 +2520,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:42:definition-about-contours-and-integrals",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2616,6 +2650,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:44:definition-about-contours-and-integrals",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2680,6 +2715,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:45:definition-about-contours-and-integrals",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2738,12 +2774,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A contour is a piecewise differentiable curve. Note. Denote −γ to be the reversed γ. −γ : t 7→−γ(t) = γ(1 −t). We can join two curves γ1, γ2 if γ1(1) = γ2(0): t 7→(γ1 + γ2)(t) = ( γ1(2t) t < 1 γ2(2t −1) t ⩾1"
+              "text": "A contour is a piecewise differentiable curve. "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:46:definition-about-contours-and-integrals",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2808,6 +2845,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:47:definition-about-contours-and-integrals",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2872,6 +2910,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:49:rules-of-integration-without-proof",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2937,6 +2976,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:49:rules-of-integration-without-proof",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3003,6 +3043,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:50:definition-about-contours-and-integrals",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3067,6 +3108,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:51:cauchy-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3132,6 +3174,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:51:cauchy-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3198,6 +3241,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:52:proposition-about-deforming-contours",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3251,6 +3295,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:52:proposition-about-deforming-contours",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3370,6 +3415,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:54:cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3435,6 +3481,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:54:cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3566,6 +3613,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:56:liouville-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3631,6 +3679,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:56:liouville-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3697,6 +3746,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:57:proposition-about-taylor-series-and-laurent-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3762,6 +3812,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:57:proposition-about-taylor-series-and-laurent-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3893,6 +3944,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:60:theorem-about-zeros-and-singularities",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3958,6 +4010,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:60:theorem-about-zeros-and-singularities",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4024,6 +4077,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:61:definition-about-zeros-and-singularities",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4088,6 +4142,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:63:definition-about-zeros-and-singularities",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4152,6 +4207,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:66:proposition-about-zeros-and-singularities",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4217,6 +4273,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:66:proposition-about-zeros-and-singularities",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4283,6 +4340,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:67:definition-about-residues",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4347,6 +4405,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:68:proposition-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4412,6 +4471,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:68:proposition-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4478,6 +4538,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:70:theorem-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4543,6 +4604,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:70:theorem-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4609,6 +4671,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:71:theorem-about-integrals-along-the-real-axis",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4674,6 +4737,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:71:theorem-about-integrals-along-the-real-axis",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4740,6 +4804,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:77:theorem-about-rectangular-contours",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4805,6 +4870,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:77:theorem-about-rectangular-contours",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4871,6 +4937,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:79:jordan-s-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4936,6 +5003,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:79:jordan-s-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5002,6 +5070,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:81:definition-about-fourier-transforms",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5131,6 +5200,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:83:definition-about-fourier-transforms",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5195,6 +5265,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:85:definition-about-definition-of-the-laplace-transform",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5259,6 +5330,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:86:definition-about-definition-of-the-laplace-transform",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5388,6 +5460,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:91:proposition-about-the-inverse-laplace-transform",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5453,6 +5526,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:91:proposition-about-the-inverse-laplace-transform",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5519,6 +5593,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:92:proposition-about-the-inverse-laplace-transform",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5584,6 +5659,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:92:proposition-about-the-inverse-laplace-transform",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5650,6 +5726,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:95:definition-about-the-convolution-theorem-for-laplace-transforms",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5714,6 +5791,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:96:theorem-about-the-convolution-theorem-for-laplace-transforms",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5779,6 +5857,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:96:theorem-about-the-convolution-theorem-for-laplace-transforms",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7267,7 +7346,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "(1) I = R ∞ 1+x2dx. We use the contour γ0 + γr. Then z = γ0(t) = t and γ′ 0(t) = 1. So lim R→∞ Z γ0 dz 1 + z2 = Z ∞ −∞ dt 1 + t2 = 2I The only singularity inside γ0 + γR is z = i, which is a simple pole. Note that Res z=i 1 + z2 = lim z→i z + i = 1 2i So I γ0+γR dz 1 + z2 = i2π · 1 2i = π Finally, |1 −|z|2| ⩽|1 + z2| by triangle inequality so lim R→∞ Z γR dz 1 + z2 ⩽lim R→∞ Z γR |dz| |1 −|z|2| = lim R→∞ Z γR |dz| R2 −1 = lim R→∞ πR θ(R2) = 0 We have 2I = π so I = π 2. We could also close the contour with the lower half circle gammaR. Then Res z=−i z2 + 1 = lim z→−i z −i = −1 2i But γ0 + γR is a clockwise contour, giving another minus sign and so I = π 2. (2) 1+x2 was conveniently symmetric under x 7→−x. Now let f(z) = 1+z3. f(z) is symmetric under rotations by 2π 3 . So we use γ0(t) = t, γ1(t) = ei2π/3t and let R →∞. Then Z γ0 dz 1 + z3 = Z ∞ dt 1 + t3 = I Z γ1 dz 1 + z3 = Z 0 ∞ 1 + (ei2π/3t)3ei2π/3dt = Z 0 ∞ 1 + t3ei2π/3dt = −ei2π/3I f(z) has 3 singularities. Only eiπ/3 lies within γ0 + γR + γ1. Calculating gives I = 2π √ 3. (3) I = R ∞ dx (x2+a2)2 with a > 0. f(z) = (z2+a2)2 has 2 double poles at z = ±a. We need Res z=ia (z2 + a2)2 = lim z→ia d dz (z + ia)2 = lim z→ia −2 (z + ia)3 = i4a Note that Z γR dz (z2 + a2)2 ⩽O(R−4) · πR →0 as R →∞ So 2I = I γ0+γR dz (z2 + a2)2 = i2π 1 i4a3 = π 2a3 ⇒I = π 4a3 [Lecture 11 finish] E.3 Integrals of trigonometric functions Consider the integrals R 2π f(cos θ, sin θ)dθ. Using z = eiθ, we have cos θ = eiθ + e−iθ = z + z−1 , sin θ = z −z−1 2i We get contour integral along the unit circle: γ : θ 7→z = eiθ ⇒dz dθ = ieiθ ⇒dθ = −idz z"
+              "text": "(1) I = R ∞ 1+x2dx. We use the contour γ0 + γr. Then z = γ0(t) = t and γ′ 0(t) = 1. So lim R→∞ Z γ0 dz 1 + z2 = Z ∞ −∞ dt 1 + t2 = 2I The only singularity inside γ0 + γR is z = i, which is a simple pole. Note that Res z=i 1 + z2 = lim z→i z + i = 1 2i So I γ0+γR dz 1 + z2 = i2π · 1 2i = π Finally, |1 −|z|2| ⩽|1 + z2| by triangle inequality so lim R→∞ Z γR dz 1 + z2 ⩽lim R→∞ Z γR |dz| |1 −|z|2| = lim R→∞ Z γR |dz| R2 −1 = lim R→∞ πR θ(R2) = 0 We have 2I = π so I = π 2. We could also close the contour with the lower half circle gammaR. Then Res z=−i z2 + 1 = lim z→−i z −i = −1 2i But γ0 + γR is a clockwise contour, giving another minus sign and so I = π 2. (2) 1+x2 was conveniently symmetric under x 7→−x. Now let f(z) = 1+z3. f(z) is symmetric under rotations by 2π 3 . So we use γ0(t) = t, γ1(t) = ei2π/3t and let R →∞. Then Z γ0 dz 1 + z3 = Z ∞ dt 1 + t3 = I Z γ1 dz 1 + z3 = Z 0 ∞ 1 + "
             }
           ]
         }
@@ -8429,7 +8508,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "B Analytic functions B.1 The extended complex plane and the Riemann sphere We can identify C with R2: z ↔(x, y) is bijective with z = x + iy. Hence we have z1 + z2 = x1 + x2 + i(y1 + y2) z1 · z2 = x1x2 −y1y2 Definition. The extended complex domain is defined by C∗= C ∪{∞}. Remark. • z = ∞is a single point. • “z = −∞” means that we approach “∞” with the negative real axis. • This is best seen by the Riemann sphere... [Lecture 1 finish] Imagine placing the sphere on a plane, we could connect a point z to the North pole N with the line NP which intersects the sphere at point P. We define: South pole: P →z = 0, North pole: N →z = ∞ In practise: f has a property at z = ∞if f(1/ζ) has this property at ζ = 0. B.2 Complex differentiation and analytic functions Definition. A function f : C →C is differentiable at z ∈C if and only if f ′(z) = lim δz→0 f(z + δz) −f(z) δz exists and is independent of direction of approach. The independence of directions is in fact a strong requirement. In R, we have two directions e.g. f(x) = |x| is not differentiable at x = 0. In C, we have infinitely many directions. Definition. A complex function f is analytic/holomorphic at some z ∈C if and only if there exists a neighbourhood D of z where f is differentiable. Remark. For example, an analytic function can be differentiated infinitely many times. That is not true for real functions: R |x|dx can be differentiated exactly once. The good news is, many rules of differentiation are the same as in R. Let us consider two directions of f(x) = u(x, y) + iv(x, y): (i) Real direction: δz = δx f ′(z) = lim δx→0 f(z + δx) −f(z) δx = lim δx→0 u(x + δx, y) + iv(x + δx, y) −u(x, y) −iv(x, y) δx = ∂u ∂x + i∂v ∂x"
+              "text": "B Analytic functions B.1 The extended complex plane and the Riemann sphere We can identify C with R2: z ↔(x, y) is bijective with z = x + iy. Hence we have z1 + z2 = x1 + x2 + i(y1 + y2) z1 · z2 = x1x2 −y1y2 Definition. The extended complex domain is defined by C∗= C ∪{∞}. Remark. • z = ∞is a single point. • “z = −∞” means that we approach “∞” with the negative real axis. • This is best seen by the Riemann sphere... [Lecture 1 finish] Imagine placing the sphere on a plane, we could connect a point z to the North pole N with the line NP which intersects the sphere at point P. We define: South pole: P →z = 0, North pole: N →z = ∞ In practise: f has a property at z = ∞if f(1/ζ) has this property at ζ = 0. B.2 Complex differentiation and analytic functions Definition. A function f : C →C is differentiable at z ∈C if and only if f ′(z) = lim δz→0 f(z + δz) −f(z) δz exists and is independent "
             }
           ]
         }
@@ -8494,7 +8573,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "B.3 Harmonic functions Definition. A function f(x, y) is harmonic if it satisfies ∆f = ∂2 xf + ∂2 y = 0. Definition. Two functions u, v satisfying the Cauchy-Riemann equations are called harmonic conjugates. The Cauchy-Riemann equations relate real and imaginary parts of an analytic function. If we know one, we can determine the other up to a constant. Example. Let u(x, y) = x2 −y2. Then ∂yv = ∂xu = 2x ⇒v(x, y) = 2xy + g(x) Also, ∂yu = −2y = −∂xv = −2y −g′(x) which gives g′(x) = 0 ⇒g(x) = c0 ∈C So f(z) = x2 −y2 + 2ixy + ic0 = (x + iy)2 + ic0 = z2 + ic0 Proposition. The real and imaginary part of any analytic function are harmonic. Proof. Suppose f(z) = u(x, y) + iv(x, y) for some analytic function f. Then ∂x(∂xu) = ∂x(∂yv) = ∂y(∂xv) = −∂y(∂yu) ⇒∂2 xu + ∂2 yu = 0 and likewise ∆v = 0. B.4 Multi-valued funtions and branch cuts B.4.1 Single branch cuts Recall that log z = log(reiϕ) = log r + iθ. However, the problem is that θ = arg(z) is defined up to adding 2nπ with n ∈Z. Example. log i = i π 2 or i 5π 2 or −i 3π 2 or something else? Consider a circle C that goes anticlockwise with centre origin. On C, θ increases by 2π every time we go around the circle. Therefore θ is not single-valued. We could require θ ∈[0, 2π), but then θ is not continuous along C. Definition. A branch point of a function f(z) is a point z0 that cannot be encircled by a curve C such that f is single-valued and continuous along C. Here z0 is called a branch point singularity of f. Example. (1) f(z) = log(z −a) where a ∈C has a branch point at z = a. (2) f(z) = log(z−1 z+1) = log(z −1) −log(z + 1) has branch points at ±1."
+              "text": "B.3 Harmonic functions Definition. A function f(x, y) is harmonic if it satisfies ∆f = ∂2 xf + ∂2 y = 0. Definition. Two functions u, v satisfying the Cauchy-Riemann equations are called harmonic conjugates. The Cauchy-Riemann equations relate real and imaginary parts of an analytic function. If we know one, we can determine the other up to a constant. Example. Let u(x, y) = x2 −y2. Then ∂yv = ∂xu = 2x ⇒v(x, y) = 2xy + g(x) Also, ∂yu = −2y = −∂xv = −2y −g′(x) which gives g′(x) = 0 ⇒g(x) = c0 ∈C So f(z) = x2 −y2 + 2ixy + ic0 = (x + iy)2 + ic0 = z2 + ic0 Proposition. The real and imaginary part of any analytic function are harmonic. Proof. Suppose f(z) = u(x, y) + iv(x, y) for some analytic function f. Then ∂x(∂xu) = ∂x(∂yv) = ∂y(∂xv) = −∂y(∂yu) ⇒∂2 xu + ∂2 yu = 0 and likewise ∆v = 0. B.4 Multi-valued funtions and branch cuts B.4.1 Single branch cuts Recall that log z = log(reiϕ) = log r "
             }
           ]
         }
@@ -8559,7 +8638,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "B.3 Harmonic functions Definition. A function f(x, y) is harmonic if it satisfies ∆f = ∂2 xf + ∂2 y = 0. Definition. Two functions u, v satisfying the Cauchy-Riemann equations are called harmonic conjugates. The Cauchy-Riemann equations relate real and imaginary parts of an analytic function. If we know one, we can determine the other up to a constant. Example. Let u(x, y) = x2 −y2. Then ∂yv = ∂xu = 2x ⇒v(x, y) = 2xy + g(x) Also, ∂yu = −2y = −∂xv = −2y −g′(x) which gives g′(x) = 0 ⇒g(x) = c0 ∈C So f(z) = x2 −y2 + 2ixy + ic0 = (x + iy)2 + ic0 = z2 + ic0 Proposition. The real and imaginary part of any analytic function are harmonic. Proof. Suppose f(z) = u(x, y) + iv(x, y) for some analytic function f. Then ∂x(∂xu) = ∂x(∂yv) = ∂y(∂xv) = −∂y(∂yu) ⇒∂2 xu + ∂2 yu = 0 and likewise ∆v = 0. B.4 Multi-valued funtions and branch cuts B.4.1 Single branch cuts Recall that log z = log(reiϕ) = log r + iθ. However, the problem is that θ = arg(z) is defined up to adding 2nπ with n ∈Z. Example. log i = i π 2 or i 5π 2 or −i 3π 2 or something else? Consider a circle C that goes anticlockwise with centre origin. On C, θ increases by 2π every time we go around the circle. Therefore θ is not single-valued. We could require θ ∈[0, 2π), but then θ is not continuous along C. Definition. A branch point of a function f(z) is a point z0 that cannot be encircled by a curve C such that f is single-valued and continuous along C. Here z0 is called a branch point singularity of f. Example. (1) f(z) = log(z −a) where a ∈C has a branch point at z = a. (2) f(z) = log(z−1 z+1) = log(z −1) −log(z + 1) has branch points at ±1."
+              "text": "B.3 Harmonic functions Definition. A function f(x, y) is harmonic if it satisfies ∆f = ∂2 xf + ∂2 y = 0. Definition. Two functions u, v satisfying the Cauchy-Riemann equations are called harmonic conjugates. The Cauchy-Riemann equations relate real and imaginary parts of an analytic function. If we know one, we can determine the other up to a constant. Example. Let u(x, y) = x2 −y2. Then ∂yv = ∂xu = 2x ⇒v(x, y) = 2xy + g(x) Also, ∂yu = −2y = −∂xv = −2y −g′(x) which gives g′(x) = 0 ⇒g(x) = c0 ∈C So f(z) = x2 −y2 + 2ixy + ic0 = (x + iy)2 + ic0 = z2 + ic0 Proposition. The real and imaginary part of any analytic function are harmonic. Proof. Suppose f(z) = u(x, y) + iv(x, y) for some analytic function f. Then ∂x(∂xu) = ∂x(∂yv) = ∂y(∂xv) = −∂y(∂yu) ⇒∂2 xu + ∂2 yu = 0 and likewise ∆v = 0. B.4 Multi-valued funtions and branch cuts B.4.1 Single branch cuts Recall that log z = log(reiϕ) = log r "
             }
           ]
         }
@@ -8624,7 +8703,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "B.3 Harmonic functions Definition. A function f(x, y) is harmonic if it satisfies ∆f = ∂2 xf + ∂2 y = 0. Definition. Two functions u, v satisfying the Cauchy-Riemann equations are called harmonic conjugates. The Cauchy-Riemann equations relate real and imaginary parts of an analytic function. If we know one, we can determine the other up to a constant. Example. Let u(x, y) = x2 −y2. Then ∂yv = ∂xu = 2x ⇒v(x, y) = 2xy + g(x) Also, ∂yu = −2y = −∂xv = −2y −g′(x) which gives g′(x) = 0 ⇒g(x) = c0 ∈C So f(z) = x2 −y2 + 2ixy + ic0 = (x + iy)2 + ic0 = z2 + ic0 Proposition. The real and imaginary part of any analytic function are harmonic. Proof. Suppose f(z) = u(x, y) + iv(x, y) for some analytic function f. Then ∂x(∂xu) = ∂x(∂yv) = ∂y(∂xv) = −∂y(∂yu) ⇒∂2 xu + ∂2 yu = 0 and likewise ∆v = 0. B.4 Multi-valued funtions and branch cuts B.4.1 Single branch cuts Recall that log z = log(reiϕ) = log r + iθ. However, the problem is that θ = arg(z) is defined up to adding 2nπ with n ∈Z. Example. log i = i π 2 or i 5π 2 or −i 3π 2 or something else? Consider a circle C that goes anticlockwise with centre origin. On C, θ increases by 2π every time we go around the circle. Therefore θ is not single-valued. We could require θ ∈[0, 2π), but then θ is not continuous along C. Definition. A branch point of a function f(z) is a point z0 that cannot be encircled by a curve C such that f is single-valued and continuous along C. Here z0 is called a branch point singularity of f. Example. (1) f(z) = log(z −a) where a ∈C has a branch point at z = a. (2) f(z) = log(z−1 z+1) = log(z −1) −log(z + 1) has branch points at ±1."
+              "text": "B.3 Harmonic functions Definition. A function f(x, y) is harmonic if it satisfies ∆f = ∂2 xf + ∂2 y = 0. Definition. Two functions u, v satisfying the Cauchy-Riemann equations are called harmonic conjugates. The Cauchy-Riemann equations relate real and imaginary parts of an analytic function. If we know one, we can determine the other up to a constant. Example. Let u(x, y) = x2 −y2. Then ∂yv = ∂xu = 2x ⇒v(x, y) = 2xy + g(x) Also, ∂yu = −2y = −∂xv = −2y −g′(x) which gives g′(x) = 0 ⇒g(x) = c0 ∈C So f(z) = x2 −y2 + 2ixy + ic0 = (x + iy)2 + ic0 = z2 + ic0 Proposition. The real and imaginary part of any analytic function are harmonic. Proof. Suppose f(z) = u(x, y) + iv(x, y) for some analytic function f. Then ∂x(∂xu) = ∂x(∂yv) = ∂y(∂xv) = −∂y(∂yu) ⇒∂2 xu + ∂2 yu = 0 and likewise ∆v = 0. B.4 Multi-valued funtions and branch cuts B.4.1 Single branch cuts Recall that log z = log(reiϕ) = log r "
             }
           ]
         }
@@ -8689,7 +8768,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "B.3 Harmonic functions Definition. A function f(x, y) is harmonic if it satisfies ∆f = ∂2 xf + ∂2 y = 0. Definition. Two functions u, v satisfying the Cauchy-Riemann equations are called harmonic conjugates. The Cauchy-Riemann equations relate real and imaginary parts of an analytic function. If we know one, we can determine the other up to a constant. Example. Let u(x, y) = x2 −y2. Then ∂yv = ∂xu = 2x ⇒v(x, y) = 2xy + g(x) Also, ∂yu = −2y = −∂xv = −2y −g′(x) which gives g′(x) = 0 ⇒g(x) = c0 ∈C So f(z) = x2 −y2 + 2ixy + ic0 = (x + iy)2 + ic0 = z2 + ic0 Proposition. The real and imaginary part of any analytic function are harmonic. Proof. Suppose f(z) = u(x, y) + iv(x, y) for some analytic function f. Then ∂x(∂xu) = ∂x(∂yv) = ∂y(∂xv) = −∂y(∂yu) ⇒∂2 xu + ∂2 yu = 0 and likewise ∆v = 0. B.4 Multi-valued funtions and branch cuts B.4.1 Single branch cuts Recall that log z = log(reiϕ) = log r + iθ. However, the problem is that θ = arg(z) is defined up to adding 2nπ with n ∈Z. Example. log i = i π 2 or i 5π 2 or −i 3π 2 or something else? Consider a circle C that goes anticlockwise with centre origin. On C, θ increases by 2π every time we go around the circle. Therefore θ is not single-valued. We could require θ ∈[0, 2π), but then θ is not continuous along C. Definition. A branch point of a function f(z) is a point z0 that cannot be encircled by a curve C such that f is single-valued and continuous along C. Here z0 is called a branch point singularity of f. Example. (1) f(z) = log(z −a) where a ∈C has a branch point at z = a. (2) f(z) = log(z−1 z+1) = log(z −1) −log(z + 1) has branch points at ±1."
+              "text": "B.3 Harmonic functions Definition. A function f(x, y) is harmonic if it satisfies ∆f = ∂2 xf + ∂2 y = 0. Definition. Two functions u, v satisfying the Cauchy-Riemann equations are called harmonic conjugates. The Cauchy-Riemann equations relate real and imaginary parts of an analytic function. If we know one, we can determine the other up to a constant. Example. Let u(x, y) = x2 −y2. Then ∂yv = ∂xu = 2x ⇒v(x, y) = 2xy + g(x) Also, ∂yu = −2y = −∂xv = −2y −g′(x) which gives g′(x) = 0 ⇒g(x) = c0 ∈C So f(z) = x2 −y2 + 2ixy + ic0 = (x + iy)2 + ic0 = z2 + ic0 Proposition. The real and imaginary part of any analytic function are harmonic. Proof. Suppose f(z) = u(x, y) + iv(x, y) for some analytic function f. Then ∂x(∂xu) = ∂x(∂yv) = ∂y(∂xv) = −∂y(∂yu) ⇒∂2 xu + ∂2 yu = 0 and likewise ∆v = 0. B.4 Multi-valued funtions and branch cuts B.4.1 Single branch cuts Recall that log z = log(reiϕ) = log r "
             }
           ]
         }

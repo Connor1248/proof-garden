@@ -28,6 +28,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.1:theorem-about-divided-differences",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -91,6 +92,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.1:theorem-about-divided-differences",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -218,6 +220,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.2:theorem-about-newton-interpolation",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -281,6 +284,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.2:theorem-about-newton-interpolation",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -345,6 +349,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.3:theorem-about-newton-interpolation",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -408,6 +413,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.3:theorem-about-newton-interpolation",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -472,6 +478,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.4:theorem-about-newton-interpolation",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -535,6 +542,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.4:theorem-about-newton-interpolation",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -599,6 +607,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.1:theorem-about-orthogonality-in-general",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -664,6 +673,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.1:theorem-about-orthogonality-in-general",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -730,6 +740,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.2:theorem-about-least-square-polynomial-fitting",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -795,6 +806,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.2:theorem-about-least-square-polynomial-fitting",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -861,6 +873,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.3:theorem-about-least-square-polynomial-fitting",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -926,6 +939,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.3:theorem-about-least-square-polynomial-fitting",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -992,6 +1006,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.4:weierstrass-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1057,6 +1072,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.4:weierstrass-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1125,6 +1141,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.5:corollary-about-least-square-polynomial-fitting",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1192,6 +1209,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.5:corollary-about-least-square-polynomial-fitting",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1258,6 +1276,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.6:parseval-s-identity",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1317,12 +1336,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We already know ⟨f, f⟩− n X k=0 ⟨f, pk⟩2 ⟨pk, pk⟩= ∥f −ˆpn∥2 sending n →∞gives the result (as we all know, the corollary of a corollary is a theorem). 2.5 Least-Square Fitting to Discrete Function Values Sometimes (or in real-life practice, always) we only know ﬁnitely many values of a function f(x1), . . . , f(xm) at distinct x1, . . . , xm ∈[a, b]. In that case, we of course want p ∈Pn[x] that minimises P k(f(xk) −p(xk))2. As long as n < m, we can take the inner product ⟨g, h⟩= m X k=1 g(xk)h(xk) which naturally inherits most of the results from the continuous case. Of course, the orthogonal polynomials can be calculated from the three-term recurrence relation we found earlier. 2.6 Gaussian Quadrature We again work in C[a, b] with inner product deﬁned by the integral ⟨g, h⟩= Z b a w(x)g(x)h(x) dx where w : [a, b] →R≥0 is continuous and has isolated zeros. The aim is to approximate integrals by ﬁnite sums Z b a w(x)f(x) dx ≈ ν X k=1 bkf(ck) where ν is a given number and we want to ﬁnd b1, . . . , bν (the “weights”) and c1, . . . , cν (the “nodes”) that can ensure high accuracy. This is known as a quadrature formula. There are many ways to make a quadrature formula. One of them is obtained by requiring the approximation to be exact for any f ∈Pm[x] where m is as large as possible. The result with the maximal m is called Gaussian quadrature. It is obvious that m = 2ν doesn’t work, since the formula fails to be exact if we take p(x) = Qν k=1(x −ck)2. We shall show that the maximal m is 2ν −1. Let p0, p1, . . . be the monic orthogonal polynomials."
+              "text": "We already know ⟨f, f⟩− n X k=0 ⟨f, pk⟩2 ⟨pk, pk⟩= ∥f −ˆpn∥2 sending n →∞gives the result (as we all know, the corollary of a corollary is a theorem). 2.5 Least-Square Fitting to Discrete Function Values Sometimes (or in real-life practice, always) we only know ﬁnitely many values of a function f(x1), . . . , f(xm) at distinct x1, . . . , xm ∈[a, b]. In that case, we of course want p ∈Pn[x] that minimises P k(f(xk) −p(xk))2. As long as n < m, we can take the inner product ⟨g, h⟩= m X k=1 g(xk)h(xk) which naturally inherits most of the results from the continuous case. Of course, the orthogonal polynomials can be calculated from the three-term recurrence relation we found earlier. 2.6 Gaussian Quadrature We again work in C[a, b] with inner product deﬁned by the integral ⟨g, h⟩= Z b a w(x)g(x)h(x) dx where w : [a, b] →R≥0 is continuous and has isolated zeros. The aim is to approximate "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.6:parseval-s-identity",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1389,6 +1409,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.7:theorem-about-gaussian-quadrature",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1454,6 +1475,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.7:theorem-about-gaussian-quadrature",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1520,6 +1542,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.8:theorem-about-gaussian-quadrature",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1585,6 +1608,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.8:theorem-about-gaussian-quadrature",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1651,6 +1675,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:18:theorem-about-the-peano-kernel-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1716,6 +1741,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:18:theorem-about-the-peano-kernel-theorem",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1782,6 +1808,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.1:theorem-about-one-step-methods",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1847,6 +1874,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.1:theorem-about-one-step-methods",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1913,6 +1941,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.2:theorem-about-multi-step-methods",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1978,6 +2007,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.2:theorem-about-multi-step-methods",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2044,6 +2074,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.3:the-dahlquist-equivalence-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2109,6 +2140,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.3:the-dahlquist-equivalence-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2175,6 +2207,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.4:theorem-about-multi-step-methods",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2240,6 +2273,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.4:theorem-about-multi-step-methods",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2300,7 +2334,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "BDF methods are convergent if and only if s ≤6. 4.3 Runge-Kutta Methods Recall that we have developed quadrature formulas Z b a f(x) dx ≈ ν X k=1 bkf(ck) that can approximate integrals pretty well. Set [a, b] = [0, h], w ≡1, bk → hbk, ck →hck transforms the appximation problem to h Z h f(x) dx ≈ ν X l=1 blf(hcl) of which the corresponding Gaussian quadrature has the form hbl = Z h ν Y j̸=l t −hcj hcl −hcj dt where {hcl} are the roots of the orthogonal polynomial of degree ν with respect to w ≡1. Now suppose we want to solve y′ = f(t), y(0) = y0, then the exact solution at each step can be written in terms of the recursion y(tn+1) = y(tn) + Z tn+1 tn f(t) dt If we approximate the integral in question using a quadrature formula, then we can obtain a time-stepping scheme of the form yn+1 = yn + h ν X l=1 blf(tn + clh) where h = tn+1 −tn does not have to be constant. What if f depends on y as well? The analytic solution should satisfy y(tn+1) = y(tn) + Z tn+1 tn f(t, y(t)) dt If we plug in the quadrature directly, we end up with a recursion of the form yn+1 = yn + h ν X l=1 blf(tn + clh, y(tn + clh)) except that it doesn’t quite work since we don’t have information about y(tn + clh). The idea of the Runge-Kutta methods is to replace these unknown values by suitable linear combinations of known data. That is, we are after a recursion of the form kl = f  tn + cνh, yn + h l−1 X j=1 al,jkj  , l−1 X j=1 al,j = cl yn+1 = yn + h ν X l=1 blkl These are known as the ν-stage explicit Runge-Kutta (RK) methods. al,j are called RK coeﬃcients, the choice of which depends on order considerations."
+              "text": "BDF methods are convergent if and only if s ≤6. 4.3 Runge-Kutta Methods Recall that we have developed quadrature formulas Z b a f(x) dx ≈ ν X k=1 bkf(ck) that can approximate integrals pretty well. Set [a, b] = [0, h], w ≡1, bk → hbk, ck →hck transforms the appximation problem to h Z h f(x) dx ≈ ν X l=1 blf(hcl) of which the corresponding Gaussian quadrature has the form hbl = Z h ν Y j̸=l t −hcj hcl −hcj dt where {hcl} are the roots of the orthogonal polynomial of degree ν with respect to w ≡1. Now suppose we want to solve y′ = f(t), y(0) = y0, then the exact solution at each step can be written in terms of the recursion y(tn+1) = y(tn) + Z tn+1 tn f(t) dt If we approximate the integral in question using a quadrature formula, then we can obtain a time-stepping scheme of the form yn+1 = yn + h ν X l=1 blf(tn + clh) where h = tn+1 −tn does not have to be constant. What if f depends on y "
             }
           ]
         }
@@ -2371,6 +2405,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.1:theorem-about-lu-factorisation-and-its-generalisations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2436,6 +2471,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.1:theorem-about-lu-factorisation-and-its-generalisations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2502,6 +2538,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.2:theorem-about-lu-factorisation-and-its-generalisations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2578,6 +2615,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.2:theorem-about-lu-factorisation-and-its-generalisations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2644,6 +2682,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.3:theorem-about-qr-factorisation",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2709,6 +2748,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.3:theorem-about-qr-factorisation",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2775,6 +2815,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.4:theorem-about-linear-least-squares",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2840,6 +2881,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.4:theorem-about-linear-least-squares",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3286,7 +3328,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We approximate a derivative f ′(0) by the formula −(3/2)f(0)+ 2f(1) −(1/2)f(2). Let L(f) = f ′(0) −(−(3/2)f(0) + 2f(1) −(1/2)f(2)) be the error arised from the formula which is zero over P2[x]. Therefore, for f ∈ C3[0, 2], we have L(f) = 1 Z 2 K(θ)f ′′′(θ) dθ =⇒|L(f)| ≤1 3 sup θ∈[0,2] |f ′′′(θ)| Ordinary Diﬀerential Equations We wish to approximate the solution y : R≥0 →RN to the initial value problem y′ = f(t, y) subject to y(0) = y0. We will assume that f is suﬃciently nice, which in most situations means Lipschitz (for existence and uniqueness of an exact solution) and analytic (since we love to Taylor expand). Our aim is to approximate a solution y(t) that is continuous in t by some data yn of a discrete form, so that yn ≈y(tn) for some 0 = t0 < t1 < · · · . Naturally, we would like the error (either pointwise or uniform) to converge quickly to 0 as h = supn(tn+1 −tn) →0. We will also want the algorithm to obtain these yn’s to be as eﬃcient as possible. During our discussions in this section, we will always take tn+1 −tn to be constant over n unless otherwise speciﬁed, so tn+1 −tn = h for all n. 4.1 One-Step Methods A one-step method is a recurrence yn+1 = φh(tn, yn) which allows yn+1 to depend only on tn, yn, h and the problem. An example of this is Euler’s method. Suppose we know y(0) = y0 and wish to approximate y at t = h > 0, then an obvious approach is to truncate its Taylor series y(h) ≈y(0) + hy′(0) = y0 + hf(t0, y0). So (taking tn = nh), we can use the recurrence yn+1 = yn + hf(xn, yn). The ﬁrst thing we want to know is whether it converges. That is, given t∗> 0, we want to know if lim h→0 \u0012 max n∈{0,...,⌊t∗/h⌋} ∥yn(h) −y(nh)∥ \u0013 = 0 where y is the exact solution (assuming existence and uniqueness)."
+              "text": "We approximate a derivative f ′(0) by the formula −(3/2)f(0)+ 2f(1) −(1/2)f(2). Let L(f) = f ′(0) −(−(3/2)f(0) + 2f(1) −(1/2)f(2)) be the error arised from the formula which is zero over P2[x]. Therefore, for f ∈ C3[0, 2], we have L(f) = 1 Z 2 K(θ)f ′′′(θ) dθ =⇒|L(f)| ≤1 3 sup θ∈[0,2] |f ′′′(θ)| Ordinary Diﬀerential Equations We wish to approximate the solution y : R≥0 →RN to the initial value problem y′ = f(t, y) subject to y(0) = y0. We will assume that f is suﬃciently nice, which in most situations means Lipschitz (for existence and uniqueness of an exact solution) and analytic (since we love to Taylor expand). Our aim is to approximate a solution y(t) that is continuous in t by some data yn of a discrete form, so that yn ≈y(tn) for some 0 = t0 < t1 < · · · . Naturally, we would like the error (either pointwise or uniform) to converge quickly to 0 as h = supn(tn+1 −tn) →0. We will "
             }
           ]
         }
@@ -4196,7 +4238,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Consider the 2-stage implicit RK k1 = f \u0012 tn, yn + 1 4h(k1 −k2) \u0013 k2 = f \u0012 tn + 2 3h, yn + 1 12h(3k1 + 5k2) \u0013 yn+1 = yn + 1 4h(k1 + 3k2) We shall show that this method is A-stable in addition to having order 3. Ap- plying the method to y′ = λy gives yn+1 = r(hλ)yn (so yn = (r(hλ))ny0) where r(z) = 6 + 2z 6 −4z + z2 This can be veriﬁed manually, best done on that night when you found out your crush had caught feeling for somebody else. Anyhow, we have D = {z ∈ C : |r(z)| < 1}. Indeed, we shall show that |r(z)| < 1 implies z ∈C−. By the maximum modulus principle, it suﬃces to show that |r(ix)| ≤1 for any x ∈R ∪{∞}, which is easy enough to verify. We shall then show that this method has order 3. The general case is a bit complicated, so we restrict our attention to equations of the form y′ = f(y). Assuming the method is exact at step yn, then k1 = f + h 4 (k1 −k2)fy + h2 32(k1 −k2)2fyy + O(h3) k2 = f + h 12(3k1 + 5k2)fy + h2 288(3k1 + 5k2)2fyy + O(h3) (For brevity, all functions quoted above are assumed to have been evaluated at y = y(tn).) So k1, k2 = f + O(h). Inserting this estimation back shows that in fact k1 = f + O(h2), k2 = f + (2h/3)fyf + O(h2). Substituting it again gives k1 = f −1 6h2f 2 y f + O(h3) k2 = f + 2 3hfyf + h2 \u0012 5 18f 2 y f + 2 9fyyf 2 \u0013 + O(h3) =⇒yn+1 = y + hf + 1 2h2fyf + 1 6h3(f 2 y f + fyyf 2) + O(h4) But we have y′ = f, y′′ = fyf, y′′′ = f 2 y f + fyyf 2, so the method has order 3 by Taylor’s theorem."
+              "text": "Consider the 2-stage implicit RK k1 = f \u0012 tn, yn + 1 4h(k1 −k2) \u0013 k2 = f \u0012 tn + 2 3h, yn + 1 12h(3k1 + 5k2) \u0013 yn+1 = yn + 1 4h(k1 + 3k2) We shall show that this method is A-stable in addition to having order 3. Ap- plying the method to y′ = λy gives yn+1 = r(hλ)yn (so yn = (r(hλ))ny0) where r(z) = 6 + 2z 6 −4z + z2 This can be veriﬁed manually, best done on that night when you found out your crush had caught feeling for somebody else. Anyhow, we have D = {z ∈ C : |r(z)| < 1}. Indeed, we shall show that |r(z)| < 1 implies z ∈C−. By the maximum modulus principle, it suﬃces to show that |r(ix)| ≤1 for any x ∈R ∪{∞}, which is easy enough to verify. We shall then show that this method has order 3. The general case is a bit complicated, so we restrict our attention to equations of the form y′ = f(y). Assuming the method is exact at step yn, then k1 = f + h 4 (k1 −k2)fy + h2 32(k1 −k2)2fyy + "
             }
           ]
         }
@@ -4261,7 +4303,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "It is possible to prove that the 2-stage Gauss-Legendre method k1 = f tn + 2 − √ ! h, yn + 1 4hk1 + 4 − √ ! hk2 ! k2 = f tn + 2 + √ ! h, yn + 4 + √ ! hk1 + 1 4hk2 ! yn+1 = yn + 1 2h(k1 + k2) has order 4. It can be easily veriﬁed that for y′ = λy we have yn = (r(hλ))ny0 where r(z) = 12 + 6z + z2 12 −6z + z2 which allows us to prove that D ⊃C−. So Gauss-Legendre method is A-stable as well. 4.5 Implementation of ODE Methods It all comes down to this: We have to write an algorithm to apply what we have learnt mathematically about numerical methods in ODEs. But when we do this, we can’t make the step size as an input as that wouldn’t be much of a blackboxing. Instead, what we should working on is the error tolerance: Given an error bound we are after, can we ﬁnd a corresponding step size so as to control the error? The ﬁrst investigation of ours is known as the Milne device. Suppose we wish to monitor the error of the trapezoidal rule yn+1 −yn = (h/2)(f(tn, yn) + f(tn+1, yn+1)) This method has order 2. More precisely, we have y(tn+1) − \u0012 y(tn) + h 2 (y′(tn) + y′(tn+1)) \u0013 = −1 12h3y(3)(tn) + O(h4) The value cTR = −1/12 is known as the error constant of trapezoidal tule. Similarly, each multistep methods has its own error constant in an analogous way. For example, the second order 2-step Adams-Bashforth method yn+1 −yn = h 2 (3f(tn, yn) −f(tn−1, yn−1)) has error constant cAB = 5/12. Notably, the error constant of a multistep"
+              "text": "It is possible to prove that the 2-stage Gauss-Legendre method k1 = f tn + 2 − √ ! h, yn + 1 4hk1 + 4 − √ ! hk2 ! k2 = f tn + 2 + √ ! h, yn + 4 + √ ! hk1 + 1 4hk2 ! yn+1 = yn + 1 2h(k1 + k2) has order 4. It can be easily veriﬁed that for y′ = λy we have yn = (r(hλ))ny0 where r(z) = 12 + 6z + z2 12 −6z + z2 which allows us to prove that D ⊃C−. So Gauss-Legendre method is A-stable as well. 4.5 Implementation of ODE Methods It all comes down to this: We have to write an algorithm to apply what we have learnt mathematically about numerical methods in ODEs. But when we do this, we can’t make the step size as an input as that wouldn’t be much of a blackboxing. Instead, what we should working on is the error tolerance: Given an error bound we are after, can we ﬁnd a corresponding step size so as to control the error? The ﬁrst investigation of ours is known as the Milne device. Suppose we wish "
             }
           ]
         }
@@ -4586,7 +4628,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations . . . . . . . . . . . . . . 5.2 QR Factorisation . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3 Linear Least Squares . . . . . . . . . . . . . . . . . . . . . . . . . What is Numerical Analysis? Numerical analysis is the stufy of algorithms for problems in continuous mathe- matics, i.e. to devise algorithms to approximate solution of continuous models. In theory and in practice, what we want are ﬁnite dimensional procedures that produces suﬃciently close approximation to the solution of continuous (i.e. inﬁ- nite dimensional) problems. Of course, we want to algorithms to be fast, stable, accurate (“consistent with the continuous model”). The study of the construc- tion of these algorithms and, of course, explore the precise meanings of these criteria, is the central focus of this subject. The example of the problems we are interested in are algebraic equations, dif- ferential equations and optimisation problems. Polynomial Interpolation Let Pn[x] be the (linear) space of all real polynomials of degree at most n. 1.1 The Interpolation Problem Given n + 1 distinct real points x0, . . . , xn and real numbers f0, . . . , fn, we seek a polynomial p ∈Pn[x] such that p(xi) = fi for all i. Such a polynomial is called an interpolant of the points {(xi, fi) : 0 ≤i ≤n}. A polynomial has n+1 degrees of freedom in terms of its coeﬃcients, and there are n + 1 data points we are using, which justiﬁes why we are interested in this problem. Of course, we can simply solve an n+1 dimensional linear equation to ﬁnd the coeﬃcients, but we don’t have to go through all that mess. 1.2 The Lagrange Formula What’s better than having a nice, closed-form solution. So here goes: p(x) = n X k=0 fkLk(x), Lk(x) = Y l̸=k x"
+              "text": "Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations . . . . . . . . . . . . . . 5.2 QR Factorisation . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3 Linear Least Squares . . . . . . . . . . . . . . . . . . . . . . . . . What is Numerical Analysis? Numerical analysis is the stufy of algorithms for problems in continuous mathe- matics, i.e. to devise algorithms to approximate solution of continuous models. In theory and in practice, what we want are ﬁnite dimensional procedures that produces suﬃciently close approximation to the solution of continuous (i.e. inﬁ- nite dimensional) problems. Of course, we want to algorithms to be fast, stable, accurate (“consistent with the continuous model”). The study of the construc- tion of these algorithms and, of course, explore the precise meanings of these criteria, is the central focus of this subject. The example of the "
             }
           ]
         }
@@ -4649,7 +4691,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations . . . . . . . . . . . . . . 5.2 QR Factorisation . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3 Linear Least Squares . . . . . . . . . . . . . . . . . . . . . . . . . What is Numerical Analysis? Numerical analysis is the stufy of algorithms for problems in continuous mathe- matics, i.e. to devise algorithms to approximate solution of continuous models. In theory and in practice, what we want are ﬁnite dimensional procedures that produces suﬃciently close approximation to the solution of continuous (i.e. inﬁ- nite dimensional) problems. Of course, we want to algorithms to be fast, stable, accurate (“consistent with the continuous model”). The study of the construc- tion of these algorithms and, of course, explore the precise meanings of these criteria, is the central focus of this subject. The example of the problems we are interested in are algebraic equations, dif- ferential equations and optimisation problems. Polynomial Interpolation Let Pn[x] be the (linear) space of all real polynomials of degree at most n. 1.1 The Interpolation Problem Given n + 1 distinct real points x0, . . . , xn and real numbers f0, . . . , fn, we seek a polynomial p ∈Pn[x] such that p(xi) = fi for all i. Such a polynomial is called an interpolant of the points {(xi, fi) : 0 ≤i ≤n}. A polynomial has n+1 degrees of freedom in terms of its coeﬃcients, and there are n + 1 data points we are using, which justiﬁes why we are interested in this problem. Of course, we can simply solve an n+1 dimensional linear equation to ﬁnd the coeﬃcients, but we don’t have to go through all that mess. 1.2 The Lagrange Formula What’s better than having a nice, closed-form solution. So here goes: p(x) = n X k=0 fkLk(x), Lk(x) = Y l̸=k x"
+              "text": "Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations . . . . . . . . . . . . . . 5.2 QR Factorisation . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3 Linear Least Squares . . . . . . . . . . . . . . . . . . . . . . . . . What is Numerical Analysis? Numerical analysis is the stufy of algorithms for problems in continuous mathe- matics, i.e. to devise algorithms to approximate solution of continuous models. In theory and in practice, what we want are ﬁnite dimensional procedures that produces suﬃciently close approximation to the solution of continuous (i.e. inﬁ- nite dimensional) problems. Of course, we want to algorithms to be fast, stable, accurate (“consistent with the continuous model”). The study of the construc- tion of these algorithms and, of course, explore the precise meanings of these criteria, is the central focus of this subject. The example of the "
             }
           ]
         }
@@ -4712,7 +4754,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations . . . . . . . . . . . . . . 5.2 QR Factorisation . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3 Linear Least Squares . . . . . . . . . . . . . . . . . . . . . . . . . What is Numerical Analysis? Numerical analysis is the stufy of algorithms for problems in continuous mathe- matics, i.e. to devise algorithms to approximate solution of continuous models. In theory and in practice, what we want are ﬁnite dimensional procedures that produces suﬃciently close approximation to the solution of continuous (i.e. inﬁ- nite dimensional) problems. Of course, we want to algorithms to be fast, stable, accurate (“consistent with the continuous model”). The study of the construc- tion of these algorithms and, of course, explore the precise meanings of these criteria, is the central focus of this subject. The example of the problems we are interested in are algebraic equations, dif- ferential equations and optimisation problems. Polynomial Interpolation Let Pn[x] be the (linear) space of all real polynomials of degree at most n. 1.1 The Interpolation Problem Given n + 1 distinct real points x0, . . . , xn and real numbers f0, . . . , fn, we seek a polynomial p ∈Pn[x] such that p(xi) = fi for all i. Such a polynomial is called an interpolant of the points {(xi, fi) : 0 ≤i ≤n}. A polynomial has n+1 degrees of freedom in terms of its coeﬃcients, and there are n + 1 data points we are using, which justiﬁes why we are interested in this problem. Of course, we can simply solve an n+1 dimensional linear equation to ﬁnd the coeﬃcients, but we don’t have to go through all that mess. 1.2 The Lagrange Formula What’s better than having a nice, closed-form solution. So here goes: p(x) = n X k=0 fkLk(x), Lk(x) = Y l̸=k x"
+              "text": "Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations . . . . . . . . . . . . . . 5.2 QR Factorisation . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3 Linear Least Squares . . . . . . . . . . . . . . . . . . . . . . . . . What is Numerical Analysis? Numerical analysis is the stufy of algorithms for problems in continuous mathe- matics, i.e. to devise algorithms to approximate solution of continuous models. In theory and in practice, what we want are ﬁnite dimensional procedures that produces suﬃciently close approximation to the solution of continuous (i.e. inﬁ- nite dimensional) problems. Of course, we want to algorithms to be fast, stable, accurate (“consistent with the continuous model”). The study of the construc- tion of these algorithms and, of course, explore the precise meanings of these criteria, is the central focus of this subject. The example of the "
             }
           ]
         }
@@ -4775,7 +4817,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations . . . . . . . . . . . . . . 5.2 QR Factorisation . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3 Linear Least Squares . . . . . . . . . . . . . . . . . . . . . . . . . What is Numerical Analysis? Numerical analysis is the stufy of algorithms for problems in continuous mathe- matics, i.e. to devise algorithms to approximate solution of continuous models. In theory and in practice, what we want are ﬁnite dimensional procedures that produces suﬃciently close approximation to the solution of continuous (i.e. inﬁ- nite dimensional) problems. Of course, we want to algorithms to be fast, stable, accurate (“consistent with the continuous model”). The study of the construc- tion of these algorithms and, of course, explore the precise meanings of these criteria, is the central focus of this subject. The example of the problems we are interested in are algebraic equations, dif- ferential equations and optimisation problems. Polynomial Interpolation Let Pn[x] be the (linear) space of all real polynomials of degree at most n. 1.1 The Interpolation Problem Given n + 1 distinct real points x0, . . . , xn and real numbers f0, . . . , fn, we seek a polynomial p ∈Pn[x] such that p(xi) = fi for all i. Such a polynomial is called an interpolant of the points {(xi, fi) : 0 ≤i ≤n}. A polynomial has n+1 degrees of freedom in terms of its coeﬃcients, and there are n + 1 data points we are using, which justiﬁes why we are interested in this problem. Of course, we can simply solve an n+1 dimensional linear equation to ﬁnd the coeﬃcients, but we don’t have to go through all that mess. 1.2 The Lagrange Formula What’s better than having a nice, closed-form solution. So here goes: p(x) = n X k=0 fkLk(x), Lk(x) = Y l̸=k x"
+              "text": "Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations . . . . . . . . . . . . . . 5.2 QR Factorisation . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.3 Linear Least Squares . . . . . . . . . . . . . . . . . . . . . . . . . What is Numerical Analysis? Numerical analysis is the stufy of algorithms for problems in continuous mathe- matics, i.e. to devise algorithms to approximate solution of continuous models. In theory and in practice, what we want are ﬁnite dimensional procedures that produces suﬃciently close approximation to the solution of continuous (i.e. inﬁ- nite dimensional) problems. Of course, we want to algorithms to be fast, stable, accurate (“consistent with the continuous model”). The study of the construc- tion of these algorithms and, of course, explore the precise meanings of these criteria, is the central focus of this subject. The example of the "
             }
           ]
         }
@@ -4838,7 +4880,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "1.3 Error Size Let [a, b] be a closed interval, and let C[a, b] denote the space of all continuous functions [a, b] →R and let Cs[a, b] denote the space of all functions [a, b] →R that has continuous derivatives up to order s. Theorem 1.1. Suppose we have f ∈Cn+1[a, b] and x0, . . . , xn ∈[a, b] distinct. Let p ∈Pn[x] be the interpolant of (xi, f(xi)), then ∀x ∈[a, b], ∃ξ ∈[a, b] such that f(x) −p(x) = (n + 1)!f (n+1)(ξ) n Y i=0 (x −xi) Remark. From the formula, we can see the error is smaller for large n if we ﬁx everything else, which is nice. Also, it can also depends on the “quality” of the data (i.e. the precise position of the xi’s). Proof. The formula is trivially true when x = xi for some i. Fix any other x ∈[a, b] and deﬁne φ(t) = f(t) − \u0012 p(t) + (f(x) −p(x)) Qn i=0(t −xi) Qn i=0(x −xi) \u0013 Observe now that φ vanishes at all xi and x, which constitute n + 2 distinct points. So by Rolle’s theorem, φ′ vanishes at a minimum of n+1 distinct points, and thus φ′′ vanishes at n distint points, etc.. Continuing this and we arrive at the conclusion that φ(n+1) has a root in [a, b]. Say the root is ξ, then 0 = φ(n+1)(ξ) = f (n+1)(ξ) −(f(x) −p(x)) (n + 1)! Qn i=0(x −xi) Rearranging gives the result. How does sampling aﬀect the quality of the interpolation though? Example 1.1 (Runge’s Example). If we interpolate f(x) = (1 + x2)−1, x ∈ [−5, 5] at the equally-spaced points xj = −5+10j/n, then the term Qn i=0(x−xi) explodes near ±5 and caused a huge error there which does not get solved for large n. A cleverer sampling is to take xj = 5 cos((n−j)π/n) (the “Chebyshev points”), which, as one can prove, minimises the maximum magnitude of that term. 1.4 Divided Diﬀerences Deﬁnition 1.1. Given pairwise distinct points x0, . . . , xn ∈[a, b], we let p ∈ Pn[x] interpolate f ∈C[a, b] a"
+              "text": "1.3 Error Size Let [a, b] be a closed interval, and let C[a, b] denote the space of all continuous functions [a, b] →R and let Cs[a, b] denote the space of all functions [a, b] →R that has continuous derivatives up to order s. Theorem 1.1. Suppose we have f ∈Cn+1[a, b] and x0, . . . , xn ∈[a, b] distinct. Let p ∈Pn[x] be the interpolant of (xi, f(xi)), then ∀x ∈[a, b], ∃ξ ∈[a, b] such that f(x) −p(x) = (n + 1)!f (n+1)(ξ) n Y i=0 (x −xi) Remark. From the formula, we can see the error is smaller for large n if we ﬁx everything else, which is nice. Also, it can also depends on the “quality” of the data (i.e. the precise position of the xi’s). Proof. The formula is trivially true when x = xi for some i. Fix any other x ∈[a, b] and deﬁne φ(t) = f(t) − \u0012 p(t) + (f(x) −p(x)) Qn i=0(t −xi) Qn i=0(x −xi) \u0013 Observe now that φ vanishes at all xi and x, which constitute n + 2 distinct points. So by "
             }
           ]
         }
@@ -4901,7 +4943,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "1.3 Error Size Let [a, b] be a closed interval, and let C[a, b] denote the space of all continuous functions [a, b] →R and let Cs[a, b] denote the space of all functions [a, b] →R that has continuous derivatives up to order s. Theorem 1.1. Suppose we have f ∈Cn+1[a, b] and x0, . . . , xn ∈[a, b] distinct. Let p ∈Pn[x] be the interpolant of (xi, f(xi)), then ∀x ∈[a, b], ∃ξ ∈[a, b] such that f(x) −p(x) = (n + 1)!f (n+1)(ξ) n Y i=0 (x −xi) Remark. From the formula, we can see the error is smaller for large n if we ﬁx everything else, which is nice. Also, it can also depends on the “quality” of the data (i.e. the precise position of the xi’s). Proof. The formula is trivially true when x = xi for some i. Fix any other x ∈[a, b] and deﬁne φ(t) = f(t) − \u0012 p(t) + (f(x) −p(x)) Qn i=0(t −xi) Qn i=0(x −xi) \u0013 Observe now that φ vanishes at all xi and x, which constitute n + 2 distinct points. So by Rolle’s theorem, φ′ vanishes at a minimum of n+1 distinct points, and thus φ′′ vanishes at n distint points, etc.. Continuing this and we arrive at the conclusion that φ(n+1) has a root in [a, b]. Say the root is ξ, then 0 = φ(n+1)(ξ) = f (n+1)(ξ) −(f(x) −p(x)) (n + 1)! Qn i=0(x −xi) Rearranging gives the result. How does sampling aﬀect the quality of the interpolation though? Example 1.1 (Runge’s Example). If we interpolate f(x) = (1 + x2)−1, x ∈ [−5, 5] at the equally-spaced points xj = −5+10j/n, then the term Qn i=0(x−xi) explodes near ±5 and caused a huge error there which does not get solved for large n. A cleverer sampling is to take xj = 5 cos((n−j)π/n) (the “Chebyshev points”), which, as one can prove, minimises the maximum magnitude of that term. 1.4 Divided Diﬀerences Deﬁnition 1.1. Given pairwise distinct points x0, . . . , xn ∈[a, b], we let p ∈ Pn[x] interpolate f ∈C[a, b] a"
+              "text": "1.3 Error Size Let [a, b] be a closed interval, and let C[a, b] denote the space of all continuous functions [a, b] →R and let Cs[a, b] denote the space of all functions [a, b] →R that has continuous derivatives up to order s. Theorem 1.1. Suppose we have f ∈Cn+1[a, b] and x0, . . . , xn ∈[a, b] distinct. Let p ∈Pn[x] be the interpolant of (xi, f(xi)), then ∀x ∈[a, b], ∃ξ ∈[a, b] such that f(x) −p(x) = (n + 1)!f (n+1)(ξ) n Y i=0 (x −xi) Remark. From the formula, we can see the error is smaller for large n if we ﬁx everything else, which is nice. Also, it can also depends on the “quality” of the data (i.e. the precise position of the xi’s). Proof. The formula is trivially true when x = xi for some i. Fix any other x ∈[a, b] and deﬁne φ(t) = f(t) − \u0012 p(t) + (f(x) −p(x)) Qn i=0(t −xi) Qn i=0(x −xi) \u0013 Observe now that φ vanishes at all xi and x, which constitute n + 2 distinct points. So by "
             }
           ]
         }
@@ -4964,7 +5006,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Orthogonal Polynomials 2.1 Orthogonality in General Deﬁnition 2.1. In general, an inner product is on a real vector space V is any ⟨·, ·⟩: V × V →R satisfying: 1. Symmetry: ∀x, y ∈V, ⟨x, y⟩= ⟨y, x⟩. 2. Nonnegativity: ∀x ∈V, ⟨x, x⟩≥0 and equality holds iﬀx = 0. 3. Linearity: ⟨·, ·⟩is linear. Deﬁnition 2.2. Given an inner product ⟨·, ·⟩on V , we say x, y ∈V are orthog- onal if ⟨x, y⟩= 0. The vector space we are interested in is usually C[a, b] equipped with an inner product of the form ⟨f, g⟩= Z b a w(x)f(x)g(x) dx where w : R →R≥0 is a ﬁxed nonnegative continuous function with isolated zeros. 2.2 Orthogonal Polynomials Given an inner product ⟨·, ·⟩in V = P[x] (the vector space of polynomials in x), we seek a sequence p0, p1, . . . such that: 1. deg(pn) = n. 2. ⟨pn, pm⟩= 0 for all n < m. Deﬁnition 2.3. This sequence is called orthogonal polynomials, and pn is called the nth orthogonal polynomial. If we can ﬁnd p0, . . . , pn, then they form an orthogonal basis for Pn[x]. Theorem 2.1. There exists a unique monic orthogonal polynomial pn of degree n. Proof. Induction. Obviously the only degree 0 monic orthogonal polynomial is p0(x) = 1. Suppose we have found p0, . . . , pn, then choose any monic polynomial q of degree n + 1 and cast the Gram-Schmidt process pn+1(x) = q(x) − n X k=0 ⟨q, pk⟩ ⟨pk, pk⟩pk(x) which is monic, has degree n + 1, and is orthogonal to p0, . . . , pn. To see the uniqueness, if we have another, say ˜pn+1, then pn+1 −˜pn+1 is or- thogonal to p0, . . . , pn. But its degree is at most n, so it has to be 0, hence the uniqueness. The proof also shows a way to construct orthogonal polynomials. Example 2.1. Using the inner product ⟨f, g⟩= Z b a w(x)f(x)g(x) dx"
+              "text": "Orthogonal Polynomials 2.1 Orthogonality in General Deﬁnition 2.1. In general, an inner product is on a real vector space V is any ⟨·, ·⟩: V × V →R satisfying: 1. Symmetry: ∀x, y ∈V, ⟨x, y⟩= ⟨y, x⟩. 2. Nonnegativity: ∀x ∈V, ⟨x, x⟩≥0 and equality holds iﬀx = 0. 3. Linearity: ⟨·, ·⟩is linear. Deﬁnition 2.2. Given an inner product ⟨·, ·⟩on V , we say x, y ∈V are orthog- onal if ⟨x, y⟩= 0. The vector space we are interested in is usually C[a, b] equipped with an inner product of the form ⟨f, g⟩= Z b a w(x)f(x)g(x) dx where w : R →R≥0 is a ﬁxed nonnegative continuous function with isolated zeros. 2.2 Orthogonal Polynomials Given an inner product ⟨·, ·⟩in V = P[x] (the vector space of polynomials in x), we seek a sequence p0, p1, . . . such that: 1. deg(pn) = n. 2. ⟨pn, pm⟩= 0 for all n < m. Deﬁnition 2.3. This sequence is called orthogonal polynomials, and pn is called the nth orthogonal "
             }
           ]
         }
@@ -5029,7 +5071,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "[a, b] = [−1, 1] and w ≡1 gives the Legendre polynomials p0(x) = 1, p1(x) = x, p2(x) = x2 −1 3, p3(x) = x3 −3 5x, p4(x) = x4 −6 7x2 + 3 There are other examples, of course, like Chebyshev polynomials (with [a, b] = [−1, 1], w(x) = (1−x2)−1/2), Laguerre polynomials ([a, b] = [0, ∞), w(x) = e−x), Hermite polynomials [a, b] = (−∞, ∞), w(x) = e−x2, etc.. 2.3 A Three-Step Recurrence Of course, we can use the Gram-Schmidt process shown earlier to compute the orthogonal polynomials. But this is not a very good method, as it is not very quick and the error can accumulate since the formula depends on all previously computed polynomials. For certain scalar product, we have a nicer way. Theorem 2.2. Suppose the scalar product on P[x] we deﬁned satisﬁes ⟨xp, q⟩= ⟨p, xq⟩, then the monic orthogonal polynomials are given by the recurrence p−1(x) = 0, p0(x) = 1, pn+1(x) = (x −αn)pn(x) −βnpn−1(x) where αn = ⟨pn, xpn⟩ ⟨pn, pn⟩, βn = ⟨pn, pn⟩ ⟨pn−1, pn−1⟩> 0 Proof. Just plugging in. Example 2.2. Consider the Chebyshev polynomials Tn which arises from the inner product ⟨f, g⟩= Z 1 −1 f(x)g(x) √ 1 −x2 dx They are, in fact, primarily deﬁned by the relation Tn(cos θ) = cos(nθ), which calculates to T0 = 1, T1(x) = x, T2(x) = 2x2 −1, . . . They are, indeed, orthogonal polynomials to the inner product deﬁned above as whenever m ̸= n, ⟨Tn, Tm⟩= Z 1 −1 Tn(x)Tm(x) √ 1 −x2 dx = Z π cos(nθ) cos(mθ) dθ = 0 We also have the recurrence relation Tn+1(x) = 2xTn(x) −Tn−1(x). They are not monic, but we can make them monic by dividing Tn by 2n−1. 2.4 Least-Square Polynomial Fitting We are working in C[a, b] equipped with an inner product ⟨·, ·⟩. Given f ∈ C[a, b], we want to ﬁnd p ∈Pn[x] so that ∥f −p∥2 = ⟨f −p, f −p⟩is minimised. We call such a minimiser p = ˆpn. Theorem 2.3. Suppose p0, p1, . . . are the o"
+              "text": "[a, b] = [−1, 1] and w ≡1 gives the Legendre polynomials p0(x) = 1, p1(x) = x, p2(x) = x2 −1 3, p3(x) = x3 −3 5x, p4(x) = x4 −6 7x2 + 3 There are other examples, of course, like Chebyshev polynomials (with [a, b] = [−1, 1], w(x) = (1−x2)−1/2), Laguerre polynomials ([a, b] = [0, ∞), w(x) = e−x), Hermite polynomials [a, b] = (−∞, ∞), w(x) = e−x2, etc.. 2.3 A Three-Step Recurrence Of course, we can use the Gram-Schmidt process shown earlier to compute the orthogonal polynomials. But this is not a very good method, as it is not very quick and the error can accumulate since the formula depends on all previously computed polynomials. For certain scalar product, we have a nicer way. Theorem 2.2. Suppose the scalar product on P[x] we deﬁned satisﬁes ⟨xp, q⟩= ⟨p, xq⟩, then the monic orthogonal polynomials are given by the recurrence p−1(x) = 0, p0(x) = 1, pn+1(x) = (x −αn)pn(x) −βnpn−1(x) where "
             }
           ]
         }
@@ -5094,7 +5136,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "2.5 Least-Square Fitting to Discrete Function Values Sometimes (or in real-life practice, always) we only know ﬁnitely many values of a function f(x1), . . . , f(xm) at distinct x1, . . . , xm ∈[a, b]. In that case, we of course want p ∈Pn[x] that minimises P k(f(xk) −p(xk))2. As long as n < m, we can take the inner product ⟨g, h⟩= m X k=1 g(xk)h(xk) which naturally inherits most of the results from the continuous case. Of course, the orthogonal polynomials can be calculated from the three-term recurrence relation we found earlier. 2.6 Gaussian Quadrature We again work in C[a, b] with inner product deﬁned by the integral ⟨g, h⟩= Z b a w(x)g(x)h(x) dx where w : [a, b] →R≥0 is continuous and has isolated zeros. The aim is to approximate integrals by ﬁnite sums Z b a w(x)f(x) dx ≈ ν X k=1 bkf(ck) where ν is a given number and we want to ﬁnd b1, . . . , bν (the “weights”) and c1, . . . , cν (the “nodes”) that can ensure high accuracy. This is known as a quadrature formula. There are many ways to make a quadrature formula. One of them is obtained by requiring the approximation to be exact for any f ∈Pm[x] where m is as large as possible. The result with the maximal m is called Gaussian quadrature. It is obvious that m = 2ν doesn’t work, since the formula fails to be exact if we take p(x) = Qν k=1(x −ck)2. We shall show that the maximal m is 2ν −1. Let p0, p1, . . . be the monic orthogonal polynomials. Theorem 2.7. pn has n real distinct zeros in (a, b). Proof. n = 0 is trivial. For n ≥1, Z b a w(x)pn(x) dx = ⟨p0, pn⟩= 0 So pn has to change sign in (a, b) at least once. Suppose pn changes sign at φ1, . . . , φm ∈(a, b), then in particular it vanishes there. So m ≤n. We shall show that m = n which implies the theorem. Deﬁne q(x) = Qm j=1(x −φj). Then q(x)pn(x) ≥0 for all x ∈[a"
+              "text": "2.5 Least-Square Fitting to Discrete Function Values Sometimes (or in real-life practice, always) we only know ﬁnitely many values of a function f(x1), . . . , f(xm) at distinct x1, . . . , xm ∈[a, b]. In that case, we of course want p ∈Pn[x] that minimises P k(f(xk) −p(xk))2. As long as n < m, we can take the inner product ⟨g, h⟩= m X k=1 g(xk)h(xk) which naturally inherits most of the results from the continuous case. Of course, the orthogonal polynomials can be calculated from the three-term recurrence relation we found earlier. 2.6 Gaussian Quadrature We again work in C[a, b] with inner product deﬁned by the integral ⟨g, h⟩= Z b a w(x)g(x)h(x) dx where w : [a, b] →R≥0 is continuous and has isolated zeros. The aim is to approximate integrals by ﬁnite sums Z b a w(x)f(x) dx ≈ ν X k=1 bkf(ck) where ν is a given number and we want to ﬁnd b1, . . . , bν (the “weights”) and c1, . . . , cν "
             }
           ]
         }
@@ -5159,7 +5201,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "2.5 Least-Square Fitting to Discrete Function Values Sometimes (or in real-life practice, always) we only know ﬁnitely many values of a function f(x1), . . . , f(xm) at distinct x1, . . . , xm ∈[a, b]. In that case, we of course want p ∈Pn[x] that minimises P k(f(xk) −p(xk))2. As long as n < m, we can take the inner product ⟨g, h⟩= m X k=1 g(xk)h(xk) which naturally inherits most of the results from the continuous case. Of course, the orthogonal polynomials can be calculated from the three-term recurrence relation we found earlier. 2.6 Gaussian Quadrature We again work in C[a, b] with inner product deﬁned by the integral ⟨g, h⟩= Z b a w(x)g(x)h(x) dx where w : [a, b] →R≥0 is continuous and has isolated zeros. The aim is to approximate integrals by ﬁnite sums Z b a w(x)f(x) dx ≈ ν X k=1 bkf(ck) where ν is a given number and we want to ﬁnd b1, . . . , bν (the “weights”) and c1, . . . , cν (the “nodes”) that can ensure high accuracy. This is known as a quadrature formula. There are many ways to make a quadrature formula. One of them is obtained by requiring the approximation to be exact for any f ∈Pm[x] where m is as large as possible. The result with the maximal m is called Gaussian quadrature. It is obvious that m = 2ν doesn’t work, since the formula fails to be exact if we take p(x) = Qν k=1(x −ck)2. We shall show that the maximal m is 2ν −1. Let p0, p1, . . . be the monic orthogonal polynomials. Theorem 2.7. pn has n real distinct zeros in (a, b). Proof. n = 0 is trivial. For n ≥1, Z b a w(x)pn(x) dx = ⟨p0, pn⟩= 0 So pn has to change sign in (a, b) at least once. Suppose pn changes sign at φ1, . . . , φm ∈(a, b), then in particular it vanishes there. So m ≤n. We shall show that m = n which implies the theorem. Deﬁne q(x) = Qm j=1(x −φj). Then q(x)pn(x) ≥0 for all x ∈[a"
+              "text": "2.5 Least-Square Fitting to Discrete Function Values Sometimes (or in real-life practice, always) we only know ﬁnitely many values of a function f(x1), . . . , f(xm) at distinct x1, . . . , xm ∈[a, b]. In that case, we of course want p ∈Pn[x] that minimises P k(f(xk) −p(xk))2. As long as n < m, we can take the inner product ⟨g, h⟩= m X k=1 g(xk)h(xk) which naturally inherits most of the results from the continuous case. Of course, the orthogonal polynomials can be calculated from the three-term recurrence relation we found earlier. 2.6 Gaussian Quadrature We again work in C[a, b] with inner product deﬁned by the integral ⟨g, h⟩= Z b a w(x)g(x)h(x) dx where w : [a, b] →R≥0 is continuous and has isolated zeros. The aim is to approximate integrals by ﬁnite sums Z b a w(x)f(x) dx ≈ ν X k=1 bkf(ck) where ν is a given number and we want to ﬁnd b1, . . . , bν (the “weights”) and c1, . . . , cν "
             }
           ]
         }
@@ -5224,7 +5266,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Example 3.2. We approximate a derivative f ′(0) by the formula −(3/2)f(0)+ 2f(1) −(1/2)f(2). Let L(f) = f ′(0) −(−(3/2)f(0) + 2f(1) −(1/2)f(2)) be the error arised from the formula which is zero over P2[x]. Therefore, for f ∈ C3[0, 2], we have L(f) = 1 Z 2 K(θ)f ′′′(θ) dθ =⇒|L(f)| ≤1 3 sup θ∈[0,2] |f ′′′(θ)| Ordinary Diﬀerential Equations We wish to approximate the solution y : R≥0 →RN to the initial value problem y′ = f(t, y) subject to y(0) = y0. We will assume that f is suﬃciently nice, which in most situations means Lipschitz (for existence and uniqueness of an exact solution) and analytic (since we love to Taylor expand). Our aim is to approximate a solution y(t) that is continuous in t by some data yn of a discrete form, so that yn ≈y(tn) for some 0 = t0 < t1 < · · · . Naturally, we would like the error (either pointwise or uniform) to converge quickly to 0 as h = supn(tn+1 −tn) →0. We will also want the algorithm to obtain these yn’s to be as eﬃcient as possible. During our discussions in this section, we will always take tn+1 −tn to be constant over n unless otherwise speciﬁed, so tn+1 −tn = h for all n. 4.1 One-Step Methods A one-step method is a recurrence yn+1 = φh(tn, yn) which allows yn+1 to depend only on tn, yn, h and the problem. An example of this is Euler’s method. Suppose we know y(0) = y0 and wish to approximate y at t = h > 0, then an obvious approach is to truncate its Taylor series y(h) ≈y(0) + hy′(0) = y0 + hf(t0, y0). So (taking tn = nh), we can use the recurrence yn+1 = yn + hf(xn, yn). The ﬁrst thing we want to know is whether it converges. That is, given t∗> 0, we want to know if lim h→0 \u0012 max n∈{0,...,⌊t∗/h⌋} ∥yn(h) −y(nh)∥ \u0013 = 0 where y is the exact solution (assuming existence and uniqueness). Theorem 4.1. Suppose there exists λ ≥0 such th"
+              "text": "Example 3.2. We approximate a derivative f ′(0) by the formula −(3/2)f(0)+ 2f(1) −(1/2)f(2). Let L(f) = f ′(0) −(−(3/2)f(0) + 2f(1) −(1/2)f(2)) be the error arised from the formula which is zero over P2[x]. Therefore, for f ∈ C3[0, 2], we have L(f) = 1 Z 2 K(θ)f ′′′(θ) dθ =⇒|L(f)| ≤1 3 sup θ∈[0,2] |f ′′′(θ)| Ordinary Diﬀerential Equations We wish to approximate the solution y : R≥0 →RN to the initial value problem y′ = f(t, y) subject to y(0) = y0. We will assume that f is suﬃciently nice, which in most situations means Lipschitz (for existence and uniqueness of an exact solution) and analytic (since we love to Taylor expand). Our aim is to approximate a solution y(t) that is continuous in t by some data yn of a discrete form, so that yn ≈y(tn) for some 0 = t0 < t1 < · · · . Naturally, we would like the error (either pointwise or uniform) to converge quickly to 0 as h = supn(tn+1 −tn) "
             }
           ]
         }
@@ -5289,7 +5331,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "4.3 Runge-Kutta Methods Recall that we have developed quadrature formulas Z b a f(x) dx ≈ ν X k=1 bkf(ck) that can approximate integrals pretty well. Set [a, b] = [0, h], w ≡1, bk → hbk, ck →hck transforms the appximation problem to h Z h f(x) dx ≈ ν X l=1 blf(hcl) of which the corresponding Gaussian quadrature has the form hbl = Z h ν Y j̸=l t −hcj hcl −hcj dt where {hcl} are the roots of the orthogonal polynomial of degree ν with respect to w ≡1. Now suppose we want to solve y′ = f(t), y(0) = y0, then the exact solution at each step can be written in terms of the recursion y(tn+1) = y(tn) + Z tn+1 tn f(t) dt If we approximate the integral in question using a quadrature formula, then we can obtain a time-stepping scheme of the form yn+1 = yn + h ν X l=1 blf(tn + clh) where h = tn+1 −tn does not have to be constant. What if f depends on y as well? The analytic solution should satisfy y(tn+1) = y(tn) + Z tn+1 tn f(t, y(t)) dt If we plug in the quadrature directly, we end up with a recursion of the form yn+1 = yn + h ν X l=1 blf(tn + clh, y(tn + clh)) except that it doesn’t quite work since we don’t have information about y(tn + clh). The idea of the Runge-Kutta methods is to replace these unknown values by suitable linear combinations of known data. That is, we are after a recursion of the form kl = f  tn + cνh, yn + h l−1 X j=1 al,jkj  , l−1 X j=1 al,j = cl yn+1 = yn + h ν X l=1 blkl These are known as the ν-stage explicit Runge-Kutta (RK) methods. al,j are called RK coeﬃcients, the choice of which depends on order considerations."
+              "text": "4.3 Runge-Kutta Methods Recall that we have developed quadrature formulas Z b a f(x) dx ≈ ν X k=1 bkf(ck) that can approximate integrals pretty well. Set [a, b] = [0, h], w ≡1, bk → hbk, ck →hck transforms the appximation problem to h Z h f(x) dx ≈ ν X l=1 blf(hcl) of which the corresponding Gaussian quadrature has the form hbl = Z h ν Y j̸=l t −hcj hcl −hcj dt where {hcl} are the roots of the orthogonal polynomial of degree ν with respect to w ≡1. Now suppose we want to solve y′ = f(t), y(0) = y0, then the exact solution at each step can be written in terms of the recursion y(tn+1) = y(tn) + Z tn+1 tn f(t) dt If we approximate the integral in question using a quadrature formula, then we can obtain a time-stepping scheme of the form yn+1 = yn + h ν X l=1 blf(tn + clh) where h = tn+1 −tn does not have to be constant. What if f depends on y as well? The analytic solution should satisfy "
             }
           ]
         }
@@ -5354,7 +5396,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "4.3 Runge-Kutta Methods Recall that we have developed quadrature formulas Z b a f(x) dx ≈ ν X k=1 bkf(ck) that can approximate integrals pretty well. Set [a, b] = [0, h], w ≡1, bk → hbk, ck →hck transforms the appximation problem to h Z h f(x) dx ≈ ν X l=1 blf(hcl) of which the corresponding Gaussian quadrature has the form hbl = Z h ν Y j̸=l t −hcj hcl −hcj dt where {hcl} are the roots of the orthogonal polynomial of degree ν with respect to w ≡1. Now suppose we want to solve y′ = f(t), y(0) = y0, then the exact solution at each step can be written in terms of the recursion y(tn+1) = y(tn) + Z tn+1 tn f(t) dt If we approximate the integral in question using a quadrature formula, then we can obtain a time-stepping scheme of the form yn+1 = yn + h ν X l=1 blf(tn + clh) where h = tn+1 −tn does not have to be constant. What if f depends on y as well? The analytic solution should satisfy y(tn+1) = y(tn) + Z tn+1 tn f(t, y(t)) dt If we plug in the quadrature directly, we end up with a recursion of the form yn+1 = yn + h ν X l=1 blf(tn + clh, y(tn + clh)) except that it doesn’t quite work since we don’t have information about y(tn + clh). The idea of the Runge-Kutta methods is to replace these unknown values by suitable linear combinations of known data. That is, we are after a recursion of the form kl = f  tn + cνh, yn + h l−1 X j=1 al,jkj  , l−1 X j=1 al,j = cl yn+1 = yn + h ν X l=1 blkl These are known as the ν-stage explicit Runge-Kutta (RK) methods. al,j are called RK coeﬃcients, the choice of which depends on order considerations."
+              "text": "4.3 Runge-Kutta Methods Recall that we have developed quadrature formulas Z b a f(x) dx ≈ ν X k=1 bkf(ck) that can approximate integrals pretty well. Set [a, b] = [0, h], w ≡1, bk → hbk, ck →hck transforms the appximation problem to h Z h f(x) dx ≈ ν X l=1 blf(hcl) of which the corresponding Gaussian quadrature has the form hbl = Z h ν Y j̸=l t −hcj hcl −hcj dt where {hcl} are the roots of the orthogonal polynomial of degree ν with respect to w ≡1. Now suppose we want to solve y′ = f(t), y(0) = y0, then the exact solution at each step can be written in terms of the recursion y(tn+1) = y(tn) + Z tn+1 tn f(t) dt If we approximate the integral in question using a quadrature formula, then we can obtain a time-stepping scheme of the form yn+1 = yn + h ν X l=1 blf(tn + clh) where h = tn+1 −tn does not have to be constant. What if f depends on y as well? The analytic solution should satisfy "
             }
           ]
         }
@@ -5419,7 +5461,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "where y[0] n+s is provided by the predictor scheme. This is eﬀective for non- stiﬀequations but fails miserably for stiﬀones since the convergence of this scheme requires unpleasant restriction on h. For stiﬀequations, we often use the Newton-Rhapson method y[j+1] n+s = y[j] n+s −(Dψ(y[j] n+s))−1ψ(y[j] n+s) where ψ(y) = y−σshf(tn+s, y)−v (so the solution we want to solve now has the form ψ(yn+s) = 0). Why does this work? Well, it doesn’t always do. However, in some nice cases, this does converge pretty fast to the actual value. This can, of course, be justiﬁed from a Taylor expansion (welp) of ψ around y[j] n+s which gives 0 = ψ(yn+s) ≈ψ(y[j] n+s) + Dψ(y[j] n+s)(yn+s −y[j] n+s) Rearranging this gives the recursion. We also need to choose an initial value y[0] n+s that is suitably close to yn+s so that everything is nice. In particular, we will want Dφ is invertible in a suitable region containing yn+s and y[0] n+s. There is another problem: Evaluating and inverting the derivative of ψ at each step is hugely expensive. So sometimes we modify the iteration to the form y[j+1] n+s = y[j] n+s −(Dψ(y[0] n+s))−1ψ(y[j] n+s) i.e. ﬁxing the derivative term. This discussion also suggest that we might also need to explore cheap methods to solve linear equations, so that is what we shall do. Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations Deﬁnition 5.1. Let A be be a real square matrix. We say the matrices L, U form an LU (Upper-Lower) factorisation of A if L is unit lower triangular, i.e. it is lower triangular and Lii = 1 for all i, U is upper triangular, and A = LU. If an LU factorisation A = LU is given, then we can calculate many things with very low computational cost. For example, det A = (det L)(det U) is just the product of diagonal entries of U, which"
+              "text": "where y[0] n+s is provided by the predictor scheme. This is eﬀective for non- stiﬀequations but fails miserably for stiﬀones since the convergence of this scheme requires unpleasant restriction on h. For stiﬀequations, we often use the Newton-Rhapson method y[j+1] n+s = y[j] n+s −(Dψ(y[j] n+s))−1ψ(y[j] n+s) where ψ(y) = y−σshf(tn+s, y)−v (so the solution we want to solve now has the form ψ(yn+s) = 0). Why does this work? Well, it doesn’t always do. However, in some nice cases, this does converge pretty fast to the actual value. This can, of course, be justiﬁed from a Taylor expansion (welp) of ψ around y[j] n+s which gives 0 = ψ(yn+s) ≈ψ(y[j] n+s) + Dψ(y[j] n+s)(yn+s −y[j] n+s) Rearranging this gives the recursion. We also need to choose an initial value y[0] n+s that is suitably close to yn+s so that everything is nice. In particular, we will want Dφ is invertible in a suitable region "
             }
           ]
         }
@@ -5484,7 +5526,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "where y[0] n+s is provided by the predictor scheme. This is eﬀective for non- stiﬀequations but fails miserably for stiﬀones since the convergence of this scheme requires unpleasant restriction on h. For stiﬀequations, we often use the Newton-Rhapson method y[j+1] n+s = y[j] n+s −(Dψ(y[j] n+s))−1ψ(y[j] n+s) where ψ(y) = y−σshf(tn+s, y)−v (so the solution we want to solve now has the form ψ(yn+s) = 0). Why does this work? Well, it doesn’t always do. However, in some nice cases, this does converge pretty fast to the actual value. This can, of course, be justiﬁed from a Taylor expansion (welp) of ψ around y[j] n+s which gives 0 = ψ(yn+s) ≈ψ(y[j] n+s) + Dψ(y[j] n+s)(yn+s −y[j] n+s) Rearranging this gives the recursion. We also need to choose an initial value y[0] n+s that is suitably close to yn+s so that everything is nice. In particular, we will want Dφ is invertible in a suitable region containing yn+s and y[0] n+s. There is another problem: Evaluating and inverting the derivative of ψ at each step is hugely expensive. So sometimes we modify the iteration to the form y[j+1] n+s = y[j] n+s −(Dψ(y[0] n+s))−1ψ(y[j] n+s) i.e. ﬁxing the derivative term. This discussion also suggest that we might also need to explore cheap methods to solve linear equations, so that is what we shall do. Numerical Linear Algebra 5.1 LU Factorisation and its Generalisations Deﬁnition 5.1. Let A be be a real square matrix. We say the matrices L, U form an LU (Upper-Lower) factorisation of A if L is unit lower triangular, i.e. it is lower triangular and Lii = 1 for all i, U is upper triangular, and A = LU. If an LU factorisation A = LU is given, then we can calculate many things with very low computational cost. For example, det A = (det L)(det U) is just the product of diagonal entries of U, which"
+              "text": "where y[0] n+s is provided by the predictor scheme. This is eﬀective for non- stiﬀequations but fails miserably for stiﬀones since the convergence of this scheme requires unpleasant restriction on h. For stiﬀequations, we often use the Newton-Rhapson method y[j+1] n+s = y[j] n+s −(Dψ(y[j] n+s))−1ψ(y[j] n+s) where ψ(y) = y−σshf(tn+s, y)−v (so the solution we want to solve now has the form ψ(yn+s) = 0). Why does this work? Well, it doesn’t always do. However, in some nice cases, this does converge pretty fast to the actual value. This can, of course, be justiﬁed from a Taylor expansion (welp) of ψ around y[j] n+s which gives 0 = ψ(yn+s) ≈ψ(y[j] n+s) + Dψ(y[j] n+s)(yn+s −y[j] n+s) Rearranging this gives the recursion. We also need to choose an initial value y[0] n+s that is suitably close to yn+s so that everything is nice. In particular, we will want Dφ is invertible in a suitable region "
             }
           ]
         }
@@ -5549,7 +5591,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof. Say Uk,k ̸= 0 for all k. If Ai,1 = 0, then Li,1U1,1 = 0 =⇒Li,1 = 0. If Ai,2 = 0, then Li,1U1,2 + Li,2U2,2 = 0 =⇒Li,2 = 0. Continuing this process shows the theorem. Deﬁnition 5.4. A matrix A is a banded matrix if there exists an integer r < n such that Ai,j = 0 for |i −j| > r. That is, all nonzero entries of A are contained in a band along the diagonal. Then, if A = LU is an LU factorisation of a banded matrix, then both L, U inherit the same banded structure. Knowing this, if we want to calculate the LU factorisation of an r-banded matrix, the complexity of the algorithm would be just O(r2n) instead of O(n3), which is very helpful when r is small compared to n (i.e. when the matrix is sparse enough). How about general sparse matrices? There are a lot of methods in this direc- tion, like eﬃcient factorisation (which minimises the ﬁll-in of zero entries), some iterative methods that will be covered in Part II Numerical Analysis, fast fourier transforms, preconditioned conjugate gradients, multigrid techniques, and much more. A hugely powerful method of ordering pivots to minimise ﬁll-in of sparse matri- ces uses graph theory and many other cool stuﬀ, but those are out of the scope of this course. 5.2 QR Factorisation We work in Rn with the usual scalar product ⟨u, v⟩= u⊤v. Deﬁnition 5.5. A set of vectors {qi} form an orthonormal set if ⟨qi, qj⟩= δij. A square matrix Q is orthogonal if its columns form an orthonormal set, i.e. Q⊤Q = I. In particular, if Q is orthogonal then it has determinant ±1, and is invertible with inverse Q⊤. Deﬁnition 5.6. For an m×n matrix A, a QR factorisation of A is a factorisation A = QR where Q is m×m and orthogonal and R is m×n and upper triangular. When m ≥n, a reduced QR factorisation is a factorisation A = QR where Q is m × n with o"
+              "text": "Proof. Say Uk,k ̸= 0 for all k. If Ai,1 = 0, then Li,1U1,1 = 0 =⇒Li,1 = 0. If Ai,2 = 0, then Li,1U1,2 + Li,2U2,2 = 0 =⇒Li,2 = 0. Continuing this process shows the theorem. Deﬁnition 5.4. A matrix A is a banded matrix if there exists an integer r < n such that Ai,j = 0 for |i −j| > r. That is, all nonzero entries of A are contained in a band along the diagonal. Then, if A = LU is an LU factorisation of a banded matrix, then both L, U inherit the same banded structure. Knowing this, if we want to calculate the LU factorisation of an r-banded matrix, the complexity of the algorithm would be just O(r2n) instead of O(n3), which is very helpful when r is small compared to n (i.e. when the matrix is sparse enough). How about general sparse matrices? There are a lot of methods in this direc- tion, like eﬃcient factorisation (which minimises the ﬁll-in of zero entries), some iterative methods "
             }
           ]
         }
@@ -5896,7 +5938,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "called pivoting, which modiﬁes the algorithm as follows: In each step, we ﬁnd some p ≥k such that (Ak−1)p,k ̸= 0. Let Pk be the permu- tation matrix that swaps k and p, i.e. Pk = I −Ek,k −Ep,p +Ep,k +Ek,p (where as usual Ei,j is the matrix with entry 1 at i, j and 0 anywhere else). Then we can take u⊤ k to be the kth row of PkAk−1, lk = (PkAk−1)k,k (kth column of PkAk−1) and Ak = PkAk−1 −lku⊤ k . What would happen when we unroll the algorithm? Indeed, (Pn−1 · · · P1)A = ˜l1u⊤ 1 + · · · + ˜lnu⊤ n , ˜lk = (Pn−1 · · · Pk+1)lk Note that the ﬁrst k −1 columns of ˜lk are still zero, therefore if we let ˜L be the matrix whose columns are {˜lk}, then we obtain an LU factorisation PA = ˜LU of PA where P = Pn−1 · · · P1 is a permutation matrix. This new algorithm can still fail, since there can be some k where all entries in the kth column are zero. But in this case, we can just choose lk = ek (where ek is, as usual, the column vector with 1 at the kth entry and 0 elsewhere), u⊤ k the kth row of Ak−1 and Pk = I. Easy to see that it works as expected. In conclusion, for any matrix A, there exists a permutation matrix such that PA has an LU factorisation. Note that we are free to choose p ≥k when doing pivoting in each step. A common choice is such that |(Ak−1)p,k| is maximum, which ensures in particular that the entries of lk are bounded above by 1 in magnitude. This gives a certain numerical stability to the algorithm. These are for general matrices, but when the matrix is nice, we can make things even nicer. Deﬁnition 5.2. A matrix A is symmetric if Ak,l = Al,k. In the case where A is symmetric, since we know from linear algebra that A can be diagonalised nicely, we certainly won’t be satisﬁed with just LU factori- sation. We want a factorisation of the form A = LDL⊤where L is unit lower triangular and D is diagonal. U = DL⊤reduces it to LU factorisation. Again, if l1, . . . , lk are the columns of L, then the factorisation takes the form A = n X k=1 Dk,klkl⊤ k A very similar algorithm works: Set A0 = A and simply take lk to be the kth column of Ak−1 scaled appropriately, Dk,k = (Ak−1)k,k and Ak = Ak−1 − Dk,klkl⊤ k ."
+              "text": "called pivoting, which modiﬁes the algorithm as follows: In each step, we ﬁnd some p ≥k such that (Ak−1)p,k ̸= 0. Let Pk be the permu- tation matrix that swaps k and p, i.e. Pk = I −Ek,k −Ep,p +Ep,k +Ek,p (where as usual Ei,j is the matrix with entry 1 at i, j and 0 anywhere else). Then we can take u⊤ k to be the kth row of PkAk−1, lk = (PkAk−1)k,k (kth column of PkAk−1) and Ak = PkAk−1 −lku⊤ k . What would happen when we unroll the algorithm? Indeed, (Pn−1 · · · P1)A = ˜l1u⊤ 1 + · · · + ˜lnu⊤ n , ˜lk = (Pn−1 · · · Pk+1)lk Note that the ﬁrst k −1 columns of ˜lk are still zero, therefore if we let ˜L be the matrix whose columns are {˜lk}, then we obtain an LU factorisation PA = ˜LU of PA where P = Pn−1 · · · P1 is a permutation matrix. This new algorithm can still fail, since there can be some k where all entries in the kth column are zero. But in this case, we can just choose lk = ek "
             }
           ]
         }

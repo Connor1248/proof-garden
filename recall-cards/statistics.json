@@ -28,6 +28,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1:definition-about-bias-and-mean-squared-error",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -84,12 +85,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The bias of ˆθ is bias(ˆθ) = Eθ(ˆθ) −θ where ˆθ is a function of X and expectation is wrt X1, · · · , Xn i.i.d. with fX(x | θ). Note. The bias, in general, is a function of the true parameter θ which is not explicit in the notation bias(ˆθ)."
+              "text": "The bias of ˆθ is bias(ˆθ) = Eθ(ˆθ) −θ where ˆθ is a function of X and expectation is wrt X1, · · · , Xn i.i.d. with fX(x | θ). "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3:definition-about-bias-and-mean-squared-error",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -146,12 +148,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The mean squared error (mse) of ˆθ is mse(ˆθ) = Eθ \u0010 (ˆθ −θ)2\u0011 Note. mse(ˆθ) is a function of θ."
+              "text": "The mean squared error (mse) of ˆθ is mse(ˆθ) = Eθ \u0010 (ˆθ −θ)2\u0011 "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:5:definition-about-bias-and-mean-squared-error",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -214,6 +217,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:6:bias-variance-decomposition",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -277,6 +281,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:6:bias-variance-decomposition",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -404,6 +409,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:10:definition-about-sufficiency",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -529,6 +535,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:13:factorisation-criterion",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -592,6 +599,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:13:factorisation-criterion",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -656,6 +664,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:16:definition-about-minimal-sufficiency",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -775,12 +784,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Suppose T(X) is a statistic such that fX(x | θ) fX(y | θ) is constant as a function of θ if and only if T(x) = T(y), then T is minimal statistic. Let x ∼1 y if fX(x|θ) fX(y|θ) is constant in θ. It is easy to check that ∼1 is an equivalence relation. Similarly, let x ∼2 y if T(x) = T(y). Then the condition in the theorem essentially says that the equivalence classes of ∼1 and ∼2 are the same. Note. We can always construct T to be constant in equivalence classes of ∼1. So the theorem implies existence of minimal sufficient statistics."
+              "text": "Suppose T(X) is a statistic such that fX(x | θ) fX(y | θ) is constant as a function of θ if and only if T(x) = T(y), then T is minimal statistic. Let x ∼1 y if fX(x|θ) fX(y|θ) is constant in θ. It is easy to check that ∼1 is an equivalence relation. Similarly, let x ∼2 y if T(x) = T(y). Then the condition in the theorem essentially says that the equivalence classes of ∼1 and ∼2 are the same. "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:18:theorem-about-minimal-sufficiency",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -844,6 +854,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:18:theorem-about-minimal-sufficiency",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -971,6 +982,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:21:rao-blackwell-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1034,6 +1046,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:21:rao-blackwell-theorem",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1161,6 +1174,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:25:definition-about-maximum-likelihood-estimation",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1223,6 +1237,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:28:definition-about-confidence-interval",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1285,6 +1300,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:29:frequentist-interpretation",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1348,6 +1364,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:29:frequentist-interpretation",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1475,6 +1492,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:32:proposition-about-confidence-interval",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1538,6 +1556,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:32:proposition-about-confidence-interval",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1659,12 +1678,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The posterior distribution is the conditional distribution of the parameter given X = x: π(θ | x) = π(θ)fX(x | θ) fX(x) where fX(x) = (R Θ fX(x | θ)π(θ)dθ if θ is continuous P θ∈Θ fX(x | θ)π(θ) if θ is discrete More simply: π(θ | x) poterior ∝π(θ) prior × fX(x | θ) likelihood Note. By factorisation criterion, the posterior only depends on X through sufficient statistics: π(θ | x) ∝π(θ) × fX(x | θ) = π(θ)g(T(x), θ) · h(x) ∝π(θ)g(T(x), θ) ⇒π(θ | x) = π(θ)g(T(x), θ) R Θ π(θ)g(T(x), θ)dθ"
+              "text": "The posterior distribution is the conditional distribution of the parameter given X = x: π(θ | x) = π(θ)fX(x | θ) fX(x) where fX(x) = (R Θ fX(x | θ)π(θ)dθ if θ is continuous P θ∈Θ fX(x | θ)π(θ) if θ is discrete More simply: π(θ | x) poterior ∝π(θ) prior × fX(x | θ) likelihood "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:37:definition-about-prior-and-posterior-distributions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1729,6 +1749,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:40:definition-about-credible-intervals",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1793,6 +1814,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:43:definition-about-credible-intervals",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1922,6 +1944,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:48:definition-about-simple-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1986,6 +2009,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:50:definition-about-simple-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2050,6 +2074,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:51:definition-about-simple-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2114,6 +2139,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:52:errors",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2178,6 +2204,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:53:definition-about-simple-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2242,6 +2269,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:54:definition-about-simple-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2306,6 +2334,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:55:neyman-pearson-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2371,6 +2400,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:55:neyman-pearson-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2502,6 +2532,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:58:definition-about-p-value",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2566,6 +2597,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:59:proposition-about-p-value",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2631,6 +2663,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:59:proposition-about-p-value",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2697,6 +2730,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:60:definition-about-composite-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2755,12 +2789,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that a test of H0 against H1 is Uniformly Most Powerful (UMP) of size α if: (1) supθ∈Θ0 W(θ) = α. (2) For any other test C∗of size ⩽α with power function W ∗we have W(θ) ⩾W ∗(θ) for all θ ∈Θ1 Note. UMP test may not exist. However, many likelihood ratio tests turn out to be UMP."
+              "text": "We say that a test of H0 against H1 is Uniformly Most Powerful (UMP) of size α if: (1) supθ∈Θ0 W(θ) = α. (2) For any other test C∗of size ⩽α with power function W ∗we have W(θ) ⩾W ∗(θ) for all θ ∈Θ1 "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:61:definition-about-composite-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2825,6 +2860,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:63:claim-about-composite-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2890,6 +2926,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:63:claim-about-composite-hypothesis",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2956,6 +2993,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:64:definition-about-composite-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3020,6 +3058,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:66:definition-about-composite-hypothesis",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3084,6 +3123,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:68:wilk-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3149,6 +3189,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:68:wilk-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3215,6 +3256,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:70:pearson-s-2-statistics",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3273,12 +3315,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The entries in a contingency table are Nij = #{l : 1 ⩽l ⩽n, (Xl, Yl) = (i, j)} i.e. the number of samples of type (i, j). Probability model. We observe n samples in total (fixed, given). A sample is of type (i, j) with probability pij so (N11, · · · , N1c, N21, · · · , Nrc) ∼Multi(n; p11, · · · , p1c, p21, · · · , prc) Null hypothesis. Let pi+ = P j pij, p+j = P i pij. Then H0 : pij = pi+ · p+j for i = 1, · · · , r, j = 1, · · · , c i.e. P(X1 = i, Y1 = j) = P(X1 = i)P(Y1 = j) Alternative hypothesis. H1 : (pij) the vector of probabilities The generalised LRT uses the statistic: 2 log Λ = 2 r X i=1 c X j=1 Nij log \u0012 ˆpij ˆpi+ˆp+j \u0013 where ˆpij = Nij n and ˆpi+, ˆp+j are the mle’s under H0. These can be found using Lagrange multipliers: ˆpi+ = Ni+ n , ˆp+j = N+j n Write oij = Nij and eij = n · ˆpi+ˆp+j. Then 2 log Λ = 2 X i X j oij log \u0012oij eij \u0013 ≈ X i X j (oij −eij)2 eij These statistics can be referred to a χ2 p where p = dim(Θ1) −dim(Θ0) = (r × c −1) −(r −1 + c −1) = (r −1) × (c −1) Problems with χ2-test of independence (1) Low power: The test can detect any deviation from independence. So it cannot have high power against all values of p in the alternative. Solutions: (a) Define a more specific alternative. In the COVID-19 example, we could define para- metric model which expresses the theory that older 3 groups have fewer deaths in week 3. (b) Simpler: lump categories (especially for age) (2) Small cells carry too much weight. Consider Pearson’s statistic: X i,j (oij −eij)2 eij when eij is small, the summand has higher weight. This can be undesirable. Berrett and Samworth propose a test statistic: ˆU = n(n −3) X i,j (oij −eij)2 − n(n −2)(n −3) X i,j oijeij (3) χ2 approximation only holds when n is large and in particular each Nij is large. By rule of thumb, Nij ⩾5. Solution: Exact or permutation test. [Lecture 10 finish] 4.7 Tests of homogeneity"
+              "text": "The entries in a contingency table are Nij = #{l : 1 ⩽l ⩽n, (Xl, Yl) = (i, j)} i.e. the number of samples of type (i, j). Probability model. We observe n samples in total (fixed, given). A sample is of type (i, j) with probability pij so (N11, · · · , N1c, N21, · · · , Nrc) ∼Multi(n; p11, · · · , p1c, p21, · · · , prc) Null hypothesis. Let pi+ = P j pij, p+j = P i pij. Then H0 : pij = pi+ · p+j for i = 1, · · · , r, j = 1, · · · , c i.e. P(X1 = i, Y1 = j) = P(X1 = i)P(Y1 = j) Alternative hypothesis. H1 : (pij) the vector of probabilities The generalised LRT uses the statistic: 2 log Λ = 2 r X i=1 c X j=1 Nij log \u0012 ˆpij ˆpi+ˆp+j \u0013 where ˆpij = Nij n and ˆpi+, ˆp+j are the mle’s under H0. These can be found using Lagrange multipliers: ˆpi+ = Ni+ n , ˆp+j = N+j n Write oij = Nij and eij = n · ˆpi+ˆp+j. Then 2 log Λ = 2 X i X j oij log \u0012oij eij \u0013 ≈ X i X j (oij −eij)2 eij These statistics can be referred to a χ2 p where p = dim(Θ1) −dim(Θ0) = (r × c −1) −(r −1 + c −1) = (r −1) × (c −1) Problems with χ2-test of independence (1) Low power: The test can detect any deviation from independence. So it cannot have high power against all values of p in the alternative. Solutions: (a) Define a more specific alternative. In the COVID-19 example, we could define para- metric model which expresses the theory that older 3 groups have fewer deaths in week 3. (b) Simpler: lump categories (especially for age) (2) Small cells carry too much weight. Consider Pearson’s statistic: X i,j (oij −eij)2 eij when eij is small, the summand has higher weight. This can be undesirable. Berrett and Samworth "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:72:definition-about-independence",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3343,6 +3386,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:74:definition-about-tests-of-homogeneity",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3407,6 +3451,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:75:theorem-about-tests-of-homogeneity",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3472,6 +3517,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:75:theorem-about-tests-of-homogeneity",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3538,6 +3584,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:78:definition-about-definitions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3602,6 +3649,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:79:proposition-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3667,6 +3715,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:79:proposition-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3733,6 +3782,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:80:proposition-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3798,6 +3848,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:80:proposition-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3864,6 +3915,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:81:orthogonal-projection",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3928,6 +3980,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:82:proposition-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3993,6 +4046,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:82:proposition-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4061,6 +4115,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:83:corollary-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4128,6 +4183,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:83:corollary-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4194,6 +4250,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:84:proposition-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4259,6 +4316,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:84:proposition-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4325,6 +4383,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:85:theorem-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4390,6 +4449,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:85:theorem-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4456,6 +4516,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:87:theorem-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4521,6 +4582,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:87:theorem-about-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4646,12 +4708,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The ordinary least squares estimator ˆβ minimises the “residual sum of squares”: S(β) = ∥Y −Xβ∥2 = n X i=1 (Yi −xT i β)2 where xi is the ith row of X Here Yi is the observed response and xT i β is the mean response according to our model. [Lecture 12 finish] S is a positive definite quadratic in β, so the minimiser is the stationary point: ∂S ∂βk (ˆβ) = 0 for all k = 1, · · · , p Then −2 n X i=1 xik Yi − p X j=1 xij ˆβj ! = 0 ∀n In matrix form: XTX ˆβ = X2Y As X has rank p, XTX is invertible so there is a unique solution ˆβ = (XTX)−1XTY = MY for some matrix M. So ˆβ is linear in Y . Note. Eˆβ = E \u0002 (XTX)−1XTY \u0003 = (XTX)−1XTEY = (XTX)−1XTXβ = β for all values of β ∈Rp. So ˆβ is unbiased for β. Moreover, Varˆβ = Var \u0002 (XTX)−1XTY \u0003 = (XTX)−1XTVar(Y )X(XTX)−1 = σ2(XTX)−1XTX(XTX)−1 = σ2(XTX)−1"
+              "text": "The ordinary least squares estimator ˆβ minimises the “residual sum of squares”: S(β) = ∥Y −Xβ∥2 = n X i=1 (Yi −xT i β)2 where xi is the ith row of X Here Yi is the observed response and xT i β is the mean response according to our model. [Lecture 12 finish] S is a positive definite quadratic in β, so the minimiser is the stationary point: ∂S ∂βk (ˆβ) = 0 for all k = 1, · · · , p Then −2 n X i=1 xik Yi − p X j=1 xij ˆβj ! = 0 ∀n In matrix form: XTX ˆβ = X2Y As X has rank p, XTX is invertible so there is a unique solution ˆβ = (XTX)−1XTY = MY for some matrix M. So ˆβ is linear in Y . "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:90:least-squared-estimation",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4716,6 +4779,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:91:gauss-markov",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4781,6 +4845,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:91:gauss-markov",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4906,12 +4971,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The filled values ˆY = X ˆβ is the vector of prediced mean responses. The residuals are Y −ˆY . Note. ˆY = X(XTX)−1XTY = PY where P is the “hat matrix” and Y −ˆY = (I −P)Y ."
+              "text": "The filled values ˆY = X ˆβ is the vector of prediced mean responses. The residuals are Y −ˆY . "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:93:definition-about-the-linear-model",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4976,6 +5042,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:94:proposition-about-the-linear-model",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5041,6 +5108,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:94:proposition-about-the-linear-model",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5107,6 +5175,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:95:theorem-about-normal-linear-model",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5172,6 +5241,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:95:theorem-about-normal-linear-model",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5238,6 +5308,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:96:student-t-distribution",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5302,6 +5373,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:97:f-distribution",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5561,6 +5633,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:104:lemma-about-the-f-test",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5626,6 +5699,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:104:lemma-about-the-f-test",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5686,7 +5760,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Suppose we have in addition gi ∈{male, female}. So we’re adding two more parame- ters β4, β5. In this case, for each category predictor we chooose a baseline category. Recall that ˆY = X ˆβ = PY where P is the projection matrix onto col(X). Now col(X) does not depend on the category removed, hence ˆY is insensitive to the choice of baseline. Moreover, ˆσ2 = ∥(I −P)Y ∥2 n is also insensitive. 5.8 ANOVA test (analysis of variance) Suppose we have N patients in each of J groups: Yij : response of patient i in group j We can write the linear model as: Yij = α + µj + εij, εij i.i.d. ∼N(0, σ2) The corner point constraint is then µ1 = 0. Now µj is the effect of treatment j relative to treatment 1. Now consider: H0 : µ2 = µ3 = · · · = 0, Yij = α + εij H1 : µ2, · · · , µj ∈R We can see that this is a special case of the F-test. We have X =   ... ... ... ... ... ... ...   = [ X1 |{z} 1 col , X0] Recall that: F = ∥(P −P1)Y ∥2/p0 ∥(I −P)Y ∥2/(n −p) ∼Fp0,n−p under H0 P is the orthogonal projection onto col(X), which is the linear subspace of vectors which are constant on the treatment groups. Then PY = \u0000Y 1, · · · , Y 1 | {z } N entries , · · · , Y J, · · · , Y J | {z } N entries \u0001 , Y j = 1 N N X i=1 Yij P1 is the orthogonal projection onto the subspace: {α1 : α ∈R}. Then P1Y = 1 · Y , Y = NJ N X i=1 J X j=1 Yij Hence, F = PJ j=1 N(Y j −Y )2/(J −1) PN i=1 PJ j=1(Yij −Y j)2/(JN −J) = variance between groups variance within groups"
+              "text": "Suppose we have in addition gi ∈{male, female}. So we’re adding two more parame- ters β4, β5. In this case, for each category predictor we chooose a baseline category. Recall that ˆY = X ˆβ = PY where P is the projection matrix onto col(X). Now col(X) does not depend on the category removed, hence ˆY is insensitive to the choice of baseline. Moreover, ˆσ2 = ∥(I −P)Y ∥2 n is also insensitive. 5.8 ANOVA test (analysis of variance) Suppose we have N patients in each of J groups: Yij : response of patient i in group j We can write the linear model as: Yij = α + µj + εij, εij i.i.d. ∼N(0, σ2) The corner point constraint is then µ1 = 0. Now µj is the effect of treatment j relative to treatment 1. Now consider: H0 : µ2 = µ3 = · · · = 0, Yij = α + εij H1 : µ2, · · · , µj ∈R We can see that this is a special case of the F-test. We have X =   ... ... ... ... ... ... ...   = [ X1 "
             }
           ]
         }
@@ -5822,6 +5896,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:110:lemma-about-permutation-tests-non-examinable",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5887,6 +5962,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:110:lemma-about-permutation-tests-non-examinable",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5955,6 +6031,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:111:corollary-about-permutation-tests-non-examinable",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6022,6 +6099,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:111:corollary-about-permutation-tests-non-examinable",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8648,7 +8726,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If Y ∗= x∗Tβ +ε∗with ε∗∼N(0, σ2) independent of ε1, · · · , εn. In- stead of reporting a confidence interval for x∗Tβ (predicted mean response for “new customer”), we sometimes wish to report a confidence interval for Y ∗. We call this a prediction interval. To find a confidence interval for x∗Tβ, note that x∗Tβ ∼N(x∗β, σ2x∗T(XTX)−1x∗) Hence, x∗T ˆβ−x∗T β σ2x∗T (XT X)−1x∗ ˆσ2n σ2(n−p) = x∗T ˆβ−x∗T β x∗T (XT X)−1x∗ ˆσ2 n n−p ∼tn−p is a pivot. Following usual argument, we find that \" x∗T ˆβ ± tn−p \u0010α \u0011 s x∗T(XTX)−1x∗ˆσ2n n −p # is a (1 −α) × 100% confidence interval for x∗Tβ. For a prediction model, note that Y ∗−x∗T ˆβ = x∗Tβ −x∗T ˆβ + ε∗∼N(0, σ2x∗T(XTX)−1x∗+ σ2) Note that ˆβ is a function of ε1, · · · , εn which are independent of ε∗. And the variance addus up Var(x∗Tβ −x∗T ˆβ) and Var(ε∗). Hence, Y ∗−x∗T ˆβ σ√ 1+x∗T (XT X)−1x∗ q ˆσ2 σ2 n n−p ∼tn−p is a pivot. Therefore a 100(1 −α)% prediction interval (confidence interval for Y ∗) is given by \" x∗T ˆβ ± tn−p \u0010α \u0011 s (1 + x∗T(XTX)x∗)ˆσ2n n −p # [Lecture 14 finish] 5.5 Hypothesis testing in normal linear models Consider Y = Xβ + ε, ε ∼N(0, σ2I) Suppose we wish to test: H0 : β1 = 0, H1 : β1 ̸= 0 i.e. the first predictor has no influence on the response. A (1 −α) · 100% confidence interval for β1 is:  ˆβ1 ± tn−p \u0010α \u0011 s ˆσ2n(XTX)−1 n −p   We can obtain a test of size α for H0 : β1 = 0 by defining acceptance region: A = {y : 0 ∈I(y)} In words, we reject H0 when Y /∈A or when 0 falls outside the 100(1 −α)% confidence interval for β1. This is equivalent to rejecting when |ˆβ1| > tn−p \u0010α \u0011 s ˆσ2n(XTX)−1 n −p"
+              "text": "If Y ∗= x∗Tβ +ε∗with ε∗∼N(0, σ2) independent of ε1, · · · , εn. In- stead of reporting a confidence interval for x∗Tβ (predicted mean response for “new customer”), we sometimes wish to report a confidence interval for Y ∗. We call this a prediction interval. To find a confidence interval for x∗Tβ, note that x∗Tβ ∼N(x∗β, σ2x∗T(XTX)−1x∗) Hence, x∗T ˆβ−x∗T β σ2x∗T (XT X)−1x∗ ˆσ2n σ2(n−p) = x∗T ˆβ−x∗T β x∗T (XT X)−1x∗ ˆσ2 n n−p ∼tn−p is a pivot. Following usual argument, we find that \" x∗T ˆβ ± tn−p \u0010α \u0011 s x∗T(XTX)−1x∗ˆσ2n n −p # is a (1 −α) × 100% confidence interval for x∗Tβ. For a prediction model, note that Y ∗−x∗T ˆβ = x∗Tβ −x∗T ˆβ + ε∗∼N(0, σ2x∗T(XTX)−1x∗+ σ2) Note that ˆβ is a function of ε1, · · · , εn which are independent of ε∗. And the variance addus up Var(x∗Tβ −x∗T ˆβ) and Var(ε∗). Hence, Y ∗−x∗T ˆβ σ√ 1+x∗T (XT X)−1x∗ q ˆσ2 σ2 n n−p ∼tn−p is a pivot. Therefore a 100(1 −α)% "
             }
           ]
         }

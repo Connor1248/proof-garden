@@ -28,6 +28,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -71,6 +72,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -114,6 +116,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -157,6 +160,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:4:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -200,6 +204,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:5:proposition-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -244,6 +249,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:5:proposition-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -289,6 +295,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:6:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -332,6 +339,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:8:proposition-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -376,6 +384,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:8:proposition-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -421,6 +430,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:9:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -464,6 +474,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:10:proposition-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -508,6 +519,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:10:proposition-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -553,6 +565,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:17:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -596,6 +609,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:18:lemma-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -640,6 +654,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:18:lemma-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -685,6 +700,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:20:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -728,6 +744,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:21:proposition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -772,6 +789,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:21:proposition-about-language",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -817,6 +835,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:22:proposition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -861,6 +880,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:22:proposition-about-language",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -906,6 +926,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:23:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -949,6 +970,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:24:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -992,6 +1014,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:25:proposition-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1036,6 +1059,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:25:proposition-about-language",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1081,6 +1105,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:29:definition-about-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1124,6 +1149,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:30:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1187,6 +1213,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:30:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1251,6 +1278,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:31:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1314,6 +1342,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:31:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1378,6 +1407,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:32:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1441,6 +1471,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:32:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1505,6 +1536,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:34:definition-about-generating-new-topological-spaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1568,6 +1600,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:35:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1632,6 +1665,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:35:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1696,6 +1730,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:36:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1759,6 +1794,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:36:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1823,6 +1859,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:37:definition-about-generating-new-topological-spaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1885,6 +1922,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:38:gluing-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1948,6 +1986,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:38:gluing-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2012,6 +2051,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:40:definition-about-generating-new-topological-spaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2074,6 +2114,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:42:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2131,12 +2172,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "This is a tautology: we defined the open sets in X/∼to be exactly those whose preimage is open. This discussion is completely dual to the subspace topology, with the injection i : Y → X replaced with the surjection π : X →X/∼and “coarsest” replaced by “finest”. In fact mentioning equivalence relations is needlessly complicated: we could have taken the input data to be a topological space X and a surjection π : X →Z, and given Z the finest topology for which π is continuous. A surjection π : X →Z tautologically defines an equivalence relation on X by x ∼x′ ⇔π(x) = π(x′), and there is a canonical induced bijection [x] 7→π(x) : X/∼→Z, so this is not really any different to what we have done but it makes the analogy with the subspace topology clearer. There is an alternative characterisation of the quotient topology, analogous to what we said about the subspace topology. For any topological space (Z, TZ), a function f : (X/∼, TX/∼) →(Z, TZ) is continuous if and only if the composition (X, TX) π −→(X/∼, TX/∼) f −→(Z, TZ) is continuous. This is tremendously useful, and is the (only) way one should think about quotient spaces. Namely, its “universal property” is: To give a continuous function f out of the quotient space X/∼to a space Z is exactly the same as giving a continuous function ˜f : X →Z such that ˜f(x) = ˜f(x′) whenever x ∼x′. The condition “ ˜f(x) = ˜f(x′) whenever x ∼x′” is exactly saying that ˜f = f ◦π for a (unique) function f : X/∼→Z, and the quotient topology is precisely designed so that f is continuous whenever ˜f is. This gives the following convenient way to identify quotient spaces."
+              "text": "This is a tautology: we defined the open sets in X/∼to be exactly those whose preimage is open. This discussion is completely dual to the subspace topology, with the injection i : Y → X replaced with the surjection π : X →X/∼and “coarsest” replaced by “finest”. In fact mentioning equivalence relations is needlessly complicated: we could have taken the input data to be a topological space X and a surjection π : X →Z, and given Z the finest topology for which π is continuous. A surjection π : X →Z tautologically defines an equivalence relation on X by x ∼x′ ⇔π(x) = π(x′), and there is a canonical induced bijection [x] 7→π(x) : X/∼→Z, so this is not really any different to what we have done but it makes the analogy with the subspace topology clearer. There is an alternative characterisation of the quotient topology, analogous to what we said about the subspace topology. For any topological "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:42:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2201,6 +2243,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:43:definition-about-generating-new-topological-spaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2263,6 +2306,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:46:definition-about-generating-new-topological-spaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2325,6 +2369,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:47:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2388,6 +2433,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:47:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2452,6 +2498,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:48:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2515,6 +2562,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:48:proposition-about-generating-new-topological-spaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2579,6 +2627,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:50:definition-about-connectedness",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2624,6 +2673,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:54:proposition-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2670,6 +2720,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:54:proposition-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2717,6 +2768,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:55:theorem-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2770,6 +2822,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:55:theorem-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2824,6 +2877,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:56:intermediate-value-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2877,6 +2931,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:56:intermediate-value-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2931,6 +2986,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:57:proposition-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2977,6 +3033,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:57:proposition-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3026,6 +3083,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:58:corollary-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3074,6 +3132,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:58:corollary-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3121,6 +3180,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:59:lemma-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3167,6 +3227,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:59:lemma-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3214,6 +3275,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:62:proposition-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3260,6 +3322,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:62:proposition-about-connectedness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3309,6 +3372,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:63:corollary-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3364,6 +3428,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:63:corollary-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3418,6 +3483,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:64:definition-about-components",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3470,6 +3536,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:65:definition-about-components",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3522,6 +3589,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:68:proposition-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3575,6 +3643,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:68:proposition-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3629,6 +3698,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:70:lemma-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3682,6 +3752,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:70:lemma-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3736,6 +3807,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:71:definition-about-components",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3788,6 +3860,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:72:definition-about-components",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3840,6 +3913,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:73:lemma-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3893,6 +3967,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:73:lemma-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3947,6 +4022,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:74:definition-about-components",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3999,6 +4075,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:75:proposition-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4052,6 +4129,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:75:proposition-about-components",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4106,6 +4184,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:79:lemma-about-compactness",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4152,6 +4231,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:79:lemma-about-compactness",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4199,6 +4279,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:80:lemma-about-compactness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4239,12 +4320,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let C ⊂X be a connected subspace, C ⊂C its closure. Let C = U ∪V be a decomposition into two disjoint open non-empty subsets. Then C ∩U and C ∩V are two disjoint open subsets of C, and as C is connected one of them must be empty. Without loss of generality we may suppose that C ∩V = ∅, so C ⊂U. But U and V are also closed in C, so are closed in X, and hence C ⊂U ⊊C is a properly smaller closed set containing C, a contradiction. Compactness The concepts introduced so far have largely been generalisations of concepts for which you already had some intuition from Part IA Analysis I and Part IB Analysis II (“topological spaces” generalise “metric spaces”, “continuity” generalises “continuity”, “connectedness” generalises “the Intermediate Value Theorem is true”, ...). In Part IB Analysis II you have seen the notion of sequential compactness: a metric space is sequentially compact if every sequence has a convergent subsequence. We have by now discussed sequences and their convergence in any topological space, so we may repeat this definition verbatim to say what it means for a topological space to be sequentially compact. However, we have also seen that sequences can be inadequate to probe topological spaces in general (recall the cocountable topology on R). The solution to this is the unqualified notion of compactness, which we will now introduce. It is much less intuitive than sequential compactness, and will take some getting used to."
+              "text": "Let C ⊂X be a connected subspace, C ⊂C its closure. Let C = U ∪V be a decomposition into two disjoint open non-empty subsets. Then C ∩U and C ∩V are two disjoint open subsets of C, and as C is connected one of them must be empty. Without loss of generality we may suppose that C ∩V = ∅, so C ⊂U. But U and V are also closed in C, so are closed in X, and hence C ⊂U ⊊C is a properly smaller closed set containing C, a contradiction. Compactness The concepts introduced so far have largely been generalisations of concepts for which you already had some intuition from Part IA Analysis I and Part IB Analysis II (“topological spaces” generalise “metric spaces”, “continuity” generalises “continuity”, “connectedness” generalises “the Intermediate Value Theorem is true”, ...). In Part IB Analysis II you have seen the notion of sequential compactness: a metric space is sequentially compact if every "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:80:lemma-about-compactness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4292,6 +4374,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:81:definition-about-compactness",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4337,6 +4420,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:82:definition-about-compactness",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4382,6 +4466,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:86:theorem-about-compactness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4435,6 +4520,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:86:theorem-about-compactness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4489,6 +4575,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:87:proposition-about-elementary-properties-of-compactness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4535,6 +4622,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:87:proposition-about-elementary-properties-of-compactness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4582,6 +4670,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:88:proposition-about-elementary-properties-of-compactness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4628,6 +4717,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:88:proposition-about-elementary-properties-of-compactness",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4675,6 +4765,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:89:proposition-about-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4728,6 +4819,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:89:proposition-about-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4784,6 +4876,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:90:corollary-about-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4839,6 +4932,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:90:corollary-about-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4893,6 +4987,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:91:lebesgue-number-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4946,6 +5041,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:91:lebesgue-number-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5000,6 +5096,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:92:theorem-about-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5053,6 +5150,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:92:theorem-about-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5107,6 +5205,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:93:lemma-about-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5160,6 +5259,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:93:lemma-about-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5216,6 +5316,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:94:heine-borel-bolzano-weierstrass",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5271,6 +5372,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:94:heine-borel-bolzano-weierstrass",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5327,6 +5429,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:95:extreme-value-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5382,6 +5485,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:95:extreme-value-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5436,6 +5540,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:96:theorem-about-compactness-of-products",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5489,6 +5594,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:96:theorem-about-compactness-of-products",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5543,6 +5649,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:97:tube-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5602,6 +5709,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:97:tube-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5664,6 +5772,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:98:corollary-about-compactness-of-products",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5712,6 +5821,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:98:corollary-about-compactness-of-products",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5761,6 +5871,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:99:heine-borel-again-topologically",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5809,6 +5920,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:99:heine-borel-again-topologically",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5856,6 +5968,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:100:theorem-about-the-finite-intersection-property",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5915,12 +6028,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Suppose first that X is compact, and let U = {X \\ Cα : α ∈I}. This is a collection of open subsets, and if we suppose that T α∈I Cα = ∅then U is an open cover, as every point of X lies outside of some Cα. By compactness it has a finite subcover, meaning that there is a finite list X \\ Cα1, . . . , X \\ Cαn which cover X: equivalently Tn i=1 Cαi = ∅, contradicting the finite intersection property. Conversely, if a space X has the property in the statement and U = {Uα : α ∈I} is an open cover, then {X \\ Uα : α ∈I} is a collection of closed sets whose intersection is empty. Thus this collection cannot have the finite intersection property, and so there is a finite list X \\ Uα1, . . . , X \\ Uαn whose intersection is empty: equivalently, Sn i=1 Uαi = X, giving a finite subcover. An application of this is to studying the Cantor space C ⊂[0, 1], defined as follows. Let C0 = [0, 1] and C1 = [0, 1] \\ (1 3, 2 3) = [0, 1 3] ∪[2 3, 1] be obtained from C0 by removing the open middle third. Now let C2 be obtained by removing the open middle thirds of these two intervals, so C2 = ([0, 1 3] \\ (1 9, 2 9)) ∪([2 3, 1] \\ (7 9, 8 9)) = [0, 1 9] ∪[2 9, 1 3] ∪[2 3, 7 9] ∪[8 9, 1], and inductively let Cn be obtained from Cn−1 in the same way. Concretely Cn = Cn−1 \\ ∞ [ k=0 \u00121 + 3k 3n , 2 + 3k 3n \u0013 . We let C := T∞ n=1 Cn ⊂[0, 1]. This is an intersection of closed subsets, so is closed. As [0, 1] is compact (and Hausdorff), it follows that C is compact (and Hausdorff). What are some points of C? Certainly every endpoint of a closed interval in some Cn lies in C, which provides countably many rational numbers in C. Are there other points?"
+              "text": "Suppose first that X is compact, and let U = {X \\ Cα : α ∈I}. This is a collection of open subsets, and if we suppose that T α∈I Cα = ∅then U is an open cover, as every point of X lies outside of some Cα. By compactness it has a finite subcover, meaning that there is a finite list X \\ Cα1, . . . , X \\ Cαn which cover X: equivalently Tn i=1 Cαi = ∅, contradicting the finite intersection property. Conversely, if a space X has the property in the statement and U = {Uα : α ∈I} is an open cover, then {X \\ Uα : α ∈I} is a collection of closed sets whose intersection is empty. Thus this collection cannot have the finite intersection property, and so there is a finite list X \\ Uα1, . . . , X \\ Uαn whose intersection is empty: equivalently, Sn i=1 Uαi = X, giving a finite subcover. An application of this is to studying the Cantor space C ⊂[0, 1], defined as follows. Let C0 = [0, 1] and C1 = [0, "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:100:theorem-about-the-finite-intersection-property",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5987,6 +6101,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:101:proposition-about-the-finite-intersection-property",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6046,6 +6161,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:101:proposition-about-the-finite-intersection-property",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6106,6 +6222,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:102:proposition-about-the-finite-intersection-property",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6165,6 +6282,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:102:proposition-about-the-finite-intersection-property",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6225,6 +6343,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:103:theorem-about-the-finite-intersection-property",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6290,6 +6409,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:103:theorem-about-the-finite-intersection-property",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6356,6 +6476,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:104:definition-about-what-is-a-manifold",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6467,6 +6588,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:116:theorem-about-connected-manifolds-are-homogeneous",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6526,6 +6648,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:116:theorem-about-connected-manifolds-are-homogeneous",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6586,6 +6709,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:117:theorem-about-connected-manifolds-are-homogeneous",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6645,6 +6769,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:117:theorem-about-connected-manifolds-are-homogeneous",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6705,6 +6830,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:119:lemma-about-connected-manifolds-are-homogeneous",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6764,6 +6890,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:119:lemma-about-connected-manifolds-are-homogeneous",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6824,6 +6951,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:120:theorem-about-compact-manifolds-embed-into-euclidean-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6889,6 +7017,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:120:theorem-about-compact-manifolds-embed-into-euclidean-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6955,6 +7084,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:123:theorem-about-surfaces-by-gluing-polygons",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7008,6 +7138,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:123:theorem-about-surfaces-by-gluing-polygons",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7056,12 +7187,24 @@
           "parts": [
             {
               "kind": "text",
-              "text": "(i) A triangle in RN with vertices non-collinear points p, q, r ∈RN is the space {t0 · p + t1 · q + t2 · r ∈RN : t0 + t1 + t2 = 1, ti ≥0}, i.e. the convex hull of, or smallest convex set containing, the vertices p, q, r. Its three edges are the convex hulls of {p, q}, {p, r}, {q, r} respectively. (ii) A collection K = {∆1, . . . , ∆n} of triangles in RN form a (2-dimensional) polyhedron if each intersection ∆i ∩∆j with i ̸= j is either empty, a common vertex of both triangles, or a common edge of both triangles. ✓ ✗ ✗ We set |K| := Sn i=1 ∆i, a subspace of RN. (iii) A triangulation of a topological surface S is the data of a polyhedron K together with a homeomorphism ϕ : |K| ∼ = →S. To triangulate the torus, for example, we consider the picture which gives a homeomorphism to a polyhedron in R9 by assigning each of the 9 vertices to a basis vector, and each edge or triangle to the convex hull of the basis vectors corresponding to its vertices. Some checking shows that this is indeed a polyhedron (the reason for taking quite so many triangles is to ensure that each edge or triangle in the picture is uniquely determined by its vertices: this is what is needed to verify that the triangles in R9 form a polyhedron). More generally, we can often try to triangulate a surface S by expressing it as a quotient space S ∼= G α∈I Tα ! / ∼ of a disjoint union of triangles, by an equivalence relation which identifies edges of triangles in pairs. Then to try to turn this into a polyhedron, we may number the vertices in S as v1, v2, . . . , vN and then linearly identify the triangle in S having vertices {vi1, vi2, vi3} with the convex hull of the basis vectors ei1, ei2, ei3 ∈RN. This will work only if “the triangle in S having vertices {vi1, vi2, vi3}” actually determines a unique triangle in S (note that the convex hull of the basis vectors ei1, ei2, ei3 ∈RN is a unique triangle), and similarly for edges. For example, the following do not give legal triangulations of the torus: In the left-hand picture all the vertices of each triangle are equal, so if we try to realise their convex hull in Euclidean space we will get a point (and not a triangle as we would like). In the right-hand picture there are distinct edges having the same set of vertices (like the two edges forming the vertical arrows): if we try to realise these in Euclidean space they will be forced to be the same "
+              "text": "(i) A triangle in RN with vertices non-collinear points p, q, r ∈RN is the space {t0 · p + t1 · q + t2 · r ∈RN : t0 + t1 + t2 = 1, ti ≥0}, i.e. the convex hull of, or smallest convex set containing, the vertices p, q, r. Its three edges are the convex hulls of {p, q}, {p, r}, {q, r} respectively. (ii) A collection K = {∆1, . . . , ∆n} of triangles in RN form a (2-dimensional) polyhedron if each intersection ∆i ∩∆j with i ̸= j is either empty, a common vertex of both triangles, or a common edge of both triangles. ✓ ✗ ✗ We set |K| := Sn i=1 ∆i, a subspace of RN. (iii) A triangulation of a topological surface S is the data of a polyhedron K together with a homeomorphism ϕ : |K| ∼ = →S. To triangulate the torus, for example, we consider the picture which gives a homeomorphism to a polyhedron in R9 by assigning each of the 9 vertices to a basis vector, and each edge or triangle to the convex hull of the basis vectors corresponding to its vertices. Some checking shows that this is indeed a polyhedron (the reason for taking quite so many triangles is to ensure that each edge or triangle in the picture is uniquely determined by its vertices: this is what is needed to verify that the triangles in R9 form a polyhedron). More generally, we can often try to triangulate a surface S by expressing it as a quotient space S ∼= G α∈I Tα ! / ∼ of a disjoint union of triangles, by an equivalence relation which identifies edges of triangles in pairs. Then to try to turn this into a polyhedron, we may number the vertices in S as v1, v2, . . . , vN and then linearly identify the triangle in S "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "(i) A triangle in RN with vertices non-collinear points p, q, r ∈RN is the space {t0 · p + t1 · q + t2 · r ∈RN : t0 + t1 + t2 = 1, ti ≥0}, i.e. the convex hull of, or smallest convex set containing, the vertices p, q, r. Its three edges are the convex hulls of {p, q}, {p, r}, {q, r} respectively. (ii) A collection K = {∆1, . . . , ∆n} of triangles in RN form a (2-dimensional) polyhedron if each intersection ∆i ∩∆j with i ̸= j is either empty, a common vertex of both triangles, or a common edge of both triangles. ✓ ✗ ✗ We set |K| := Sn i=1 ∆i, a subspace of RN. (iii) A triangulation of a topological surface S is the data of a polyhedron K together with a homeomorphism ϕ : |K| ∼ = →S. To triangulate the torus, for example, we consider the picture which gives a homeomorphism to a polyhedron in R9 by assigning each of the 9 vertices to a basis vector, and each edge or triangle to the convex hull of the basis vectors corresponding to its vertices. Some checking shows that this is indeed a polyhedron (the reason for taking quite so many triangles is to ensure that each edge or triangle in the picture is uniquely determined by its vertices: this is what is needed to verify that the triangles in R9 form a polyhedron). More generally, we can often try to triangulate a surface S by expressing it as a quotient space S ∼= G α∈I Tα ! / ∼ of a disjoint union of triangles, by an equivalence relation which identifies edges of triangles in pairs. Then to try to turn this into a polyhedron, we may number the vertices in S as v1, v2, . . . , vN and then linearly identify the triangle in S having vertices {vi1, vi2, vi3} with the convex hull of the basis vectors ei1, ei2, ei3 ∈RN. This will work only if “the triangle in S having vertices {vi1, vi2, vi3}” actually determines a unique triangle in S (note that the convex hull of the basis vectors ei1, ei2, ei3 ∈RN is a unique triangle), and similarly for edges. For example, the following do not give legal triangulations of the torus: In the left-hand picture all the vertices of each triangle are equal, so if we try to realise their convex hull in Euclidean space we will get a point (and not a triangle as we would like). In the right-hand picture there are distinct edges having the same set of vertices (like the two edges forming the vertical arrows): if we try to realise these in Euclidean space they will be forced to be the same edge, but oughtn’t be. There are also distinct triangles having the same set of vertices. However, this can usually be repaired by performing the barycentric subdivision twice. This is the operation that subdivides edges in two, and subdivides triangles as follows: Applied to the naive “triangulation” of the torus above, we get: I leave you to check that the barycentric subdivision is still not a legal triangulation, but the double barycentric subdivision is. In this section we will discuss topological surfaces which admit a triangulation. But:"
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:125:definition-about-triangulable-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -7114,6 +7257,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:126:rad-o",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7167,6 +7311,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:126:rad-o",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7221,6 +7366,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:127:definition-about-triangulable-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -7273,6 +7419,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:131:definition-about-triangulable-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -7325,6 +7472,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:135:classification-of-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7378,6 +7526,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:135:classification-of-surfaces",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7434,6 +7583,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:136:when-are-two-surfaces-homeomorphic",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7495,6 +7645,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:136:when-are-two-surfaces-homeomorphic",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10031,7 +10182,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If M is a d-dimensional topological manifold and m ∈M is a point, then we may find a Euclidean neighbourhood U ∋m with φ : U ∼ = →Rd. If N is another d-dimensional topological manifold and n ∈V ⊆N is a Euclidean neighbourhood with ψ : V ∼ = →Rd, then the2 connected-sum is the quotient space M#N := \u0000(M \\ φ−1(B1(0))) ⊔(N \\ ψ−1(B1(0))) \u0001 / ∼, where the equivalence relation ∼is generated by φ−1(v) ∼ψ−1(v) whenever v ∈Rd has |v| = 1. This is covered by three open sets. Firstly we have M \\φ−1(B1(0)) and N \\ψ−1(B1(0)), which are open subsets of topological manifolds so are themselves topological manifolds. Secondly we have \u0000(U \\ φ−1(B1(0))) ⊔(V \\ ψ−1(B1(0))) \u0001 / ∼. Using the induced homeomorphisms U \\ φ−1(B1(0)) ∼=φ Rd \\ B1(0) ∼= Sd−1 × (−∞, 0] V \\ ψ−1(B1(0)) ∼=ψ Rd \\ B1(0) ∼= Sd−1 × [0, ∞) 2As we have described it, “the” connected-sum M#N involves many choices: of points in M and N, and of Euclidean neighbourhoods of those points. In principle the resulting space depends on these choices, so one should be wary of thinking about −#−as some kind of binary operation on d-dimensional topological manifolds: better think of “a” connected-sum. In fact the dependence on these choices is only slight, but it is very difficult to prove this: it uses the Annulus Theorem, whose proof (in the final case d = 4) was only completed in 1982. we see that this quotient is homeomorphic to Sd−1 × R, so is also a topological manifold. It follows that M#N is locally Euclidean, and by considering cases it can be checked to be Hausdorff, so it is a topological manifold. △"
+              "text": "If M is a d-dimensional topological manifold and m ∈M is a point, then we may find a Euclidean neighbourhood U ∋m with φ : U ∼ = →Rd. If N is another d-dimensional topological manifold and n ∈V ⊆N is a Euclidean neighbourhood with ψ : V ∼ = →Rd, then the2 connected-sum is the quotient space M#N := \u0000(M \\ φ−1(B1(0))) ⊔(N \\ ψ−1(B1(0))) \u0001 / ∼, where the equivalence relation ∼is generated by φ−1(v) ∼ψ−1(v) whenever v ∈Rd has |v| = 1. This is covered by three open sets. Firstly we have M \\φ−1(B1(0)) and N \\ψ−1(B1(0)), which are open subsets of topological manifolds so are themselves topological manifolds. Secondly we have \u0000(U \\ φ−1(B1(0))) ⊔(V \\ ψ−1(B1(0))) \u0001 / ∼. Using the induced homeomorphisms U \\ φ−1(B1(0)) ∼=φ Rd \\ B1(0) ∼= Sd−1 × (−∞, 0] V \\ ψ−1(B1(0)) ∼=ψ Rd \\ B1(0) ∼= Sd−1 × [0, ∞) 2As we have described it, “the” connected-sum M#N involves many choices: of points in M and N, and of "
             }
           ]
         }
@@ -10750,7 +10901,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Topological spaces In Part IB Analysis II you have encountered the notion of a metric space (X, d), and what is means for a function f : (X, d) →(X′, d′) between metric spaces to be continuous. Namely, that given an x0 ∈X and ϵ > 0, there exists a δ > 0 for which d(x, x0) < δ implies d′(f(x), f(x0)) < ϵ. Looking at this definition, we see that whether a given function f : X →X′ is continuous or not depends on the metrics d and d′ in a very loose way: f will be continuous for many choices of metrics on X and X′. In other words, continuity of f does not really depend on the metrics involved, but only on some shadow of the notion of a metric. This shadow is the notion of a topological space. Once we describe this notion we will see that it is not necessary to have a metric to discuss continuity, and that for many purposes it is an irrelevance whether a given topological space comes from a metric space or not. 1.1 Language The generalisation from metric to topological spaces is shift the focus from distance between points to openness of sets: we simply axiomatise how open sets behave, and declare anything that behaves in that way to be called “open sets”. Recall that the power set P(X) of a set X is the set of all subsets of X. Definition. Let X be a set. A topology on X is a collection T ⊆P(X) of subsets of X satisfying: (i) ∅, X ∈T , (ii) if {Uα}α∈I is a collection of elements of T then S α∈I Uα ∈T , (iii) if {Uα}α∈I is a finite collection of elements of T then T α∈I Uα ∈T . A set X with a chosen topology T is called a topological space (or simply space). Elements of the set X are called points and elements of T are called open sets. If x ∈U ∈T then we say that U is an open neighbourhood of x. It is usually safe to leave T implicit and say “X is a topological space” to me"
+              "text": "Topological spaces In Part IB Analysis II you have encountered the notion of a metric space (X, d), and what is means for a function f : (X, d) →(X′, d′) between metric spaces to be continuous. Namely, that given an x0 ∈X and ϵ > 0, there exists a δ > 0 for which d(x, x0) < δ implies d′(f(x), f(x0)) < ϵ. Looking at this definition, we see that whether a given function f : X →X′ is continuous or not depends on the metrics d and d′ in a very loose way: f will be continuous for many choices of metrics on X and X′. In other words, continuity of f does not really depend on the metrics involved, but only on some shadow of the notion of a metric. This shadow is the notion of a topological space. Once we describe this notion we will see that it is not necessary to have a metric to discuss continuity, and that for many purposes it is an irrelevance whether a given topological space comes from a "
             }
           ]
         }
@@ -10813,7 +10964,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Topological spaces In Part IB Analysis II you have encountered the notion of a metric space (X, d), and what is means for a function f : (X, d) →(X′, d′) between metric spaces to be continuous. Namely, that given an x0 ∈X and ϵ > 0, there exists a δ > 0 for which d(x, x0) < δ implies d′(f(x), f(x0)) < ϵ. Looking at this definition, we see that whether a given function f : X →X′ is continuous or not depends on the metrics d and d′ in a very loose way: f will be continuous for many choices of metrics on X and X′. In other words, continuity of f does not really depend on the metrics involved, but only on some shadow of the notion of a metric. This shadow is the notion of a topological space. Once we describe this notion we will see that it is not necessary to have a metric to discuss continuity, and that for many purposes it is an irrelevance whether a given topological space comes from a metric space or not. 1.1 Language The generalisation from metric to topological spaces is shift the focus from distance between points to openness of sets: we simply axiomatise how open sets behave, and declare anything that behaves in that way to be called “open sets”. Recall that the power set P(X) of a set X is the set of all subsets of X. Definition. Let X be a set. A topology on X is a collection T ⊆P(X) of subsets of X satisfying: (i) ∅, X ∈T , (ii) if {Uα}α∈I is a collection of elements of T then S α∈I Uα ∈T , (iii) if {Uα}α∈I is a finite collection of elements of T then T α∈I Uα ∈T . A set X with a chosen topology T is called a topological space (or simply space). Elements of the set X are called points and elements of T are called open sets. If x ∈U ∈T then we say that U is an open neighbourhood of x. It is usually safe to leave T implicit and say “X is a topological space” to me"
+              "text": "Topological spaces In Part IB Analysis II you have encountered the notion of a metric space (X, d), and what is means for a function f : (X, d) →(X′, d′) between metric spaces to be continuous. Namely, that given an x0 ∈X and ϵ > 0, there exists a δ > 0 for which d(x, x0) < δ implies d′(f(x), f(x0)) < ϵ. Looking at this definition, we see that whether a given function f : X →X′ is continuous or not depends on the metrics d and d′ in a very loose way: f will be continuous for many choices of metrics on X and X′. In other words, continuity of f does not really depend on the metrics involved, but only on some shadow of the notion of a metric. This shadow is the notion of a topological space. Once we describe this notion we will see that it is not necessary to have a metric to discuss continuity, and that for many purposes it is an irrelevance whether a given topological space comes from a "
             }
           ]
         }
@@ -10876,7 +11027,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Connectedness and components The intermediate value theorem from Part IA Analysis I says that if f : [a, b] →R is a continuous function such that f(a) < 0 < f(b), then there is an x ∈[a, b] such that f(x) = 0. This is presented as a theorem about continuous functions, but in a sense it isn’t: if f : [a, a+b 2 ) ∪(a+b 2 , b] →R is a continuous function with the same properties then the conclusion need not hold. Instead, it can be considered as theorem about the interval [a, b]. Namely, it is the theorem that [a, b] is connected. 2.1 Connectedness Definition. A topological space X is disconnected if it can be written as X = U ∪V where U and V are disjoint non-empty open subsets. It is connected if it is not disconnected. Example. A space with the coarse topology is connected. △ Example. A discrete space with more than one point is disconnected. △ Example. The subspace X = [0, 1 2)∪(1 2, 1] of R is disconnected, as the sets [0, 1 2) and (1 2, 1] are disjoint, non-empty, and open in X (as they are X ∩(−∞, 1 2) and X ∩(1 2, ∞)). △ Shortly we will show that [0, 1] is connected, but first let us discuss another way of describing (dis)connectivity, in terms of continuous functions instead of open sets. Proposition. A space X is disconnected if and only if there is a surjective continuous function f : X →{0, 1}, where the latter has the discrete topology. Proof. If X is disconnected with X = U ∪V a decomposition into disjoint non-empty open subsets, define the function f(x) = ( x ∈U x ∈V. The open subsets of {0, 1} are ∅, {0}, {1}, {0, 1}, and their preimages are ∅, U, V, U ∪V which are all open, so f is continuous. It is surjective as U and V are non-empty. Conversely, if such an f exists then U := f−1(0) and V := f−1(1) gives a decomposition of X into disjoint non-empty open s"
+              "text": "Connectedness and components The intermediate value theorem from Part IA Analysis I says that if f : [a, b] →R is a continuous function such that f(a) < 0 < f(b), then there is an x ∈[a, b] such that f(x) = 0. This is presented as a theorem about continuous functions, but in a sense it isn’t: if f : [a, a+b 2 ) ∪(a+b 2 , b] →R is a continuous function with the same properties then the conclusion need not hold. Instead, it can be considered as theorem about the interval [a, b]. Namely, it is the theorem that [a, b] is connected. 2.1 Connectedness Definition. A topological space X is disconnected if it can be written as X = U ∪V where U and V are disjoint non-empty open subsets. It is connected if it is not disconnected. Example. A space with the coarse topology is connected. △ Example. A discrete space with more than one point is disconnected. △ Example. The subspace X = [0, 1 2)∪(1 2, "
             }
           ]
         }
@@ -10929,7 +11080,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Connectedness and components The intermediate value theorem from Part IA Analysis I says that if f : [a, b] →R is a continuous function such that f(a) < 0 < f(b), then there is an x ∈[a, b] such that f(x) = 0. This is presented as a theorem about continuous functions, but in a sense it isn’t: if f : [a, a+b 2 ) ∪(a+b 2 , b] →R is a continuous function with the same properties then the conclusion need not hold. Instead, it can be considered as theorem about the interval [a, b]. Namely, it is the theorem that [a, b] is connected. 2.1 Connectedness Definition. A topological space X is disconnected if it can be written as X = U ∪V where U and V are disjoint non-empty open subsets. It is connected if it is not disconnected. Example. A space with the coarse topology is connected. △ Example. A discrete space with more than one point is disconnected. △ Example. The subspace X = [0, 1 2)∪(1 2, 1] of R is disconnected, as the sets [0, 1 2) and (1 2, 1] are disjoint, non-empty, and open in X (as they are X ∩(−∞, 1 2) and X ∩(1 2, ∞)). △ Shortly we will show that [0, 1] is connected, but first let us discuss another way of describing (dis)connectivity, in terms of continuous functions instead of open sets. Proposition. A space X is disconnected if and only if there is a surjective continuous function f : X →{0, 1}, where the latter has the discrete topology. Proof. If X is disconnected with X = U ∪V a decomposition into disjoint non-empty open subsets, define the function f(x) = ( x ∈U x ∈V. The open subsets of {0, 1} are ∅, {0}, {1}, {0, 1}, and their preimages are ∅, U, V, U ∪V which are all open, so f is continuous. It is surjective as U and V are non-empty. Conversely, if such an f exists then U := f−1(0) and V := f−1(1) gives a decomposition of X into disjoint non-empty open s"
+              "text": "Connectedness and components The intermediate value theorem from Part IA Analysis I says that if f : [a, b] →R is a continuous function such that f(a) < 0 < f(b), then there is an x ∈[a, b] such that f(x) = 0. This is presented as a theorem about continuous functions, but in a sense it isn’t: if f : [a, a+b 2 ) ∪(a+b 2 , b] →R is a continuous function with the same properties then the conclusion need not hold. Instead, it can be considered as theorem about the interval [a, b]. Namely, it is the theorem that [a, b] is connected. 2.1 Connectedness Definition. A topological space X is disconnected if it can be written as X = U ∪V where U and V are disjoint non-empty open subsets. It is connected if it is not disconnected. Example. A space with the coarse topology is connected. △ Example. A discrete space with more than one point is disconnected. △ Example. The subspace X = [0, 1 2)∪(1 2, "
             }
           ]
         }
@@ -10982,7 +11133,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "As an application, and a final source of examples, products of connected spaces are connected. Corollary. If X and Y are connected spaces then X × Y is connected. Proof. If either X or Y is empty so is the product, so it is connected, and hence we suppose both are non-empty. Fix an x ∈X, and consider the sets Cy := X × {y} ∪{x} × Y . This is connected by the Proposition, as X × {y} ∼= X and {x} × Y ∼= Y are connected, and their intersection is {(x, y)}. Now {Cy : y ∈Y } is a collection of connected spaces which cover X × Y , and T y∈Y Cy = {x} × Y is non-empty by assumption, so the Proposition applies to show that X × Y is connected. 2.2 Path-connectedness A different notion of “connectedness” is: we can get from any point of X to any other point by a continuous path. This is perhaps closer to our intuition of what “connected” should mean, but is a little odd in that it gives the interval [0, 1] a special status. We shall see that this notion is not quite the same as connectedness, but in some situations is an appropriate replacement. Let us first make it precise. Definition. If X is a topological space and x0, x1 ∈X, then a path from x0 to x1 is a continuous function γ : [0, 1] →X such that γ(0) = x0 and γ(1) = x1. Definition. A topological space X is path-connected if for each pair x0, x1 ∈X there is a path from x0 to x1. Example. The spaces (0, 1), (0, 1], [0, 1), [0, 1], R are all path-connected. To see this, for points x0, x1 in any of these spaces we can take the linear interpolation γ(t) = (1−t)·x0+t·x1 which gives a path from x0 to x1. For the same reason Rn is path-connected, as is any convex subset X ⊂Rn. (This is because the rigorous definition of convex is that (1 −t) · x0 + t · x1 ∈X whenever x0, x1 ∈X and t ∈[0, 1].) △ Example. R2\\{0} is path-connected. In"
+              "text": "As an application, and a final source of examples, products of connected spaces are connected. Corollary. If X and Y are connected spaces then X × Y is connected. Proof. If either X or Y is empty so is the product, so it is connected, and hence we suppose both are non-empty. Fix an x ∈X, and consider the sets Cy := X × {y} ∪{x} × Y . This is connected by the Proposition, as X × {y} ∼= X and {x} × Y ∼= Y are connected, and their intersection is {(x, y)}. Now {Cy : y ∈Y } is a collection of connected spaces which cover X × Y , and T y∈Y Cy = {x} × Y is non-empty by assumption, so the Proposition applies to show that X × Y is connected. 2.2 Path-connectedness A different notion of “connectedness” is: we can get from any point of X to any other point by a continuous path. This is perhaps closer to our intuition of what “connected” should mean, but is a little odd in that it gives the "
             }
           ]
         }
@@ -11035,7 +11186,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Topology of manifolds 4.1 What is a manifold? Definition. A topological manifold of dimension d is a topological space X which is Haus- dorff, and such that every point of X has an open neighbourhood which is homeomorphic to an open subset of Rd. The latter property is abbreviated to locally Euclidean. As a point p in an open subset U ⊆Rd is contained in some ball Bϵ(p) ⊆U, which is homeomorphic to Rd, every point in a topological manifold has a neighbourhood homeomorphic to Rd itself. We call this a Euclidean neighbourhood. Remark. In some sources a further axiom is imposed: X is also required to be “second- countable”, meaning that its topology should have a countable basis. We shall not impose this axiom, though a topological manifold (in our sense) which is compact is indeed second countable: see Example Sheet 3. Example. An open subset U ⊆Rd is a topological manifold of dimension d. It is Hausdorff as Rd is, and is locally Euclidean as any point of U has U as an open neighbourhood, which is (homeomorphic to) an open subset of Rd. △ Example. The sphere Sd ⊂Rd+1 is a topological manifold of dimension d. It is Hausdorff as Rd+1 is. To see it is locally Euclidean, we will show that for any point p ∈Sd the open neighbourhood p ∈Sd \\ {−p} is homeomorphic to Rd. By rotating, we may suppose without loss of generality that p = (−1, 0, . . . , 0). Then stereographic projection Sd \\ {(1, 0, . . . , 0)} −→Rd q 7−→the intersection of the line (−p)q with the plane {0} × Rd (q0, . . . , qd) 7−→ 1 −q0 (q1, . . . , qd) is a continuous bijection, with continuous inverse (e1, . . . , ed) 7−→ P e2 i + 1 \u0010X e2 i −1, 2e1, . . . , 2ed \u0011 . (q0, q1, q2) (1, 0, 0) △ Example. The circle S1 is the special case d = 1 of the above, but this topological manifold also has several other useful des"
+              "text": "Topology of manifolds 4.1 What is a manifold? Definition. A topological manifold of dimension d is a topological space X which is Haus- dorff, and such that every point of X has an open neighbourhood which is homeomorphic to an open subset of Rd. The latter property is abbreviated to locally Euclidean. As a point p in an open subset U ⊆Rd is contained in some ball Bϵ(p) ⊆U, which is homeomorphic to Rd, every point in a topological manifold has a neighbourhood homeomorphic to Rd itself. We call this a Euclidean neighbourhood. Remark. In some sources a further axiom is imposed: X is also required to be “second- countable”, meaning that its topology should have a countable basis. We shall not impose this axiom, though a topological manifold (in our sense) which is compact is indeed second countable: see Example Sheet 3. Example. An open subset U ⊆Rd is a topological manifold of dimension "
             }
           ]
         }

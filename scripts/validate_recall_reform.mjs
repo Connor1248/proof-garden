@@ -8,6 +8,7 @@ const catalog = JSON.parse(fs.readFileSync(path.join(root, 'courses.json'), 'utf
 const pastQuestions = JSON.parse(fs.readFileSync(path.join(root, 'past-questions.json'), 'utf8'));
 const formalKinds = new Set(['Definition', 'Theorem', 'Lemma', 'Proposition', 'Corollary', 'Claim']);
 const proofKinds = new Set(['Theorem', 'Lemma', 'Proposition', 'Corollary', 'Claim']);
+const formalHeadingPattern = /\b(Definition|Theorem|Lemma|Proposition|Corollary|Claim)\s+(\d+(?:\.\d+)*)(?:\s*\(([^)\n]{2,180})\))?\s*:/gi;
 const errors = [];
 const warnings = [];
 const summary = [];
@@ -17,6 +18,38 @@ function answerBlocksRenderable(blocks) {
     const parts = block.parts?.length ? block.parts : [{kind: 'text', text: block.text || ''}];
     return parts.every(part => part.kind !== 'math' || Boolean(part.html || part.latex));
   });
+}
+function formalKey(kind, number, name = '') {
+  const cleanName = String(name || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return `${kind}:${number}:${cleanName}`;
+}
+function sourceText(item) {
+  if (item.text || item.statement) return String(item.text || item.statement);
+  return (item.blocks || item.statementBlocks || []).map(block => (block.parts || []).map(part => part.kind === 'math' ? part.latex || '' : part.text || '').join('')).join('\n');
+}
+function extractedFormalHeadings(entries) {
+  const headings = new Map();
+  for (const item of entries) {
+    for (const match of sourceText(item).matchAll(formalHeadingPattern)) {
+      if (/^(?:[ivx]+|[a-z])$/i.test((match[3] || '').trim())) continue;
+      const kind = match[1].replace(/^./, char => char.toUpperCase());
+      const key = formalKey(kind, match[2], (match[3] || '').trim());
+      headings.set(key, {key, kind, number: match[2], name: (match[3] || '').trim()});
+    }
+  }
+  return [...headings.values()];
+}
+function formalCardMatchesHeading(card, heading) {
+  if (!card.formalResultKey || card.kind !== heading.kind) return false;
+  if (card.formalResultKey === heading.key) return true;
+  const prefix = `${heading.kind}:${heading.number}:`;
+  if (!card.formalResultKey.startsWith(prefix)) return false;
+  const meaningfulName = (heading.name || '').split(/\s+/).filter(word => word.replace(/[^A-Za-z]/g, '').length > 2);
+  if (!meaningfulName.length) return true;
+  const title = String(card.title || '').toLowerCase();
+  const matchingWords = meaningfulName.filter(word => title.includes(word.toLowerCase().replace(/[’']/g, '')));
+  return matchingWords.length / meaningfulName.length >= 0.5;
 }
 
 for (const course of catalog) {
@@ -54,6 +87,11 @@ for (const course of catalog) {
     const rows = cardsBySource.get(source.id) || [];
     if (!rows.some(card => card.cardType === 'statement')) errors.push(`${course.id}:${source.id}: missing explicit statement card`);
     if (proofKinds.has(source.kind) && !rows.some(card => card.cardType === 'proof')) errors.push(`${course.id}:${source.id}: missing explicit proof card`);
+  }
+  const expectedFormal = extractedFormalHeadings(sourceEntries);
+  for (const heading of expectedFormal) {
+    if (!data.recallCards.some(card => card.cardType === 'statement' && formalCardMatchesHeading(card, heading))) errors.push(`${course.id}: missing individual ${heading.kind} ${heading.number}${heading.name ? ` (${heading.name})` : ''} statement card`);
+    if (proofKinds.has(heading.kind) && !data.recallCards.some(card => card.cardType === 'proof' && formalCardMatchesHeading(card, heading))) errors.push(`${course.id}: missing individual ${heading.kind} ${heading.number}${heading.name ? ` (${heading.name})` : ''} proof card`);
   }
   const formal = sourceEntries.filter(item => formalKinds.has(item.kind));
   const proofCards = data.recallCards.filter(card => card.cardType === 'proof');

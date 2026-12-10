@@ -28,6 +28,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.1:group",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -90,6 +91,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.2:proposition-about-reminders",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -134,6 +136,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.2:proposition-about-reminders",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -179,6 +182,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.3:subgroup",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -241,6 +245,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.4:proposition-about-reminders",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -285,6 +290,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.4:proposition-about-reminders",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -330,6 +336,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.5:abelian",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -392,6 +399,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.6:coset",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -442,6 +450,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.7:lagrange",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -505,6 +514,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.7:lagrange",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -569,6 +579,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.8:order-of-an-element",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -631,6 +642,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.9:proposition-about-normal-subgroups-quotients-and-homomorphisms",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -694,6 +706,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.9:proposition-about-normal-subgroups-quotients-and-homomorphisms",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -758,6 +771,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:13:theorem-about-normal-subgroups-quotients-and-homomorphisms",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -821,6 +835,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:13:theorem-about-normal-subgroups-quotients-and-homomorphisms",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -885,6 +900,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.10:normality",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -947,6 +963,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.11:homomorphism",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1009,6 +1026,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.12:lemma-about-normal-subgroups-quotients-and-homomorphisms",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1072,6 +1090,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.12:lemma-about-normal-subgroups-quotients-and-homomorphisms",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1136,6 +1155,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.13:definition-about-normal-subgroups-quotients-and-homomorphisms",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1198,6 +1218,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.14:proposition-about-normal-subgroups-quotients-and-homomorphisms",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1261,6 +1282,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.14:proposition-about-normal-subgroups-quotients-and-homomorphisms",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1388,6 +1410,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.15:isomorphism",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1450,6 +1473,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.16:first-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1513,6 +1537,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.16:first-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1577,6 +1602,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.17:second-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1640,6 +1666,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.17:second-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1767,6 +1794,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.18:third-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1830,6 +1858,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.18:third-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1894,6 +1923,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.19:simplicity",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1956,6 +1986,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.20:proposition-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2019,6 +2050,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.20:proposition-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2083,6 +2115,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.21:theorem-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2146,6 +2179,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.21:theorem-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2273,6 +2307,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.22:definition-about-group-actions-and-permutations",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2335,6 +2370,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.23:action",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2397,6 +2433,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.24:proposition-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2460,6 +2497,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.24:proposition-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2524,6 +2562,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:35:theorem-about-group-actions-and-permutations",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2587,6 +2626,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:35:theorem-about-group-actions-and-permutations",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2651,6 +2691,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.25:theorem-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2714,6 +2755,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.25:theorem-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2780,6 +2822,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:1.26:corollary-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2845,6 +2888,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:1.26:corollary-about-group-actions-and-permutations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2909,6 +2953,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:39:theorem-about-group-actions-and-permutations",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2972,6 +3017,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:39:theorem-about-group-actions-and-permutations",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3036,6 +3082,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.27:orbits-and-stabilisers",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3098,6 +3145,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.28:orbit-stabiliser",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3161,6 +3209,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.28:orbit-stabiliser",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3225,6 +3274,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.29:automorphism",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3287,6 +3337,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.30:conjugacy-class-centraliser-and-centre",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3349,6 +3400,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.31:centre",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3411,6 +3463,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.32:proposition-about-conjugacy-centralisers-normalisers-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3474,6 +3527,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.32:proposition-about-conjugacy-centralisers-normalisers-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3538,6 +3592,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.33:normaliser",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3600,6 +3655,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.34:theorem-about-finite-p-groups",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3663,6 +3719,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.34:theorem-about-finite-p-groups",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3727,6 +3784,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.35:claim-about-finite-p-groups",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3790,6 +3848,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.35:claim-about-finite-p-groups",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3854,6 +3913,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.36:claim-about-finite-p-groups",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3917,6 +3977,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.36:claim-about-finite-p-groups",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3981,6 +4042,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.37:claim-about-finite-p-groups",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4044,6 +4106,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.37:claim-about-finite-p-groups",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4108,6 +4171,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.38:theorem-about-finite-p-groups",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4171,6 +4235,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.38:theorem-about-finite-p-groups",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4235,6 +4300,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.39:lemma-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4298,6 +4364,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.39:lemma-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4362,6 +4429,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.40:theorem-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4425,6 +4493,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.40:theorem-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4489,6 +4558,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.41:theorem-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4552,6 +4622,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.41:theorem-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4616,6 +4687,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.42:classification-of-finite-abelian-groups",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4679,6 +4751,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.42:classification-of-finite-abelian-groups",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4743,6 +4816,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.43:chinese-remainder-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4806,6 +4880,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.43:chinese-remainder-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4872,6 +4947,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:1.44:primary-decomposition",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4937,6 +5013,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:1.44:primary-decomposition",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5001,6 +5078,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.45:sylow-p-subgroup",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5063,6 +5141,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.46:sylow",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5126,6 +5205,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.46:sylow",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5190,6 +5270,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.47:lemma-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5253,6 +5334,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.47:lemma-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5319,6 +5401,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:1.48:corollary-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5384,6 +5467,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:1.48:corollary-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5448,6 +5532,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.49:claim-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5511,6 +5596,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.49:claim-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5575,6 +5661,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.50:claim-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5638,6 +5725,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Claim:1.50:claim-about-sylow-theorems",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5702,6 +5790,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.1:ring",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5766,6 +5855,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.2:subring",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5830,6 +5920,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.3:unit",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5894,6 +5985,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.4:field",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5958,6 +6050,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.5:direct-product",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6022,6 +6115,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.6:definition-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6086,6 +6180,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.7:polynomial-ring",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6150,6 +6245,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.8:formal-power-series",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6214,6 +6310,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.9:definition-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6278,6 +6375,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.10:ring-homomorphism",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6342,6 +6440,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.11:ring-isomorphism",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6471,6 +6570,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.12:kernel-and-image",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6535,6 +6635,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.13:lemma-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6600,6 +6701,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.13:lemma-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6666,6 +6768,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.14:ideal",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6730,6 +6833,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.15:lemma-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6795,6 +6899,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.15:lemma-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6926,6 +7031,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.16:ideal-generation",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6990,6 +7096,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.17:quotient-ring",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -7054,6 +7161,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.18:proposition-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7119,6 +7227,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.18:proposition-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7185,6 +7294,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.19:euclidean-algorithm-for-polynomials",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7250,6 +7360,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.19:euclidean-algorithm-for-polynomials",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7318,6 +7429,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.20:corollary-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7385,6 +7497,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.20:corollary-about-homomorphisms-ideals-quotients-etc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7451,6 +7564,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.21:first-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7516,6 +7630,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.21:first-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7582,6 +7697,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.22:second-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7647,6 +7763,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.22:second-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7713,6 +7830,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.23:third-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7778,6 +7896,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.23:third-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7844,6 +7963,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.24:integral-domain",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -7908,6 +8028,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.25:lemma-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7973,6 +8094,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.25:lemma-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8039,6 +8161,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.26:definition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8103,6 +8226,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.27:theorem-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8168,6 +8292,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.27:theorem-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8234,6 +8359,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.28:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8299,6 +8425,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.28:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8365,6 +8492,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.29:maximal-ideal",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8429,6 +8557,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.30:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8494,6 +8623,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.30:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8560,6 +8690,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.31:prime-ideal",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8624,6 +8755,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.32:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8689,6 +8821,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.32:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8755,6 +8888,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.33:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8820,6 +8954,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.33:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8886,6 +9021,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.34:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8951,6 +9087,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.34:proposition-about-integral-domains-fields-of-fractions-prime-ideals",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9017,6 +9154,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.35:division",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -9081,6 +9219,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.36:associate",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -9145,6 +9284,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.37:irreducible-element",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -9209,6 +9349,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.38:prime-element",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -9273,6 +9414,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.39:proposition-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9338,6 +9480,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.39:proposition-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9404,6 +9547,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.40:proposition-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9469,6 +9613,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.40:proposition-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9535,6 +9680,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.41:euclidean-domain",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -9664,6 +9810,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.42:principal-ideal-domain",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -9728,6 +9875,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.43:proposition-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9793,6 +9941,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.43:proposition-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9859,6 +10008,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.44:unique-factorisation-domain",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -9923,6 +10073,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.45:lemma-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9988,6 +10139,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.45:lemma-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10054,6 +10206,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.46:lemma-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -10119,6 +10272,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.46:lemma-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10185,6 +10339,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.47:theorem-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -10250,6 +10405,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.47:theorem-about-factorisation-in-integral-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10381,6 +10537,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.48:gcd-and-lcm",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -10445,6 +10602,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.49:theorem-about-factorisation-in-polynomial-rings",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -10510,6 +10668,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.49:theorem-about-factorisation-in-polynomial-rings",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10576,6 +10735,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.50:definition-about-factorisation-in-polynomial-rings",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -10640,6 +10800,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.51:gauss-lemma",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -10705,6 +10866,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.51:gauss-lemma",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10771,6 +10933,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.52:lemma-about-factorisation-in-polynomial-rings",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -10836,6 +10999,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.52:lemma-about-factorisation-in-polynomial-rings",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10904,6 +11068,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.53:corollary-about-factorisation-in-polynomial-rings",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -10971,6 +11136,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.53:corollary-about-factorisation-in-polynomial-rings",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -11037,6 +11203,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.54:proposition-about-gaussian-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -11102,6 +11269,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.54:proposition-about-gaussian-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -11168,6 +11336,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.55:theorem-about-gaussian-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -11233,6 +11402,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.55:theorem-about-gaussian-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -11299,6 +11469,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.56:eisenstein-s-criterion",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -11364,6 +11535,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.56:eisenstein-s-criterion",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -11430,6 +11602,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.57:proposition-about-algebraic-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -11495,6 +11668,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.57:proposition-about-algebraic-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -11561,6 +11735,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.58:theorem-about-algebraic-integers",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -11626,6 +11801,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.58:theorem-about-algebraic-integers",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -11692,6 +11868,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.59:lemma-about-algebraic-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -11757,6 +11934,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.59:lemma-about-algebraic-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -11825,6 +12003,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.60:corollary-about-algebraic-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -11892,6 +12071,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.60:corollary-about-algebraic-integers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -11958,6 +12138,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.61:algebraic-integer",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -12022,6 +12203,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.62:proposition-about-hilbert-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -12087,6 +12269,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.62:proposition-about-hilbert-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -12153,6 +12336,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.63:proposition-about-hilbert-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -12218,6 +12402,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.63:proposition-about-hilbert-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -12284,6 +12469,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.64:noetherian-ring",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -12348,6 +12534,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.65:proposition-about-hilbert-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -12413,6 +12600,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.65:proposition-about-hilbert-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -12479,6 +12667,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.66:hilbert-s-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -12544,6 +12733,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.66:hilbert-s-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -12677,6 +12867,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.67:corollary-about-hilbert-basis-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -12744,6 +12935,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.67:corollary-about-hilbert-basis-theorem",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -12810,6 +13002,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.68:proposition-about-hilbert-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -12875,6 +13068,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.68:proposition-about-hilbert-basis-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -12941,6 +13135,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.1:module",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -13005,6 +13200,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.2:submodule",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -13069,6 +13265,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.3:quotient-module",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -13133,6 +13330,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.4:r-module-homomorphism",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -13197,6 +13395,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.5:first-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -13262,6 +13461,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.5:first-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -13328,6 +13528,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.6:second-isomorphism-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -13393,6 +13594,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.6:second-isomorphism-theorem",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -13459,6 +13661,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.7:third-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -13524,6 +13727,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.7:third-isomorphism-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -13590,6 +13794,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.8:annihilator",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -13654,6 +13859,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.9:proposition-about-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -13719,6 +13925,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.9:proposition-about-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -13785,6 +13992,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.10:definition-about-modules",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -13849,6 +14057,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.11:lemma-about-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -13914,6 +14123,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.11:lemma-about-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -13982,6 +14192,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.12:corollary-about-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -14049,6 +14260,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.12:corollary-about-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -14115,6 +14327,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.13:direct-sum",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -14179,6 +14392,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.14:linear-independence",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -14243,6 +14457,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.15:free-generator",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -14372,6 +14587,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.16:proposition-about-direct-sums-and-free-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -14437,6 +14653,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.16:proposition-about-direct-sums-and-free-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -14503,6 +14720,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.17:definition-about-direct-sums-and-free-modules",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -14567,6 +14785,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.18:proposition-about-direct-sums-and-free-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -14632,6 +14851,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.18:proposition-about-direct-sums-and-free-modules",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -14698,6 +14918,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.19:elementary-row-column-operations",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -14762,6 +14983,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.20:equivalent-matrices",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -14826,6 +15048,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.21:smith-normal-form",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -14891,6 +15114,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.21:smith-normal-form",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -14957,6 +15181,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.22:fitting-ideal",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -15021,6 +15246,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.23:proposition-about-matrices-over-euclidean-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -15086,6 +15312,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.23:proposition-about-matrices-over-euclidean-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -15154,6 +15381,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.24:corollary-about-matrices-over-euclidean-domains",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -15221,6 +15449,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.24:corollary-about-matrices-over-euclidean-domains",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -15287,6 +15516,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.25:proposition-about-matrices-over-euclidean-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -15352,6 +15582,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.25:proposition-about-matrices-over-euclidean-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -15418,6 +15649,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.26:theorem-about-matrices-over-euclidean-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -15483,6 +15715,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.26:theorem-about-matrices-over-euclidean-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -15549,6 +15782,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.27:theorem-about-matrices-over-euclidean-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -15614,6 +15848,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.27:theorem-about-matrices-over-euclidean-domains",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -15680,6 +15915,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.28:invariant-factor-decomposition",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -15745,6 +15981,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.28:invariant-factor-decomposition",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -15811,6 +16048,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.29:proposition-about-modules-over-f-x-and-forms-of-matrices",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -15876,6 +16114,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.29:proposition-about-modules-over-f-x-and-forms-of-matrices",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -15942,6 +16181,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.30:primary-decomposition",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -16007,6 +16247,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.30:primary-decomposition",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -16073,6 +16314,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.31:rational-canonical-form",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -16138,6 +16380,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.31:rational-canonical-form",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -16269,6 +16512,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.32:lemma-about-modules-over-f-x-and-forms-of-matrices",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -16334,6 +16578,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.32:lemma-about-modules-over-f-x-and-forms-of-matrices",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -16400,6 +16645,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.33:jordan-canonical-form",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -16465,6 +16711,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.33:jordan-canonical-form",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -19103,7 +19350,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Groups IB Groups, Rings, and Modules 1.5 Simplicity of the alternating groups An (n ≥5) Recall from Part IA Groups that a conjugacy class in Sn consists of the set of all elements of a fixed cycle type. Theorem 1.34. Let n ≥5, then An is simple. We had previously shown this for n = 5 in Part IA Groups via conjugacy class counting. Here we give a different proof for all n ≥5 via 3-cycle generation. We require three claims (n ≥5 throughout): Claim 1.35. An is generated by 3-cycles Proof. Any σ ∈An is a product of evenly many transpositions (when viewed in Sn). Consider a product of two transpositions. There are three possibilities: (a b) (a b) = e, (a b) (b c) = (a b c) , (a b) (c d) = (a c b) (a c d) . In each case, the product is also a product of 3-cycles. The claim follows. Claim 1.36. Any H ⊴An that contains a 3-cycle, contains them all. Proof. Any two 3-cycles are conjugate when viewed in Sn. Let δ, δ′ be two 3-cycles, so we can write δ′ = σδσ−1 for σ ∈Sn. Observe that since n ≥5, there exists a transposition τ disjoint from δ, so in particular, τ commutes with δ. Thus, δ′ = (στ)δ(τ −1σ−1) whenever σ ∈Sn \\ An. The claim then follows from the normality of H. Claim 1.37. Any non-trivial H ⊴An does contain a 3-cycle. Proof. We have several cases to consider: (a) If H contains an element of the form σ := (1 2 . . . r) τ with τ disjoint from {1, . . . , r} and r ≥4 By normality of H, if δ := (1 2 3) ∈An, then δ−1σδ ∈H, so σ−1δ−1σδ ∈H by closure. Now, since τ misses {1, 2, 3}, it commutes with δ, and by assumption, also with (1 2 . . . r). We expand this to get σ−1δ−1σδ = (r . . . 3 2 1) (1 3 2) (1 2 3 . . . r) (1 2 3) = (2 3 r) ∈H, so we find a 3-cycle in H; (b) Suppose H contains an element σ of the form (1 2 3) (4 5 6) τ in the disjoint cycle decomposition for n ≥6. Ta"
+              "text": "Groups IB Groups, Rings, and Modules 1.5 Simplicity of the alternating groups An (n ≥5) Recall from Part IA Groups that a conjugacy class in Sn consists of the set of all elements of a fixed cycle type. Theorem 1.34. Let n ≥5, then An is simple. We had previously shown this for n = 5 in Part IA Groups via conjugacy class counting. Here we give a different proof for all n ≥5 via 3-cycle generation. We require three claims (n ≥5 throughout): Claim 1.35. An is generated by 3-cycles Proof. Any σ ∈An is a product of evenly many transpositions (when viewed in Sn). Consider a product of two transpositions. There are three possibilities: (a b) (a b) = e, (a b) (b c) = (a b c) , (a b) (c d) = (a c b) (a c d) . In each case, the product is also a product of 3-cycles. The claim follows. Claim 1.36. Any H ⊴An that contains a 3-cycle, contains them all. Proof. Any two 3-cycles are conjugate when "
             }
           ]
         }
@@ -19166,7 +19413,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Modules IB Groups, Rings, and Modules 3.2 Matrices over Euclidean domains Let us recall some intuition from Part IA Numbers & Sets and some theory from Part IB Linear Algebra. We fix a Euclidean domain R and Euclidean function φ : R →Z≥0. We know for a, b ∈R, we can find x, y ∈R s.t. ax + by = gcd(a, b) by Euclid’s algorithm. Definition 3.19 (Elementary row/column operations). Let A be a matrix with entries in R. The elementary row operations are: 1. Add c ∈R times the i-th row to the j-th row; 2. Swap row i and row j; 3. Multiply row i by a unit c ∈R×. Column operations are similar. Definition 3.20 (Equivalent matrices). Matrices A, B over R are equivalent iff A can be obtained from B via row and column operations, i.e. A = QBT −1, where Q, T are invertible matrices. A warning: Over a field, every matrix is equivalent to \u0012Ir \u0013 , but \u00122 \u0013 over Z cannot be further reduced. Theorem 3.21 (Smith normal form). Any m × n matrix is equivalent to one of the form diag(d1, . . . , dr, 0, . . . , 0) where di | di+1. These di are called the invariant factors of A. Proof. If A = 0, we are done, so assume Aij ̸= 0 for some i, j. Perform row/column operations so that A11 is non-zero. Now: (i) If Aij is not divisible by A11, write Aij = qA11 + r s.t. φ(r) < φ(A11). By column operations, we can make the (1, j) entry equal to r. Now swap so that the φ-value of the (1, 1) entry reduces. Similarly, we can do the same for Ai,1 using row operations; (ii) After finitely many moves, the (1, 1)-entry divides all first row/column entries. In fact, by more operations, we can make all the first row/column entries except (1, 1) be 0. So, we can replace the original matrix A by      d . . . ... C     ; (iii) Suppose Aij in C is not divisible by d, then Aij = qd + r with φ(r) < φ(d). Add co"
+              "text": "Modules IB Groups, Rings, and Modules 3.2 Matrices over Euclidean domains Let us recall some intuition from Part IA Numbers & Sets and some theory from Part IB Linear Algebra. We fix a Euclidean domain R and Euclidean function φ : R →Z≥0. We know for a, b ∈R, we can find x, y ∈R s.t. ax + by = gcd(a, b) by Euclid’s algorithm. Definition 3.19 (Elementary row/column operations). Let A be a matrix with entries in R. The elementary row operations are: 1. Add c ∈R times the i-th row to the j-th row; 2. Swap row i and row j; 3. Multiply row i by a unit c ∈R×. Column operations are similar. Definition 3.20 (Equivalent matrices). Matrices A, B over R are equivalent iff A can be obtained from B via row and column operations, i.e. A = QBT −1, where Q, T are invertible matrices. A warning: Over a field, every matrix is equivalent to \u0012Ir \u0013 , but \u00122 \u0013 over Z cannot be further reduced. Theorem 3.21 "
             }
           ]
         }
@@ -19231,7 +19478,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Modules IB Groups, Rings, and Modules 3.2 Matrices over Euclidean domains Let us recall some intuition from Part IA Numbers & Sets and some theory from Part IB Linear Algebra. We fix a Euclidean domain R and Euclidean function φ : R →Z≥0. We know for a, b ∈R, we can find x, y ∈R s.t. ax + by = gcd(a, b) by Euclid’s algorithm. Definition 3.19 (Elementary row/column operations). Let A be a matrix with entries in R. The elementary row operations are: 1. Add c ∈R times the i-th row to the j-th row; 2. Swap row i and row j; 3. Multiply row i by a unit c ∈R×. Column operations are similar. Definition 3.20 (Equivalent matrices). Matrices A, B over R are equivalent iff A can be obtained from B via row and column operations, i.e. A = QBT −1, where Q, T are invertible matrices. A warning: Over a field, every matrix is equivalent to \u0012Ir \u0013 , but \u00122 \u0013 over Z cannot be further reduced. Theorem 3.21 (Smith normal form). Any m × n matrix is equivalent to one of the form diag(d1, . . . , dr, 0, . . . , 0) where di | di+1. These di are called the invariant factors of A. Proof. If A = 0, we are done, so assume Aij ̸= 0 for some i, j. Perform row/column operations so that A11 is non-zero. Now: (i) If Aij is not divisible by A11, write Aij = qA11 + r s.t. φ(r) < φ(A11). By column operations, we can make the (1, j) entry equal to r. Now swap so that the φ-value of the (1, 1) entry reduces. Similarly, we can do the same for Ai,1 using row operations; (ii) After finitely many moves, the (1, 1)-entry divides all first row/column entries. In fact, by more operations, we can make all the first row/column entries except (1, 1) be 0. So, we can replace the original matrix A by      d . . . ... C     ; (iii) Suppose Aij in C is not divisible by d, then Aij = qd + r with φ(r) < φ(d). Add co"
+              "text": "Modules IB Groups, Rings, and Modules 3.2 Matrices over Euclidean domains Let us recall some intuition from Part IA Numbers & Sets and some theory from Part IB Linear Algebra. We fix a Euclidean domain R and Euclidean function φ : R →Z≥0. We know for a, b ∈R, we can find x, y ∈R s.t. ax + by = gcd(a, b) by Euclid’s algorithm. Definition 3.19 (Elementary row/column operations). Let A be a matrix with entries in R. The elementary row operations are: 1. Add c ∈R times the i-th row to the j-th row; 2. Swap row i and row j; 3. Multiply row i by a unit c ∈R×. Column operations are similar. Definition 3.20 (Equivalent matrices). Matrices A, B over R are equivalent iff A can be obtained from B via row and column operations, i.e. A = QBT −1, where Q, T are invertible matrices. A warning: Over a field, every matrix is equivalent to \u0012Ir \u0013 , but \u00122 \u0013 over Z cannot be further reduced. Theorem 3.21 "
             }
           ]
         }

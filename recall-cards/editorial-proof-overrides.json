@@ -2,7 +2,8 @@
   "version": 1,
   "proofs": {
     "analysis-i": {
-      "theorem-analysis-i-42": "Editorial proof skeleton: write the Taylor remainder in integral form by applying the fundamental theorem of calculus repeatedly to f. Substitute u = th in the remainder integral, then integrate the derivative of the composite F(g(t)) using the chain rule. The endpoint terms give the stated integral remainder and the mean-value form follows by continuity."
+      "theorem-analysis-i-42": "Editorial proof skeleton: write the Taylor remainder in integral form by applying the fundamental theorem of calculus repeatedly to f. Substitute u = th in the remainder integral, then integrate the derivative of the composite F(g(t)) using the chain rule. The endpoint terms give the stated integral remainder and the mean-value form follows by continuity.",
+      "definition-analysis-i-7--formal-lemma-1-17-statement": "Editorial proof skeleton: let s_N and t_N be the partial sums of (a_n) and (b_n). Since a_n=b_n for every n≥N, the two partial-sum sequences differ only by the fixed finite quantity ∑_{n=1}^{N−1}(a_n−b_n). Adding a constant does not affect convergence, so one series converges exactly when the other does."
     },
     "complex-analysis": {
       "note-complex-differentiation-theorem-1-8-riemann-mapping-theorem": "Editorial proof skeleton: normalize U by choosing a point and a scale, and consider the family of normalized univalent maps from U into the unit disc. Montel's theorem gives a locally uniform limit; the extremal derivative cannot vanish. If the image omitted a point of the disc, compose with a disc automorphism and a square-root map to obtain a normalized map with larger derivative, a contradiction. The extremal map is therefore a conformal equivalence onto the disc.",

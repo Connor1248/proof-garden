@@ -28,6 +28,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.1:definition-about-background-language",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -84,6 +85,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.2:differentiable-holomorphic-entire-maps",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -209,6 +211,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.3:cauchy-riemann-equations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -272,6 +275,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.3:cauchy-riemann-equations",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -462,6 +466,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.4:proposition-about-conformal-maps",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -525,6 +530,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.4:proposition-about-conformal-maps",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -652,6 +658,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.5:conformal-map",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -714,6 +721,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.6:conformal-equivalence",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -839,6 +847,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.7:simply-connected-domain",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -901,6 +910,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.8:riemann-mapping-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -964,6 +974,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.8:riemann-mapping-theorem",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1091,6 +1102,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.9:theorem-about-power-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1154,6 +1166,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.9:theorem-about-power-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1220,6 +1233,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:1.10:corollary-about-power-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1285,6 +1299,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:1.10:corollary-about-power-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1349,6 +1364,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1.11:logarithm-branch",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1411,6 +1427,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.12:proposition-about-exponentials-and-branch-cuts",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1474,6 +1491,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:1.12:proposition-about-exponentials-and-branch-cuts",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1603,6 +1621,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.1:definition-about-basic-definitions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1726,6 +1745,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.2:branch-point",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1790,6 +1810,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.3:definition-about-basic-definitions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1848,6 +1869,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.4:proposition-about-basic-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1907,6 +1929,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.4:proposition-about-basic-definitions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1967,6 +1990,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.5:contour",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2031,6 +2055,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.6:definition-about-fundamental-theorem-of-calculus",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2160,6 +2185,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.7:theorem-about-fundamental-theorem-of-calculus",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2225,6 +2251,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.7:theorem-about-fundamental-theorem-of-calculus",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2291,6 +2318,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.8:antiderivative",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2420,6 +2448,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.9:estimation-lemma-ml-inequality",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2485,6 +2514,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.9:estimation-lemma-ml-inequality",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2551,6 +2581,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.10:converse-of-ftc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2616,6 +2647,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.10:converse-of-ftc",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2682,6 +2714,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.11:definition-about-cauchy-s-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2746,6 +2779,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.12:lemma-about-cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2811,6 +2845,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.12:lemma-about-cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2877,6 +2912,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.13:cauchy-s-theorem-for-triangles",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2942,6 +2978,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.13:cauchy-s-theorem-for-triangles",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3010,6 +3047,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.14:convex-cauchy",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3077,6 +3115,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.14:convex-cauchy",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3143,6 +3182,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.15:proposition-about-cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3208,6 +3248,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.15:proposition-about-cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3276,6 +3317,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.16:corollary-about-cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3343,6 +3385,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.16:corollary-about-cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3409,6 +3452,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.17:cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3474,6 +3518,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.17:cauchy-s-integral-formula",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3542,6 +3587,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.18:mean-value-property",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3609,6 +3655,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.18:mean-value-property",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3677,6 +3724,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.19:local-maximum-principle",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3744,6 +3792,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.19:local-maximum-principle",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3810,6 +3859,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.20:liouville-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3875,6 +3925,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.20:liouville-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3943,6 +3994,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.21:fundamental-theorem-of-algebra",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4010,6 +4062,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.21:fundamental-theorem-of-algebra",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4076,6 +4129,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.22:taylor-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4141,6 +4195,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.22:taylor-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4274,6 +4329,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.23:corollary-about-taylor-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4341,6 +4397,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.23:corollary-about-taylor-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4407,6 +4464,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.24:morera-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4472,6 +4530,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.24:morera-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4540,6 +4599,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.25:corollary-about-taylor-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4607,6 +4667,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.25:corollary-about-taylor-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4675,6 +4736,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.26:corollary-about-taylor-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4742,6 +4804,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:2.26:corollary-about-taylor-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4808,6 +4871,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:57:theorem-about-taylor-series",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4873,6 +4937,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:57:theorem-about-taylor-series",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4939,6 +5004,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.27:cauchy-s-theorem-for-simply-connected-domains",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5004,6 +5070,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.27:cauchy-s-theorem-for-simply-connected-domains",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5070,6 +5137,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2.28:homotopic-paths",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5134,6 +5202,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.29:proposition-about-taylor-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5193,12 +5262,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let ϕ, ψ : [a, b] →U be closed piecewise-C1 paths. We say ϕ, ψ are elementary deformations of one another iff ∃a = x0 < x1 < . . . < xn = b and convex open Ci ⊆U for 1 ≤i ≤n s.t. ϕ|[xi−1,xi] =: ϕi and ψ|[xi−1,xi] =: ψi have their images inside Ci. Let γi ⊆Ci be the straight path from ϕ(xi) to ψ(xi) and Γi := ϕi + γi −ψi −γi−1, a closed piecewise-C1 loop inside Ci. Convex Cauchy gives ¸ Γi f = 0 meaning Pn i=1 ¸ Γi f = 0. The γi all appear twice with opposite orientations, so ¸ ϕ f + ¸ −ψ f = 0, i.e. ¸ ϕ f = ¸ ψ f if ϕ, ψ are elementary deformations of each other. It now suffices to prove that if ϕ ≃ψ, then ∃ϕ = ϕ0, ϕ1, . . . , ϕn = ψ s.t. ϕi+1 is an elementary deformation of ϕi. Let Φ : [a, b] × [0, 1] →U be the homotopy from ϕ = Φ0 to ψ = Φ1. Now, [a, b] × [0, 1] is closed and bounded, implying that Φ([a, b] × [0, 1]) is closed and bounded by sequential compactness. Thus, dist(Φ([a, b] × [0, 1]), C \\ U) = min{|p −q| : p ∈im(Φ), q ∈C \\ U} = 2ε > 0. So, ∀(s, t) ∈[a, b] × [0, 1], Bε(Φ(s, t)) ⊆U. Now, Φ is uniformly continuous, so ∃δ > 0 such that |(s, t) −(s′, t′)| < δ =⇒|Φ(s, t) −Φ(s′, t′)| < ε. Pick n s.t. (1+(b−a))/n < δ and set xj = a+(b−a)j/n for j = 1, . . . , n and ϕi := Φ|[a,b]×{i/n} = Φi/n, so ϕ = ϕ0, ϕ1, . . . , ϕn = ψ. Let Cij := Bε(Φ(xj, i/n)) ⊆U which is convex. Now if s ∈[xj−1, xj] and t ∈[(i −1)/n, i/n], then Φ(s, t) ∈Cij, so this shows that ϕi+1 is an elementary deformation of ϕi. Singularities 3.1 Zeroes of holomorphic functions"
+              "text": "Let ϕ, ψ : [a, b] →U be closed piecewise-C1 paths. We say ϕ, ψ are elementary deformations of one another iff ∃a = x0 < x1 < . . . < xn = b and convex open Ci ⊆U for 1 ≤i ≤n s.t. ϕ|[xi−1,xi] =: ϕi and ψ|[xi−1,xi] =: ψi have their images inside Ci. Let γi ⊆Ci be the straight path from ϕ(xi) to ψ(xi) and Γi := ϕi + γi −ψi −γi−1, a closed piecewise-C1 loop inside Ci. Convex Cauchy gives ¸ Γi f = 0 meaning Pn i=1 ¸ Γi f = 0. The γi all appear twice with opposite orientations, so ¸ ϕ f + ¸ −ψ f = 0, i.e. ¸ ϕ f = ¸ ψ f if ϕ, ψ are elementary deformations of each other. It now suffices to prove that if ϕ ≃ψ, then ∃ϕ = ϕ0, ϕ1, . . . , ϕn = ψ s.t. ϕi+1 is an elementary deformation of ϕi. Let Φ : [a, b] × [0, 1] →U be the homotopy from ϕ = Φ0 to ψ = Φ1. Now, [a, b] × [0, 1] is closed and bounded, implying that Φ([a, b] × [0, 1]) is closed and bounded by sequential compactness. Thus, dist(Φ([a, b] "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.29:proposition-about-taylor-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5265,6 +5335,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.1:definition-about-zeroes-of-holomorphic-functions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5329,6 +5400,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.2:principle-of-isolated-zeroes",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5394,6 +5466,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.2:principle-of-isolated-zeroes",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5460,6 +5533,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.3:identity-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5525,6 +5599,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.3:identity-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5658,6 +5733,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.4:global-maximum-principle",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5725,6 +5801,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.4:global-maximum-principle",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5791,6 +5868,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.5:analytic-continuation",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5855,6 +5933,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.6:lacunary-function",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5919,6 +5998,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.7:removal-of-singularities",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5984,6 +6064,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.7:removal-of-singularities",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6050,6 +6131,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.8:proposition-about-zeroes-of-holomorphic-functions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6115,6 +6197,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.8:proposition-about-zeroes-of-holomorphic-functions",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6181,6 +6264,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.9:definition-about-zeroes-of-holomorphic-functions",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6245,6 +6329,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.10:casorati-weierstrass",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6310,6 +6395,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.10:casorati-weierstrass",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6506,6 +6592,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.11:laurent-s-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6571,6 +6658,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.11:laurent-s-theorem",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6639,6 +6727,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.12:corollary-about-laurent-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6706,6 +6795,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.12:corollary-about-laurent-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6772,6 +6862,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.13:laurent-series",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The definition is stated precisely",
@@ -6836,6 +6927,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.14:definition-about-laurent-series",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6900,6 +6992,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.15:lemma-about-winding-numbers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6965,6 +7058,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.15:lemma-about-winding-numbers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7031,6 +7125,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.16:definition-about-winding-numbers",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -7095,6 +7190,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.17:lemma-about-winding-numbers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7160,6 +7256,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.17:lemma-about-winding-numbers",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7226,6 +7323,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.18:proposition-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7291,6 +7389,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.18:proposition-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7357,6 +7456,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.19:residue",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -7421,6 +7521,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.20:cauchy-s-residue-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7486,6 +7587,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.20:cauchy-s-residue-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7617,6 +7719,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.21:lemma-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7682,6 +7785,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.21:lemma-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7748,6 +7852,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.22:lemma-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7813,6 +7918,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.22:lemma-about-residues",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7879,6 +7985,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.23:jordan-s-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7944,6 +8051,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.23:jordan-s-lemma",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8010,6 +8118,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.24:definition-about-the-argument-principle",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8074,6 +8183,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.25:lemma-about-the-argument-principle",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8139,6 +8249,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.25:lemma-about-the-argument-principle",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8205,6 +8316,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.26:definition-about-the-argument-principle",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8334,6 +8446,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.27:the-argument-principle",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8399,6 +8512,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.27:the-argument-principle",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8530,6 +8644,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.28:rouch-e-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8595,6 +8710,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.28:rouch-e-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8661,6 +8777,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:105:theorem-about-local-degree",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8726,6 +8843,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:105:theorem-about-local-degree",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8792,6 +8910,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.29:local-degree",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8856,6 +8975,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.30:lemma-about-local-degree",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8921,6 +9041,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.30:lemma-about-local-degree",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8987,6 +9108,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.31:local-mapping-degree",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9052,6 +9174,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.31:local-mapping-degree",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9120,6 +9243,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.32:open-mapping-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9187,6 +9311,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.32:open-mapping-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9255,6 +9380,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.33:corollary-about-local-degree",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9322,6 +9448,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.33:corollary-about-local-degree",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9388,6 +9515,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:113:theorem-about-local-degree",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9453,6 +9581,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:113:theorem-about-local-degree",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9519,6 +9648,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:114:theorem-about-local-degree",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9584,6 +9714,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:114:theorem-about-local-degree",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9650,6 +9781,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:3.34:locally-uniform-convergence",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -9714,6 +9846,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.35:proposition-about-local-degree",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9779,6 +9912,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.35:proposition-about-local-degree",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9845,6 +9979,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.36:montel-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9910,6 +10045,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.36:montel-s-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10041,6 +10177,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.37:riemann-mapping-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -10106,6 +10243,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:3.37:riemann-mapping-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10357,7 +10495,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "(i) A linear map f(z) = az + b with a ̸= 0 is a conformal equivalence C →C; (ii) f(z) := zn takes {z ∈C | 0 < Arg(z) < π/n} →{z ∈C | Im(z) > 0} =: H, the upper half-plane. This is conformal on the given regions; (iii) The Cayley transformation: z ∈H ⇐⇒z closer to i than to −i ⇐⇒|z −i| < |z + i| ⇐⇒ z −i z + i < 1. The M¨obius map f(z) := (z −i)/(z + i) takes H →D := {z ∈C : |z| < 1}. Moreover, f′(z) = 2i/(z + i)2 is non-zero for z ∈H, so f is a conformal equivalence H →D. Complex differentiation IB Complex Analysis Recall the M¨obius group of maps µ : z 7→(az + b)/(cz + d) with ad −bc ̸= 0 from Part IA Groups. Each such µ defines a conformal equivalence C \\ {−d c} →C \\ { a c }. It is much better to think of it as a conformal equivalence of the extended complex plane bC = C ∪{∞} = C∞, and we work in a coordinate w = 1/z near z = ∞. Recall further that M¨obius maps are triply transitive, i.e. z 7→z −z1 z −z3 · z2 −z3 z2 −z1 sends z1, z2, z3 7→0, 1, ∞. M¨obius maps also send circlines to circlines. We think of C∞as a 2-dimensional sphere via stereographic projection z 7→ z + z 1 + |z|2 , (z −z)/i 1 + |z|2 , |z|2 −1 1 + |z|2 ! ∈{(u, v, w) ∈R3 | u2 + v2 + w2 = 1}; (iv) The exponential map z 7→ez = exeiy sends vertical lines to circles. It is a conformal map C →C∗; (v) The Joukowski transformation is the map f : z 7→1 \u0012 z + 1 z \u0013 = z2 + 1 2z =⇒f ′(z) = 1 \u0012 1 −1 z2 \u0013 = 1 −z2 + 1 2z2 , and f is holomorphic except at 0, conformal except at 0 and ±1. The image of a circle under the Joukowski map resembles an aerofoil. The incompressible fluid equations ∇× v = 0, v = ∇ϕ, ∇2ϕ = 0, so ϕ is harmonic, and locally Re(f), with f holomorphic. This is used to transfer questions about fluid flow around an aerofoil to around a circle, which is simpler. 1.5 Power series Let S1 := {z ∈C : |z| = 1} = ∂D."
+              "text": "(i) A linear map f(z) = az + b with a ̸= 0 is a conformal equivalence C →C; (ii) f(z) := zn takes {z ∈C | 0 < Arg(z) < π/n} →{z ∈C | Im(z) > 0} =: H, the upper half-plane. This is conformal on the given regions; (iii) The Cayley transformation: z ∈H ⇐⇒z closer to i than to −i ⇐⇒|z −i| < |z + i| ⇐⇒ z −i z + i < 1. The M¨obius map f(z) := (z −i)/(z + i) takes H →D := {z ∈C : |z| < 1}. Moreover, f′(z) = 2i/(z + i)2 is non-zero for z ∈H, so f is a conformal equivalence H →D. Complex differentiation IB Complex Analysis Recall the M¨obius group of maps µ : z 7→(az + b)/(cz + d) with ad −bc ̸= 0 from Part IA Groups. Each such µ defines a conformal equivalence C \\ {−d c} →C \\ { a c }. It is much better to think of it as a conformal equivalence of the extended complex plane bC = C ∪{∞} = C∞, and we work in a coordinate w = 1/z near z = ∞. Recall further that M¨obius maps are triply transitive, "
             }
           ]
         }
@@ -11653,7 +11791,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Complex differentiation IB Complex Analysis Complex differentiation 1.1 Introduction The goal of this course is to develop the surprisingly rich theory of C-valued functions of one C-variable, z 7→f(z), and the theory of integrating such functions along paths. Motivations. (i) Examples include polynomials p(z) := adzd + . . . + a1z + a0, which is of interest in geometry, and if ai ∈Z or Q, also in number theory; (ii) Examples also arise from power series, e.g. s 7→P n∈N n−s will define a complex-differentiable function when Re(s) > 1, and this matters even if you primarily care about real values; (iii) A connection to harmonic functions: If D ⊆R2 is a disc and u : D →R is a twice-differentiable map satisfying uxx + uyy = ∂2u ∂x2 + ∂2u ∂y2 = 0, then u is said to be harmonic. These arise when e.g. describing soap bubbles in R3 (see Part II Differential Geometry) and in the study of partial differential equations (see Part II Analysis of Functions); (iv) To use complex methods to solve classical integrals and differential equations (covered in more detail in Part IB Complex Methods). 1.2 Background language Let z ∈C and write x = Re(z), y = Im(z). The argument, arg(z), is well-defined up to adding 2πZ. We often restrict to the principal argument Arg(z) ∈(−π, π]. Definition 1.1. An open disc/ball in C is Br(a) := {z ∈C : |z −a| < r} (sometimes denoted B(a, r) or D(a, r)). We shall write D := B1(0) for the open unit disc, and Br(a) := {z ∈C : |z −a| ≤r} for the closed disc about a of radius r. Let C∗:= C \\ {0}. Recall that a set U ⊆C is said to be open iff it contains an open disc about each of its points, i.e. ∀w ∈U, ∃ε > 0 s.t. B(w, ε) ⊆U. A path in U (or in C) is a continuous map γ : [a, b] →U (often [0, 1] or [0, 2π]). We say that U is path-connected iff ∀x, y ∈U, ∃γ : ["
+              "text": "Complex differentiation IB Complex Analysis Complex differentiation 1.1 Introduction The goal of this course is to develop the surprisingly rich theory of C-valued functions of one C-variable, z 7→f(z), and the theory of integrating such functions along paths. Motivations. (i) Examples include polynomials p(z) := adzd + . . . + a1z + a0, which is of interest in geometry, and if ai ∈Z or Q, also in number theory; (ii) Examples also arise from power series, e.g. s 7→P n∈N n−s will define a complex-differentiable function when Re(s) > 1, and this matters even if you primarily care about real values; (iii) A connection to harmonic functions: If D ⊆R2 is a disc and u : D →R is a twice-differentiable map satisfying uxx + uyy = ∂2u ∂x2 + ∂2u ∂y2 = 0, then u is said to be harmonic. These arise when e.g. describing soap bubbles in R3 (see Part II Differential Geometry) and in the study of "
             }
           ]
         }
@@ -11716,7 +11854,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Contour integration IB Complex Analysis Contour integration 2.1 Basic definitions Remark 7. (a) Later, we will see that there is no branch of the logarithm defined on C∗; (b) You can define a continuous branch of the logarithm on any simply-connected domain not containing zero. Definition 2.1. For α ∈C, the multi-valued function zα is by definition exp(α log(z)), with log(z) = ln |z| + i arg(z), where arg(z) is multi-valued. If for U ⊆C∗we have a branch of the logarithm specified on U, then (using this), we get a single-valued definition of zα on U. Remark 8. (i) If α ∈Z, this is single-valued (by periodicity of exp); (ii) If α ∈Q, then it is finitely-many valued, e.g. z1/2 = exp(log(z)/2) has two values at a general point, differing by sign; (iii) We cannot define √z globally on C; (iv) The function f(z) := z(z −1) has a single-valued square root on each of the domains C \\ [0, 1] and C \\ (R≤0 ∪R≥1), i.e. the complements of the given slits. These look like the same picture on C∞. Write (z(z −1))1/2 = exp ((log(z) + log(z −1))/2) , and let γ continuously traverse Br(0) counterclockwise for some r > 1. Then along γ, the arguments of log(z) and log(z −1) both jump by 2π, so exp being 2πi-periodic means we obtain a well-defined square root for z(z −1). Definition 2.2 (Branch point). A point p ∈C is a branch point of a multi-valued function ϕ iff there is no continuous single-valued definition of ϕ in Bε(p) for any ε > 0. Example 4. z = 0 is a branch point of log(z) and z ∈{0, 1} are branch points of (z(z −1))1/2. Definition 2.3. We say f : [a, b] →C is Riemann-integrable iff Re(f) and Im(f) are, and then, ˆ b a f(t) dt = ˆ b a Re(f(t)) dt + i ˆ b a Im(f(t)) dt. Note the integral inequality ˆ b a f(t) dt ≤ ˆ b a |f(t)| dt. For us, f will always be continuous, and hence integ"
+              "text": "Contour integration IB Complex Analysis Contour integration 2.1 Basic definitions Remark 7. (a) Later, we will see that there is no branch of the logarithm defined on C∗; (b) You can define a continuous branch of the logarithm on any simply-connected domain not containing zero. Definition 2.1. For α ∈C, the multi-valued function zα is by definition exp(α log(z)), with log(z) = ln |z| + i arg(z), where arg(z) is multi-valued. If for U ⊆C∗we have a branch of the logarithm specified on U, then (using this), we get a single-valued definition of zα on U. Remark 8. (i) If α ∈Z, this is single-valued (by periodicity of exp); (ii) If α ∈Q, then it is finitely-many valued, e.g. z1/2 = exp(log(z)/2) has two values at a general point, differing by sign; (iii) We cannot define √z globally on C; (iv) The function f(z) := z(z −1) has a single-valued square root on each of the domains C \\ [0, 1] and C "
             }
           ]
         }
@@ -11781,7 +11919,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Contour integration IB Complex Analysis Contour integration 2.1 Basic definitions Remark 7. (a) Later, we will see that there is no branch of the logarithm defined on C∗; (b) You can define a continuous branch of the logarithm on any simply-connected domain not containing zero. Definition 2.1. For α ∈C, the multi-valued function zα is by definition exp(α log(z)), with log(z) = ln |z| + i arg(z), where arg(z) is multi-valued. If for U ⊆C∗we have a branch of the logarithm specified on U, then (using this), we get a single-valued definition of zα on U. Remark 8. (i) If α ∈Z, this is single-valued (by periodicity of exp); (ii) If α ∈Q, then it is finitely-many valued, e.g. z1/2 = exp(log(z)/2) has two values at a general point, differing by sign; (iii) We cannot define √z globally on C; (iv) The function f(z) := z(z −1) has a single-valued square root on each of the domains C \\ [0, 1] and C \\ (R≤0 ∪R≥1), i.e. the complements of the given slits. These look like the same picture on C∞. Write (z(z −1))1/2 = exp ((log(z) + log(z −1))/2) , and let γ continuously traverse Br(0) counterclockwise for some r > 1. Then along γ, the arguments of log(z) and log(z −1) both jump by 2π, so exp being 2πi-periodic means we obtain a well-defined square root for z(z −1). Definition 2.2 (Branch point). A point p ∈C is a branch point of a multi-valued function ϕ iff there is no continuous single-valued definition of ϕ in Bε(p) for any ε > 0. Example 4. z = 0 is a branch point of log(z) and z ∈{0, 1} are branch points of (z(z −1))1/2. Definition 2.3. We say f : [a, b] →C is Riemann-integrable iff Re(f) and Im(f) are, and then, ˆ b a f(t) dt = ˆ b a Re(f(t)) dt + i ˆ b a Im(f(t)) dt. Note the integral inequality ˆ b a f(t) dt ≤ ˆ b a |f(t)| dt. For us, f will always be continuous, and hence integ"
+              "text": "Contour integration IB Complex Analysis Contour integration 2.1 Basic definitions Remark 7. (a) Later, we will see that there is no branch of the logarithm defined on C∗; (b) You can define a continuous branch of the logarithm on any simply-connected domain not containing zero. Definition 2.1. For α ∈C, the multi-valued function zα is by definition exp(α log(z)), with log(z) = ln |z| + i arg(z), where arg(z) is multi-valued. If for U ⊆C∗we have a branch of the logarithm specified on U, then (using this), we get a single-valued definition of zα on U. Remark 8. (i) If α ∈Z, this is single-valued (by periodicity of exp); (ii) If α ∈Q, then it is finitely-many valued, e.g. z1/2 = exp(log(z)/2) has two values at a general point, differing by sign; (iii) We cannot define √z globally on C; (iv) The function f(z) := z(z −1) has a single-valued square root on each of the domains C \\ [0, 1] and C "
             }
           ]
         }
@@ -11846,7 +11984,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Contour integration IB Complex Analysis Corollary 2.19 (Local maximum principle). If f : Br(a) →C is holomorphic and |f(z)| ≤|f(a)| for all z ∈Br(a), then f is constant. Proof. For 0 < ρ < r, |f(a)| = ˆ 1 f(a + ρe2πit) dt ≤ sup |z−a|=ρ |f(z)| ≤|f(a)| . This forces equality, so |f(z)| = |f(a)| for all z s.t. |z −a| = ρ. Thus, since ρ ∈(0, r) was arbitrary, we deduce that |f| is constant, so f is constant by Example Sheet 1 Q2(i). Theorem 2.20 (Liouville’s theorem). Let f : C →C be entire (i.e. holomorphic on C). If f is bounded, i.e. ∃M ∈R s.t. |f(z)| ≤M ∀z ∈C, then f is constant. Proof. Let z1, z2 ∈C and |f(z)| ≤M ∀z ∈C. Pick R s.t. R > 2 max{|z1| , |z2|}. We have f(z1) −f(z2) = 2πi ˛ ∂BR(0) \u0012 f(w) w −z1 −f(w) w −z2 \u0013 dw. So, by the estimation lemma, |f(z1) −f(z2)| = 1 2π ˛ ∂BR(0) f(w)(z1 −z2) (w −z1)(w −z2) dw ≤1 2π ·2πR·M |z1 −z2| (R/2)2 = 4M |z1 −z2| R →0 as R →∞. So, f(z1) −f(z2) is a fixed constant for any z1, z2 ∈C by Example Sheet 1 Q2(i). Evaluating at z1 = z2 shows this constant is zero, so f(z1) = f(z2) for any z1, z2 ∈C, i.e. f is constant, as claimed. Corollary 2.21 (Fundamental theorem of algebra). Every complex polynomial of positive degree has a root in C, and moreover, it factors as a product of linear factors by induction. Proof. Let p(z) := a0 + a1z + . . . + adzd with ad ̸= 0 and d > 0. First, note that p(z)/zd →|ad| as z →∞, so |p(z)| →∞as |z| →∞. Let f(z) := 1/p(z), then if p never vanishes, f is entire. Note further that |f(z)| →0 as |z| →∞, so ∃R > 0 s.t. |f(z)| ≤1 for |z| ≥R. But, being continuous, f is bounded on BR(0). So, f is bounded on C, so f is constant by Liouville’s theorem. Thus, p is constant. ※ So, p must vanish somewhere. 2.5 Taylor series Theorem 2.22 (Taylor’s theorem). Let f : Br(a) →C be holomorphic. Then, f has a convergent powe"
+              "text": "Contour integration IB Complex Analysis Corollary 2.19 (Local maximum principle). If f : Br(a) →C is holomorphic and |f(z)| ≤|f(a)| for all z ∈Br(a), then f is constant. Proof. For 0 < ρ < r, |f(a)| = ˆ 1 f(a + ρe2πit) dt ≤ sup |z−a|=ρ |f(z)| ≤|f(a)| . This forces equality, so |f(z)| = |f(a)| for all z s.t. |z −a| = ρ. Thus, since ρ ∈(0, r) was arbitrary, we deduce that |f| is constant, so f is constant by Example Sheet 1 Q2(i). Theorem 2.20 (Liouville’s theorem). Let f : C →C be entire (i.e. holomorphic on C). If f is bounded, i.e. ∃M ∈R s.t. |f(z)| ≤M ∀z ∈C, then f is constant. Proof. Let z1, z2 ∈C and |f(z)| ≤M ∀z ∈C. Pick R s.t. R > 2 max{|z1| , |z2|}. We have f(z1) −f(z2) = 2πi ˛ ∂BR(0) \u0012 f(w) w −z1 −f(w) w −z2 \u0013 dw. So, by the estimation lemma, |f(z1) −f(z2)| = 1 2π ˛ ∂BR(0) f(w)(z1 −z2) (w −z1)(w −z2) dw ≤1 2π ·2πR·M |z1 −z2| (R/2)2 = 4M |z1 −z2| R →0 as R →∞. So, f(z1) −f(z2) is "
             }
           ]
         }
@@ -11911,7 +12049,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Singularities IB Complex Analysis Proof. Let ϕ, ψ : [a, b] →U be closed piecewise-C1 paths. We say ϕ, ψ are elementary deformations of one another iff ∃a = x0 < x1 < . . . < xn = b and convex open Ci ⊆U for 1 ≤i ≤n s.t. ϕ|[xi−1,xi] =: ϕi and ψ|[xi−1,xi] =: ψi have their images inside Ci. Let γi ⊆Ci be the straight path from ϕ(xi) to ψ(xi) and Γi := ϕi + γi −ψi −γi−1, a closed piecewise-C1 loop inside Ci. Convex Cauchy gives ¸ Γi f = 0 meaning Pn i=1 ¸ Γi f = 0. The γi all appear twice with opposite orientations, so ¸ ϕ f + ¸ −ψ f = 0, i.e. ¸ ϕ f = ¸ ψ f if ϕ, ψ are elementary deformations of each other. It now suffices to prove that if ϕ ≃ψ, then ∃ϕ = ϕ0, ϕ1, . . . , ϕn = ψ s.t. ϕi+1 is an elementary deformation of ϕi. Let Φ : [a, b] × [0, 1] →U be the homotopy from ϕ = Φ0 to ψ = Φ1. Now, [a, b] × [0, 1] is closed and bounded, implying that Φ([a, b] × [0, 1]) is closed and bounded by sequential compactness. Thus, dist(Φ([a, b] × [0, 1]), C \\ U) = min{|p −q| : p ∈im(Φ), q ∈C \\ U} = 2ε > 0. So, ∀(s, t) ∈[a, b] × [0, 1], Bε(Φ(s, t)) ⊆U. Now, Φ is uniformly continuous, so ∃δ > 0 such that |(s, t) −(s′, t′)| < δ =⇒|Φ(s, t) −Φ(s′, t′)| < ε. Pick n s.t. (1+(b−a))/n < δ and set xj = a+(b−a)j/n for j = 1, . . . , n and ϕi := Φ|[a,b]×{i/n} = Φi/n, so ϕ = ϕ0, ϕ1, . . . , ϕn = ψ. Let Cij := Bε(Φ(xj, i/n)) ⊆U which is convex. Now if s ∈[xj−1, xj] and t ∈[(i −1)/n, i/n], then Φ(s, t) ∈Cij, so this shows that ϕi+1 is an elementary deformation of ϕi. Singularities 3.1 Zeroes of holomorphic functions Definition 3.1. Suppose f : Br(a) →C is holomorphic, meaning we know f(z) = P n≥0 cn(z −a)n. If f /≡0, there exists a least m s.t. cm ̸= 0. If m > 0, meaning f(a) = 0, we can write f(z) = (z −a)mg(z), where g is holomorphic on Br(a) and g(a) ̸= 0. We say that f has a zero of order m at a. P"
+              "text": "Singularities IB Complex Analysis Proof. Let ϕ, ψ : [a, b] →U be closed piecewise-C1 paths. We say ϕ, ψ are elementary deformations of one another iff ∃a = x0 < x1 < . . . < xn = b and convex open Ci ⊆U for 1 ≤i ≤n s.t. ϕ|[xi−1,xi] =: ϕi and ψ|[xi−1,xi] =: ψi have their images inside Ci. Let γi ⊆Ci be the straight path from ϕ(xi) to ψ(xi) and Γi := ϕi + γi −ψi −γi−1, a closed piecewise-C1 loop inside Ci. Convex Cauchy gives ¸ Γi f = 0 meaning Pn i=1 ¸ Γi f = 0. The γi all appear twice with opposite orientations, so ¸ ϕ f + ¸ −ψ f = 0, i.e. ¸ ϕ f = ¸ ψ f if ϕ, ψ are elementary deformations of each other. It now suffices to prove that if ϕ ≃ψ, then ∃ϕ = ϕ0, ϕ1, . . . , ϕn = ψ s.t. ϕi+1 is an elementary deformation of ϕi. Let Φ : [a, b] × [0, 1] →U be the homotopy from ϕ = Φ0 to ψ = Φ1. Now, [a, b] × [0, 1] is closed and bounded, implying that Φ([a, b] × [0, 1]) is closed and bounded by "
             }
           ]
         }

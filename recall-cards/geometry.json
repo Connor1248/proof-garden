@@ -22,12 +22,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A topological surface is a topological space Σ such that (a) ∀ρ ∈Σ, there is an open neighbourhood p ∈U ⊂Σ such that U is homeomorphic to R2, or a disc D2 ⊂R2, with its usual Euclidean topology. (b) Σ is Hausdorff and second countable (has a countable base) Remarks (1) R2 ∼= D(0, 1) = {x ∈R2 : ∥x∥< 1} (2) A space X is Hausdorff if for p ̸= q in X, there exists disjoint open sets with p ∈U and q ∈V in X. A space is second countable if it has a countable base, i.e. ∃{Ui}i∈N open sets such that every open set is a union of some of the Ui. Part (a) is the main point of the definition, and part (b) is technical honesty and convenience. (3) If X is Hausdorff / second countable so are subspaces of X. Euclidean space has these properties. (For second countable, consider open balls B(c, r) with c ∈Qn ⊂Rn and r ∈Q+ ⊂R+). Examples of Topological Surfaces (i) R2 the plane (ii) Any open set in R2, i.e. R2 \\ Z where Z is closed, for example Z = {0}, R2 \\ {0} is a surface, Z = {(0, 0) ∪{(0, Yn): n = 1, 2, . . . }} (iii) Graphs: f : R2 →R continuous graph: Γf = {(x, y, f(x, y)): (x, y) ∈R2} ⊂R3 subspace topology. Then this is a surface. Recall: if X, Y topological spaces, then the product topology on X × Y has basic open sets U × V where U ⊂X, V ⊂Y open. Feature: g: Z →X × Y is continuous if and only if πX ◦g: Z →X πY ◦g: Z →Y are both continuous (where πX : X ×Y →X and πY : X ×Y →Y are the canonical projections). Application: f : X →Y continuous, Γf ⊂X × Y is homeomorphic to X, S(x) = (x, f(x)) is continuous and then πX |f and S are inverse homeomorphisms. So Γf ∼= R2 for any f : R2 →R continuous, so Γf is a topological surface. (iv) The sphere: S2 = {(x, y, ) ∈R3 : x2 + y2 + z2 = 1} (subspace topology). π+ : S2 \\ {0, 0, 1} →R2 ((z = 0) ⊂R3) (x, y, z) 7→ \u0012 x 1 −z , y 1 −z \u0013 π+ is continuous and has an inverse (u, v) 7→ \u0012 2u u2 + v2 + 1, 2v u2 + v2 + 1, u2 + v2 −1 u2 + v2 + 1 \u0013 so π+ is a continuous bijection with continuous inverse and hence a homeomor- phism. Similarly: πi : S2 \\ {(0, 0, −1)} →R2} (x, y, z) 7→ \u0012 x 1 + z , y 1 + z \u0013 Stereographic projection from south pole, also a homeomorphism, so S2 is a topo- logical surface: the open sets S2 \\{(0, 0, 1)} and S2 \\{0, 0, −1} cover S2 is Haudorff and second countable (inherited from R3). "
+              "text": "A topological surface is a topological space Σ such that (a) ∀ρ ∈Σ, there is an open neighbourhood p ∈U ⊂Σ such that U is homeomorphic to R2, or a disc D2 ⊂R2, with its usual Euclidean topology. (b) Σ is Hausdorff and second countable (has a countable base) Remarks (1) R2 ∼= D(0, 1) = {x ∈R2 : ∥x∥< 1} (2) A space X is Hausdorff if for p ̸= q in X, there exists disjoint open sets with p ∈U and q ∈V in X. A space is second countable if it has a countable base, i.e. ∃{Ui}i∈N open sets such that every open set is a union of some of the Ui. Part (a) is the main point of the definition, and part (b) is technical honesty and convenience. (3) If X is Hausdorff / second countable so are subspaces of X. Euclidean space has these properties. (For second countable, consider open balls B(c, r) with c ∈Qn ⊂Rn and r ∈Q+ ⊂R+). Examples of Topological Surfaces (i) R2 the plane (ii) Any open set in R2, i.e. R2 \\ Z where Z is closed, for example Z = {0}, R2 \\ {0} is a surface, Z = {(0, 0) ∪{(0, Yn): n = 1, 2, . . . }} (iii) Graphs: f : R2 →R continuous graph: Γf = {(x, y, f(x, y)): (x, y) ∈R2} ⊂R3 subspace topology. Then this is a surface. Recall: if X, Y topological spaces, then the product topology on X × Y has basic open sets U × V where U ⊂X, V ⊂Y open. Feature: g: Z →X × Y is continuous if and only if πX ◦g: Z →X πY ◦g: Z →Y are both continuous (where πX : X ×Y →X and πY : X ×Y →Y are the canonical projections). Application: f : X →Y continuous, Γf ⊂X × Y is homeomorphic to X, S(x) = (x, f(x)) is continuous and then πX |f and S are inverse homeomorphisms. So Γf ∼= R2 for any f : R2 →R "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:1:definition-about-surfaces-7-8-lectures",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -90,6 +91,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:2:real-projective-plane",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -152,6 +154,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.1:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -215,6 +218,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.1:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -279,6 +283,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.2:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -342,6 +347,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.2:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -406,6 +412,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.3:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -469,6 +476,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.3:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -527,12 +535,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "P/ ∼(with the quotient topology) is a topological surface. Start of lecture 3 The torus T 2 as [0, 1]2/ ∼. P = [0, 1] × [0, 1]. If p ∈interior(P) we pick δ > 0 small so that Bδ(p) lies in the interior(P). Now argue as before: the quotient map is injective on Bδ(P) and homeomorphism on its interior. If p ∈edge(P): Say p = (0, y0) ∼(1, y0) = p′. Take δ small enough so half discs of radius δ as shown don’t meet the vertices. Define a map as (x, y) 7→ ( (x, y −y0) on U (x −1, y −y0) on V Recall: If X = A ∪B, A, B closed and f : A →Y and g: B →Y are continuous, and g|A∩B = g|A∩B then they define a continuous map on X. fu and fV are continuous on U, V ⊂[0, 1]2, they induce continuous maps on qU and qV . (q: [0, 1]2 →[0, 1]2/ ∼). In T 2, 1 2 discs, qU and qV overlap, but our maps agree as they are compatible with the equivalence relation. So fU and fV “glue” to give a continuous map on an open neighbourhood of [p] ∈T 2 to R2. Now the “usual argument” (pass to closed disc, use Topological Inverse Function Theorem pass back to interior) shows that if [p] ∈T 2 lies in edge(P), it has a neighbourhood homeomorphic to a disc. Finally at a vertex of [0, 1]2 and analogously we get that a vertex has a neighbourhood homeomorphic to a sic and [0, 1]2/ ∼is a topological surface. For a general polygon: similar idea. Same situation as T 2 for interior points and points on edges. How about vertices? If v ∈vertex(P) has k vertices in its equivalence class, there exist k sectors in P. Any sector can be identified with our favourite sector (for example a quarter circle is homemorphic to a semi circle). In (∗) we get an open disc neighbourhood of v (red dots) via If we have k = 1, we must have either But this quotient space is homemorphic to D2 ⊂R2. These open neighbourhoods of points in P/ ∼show that P is locally homeomorphic to a disc."
+              "text": "P/ ∼(with the quotient topology) is a topological surface. Start of lecture 3 The torus T 2 as [0, 1]2/ ∼. P = [0, 1] × [0, 1]. If p ∈interior(P) we pick δ > 0 small so that Bδ(p) lies in the interior(P). Now argue as before: the quotient map is injective on Bδ(P) and homeomorphism on its interior. If p ∈edge(P): Say p = (0, y0) ∼(1, y0) = p′. Take δ small enough so half discs of radius δ as shown don’t meet the vertices. Define a map as (x, y) 7→ ( (x, y −y0) on U (x −1, y −y0) on V Recall: If X = A ∪B, A, B closed and f : A →Y and g: B →Y are continuous, and g|A∩B = g|A∩B then they define a continuous map on X. fu and fV are continuous on U, V ⊂[0, 1]2, they induce continuous maps on qU and qV . (q: [0, 1]2 →[0, 1]2/ ∼). In T 2, 1 2 discs, qU and qV overlap, but our maps agree as they are compatible with the equivalence relation. So fU and fV “glue” to give a continuous map on an open neighbourhood of [p] ∈T 2 to R2. Now the “usual argument” (pass to closed disc, use Topological Inverse Function Theorem pass back to interior) shows that if [p] ∈T 2 lies in edge(P), it has a neighbourhood homeomorphic to a disc. Finally at a vertex of [0, 1]2 and analogously we get that a vertex has a neighbourhood homeomorphic to a sic and [0, 1]2/ ∼is a topological surface. For a general polygon: similar idea. Same situation as T 2 for interior points and points on edges. How about vertices? If v ∈vertex(P) has k vertices in its equivalence class, there exist k sectors in P. Any sector can be identified with our favourite sector (for example a quarter circle is homemorphic to a semi "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.4:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -596,6 +605,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.4:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -723,6 +733,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.5:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -786,6 +797,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.5:lemma-about-surfaces-7-8-lectures",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -850,6 +862,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:9:definition-about-triangulations-and-euler-characteristic",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -912,6 +925,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:10:definition-about-triangulations-and-euler-characteristic",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -974,6 +988,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.6:theorem-about-triangulations-and-euler-characteristic",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1037,6 +1052,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.6:theorem-about-triangulations-and-euler-characteristic",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1164,6 +1180,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:13:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1226,6 +1243,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:14:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1288,6 +1306,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:15:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1350,6 +1369,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:16:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1406,12 +1426,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let Σ be an abstract smooth surface and f : Σ →Rn a map. We say that f is smooth at p ∈Σ if whenever (U, φ) is a chart at p, belonging to the smooth atlas for Σ, the map f ◦φ−1 : φ(U) →Rn is smooth at φ(p) ∈R2. Note. If it holds for one chart at p, it holds for all charts at p: f ◦φ−1 = f ◦φ−1 ◦(φ2 ◦φ−1 1 ) | {z } diffeomorphism Chain rule!"
+              "text": "Let Σ be an abstract smooth surface and f : Σ →Rn a map. We say that f is smooth at p ∈Σ if whenever (U, φ) is a chart at p, belonging to the smooth atlas for Σ, the map f ◦φ−1 : φ(U) →Rn is smooth at φ(p) ∈R2. "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:17:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1474,6 +1495,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:18:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1536,6 +1558,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:19:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1598,6 +1621,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:20:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1660,6 +1684,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:21:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1722,6 +1747,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:22:definition-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -1784,6 +1810,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.7:theorem-about-abstract-smooth-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -1847,6 +1874,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:1.7:theorem-about-abstract-smooth-surfaces",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -1974,6 +2002,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:25:inverse-function-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2037,6 +2066,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:25:inverse-function-theorem",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2164,6 +2194,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:27:implicit-function-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2227,6 +2258,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:27:implicit-function-theorem",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2291,6 +2323,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:28:theorem-about-abstract-smooth-surfaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2354,6 +2387,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:28:theorem-about-abstract-smooth-surfaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2418,6 +2452,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:29:definition-about-orientability",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2461,6 +2496,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:30:definition-about-orientability",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2504,6 +2540,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.8:lemma-about-orientability",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2548,6 +2585,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.8:lemma-about-orientability",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2593,6 +2631,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:32:definition-about-orientability",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2636,6 +2675,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.9:lemma-about-orientability",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2680,6 +2720,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.9:lemma-about-orientability",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2725,6 +2766,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:34:definition-about-orientability",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2768,6 +2810,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:35:definition-about-orientability",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -2811,6 +2854,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.10:lemma-about-orientability",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -2855,6 +2899,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:1.10:lemma-about-orientability",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -2963,6 +3008,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.1:lemma-about-surfaces-in-3-space",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3028,6 +3074,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.1:lemma-about-surfaces-in-3-space",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3094,6 +3141,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:39:definition-about-surfaces-in-3-space",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3223,6 +3271,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:41:definition-about-surfaces-in-3-space",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3287,6 +3336,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:43:definition-about-surfaces-in-3-space",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3351,6 +3401,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.2:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3416,6 +3467,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.2:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3547,6 +3599,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.3:",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3612,6 +3665,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.3:",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3678,6 +3732,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.4:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -3743,6 +3798,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.4:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -3803,12 +3859,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Area(U) = R V √ EG −F 2dudv. Note. Suppose σ : V →U, ˜σ : ˜V →U allowable parametrisations. ˜σ = σ ◦φ, φ = σ−1 ◦˜σ, φ : ˜V →V transition map. By Lemma 2.3: \u0012 ˜E ˜F ˜F ˜G \u0013 = (Dφ)⊤ \u0012E F F G \u0013 Dφ Hence (taking determinants) p ˜E ˜G −˜F 2 = | det(Dφ)| p EG −F 2 Note the change of variables formula for integration shows that Z ˜V p ˜E ˜G −˜F 2d˜ud˜v = Z V p EG −F 2dudv so Area(U) is instrinsic and well-defined."
+              "text": "Area(U) = R V √ EG −F 2dudv. "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:49:definition-about-surfaces-in-3-space",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3873,6 +3930,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:52:definition-about-surfaces-in-3-space",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -3937,6 +3995,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.5:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4002,6 +4061,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.5:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4133,6 +4193,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:56:the-gauss-map",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4197,6 +4258,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.6:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4262,6 +4324,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.6:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4328,6 +4391,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.7:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4393,6 +4457,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.7:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4459,6 +4524,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:59:definition-about-surfaces-in-3-space",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4588,6 +4654,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:62:definition-about-surfaces-in-3-space",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4652,6 +4719,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:64:definition-about-surfaces-in-3-space",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -4716,6 +4784,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.8:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4781,6 +4850,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:2.8:lemma-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -4912,6 +4982,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.9:proposition-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -4977,6 +5048,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:2.9:proposition-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5043,6 +5115,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.10:theorem-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5108,6 +5181,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:2.10:theorem-about-surfaces-in-3-space",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5174,6 +5248,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:69:theorema-egregium",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5239,6 +5314,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:69:theorema-egregium",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5305,6 +5381,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:70:gauss-bonnet-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5370,6 +5447,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:70:gauss-bonnet-theorem",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5436,6 +5514,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:71:definition-about-geodesics",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5500,6 +5579,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:72:definition-about-geodesics",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5558,12 +5638,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A smooth curve γ : [a, b] →Σ is a geodesic if for every variation γs of γ with fixed end points we have: d ds s=0 E(γs) = 0 i.e. γ is a “critical point” of the energy functional on curves from γ(a) to γ(b). Suppose γ has image contained in the image of a parametrisation σ and we write γs(t) = σ(u(s, t), v(s, t)) FFF is Edu2 + 2Fdudv + Gdv2. R := E ˙u2 + 2F ˙u˙v + G˙v2 (E, F, G are functions of u(s, t), v(s, t)) where ˙u = ∂u ∂t , ˙v = ∂v ∂t . R depends on s E(γs) = Z b a Rdt ∂R ∂s = (Eu ˙u2 + 2Fu ˙u˙v + Gu ˙v2)∂u ∂s + (Ev ˙u2 + 2Fv ˙u˙v + Gv ˙v2)∂v ∂s + 2(E ˙u + F ˙v)∂˙u ∂s + 2(F ˙u + G˙v)∂˙v ∂s so d ds E(γs) = R b a ∂R ∂s dt Note. ∂˙u ∂s = ∂2u ∂s∂t, ∂˙v ∂s = ∂2v ∂s∂t, and we can integrate by parts and note ∂u ∂s , ∂v ∂s vanish at the end points of a and b. We get d ds s=0 E(γs) = Z b a \u0014 A∂u ∂s + B ∂v ∂s \u0015 dt (∗) where A = Eu ˙u2 + 2Fu ˙u˙v + Gu ˙v2 −2 d dt (E ˙u + F ˙v) B = Ev ˙u2 + 2Fv ˙u˙v + Gv ˙v2 −2 d dt (F ˙u + G˙v) Note that we have absolute freedom for choosing the “rotational vector field” W(t) = \u0012∂u ∂s (0, t), ∂v ∂s(0, t) \u0013 Going back to (∗) we see that γ is a geodesic if and only if A = B = 0. That is γ is a geodesic if and only if γ(t) = σ(u(t), v(t)), then we have the geodesic equations d dt (E ˙u + F ˙v) = 1 2(Eu ˙u2 + 2Fu ˙u˙v + Gu ˙v2) d dt (F ˙u + G˙v) = 1 2(Ev ˙u2 + 2Fv ˙u˙v + Gv ˙v2) Remarks (1) If W(t) with W(a) = W(b) = 0 then γs(t) = σ((u(t), v(t)) + sw(t)) for s small enough is a variation of γ with fixed and points and vertical field W. (2) Recall Q10 in Example Sheet 4 of IA Analysis: Z b a f(x)g(x)dx = 0 for all g : [a, b] →R, g(a) = g(b), then we had to prove that f ≡0. Start of lecture 15 Recall from last time the quadratic equations: (∗) ( d dt (E ˙u + F ˙v) = 1 2(Eu ˙u2 + 2Fu ˙u˙v + Gu ˙v2) d dt (F ˙u + G˙v) = 1 2(Ev ˙u2 + 2Fv ˙u˙v + Gv ˙v2) Probably the best way to think about these is via the Euler-Lagrange (E-L) equations of the Lagrangian: L(u, v, ˙u, ˙v) = 1 2(E ˙u2 + 2F ˙u˙v + G˙v2) (purely kinetic energy). Recall from Variational Principles that the (E-L) equations are: d dt ∂L ∂˙qi = ∂L ∂˙qi and here q1 = u, q2 = v. () = (∗)."
+              "text": "A smooth curve γ : [a, b] →Σ is a geodesic if for every variation γs of γ with fixed end points we have: d ds s=0 E(γs) = 0 i.e. γ is a “critical point” of the energy functional on curves from γ(a) to γ(b). Suppose γ has image contained in the image of a parametrisation σ and we write γs(t) = σ(u(s, t), v(s, t)) FFF is Edu2 + 2Fdudv + Gdv2. R := E ˙u2 + 2F ˙u˙v + G˙v2 (E, F, G are functions of u(s, t), v(s, t)) where ˙u = ∂u ∂t , ˙v = ∂v ∂t . R depends on s E(γs) = Z b a Rdt ∂R ∂s = (Eu ˙u2 + 2Fu ˙u˙v + Gu ˙v2)∂u ∂s + (Ev ˙u2 + 2Fv ˙u˙v + Gv ˙v2)∂v ∂s + 2(E ˙u + F ˙v)∂˙u ∂s + 2(F ˙u + G˙v)∂˙v ∂s so d ds E(γs) = R b a ∂R ∂s dt "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:73:definition-about-geodesics",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -5628,6 +5709,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.1:proposition-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5693,6 +5775,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.1:proposition-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5761,6 +5844,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.2:corollary-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5828,6 +5912,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.2:corollary-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -5896,6 +5981,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.3:corollary-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -5963,6 +6049,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.3:corollary-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6031,6 +6118,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.4:corollary-about-geodesics",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6098,6 +6186,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:3.4:corollary-about-geodesics",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6164,6 +6253,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.5:lemma-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6229,6 +6319,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:3.5:lemma-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6295,6 +6386,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.6:proposition-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6360,6 +6452,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.6:proposition-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6426,6 +6519,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.7:proposition-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -6491,6 +6585,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:3.7:proposition-about-geodesics",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -6622,6 +6717,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:84:riemannian-metric",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6680,12 +6776,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Given (V, g), ( ˜V , ˜g), we say that they are isometric if there exists a diffeomorphism f : V →˜V such that ∥Df|p(v)∥˜g = ∥v∥g ∀v ∈TpV = R2, ∀p ∈V (∗) This is equivalent to saying that f preserves the length of curves. Note. Dfp : TpV →Tf(p) ˜V . Let’s spell out this condition (∗) using g and ˜g. ∥Df|p(v)∥2 ˜g = (Df|pv)⊤˜gf(p)Df|pv = v⊤(Df|p)⊤˜gf(p)Df|pv = ∥v∥2 g = v⊤gv This holds for all v iff (Df|p)⊤˜gf(p)Df|p = g () Recall that () is exactly the transformation law from Lemma 2.3 (Lecture #9)."
+              "text": "Given (V, g), ( ˜V , ˜g), we say that they are isometric if there exists a diffeomorphism f : V →˜V such that ∥Df|p(v)∥˜g = ∥v∥g ∀v ∈TpV = R2, ∀p ∈V (∗) This is equivalent to saying that f preserves the length of curves. "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:85:definition-about-hyperbolic-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6750,6 +6847,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:86:riemannian-metric-on-a-surface",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -6944,6 +7042,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:4.1:proposition-about-hyperbolic-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7009,6 +7108,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:4.1:proposition-about-hyperbolic-surfaces",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7075,6 +7175,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:4.2:proposition-about-hyperbolic-surfaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7140,6 +7241,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Proposition:4.2:proposition-about-hyperbolic-surfaces",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7271,6 +7373,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:92:definition-about-hyperbolic-geometry",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -7335,6 +7438,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.3:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7400,6 +7504,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.3:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7466,6 +7571,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.4:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7531,6 +7637,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.4:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7597,6 +7704,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.5:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7662,6 +7770,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.5:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7730,6 +7839,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:4.6:corollary-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7797,6 +7907,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:4.6:corollary-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -7863,6 +7974,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:97:definition-about-hyperbolic-geometry",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -7927,6 +8039,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.7:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -7992,6 +8105,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.7:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8060,6 +8174,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:4.8:corollary-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8127,6 +8242,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:4.8:corollary-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8193,6 +8309,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:100:definition-about-hyperbolic-geometry",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8257,6 +8374,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.9:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8322,6 +8440,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.9:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8388,6 +8507,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:102:definition-about-hyperbolic-geometry",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8517,6 +8637,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.10:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -8582,6 +8703,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.10:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -8713,6 +8835,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:106:definition-about-hyperbolic-geometry",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8842,6 +8965,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:108:definition-about-hyperbolic-geometry",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
@@ -8906,6 +9030,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Definition:109:definition-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The definition is stated precisely",
@@ -8972,6 +9097,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:4.11:corollary-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9039,6 +9165,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Corollary:4.11:corollary-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9105,6 +9232,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.12:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9170,6 +9298,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.12:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9230,12 +9359,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For each g ≥2, there exists an abstract Riemannian metric on the compact orientable surface of genus g with curvature κ ≡−1 (locally isometric to H). Recall g is the number of holes, χ = 2 −2g. g = 0, round sphere, κ = 1. g = 1, torus, R2/Z2 curvature κ ≡0. Sketch proof. This will be an outline of the key points. Recall that: Analogously, a 4g-gon with side labels a1b1a−1 1 b−1 1 a2b2a−1 2 b−1 . . . agbga−1 g b−1 g would give (after gluing) an orientable surface Σg of genus g."
+              "text": "For each g ≥2, there exists an abstract Riemannian metric on the compact orientable surface of genus g with curvature κ ≡−1 (locally isometric to H). Recall g is the number of holes, χ = 2 −2g. g = 0, round sphere, κ = 1. g = 1, torus, R2/Z2 curvature κ ≡0. Sketch "
             }
           ]
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.13:theorem-about-hyperbolic-geometry",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9301,6 +9431,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:4.13:theorem-about-hyperbolic-geometry",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9497,6 +9628,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.14:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9562,6 +9694,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Lemma:4.14:lemma-about-hyperbolic-geometry",
       "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9628,6 +9761,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.1:local-gauss-bonnet",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9693,6 +9827,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.1:local-gauss-bonnet",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -9759,6 +9894,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.2:global-gauss-bonnet",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -9824,6 +9960,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.2:global-gauss-bonnet",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
@@ -10020,6 +10157,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.3:theorem-about-further-topics",
       "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
@@ -10085,6 +10223,7 @@
         }
       ],
       "answerFormat": "latex-mixed",
+      "formalResultKey": "Theorem:5.3:theorem-about-further-topics",
       "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",

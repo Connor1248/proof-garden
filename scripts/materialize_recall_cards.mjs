@@ -48,6 +48,117 @@ function isCounterexample(item) { return item.kind === 'Example' && /counterexam
 function blockText(block) {
   return (block?.parts || []).map(part => part.kind === 'math' ? ` ${part.latex || ''} ` : part.text || '').join('');
 }
+const formalHeadingPattern = /\b(Definition|Theorem|Lemma|Proposition|Corollary|Claim)\s+(\d+(?:\.\d+)*)(?:\s*\(([^)\n]{2,180})\))?\s*:/gi;
+function itemText(item) {
+  if (item.text || item.statement) return String(item.text || item.statement);
+  return (item.blocks || item.statementBlocks || []).map(blockText).join('\n');
+}
+function formalResultKey(kind, number, name = '') {
+  const cleanName = String(name || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return `${kind}:${number}:${cleanName}`;
+}
+function compactNumber(value = '') { return String(value).replace(/[^0-9]/g, ''); }
+function formalSections(item) {
+  const source = itemText(item);
+  const matches = [...source.matchAll(formalHeadingPattern)];
+  return matches.map((match, index) => {
+    const nextStart = matches[index + 1]?.index ?? source.length;
+    const segment = source.slice(match.index, nextStart).trim();
+    const labelEnd = match.index + match[0].length;
+    const body = source.slice(labelEnd, nextStart).trim();
+    const proofMatch = body.search(/\bProof(?:\s*\([^)]*\))?\s*(?:[.:]|$)/i);
+    const contextMatch = body.search(/\b(?:Intuition|Warning|Remark|Note|Example)\s*(?:[.:]|$)/i);
+    const stopAt = [proofMatch, contextMatch].filter(index => index >= 0).sort((a, b) => a - b)[0] ?? body.length;
+    const statement = body.slice(0, stopAt)
+      .replace(/\s+/g, ' ').trim();
+    const proof = proofMatch >= 0 ? body.slice(proofMatch).replace(/\s+/g, ' ').trim() : '';
+    const heading = {
+      kind: match[1].replace(/^./, char => char.toUpperCase()),
+      number: match[2],
+      name: (match[3] || '').trim(),
+      statement,
+      proof,
+      segment,
+      key: formalResultKey(match[1].replace(/^./, char => char.toUpperCase()), match[2], (match[3] || '').trim())
+    };
+    return heading;
+  });
+}
+function sectionScore(item, section) {
+  if (item.kind !== section.kind) return -1;
+  const titleTerms = unique(terms(item.title || '')).filter(term => term.length > 3);
+  const nameTerms = unique(terms(section.name || '')).filter(term => term.length > 3);
+  const overlap = nameTerms.filter(term => titleTerms.includes(term)).length;
+  const nameScore = nameTerms.length ? overlap / nameTerms.length : 0;
+  const numberMatch = compactNumber(item.number) && compactNumber(item.number) === compactNumber(section.number);
+  if (numberMatch) return 9 + nameScore;
+  if (nameTerms.length && nameScore >= 0.5) return 5 + nameScore + (overlap === nameTerms.length && titleTerms.length <= nameTerms.length + 1 ? 2 : 0);
+  if (!nameTerms.length && numberMatch && formalSections(item).length === 1) return 3;
+  return -1;
+}
+function matchingFormalSection(item) {
+  const sections = formalSections(item);
+  if (!sections.length) return null;
+  return sections.map(section => ({section, score: sectionScore(item, section)}))
+    .sort((a, b) => b.score - a.score)[0]?.score >= 0
+    ? sections.map(section => ({section, score: sectionScore(item, section)})).sort((a, b) => b.score - a.score)[0].section
+    : null;
+}
+function formalItemMatchesHeading(item, heading) {
+  if (!formalKinds.has(item.kind) || item.kind !== heading.kind) return false;
+  const sections = formalSections(item);
+  const titleTerms = unique(terms(item.title || '')).filter(term => term.length > 3);
+  const nameTerms = unique(terms(heading.name || '')).filter(term => term.length > 3);
+  const overlap = nameTerms.filter(term => titleTerms.includes(term)).length;
+  const nameScore = nameTerms.length ? overlap / nameTerms.length : 0;
+  const numberMatch = compactNumber(item.number) && compactNumber(item.number) === compactNumber(heading.number);
+  if (!sections.length) {
+    const specificSource = /^(?:formal|note)-/i.test(item.id || '');
+    return specificSource && (numberMatch || (nameTerms.length && overlap === nameTerms.length));
+  }
+  if (sections.some(section => section.key === heading.key)) return true;
+  if (nameTerms.length && nameScore >= 0.5) return true;
+  if (!nameTerms.length && numberMatch && sections.length === 1) return true;
+  if (numberMatch && nameScore >= 0.25) return true;
+  return false;
+}
+function extractFormalHeadings(entries) {
+  const byKey = new Map();
+  for (const item of entries) {
+    for (const section of formalSections(item)) {
+      if (/^(?:[ivx]+|[a-z])$/i.test(section.name.trim())) continue;
+      const existing = byKey.get(section.key);
+      if (!existing || section.segment.length > existing.segment.length) byKey.set(section.key, {...section, parent: item});
+    }
+  }
+  return [...byKey.values()];
+}
+function derivedFormalItem(heading) {
+  const parent = heading.parent;
+  const nameSlug = (heading.name || 'statement').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70);
+  const numberSlug = heading.number.replace(/\./g, '-');
+  const statement = heading.statement || heading.segment;
+  return {
+    id: `${parent.id}--formal-${heading.kind.toLowerCase()}-${numberSlug}-${nameSlug}`,
+    sourceId: parent.id,
+    parentSourceId: parent.id,
+    sourceIds: [parent.id],
+    kind: heading.kind,
+    number: heading.number,
+    title: heading.name || `${heading.kind} ${heading.number}`,
+    statement,
+    text: heading.segment,
+    blocks: paragraph(statement),
+    statementBlocks: paragraph(statement),
+    proofBlocks: heading.proof ? paragraph(heading.proof) : [],
+    page: parent.page,
+    endPage: parent.endPage,
+    formalResultKey: heading.key,
+    formalSection: heading,
+    proofNote: heading.proof ? undefined : 'The source notes do not contain a captured proof for this result; reconstruct it from the hypotheses and linked notes.'
+  };
+}
 function cleanBlock(block) {
   if (!block) return null;
   if (block.kind === 'math') return {kind: 'math', latex: block.latex || '', display: Boolean(block.display)};
@@ -118,16 +229,17 @@ function compactBlocks(sourceBlocks = [], maxChars = 2400, options = {}) {
 }
 function compactStatementBlocks(item) {
   const sourceBlocks = item.statementBlocks?.length ? item.statementBlocks : item.blocks || [];
-  const marker = /\b(?:Intuition|Warning|Remark|Note|Example|Proof)\s*:/i;
+  const marker = /\b(?:Intuition|Warning|Remark|Note|Example|Proof)(?:\s*\([^)]*\))?\s*(?:[:.]|$)/i;
+  const budget = 1600;
   const result = [];
   let stopped = false;
   for (const block of sourceBlocks) {
     if (stopped) break;
     const text = blockText(block);
-    const clipped = clippedBlock(block, 2400, marker);
+    const clipped = clippedBlock(block, budget, marker);
     if (clipped) result.push(clipped);
     if (marker.test(text)) stopped = true;
-    if (blockSize(result) >= 2400) break;
+    if (blockSize(result) >= budget) break;
   }
   if (result.length) return result;
   return paragraph(item.statement || item.text || '');
@@ -149,20 +261,40 @@ function proofSkeletonBlocks(item) {
     ...Array.from({length: Math.min(2, cleaned.length)}, (_, index) => cleaned.length - 1 - index)
   ]).map(Number).sort((a, b) => a - b);
   const selected = indexes.map(index => cleaned[index]).filter(Boolean);
-  return compactBlocks(selected, 1800, {headCount: Math.min(4, selected.length), tailCount: Math.min(2, selected.length)});
+  return compactBlocks(selected, 1500, {headCount: Math.min(3, selected.length), tailCount: Math.min(1, selected.length)});
+}
+function conciseDefinitionText(item, sectionText) {
+  const direct = String(item.statement || '').replace(/\s+/g, ' ').trim();
+  let text = direct && direct.length < String(sectionText || '').length ? direct : String(sectionText || '').replace(/\s+/g, ' ').trim();
+  const boundary = text.search(/\b(?:So a|This does|This also|This means|Remark|Example|Proof)\b/i);
+  if (boundary > 80) text = text.slice(0, boundary).trim();
+  return text;
 }
 function sourceBlocksFor(item, role) {
   if (role === 'proof') return item.proofBlocks?.length ? item.proofBlocks : item.blocks || item.statementBlocks || [];
   return item.statementBlocks?.length ? item.statementBlocks : item.blocks || [];
 }
 function answerBlocks(item, role) {
+  if (item.formalSection) {
+    if (role === 'proof') return item.formalSection.proof
+      ? compactBlocks(paragraph(item.formalSection.proof), 1500, {headCount: 1, tailCount: 1})
+      : proofSkeletonBlocks(item);
+    if (item.formalSection.statement) {
+      const statement = role === 'definition'
+        ? conciseDefinitionText(item, item.formalSection.statement)
+        : item.formalSection.statement;
+      return compactBlocks(paragraph(statement), 1800, {headCount: 1, tailCount: 1});
+    }
+  }
   if (role === 'proof') return proofSkeletonBlocks(item);
   if (formalKinds.has(item.kind)) return compactStatementBlocks(item);
-  return compactBlocks(item.blocks || item.statementBlocks || [], 2400, {headCount: 3, tailCount: 1});
+  return compactBlocks(item.blocks || item.statementBlocks || [], 1500, {headCount: 2, tailCount: 1});
 }
 function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suffix = 'recall', sourceIds = [item.id], parentResultIds = []) {
   const title = item.title || item.number || 'this topic';
-  const editorialAnswer = suffix === 'proof' ? editorialProofs[course.id]?.[item.id] : null;
+  const editorialAnswer = suffix === 'proof'
+    ? editorialProofs[course.id]?.[item.id] || editorialProofs[course.id]?.[item.parentSourceId]
+    : null;
   let prompt;
   if (role === 'definition') prompt = `State the definition “${title}” precisely, including every condition and piece of notation.`;
   else if (role === 'proof') prompt = `Prove “${title}” from memory. State the starting definitions or known results, the decisive intermediate claim, and where each hypothesis is used.`;
@@ -176,7 +308,7 @@ function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suf
   const difficulty = role === 'definition' ? 2 : role === 'proof' ? 4 : role === 'worked-example' || role === 'counterexample' ? 3 : 3;
   return {
     id: `${item.id}--${suffix}`,
-    sourceId: item.id,
+    sourceId: item.sourceId || item.id,
     sourceIds: unique(sourceIds),
     parentResultIds: unique(parentResultIds),
     title,
@@ -194,6 +326,8 @@ function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suf
         : {};
     })()),
     answerFormat: 'latex-mixed',
+    ...(item.formalResultKey ? {formalResultKey: item.formalResultKey} : {}),
+    ...(item.parentSourceId ? {derivedFromSourceId: item.parentSourceId} : {}),
     proofNote: editorialAnswer ? 'Editorial proof skeleton added because the source notes did not include a captured proof.' : item.proofNote,
     rubric: rubric(role),
     commonErrorTags: errorsByRole[role] || errorsByRole['exam-application'],
@@ -221,15 +355,34 @@ for (const course of courses) {
     if (existing) sourceAliases.get(existing.id).push(item.id);
     else { seenContent.set(entryKey(item), item); sourceAliases.set(item.id, [item.id]); uniqueEntries.push(item); }
   }
+  const extractedHeadings = extractFormalHeadings(distinctIds);
+  const coveredHeadingKeys = new Set(extractedHeadings
+    .filter(heading => distinctIds.some(item => item !== heading.parent && formalItemMatchesHeading(item, heading)))
+    .map(heading => heading.key));
+  const derivedEntries = extractedHeadings
+    .filter(heading => !coveredHeadingKeys.has(heading.key))
+    .map(derivedFormalItem);
   const cards = [];
   const previousFormalByChapter = new Map();
-  for (const item of uniqueEntries) {
+  for (const item of [...uniqueEntries, ...derivedEntries]) {
     const chapterIndex = (data.chapters || []).findIndex(chapter => item.page >= chapter.range[0] && item.page <= chapter.range[1]);
     const chapter = data.chapters[Math.max(0, chapterIndex)];
     const role = formalKinds.has(item.kind) ? formalRole(item) : item.kind === 'Method' ? 'method' : item.kind === 'Derivation' ? 'derivation' : item.kind === 'Example' ? 'worked-example' : 'exam-application';
-    const sourceIds = sourceAliases.get(item.id) || [item.id];
+    const sourceIds = item.sourceIds || sourceAliases.get(item.id) || [item.id];
     const previousFormal = previousFormalByChapter.get(chapter?.id || 'unmapped');
-    const parentResultIds = item.kind === 'Corollary' && previousFormal ? [previousFormal.id] : [];
+    const parentResultIds = item.kind === 'Corollary'
+      ? item.parentSourceId ? [item.parentSourceId] : previousFormal ? [previousFormal.id] : []
+      : [];
+    const formalSection = item.formalSection || matchingFormalSection(item);
+    if (formalSection) item.formalSection = formalSection;
+    if (formalSection && !item.formalResultKey) item.formalResultKey = formalSection.key;
+    if (formalKinds.has(item.kind) && !item.formalResultKey) {
+      const matchingHeading = extractedHeadings
+        .filter(heading => formalItemMatchesHeading(item, heading))
+        .sort((a, b) => (sectionScore(item, b) - sectionScore(item, a)) || (a.key.length - b.key.length))[0];
+      if (matchingHeading) item.formalResultKey = matchingHeading.key;
+      else if (item.number) item.formalResultKey = formalResultKey(item.kind, item.number, item.title || '');
+    }
     cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, role, 'recall', sourceIds, parentResultIds));
     if (proofKinds.has(item.kind)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'proof', 'proof', sourceIds, parentResultIds));
     if (isCounterexample(item)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'counterexample', 'counterexample', sourceIds, parentResultIds));
