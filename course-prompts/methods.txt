@@ -3,8 +3,7 @@ PROOF GARDEN RECALL-CARD GENERATION PROMPT
 COURSE_ID: methods
 COURSE_TITLE: Methods
 REQUIRED_NOTES_PDF: attach the Methods lecture-notes PDF.
-REQUIRED_SOURCE_INVENTORY: attach methods.json, containing the exact sourceId, title, kind and page for every item, example, method and derivation.
-OPTIONAL_EXAM_INPUT: attach the Methods section from past-questions.json.
+REQUIRED_PAST_QUESTIONS: attach the Methods past-question PDFs or a text/JSON export of the relevant past questions.
 
 VALID CHAPTER MAP:
 - fourier-series | Fourier Series | pages 4-15
@@ -15,10 +14,10 @@ VALID CHAPTER MAP:
 - unbounded-pdes | PDEs on Unbounded Domains | pages 77-102
 
 TASK:
-Read the complete PDF and return one complete JSON manifest containing all exam-relevant recall cards for this course. Do not return one card at a time and do not return explanatory prose. The output must be suitable for saving as recall-cards/methods.json.
+Read only the attached notes PDF and past-question material. Build your own source index from the notes while reading them. Return one complete JSON manifest containing all exam-relevant recall cards for this course. Do not request or assume any original course JSON. Do not return one card at a time or explanatory prose.
 
 OUTPUT RULES:
-The root object must contain version 4, source "explicit-static", courseId "methods", and cards. Every card must use an exact sourceId from the supplied inventory and an exact chapterId from the map above. Set outcomeId to methods:<chapterId>.
+The root object must contain version 4, source "pdf-and-past-questions", courseId "methods", and cards. Create a deterministic sourceId for each notes item using its page and a short slug, for example source-page-12-fundamental-theorem. Also include sourceTitle and sourceKind on every card. Use an exact chapterId from the map above and set outcomeId to methods:<chapterId>. Keep sourcePage, sourceTitle and sourceKind consistent across cards referring to the same notes item.
 
 Each card must contain: id, sourceId, sourceIds, parentResultIds, title, kind, cardType, recallRole, responseType, prompt, answerBlocks, answerFormat, formalResultKey, proofNote, rubric, commonErrorTags, difficulty, expectedSeconds, outcomeId, outcomeLabel, prerequisiteIds, examQuestionLinks, sourcePage and chapterId.
 
@@ -28,6 +27,6 @@ Cards must be atomic and exam-shaped. Split long source passages into multiple c
 
 Use answerFormat "latex-mixed". Put all mathematics in valid LaTeX inside answerBlocks using latex fields. Use concise answers: definitions 1-3 sentences, proof skeletons 3-8 steps, derivations only for decisive transformations, and methods 4-8 steps.
 
-Every card needs a 2-5 point rubric, relevant error tags, difficulty 1-5, expectedSeconds, prerequisiteIds and an examQuestionLinks entry when supported by the supplied exam data. Never invent source IDs, syllabus claims or past-paper links. If the PDF is ambiguous, mark editorialReview true rather than guessing.
+Every card needs a 2-5 point rubric, relevant error tags, difficulty 1-5, expectedSeconds, prerequisiteIds and an examQuestionLinks entry when supported by the attached past questions. Never invent past-paper links. Derive question links only from the attached material. If the PDF is ambiguous, mark editorialReview true rather than guessing. This is a source-resolvable draft manifest: the website import step will map sourcePage/sourceTitle/sourceKind to its internal source IDs.
 
 Before returning the JSON, check that IDs are unique, source links resolve, sourcePage falls inside chapterId, every source has a statement card, every formal result has an individual statement card and proof card where appropriate, and no model answer is a page extract. If the response limit is too small, return numbered JSON parts with the same root metadata and non-overlapping cards.
