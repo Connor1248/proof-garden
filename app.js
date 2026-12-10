@@ -815,7 +815,7 @@ function home() {
   $('.two-col').insertAdjacentHTML('beforebegin', `<section class="past-home-panel"><div><span class="eyebrow green">DAILY TRIPOS PRACTICE</span><h2>Two questions for today</h2><p>One short question to warm up and one longer question to stretch your method.</p></div><div class="past-home-prompts">${dailyCards || '<p>No past questions have been indexed for this course yet.</p>'}</div><button class="text-button" id="past-questions-home">Open question log →</button></section>`);
   $('#past-questions-home')?.addEventListener('click', () => goto('past-questions'));
   $('#continue')?.addEventListener('click', () => goto('learn',{chapter:firstChapter.id,page:firstChapter.range[0]}));
-  $('#start')?.addEventListener('click', () => goto('review')); $('#practice')?.addEventListener('click', () => goto('review'));
+  // Recall entry points use the delegated route listener above so they remain usable during a late account/data refresh.
   $('#browse')?.addEventListener('click', () => goto('results'));
   $('#all-chapters')?.addEventListener('click', () => goto('learn',{chapter:firstChapter.id,page:firstChapter.range[0]}));
   document.querySelectorAll('[data-open-ch]').forEach(button => button.onclick = () => {const item=chapter(button.dataset.openCh);if(canOpenChapter(item.id))goto('learn',{chapter:item.id,page:item.range[0]});});
@@ -1435,7 +1435,12 @@ function render() {
 }
 
 window.addEventListener('message', event => { if (event.origin !== location.origin || event.data?.type !== 'pg-page-size') return; const frame = [...document.querySelectorAll('.typeset-viewer')].find(item => item.contentWindow === event.source); if (frame && Number.isFinite(event.data.height)) frame.style.height = `${Math.ceil(event.data.height)}px`; });
-document.querySelectorAll('.nav-item').forEach(button => button.onclick = () => goto(button.dataset.view));
+document.addEventListener('click', event => {
+  const target = event.target.closest('.nav-item[data-view], #start, #practice');
+  if (!target || target.disabled) return;
+  event.preventDefault();
+  goto(target.dataset.view || 'review');
+});
 $('#brand-home').onclick = event => { event.preventDefault(); goto('roadmap'); };
 $('#menu-toggle').onclick = () => $('#sidebar').classList.contains('open') ? closeSidebar({focus:true}) : openSidebar();
 document.addEventListener('keydown', event => {
