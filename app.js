@@ -353,7 +353,12 @@ function pickRecallSet(ready) {
   groups.forEach(items => items.sort((a, b) => rank(b) - rank(a)));
   const chosen = [];
   while ([...groups.values()].some(items => items.length)) {
-    const round = [...groups.entries()].sort(([, a], [, b]) => (rank(b[0]) - rank(a[0])));
+    // Empty groups remain in the map after shorter outcome queues are drained.
+    // Exclude them before ranking the next round; otherwise rank(undefined)
+    // crashes mixed-course review as soon as outcomes have different sizes.
+    const round = [...groups.entries()]
+      .filter(([, items]) => items.length)
+      .sort(([, a], [, b]) => (rank(b[0]) - rank(a[0])));
     for (const [, items] of round) if (items.length) chosen.push(items.shift());
   }
   return chosen;
