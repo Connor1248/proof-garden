@@ -6,27 +6,47 @@ import {normalizeCourseData, RECALL_VERSION, RECALL_ROLES, RESPONSE_TYPES} from 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'courses.json'), 'utf8'));
 const pastQuestions = JSON.parse(fs.readFileSync(path.join(root, 'past-questions.json'), 'utf8'));
+const formalKinds = new Set(['Definition', 'Theorem', 'Lemma', 'Proposition', 'Corollary', 'Claim']);
+const proofKinds = new Set(['Theorem', 'Lemma', 'Proposition', 'Corollary', 'Claim']);
 const errors = [];
+const warnings = [];
 const summary = [];
 
 for (const course of catalog) {
   const raw = JSON.parse(fs.readFileSync(path.join(root, course.data), 'utf8'));
-  const rows = pastQuestions[course.id] || [];
-  const data = normalizeCourseData(raw, course, rows);
+  const manifestPath = path.join(root, 'recall-cards', `${course.id}.json`);
+  if (!fs.existsSync(manifestPath)) { errors.push(`${course.id}: missing explicit manifest`); continue; }
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  if (manifest.source !== 'explicit-static') errors.push(`${course.id}: manifest is not marked explicit-static`);
+  const data = normalizeCourseData(raw, course, pastQuestions[course.id] || [], manifest.cards);
+  const sourceEntries = [...(raw.items || []), ...(raw.examples || []), ...(raw.methods || []), ...(raw.derivations || [])];
+  const sourceIds = new Set(sourceEntries.map(item => item.id));
+  const cardsBySource = new Map();
   const ids = new Set();
-  for (const card of data.recallCards || []) {
+  for (const card of data.recallCards) {
     if (ids.has(card.id)) errors.push(`${course.id}: duplicate card id ${card.id}`);
     ids.add(card.id);
-    if (card.recallVersion !== RECALL_VERSION) errors.push(`${course.id}:${card.id}: incorrect recall version`);
+    if (!sourceIds.has(card.sourceId)) errors.push(`${course.id}:${card.id}: missing source ${card.sourceId}`);
     if (!RECALL_ROLES.includes(card.recallRole)) errors.push(`${course.id}:${card.id}: invalid role ${card.recallRole}`);
     if (!RESPONSE_TYPES.includes(card.responseType)) errors.push(`${course.id}:${card.id}: invalid response type ${card.responseType}`);
-    if (!card.recallPrompt || !card.rubric?.length) errors.push(`${course.id}:${card.id}: missing prompt or rubric`);
+    if (!card.prompt || !card.rubric?.length || !card.answerBlocks?.length) errors.push(`${course.id}:${card.id}: missing explicit prompt, model answer, or rubric`);
     if (!card.outcomeId || !card.outcomeLabel) errors.push(`${course.id}:${card.id}: missing outcome link`);
     if (!data.chapters.some(chapter => card.page >= chapter.range[0] && card.page <= chapter.range[1])) errors.push(`${course.id}:${card.id}: unmapped chapter`);
-    for (const prerequisite of card.prerequisiteIds || []) if (!prerequisite.startsWith(`${course.id}:`)) errors.push(`${course.id}:${card.id}: invalid prerequisite ${prerequisite}`);
+    const rows = cardsBySource.get(card.sourceId) || [];
+    rows.push(card);
+    cardsBySource.set(card.sourceId, rows);
+    if (card.quality?.flags?.length) warnings.push(`${course.id}:${card.id}: ${card.quality.flags.join(', ')}`);
   }
-  summary.push({id: course.id, cards: data.recallCards.length, outcomes: new Set(data.recallCards.map(card => card.outcomeId)).size, linkedExamCards: data.recallCards.filter(card => card.examQuestionLinks?.length).length});
+  for (const source of sourceEntries) {
+    const rows = cardsBySource.get(source.id) || [];
+    if (!rows.some(card => card.cardType === 'statement')) errors.push(`${course.id}:${source.id}: missing explicit statement card`);
+    if (proofKinds.has(source.kind) && !rows.some(card => card.cardType === 'proof')) errors.push(`${course.id}:${source.id}: missing explicit proof card`);
+  }
+  const formal = sourceEntries.filter(item => formalKinds.has(item.kind));
+  const proofCards = data.recallCards.filter(card => card.cardType === 'proof');
+  const proofGaps = proofCards.filter(card => card.proofStatus === 'source-proof-missing').length;
+  summary.push({id: course.id, sourceEntries: sourceEntries.length, explicitCards: data.recallCards.length, formalResults: formal.length, proofCards: proofCards.length, proofAnswersFromSource: proofCards.length - proofGaps, proofEditorialGaps: proofGaps, counterexamples: data.recallCards.filter(card => card.cardType === 'counterexample').length});
 }
 
-console.log(JSON.stringify({version: RECALL_VERSION, courses: summary, errors}, null, 2));
+console.log(JSON.stringify({version: RECALL_VERSION, courses: summary, errors, warnings}, null, 2));
 if (errors.length) process.exitCode = 1;

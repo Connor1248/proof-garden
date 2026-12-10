@@ -7,6 +7,6 @@ await Promise.all([
   build({ entryPoints: ['app.js'], bundle: true, format: 'esm', outfile: 'dist/app.js' }),
   ...[
     'index.html', 'styles.css', 'assets', 'courses.json', 'example-sheets.json',
-    'chapter-sections.json', 'past-questions.json', ...courses.map(course => course.data)
+    'chapter-sections.json', 'past-questions.json', 'recall-cards', ...courses.map(course => course.data)
   ].map(file => cp(file, `dist/${file}`, { recursive: true }))
 ]);

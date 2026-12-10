@@ -38,7 +38,7 @@ const $ = (selector, element = document) => element.querySelector(selector);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const unique = values => [...new Set((values || []).filter(Boolean))];
 const chapter = id => state.data.chapters.find(item => item.id === id);
-const entries = () => state.data.recallCards || [...state.data.items, ...(state.data.examples || []), ...(state.data.methods || []), ...(state.data.derivations || [])];
+const entries = () => state.data.recallCards || [];
 const storageKey = name => `proof-garden:${state.courseId}:${name}`;
 const pdfURL = page => `${state.data.course.source}#page=${page}&view=FitH`;
 const safeText = value => esc(value || '').replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" target="_blank" rel="noreferrer">$1</a>');
@@ -118,11 +118,16 @@ function ensureRecallMigration(courseId) {
   const version = Number(getStudyItem(`${base}:recall-version`) || 0);
   if (version >= RECALL_VERSION) return false;
   const legacy = {
+    previousVersion: version || 1,
     progress: readStorage(`${base}:progress`),
     schedule: readStorage(`${base}:schedule`),
-    mistakes: readStorage(`${base}:mistakes`)
+    mistakes: readStorage(`${base}:mistakes`),
+    versionedProgress: version > 1 ? readStorage(`${base}:recall-v${version}-progress`) : {},
+    versionedSchedule: version > 1 ? readStorage(`${base}:recall-v${version}-schedule`) : {},
+    versionedMistakes: version > 1 ? readStorage(`${base}:recall-v${version}-mistakes`) : {},
+    versionedHistory: version > 1 ? readStorage(`${base}:recall-v${version}-history`) : []
   };
-  if (Object.values(legacy).some(value => Object.keys(value).length)) {
+  if ([legacy.progress, legacy.schedule, legacy.mistakes, legacy.versionedProgress, legacy.versionedSchedule, legacy.versionedMistakes, legacy.versionedHistory].some(value => Object.keys(value).length)) {
     setStudyItem(`${base}:legacy-recall-v1`, {archivedAt: Date.now(), ...legacy});
   }
   setStudyItem(`${base}:recall-v${RECALL_VERSION}-progress`, {});
@@ -372,10 +377,11 @@ function loadCourseStudy() {
 async function loadCourse(id, {syncUrl = true} = {}) {
   const course = state.catalog.find(item => item.id === id);
   if (!course) return;
-  const response = await fetch(course.data);
+  const [response, cardsResponse] = await Promise.all([fetch(course.data), fetch(`recall-cards/${encodeURIComponent(course.id)}.json`)]);
   if (!response.ok) throw new Error(`Could not load ${course.title}`);
-  const rawData = await response.json();
-  state.data = normalizeCourseData(rawData, course, pastQuestionRowsForCourse(course.id));
+  if (!cardsResponse.ok) throw new Error(`Missing explicit recall-card manifest for ${course.title}`);
+  const [rawData, authoredCards] = await Promise.all([response.json(), cardsResponse.json()]);
+  state.data = normalizeCourseData(rawData, course, pastQuestionRowsForCourse(course.id), authoredCards.cards);
   state.allCourseData[course.id] = state.data;
   state.courseId = course.id;
   loadCourseStudy();
@@ -888,10 +894,11 @@ function roadmap() {
 async function loadAllCourseData() {
   await Promise.all(state.catalog.map(async course => {
     if (state.allCourseData[course.id]) return;
-    const response = await fetch(course.data);
+    const [response, cardsResponse] = await Promise.all([fetch(course.data), fetch(`recall-cards/${encodeURIComponent(course.id)}.json`)]);
     if (!response.ok) throw new Error(`Could not load ${course.title}`);
-    const raw = await response.json();
-    state.allCourseData[course.id] = normalizeCourseData(raw, course, pastQuestionRowsForCourse(course.id));
+    if (!cardsResponse.ok) throw new Error(`Missing explicit recall-card manifest for ${course.title}`);
+    const [raw, authoredCards] = await Promise.all([response.json(), cardsResponse.json()]);
+    state.allCourseData[course.id] = normalizeCourseData(raw, course, pastQuestionRowsForCourse(course.id), authoredCards.cards);
     ensureRecallMigration(course.id);
   }));
 }
@@ -1170,9 +1177,9 @@ function customSession() {
   if (state.courseSession?.length) {
     const item=entries().find(entry=>entry.id===state.courseSession[state.courseSessionIndex]);
     if (!item) {state.courseSession=null;return customSession();}
-    const owner=chapterForItem(item), prompt=item.kind==='Method'?'Can you reconstruct the steps and explain why they work?':item.kind==='Derivation'?'Can you reproduce the derivation and justify its key steps?':item.kind==='Example'?'Can you work through the example again without looking?':item.kind==='Definition'?'Can you state the definition precisely and explain its conditions?':item.proofBlocks?.length?'Can you state the result and reconstruct its proof?':'Can you state the result and explain why it matters?';
-    const title=item.recallCue||item.title, blocks=['Method','Example','Derivation'].includes(item.kind)?(item.blocks||[]):(item.statementBlocks||item.blocks||[]);
-    const hasProof=['Definition','Theorem','Lemma','Proposition','Corollary'].includes(item.kind)&&(item.proofBlocks||[]).length>0;
+    const owner=chapterForItem(item), prompt=item.recallPrompt || 'Authored prompt missing — this card is excluded from normal review until corrected.';
+    const title=item.title||item.recallCue, blocks=item.answerBlocks?.length?item.answerBlocks:item.cardType==='proof'?((item.proofBlocks||[]).length?item.proofBlocks:(item.blocks||item.statementBlocks||[])):['Method','Example','Derivation'].includes(item.kind)?(item.blocks||[]):(item.statementBlocks||item.blocks||[]);
+    const hasProof=item.cardType!=='proof'&&['Theorem','Lemma','Proposition','Corollary','Claim'].includes(item.kind)&&(item.proofBlocks||[]).length>0;
     const hasSupplement=(item.supplementBlocks||[]).length>0;
     root.innerHTML=`<div class="learn-head"><div><span class="eyebrow green">CUSTOM SESSION · ${esc(state.data.course.title.toUpperCase())}</span><h1>Practice selected cards</h1><p>No cards in this session enter the due queue or change their review intervals.</p></div><button class="secondary-button" id="end-course-session">End session</button></div><article class="recall-card custom-course-session-card"><div class="custom-study-meta"><span>${esc(item.kind.toUpperCase())} · CUSTOM SESSION</span><span>${state.courseSessionIndex+1} / ${state.courseSession.length}</span></div><h2>${esc(title)}<br><small style="font:12px var(--sans);color:#777c72">${prompt}</small></h2>${state.courseSessionShowAnswer?`<div class="flashcard-answer"><section class="statement-block"><h3>${item.kind==='Method'?'Method guide':item.kind==='Derivation'?'Derivation':item.kind==='Example'?'Worked example':'Statement'}</h3>${renderBlocks(blocks)}${['Method','Example','Derivation','Definition'].includes(item.kind)?'':`<p class="answer-status">${esc(item.proofNote||'')}</p>`}</section>${hasProof?`<details class="proof-reveal"><summary>Reveal source proof</summary>${renderBlocks(item.proofBlocks)}</details>`:''}${hasSupplement?`<details class="proof-reveal supplement-reveal"><summary>Supplementary proof</summary>${renderBlocks(item.supplementBlocks)}</details>`:''}<a class="source-link" href="${esc(state.data.course.source)}#page=${item.page}&view=FitH" target="_blank">Source PDF page ${item.page} ↗</a></div>`:''}<div class="recall-controls">${state.courseSessionShowAnswer?'<button class="custom-session-result" data-session-result="miss">Need another look</button><button class="custom-session-result known" data-session-result="known">I recalled it</button>':'<button class="show-answer" id="reveal-course-session">I’ve tried it · reveal answer <small>+5 XP</small></button>'}<button class="text-button" id="revisit-session-topic">${esc(owner?.name||'Topic')} · open notes</button></div><p class="custom-session-note">Your answers here do not change course review progress or scheduling.</p></article>`;
     $('#end-course-session').onclick=()=>{state.courseSession=null;state.courseSessionShowAnswer=false;customSession();};
@@ -1236,71 +1243,6 @@ function sheets() {
   document.querySelectorAll('[data-sheet-chapter]').forEach(button => button.onclick = () => {
     const item = chapter(button.dataset.sheetChapter);
     if (item && canOpenChapter(item.id)) goto('learn', {chapter:item.id, page:item.range[0]});
-  });
-}
-
-function legacyReview() {
-  if (!state.recall.length) {
-    const now = Date.now();
-    const pauseNewCards = examDaysRemaining() !== null && examDaysRemaining() <= 5;
-    const eligible = unlockedEntries().filter(item => !pauseNewCards || schedule[item.id]);
-    if (!eligible.length) {
-      const nextChapter = state.data.chapters.find(ch => canOpenChapter(ch.id));
-      root.innerHTML = `<div class="recall-wrap"><div class="recall-intro"><span class="eyebrow green">READ TO UNLOCK</span><h1>Your recall path starts with a chapter.</h1><p>Read the first available chapter to unlock its cards. Each finished chapter adds its cards to continuous review.</p><button class="primary-button" id="read-first">Read ${esc(nextChapter?.name || 'the next chapter')} →</button></div></div>`;
-      $('#read-first').onclick = () => nextChapter && goto('learn', {chapter:nextChapter.id,page:nextChapter.range[0]}); return;
-    }
-    const ready = eligible.filter(item => !schedule[item.id] || schedule[item.id].due <= now);
-    state.recall = pickRecallSet(ready);
-    if (!state.recall.length) {
-      const dueDates = eligible.map(item => schedule[item.id]?.due || Infinity).filter(time => time > now);
-      const next = dueDates.length ? new Date(Math.min(...dueDates)).toLocaleString() : 'later';
-      root.innerHTML = `<div class="recall-wrap"><div class="recall-intro"><span class="eyebrow green">REVIEWS UP TO DATE</span><h1>Good work.</h1><p>All available cards have been reviewed. Your next scheduled review is ${esc(next)}.${pauseNewCards ? ' New cards are paused for the final exam push; use timed questions and weak-topic repair.' : ' Newly unlocked chapter cards join this same review queue.'}</p><button class="primary-button" id="home-button">Return to overview →</button></div></div>`;
-      $('#home-button').onclick = () => goto('home'); return;
-    }
-  }
-  const item = state.recall[state.recallIndex];
-  if (!item) {
-    root.innerHTML = `<div class="recall-wrap"><div class="recall-intro"><span class="eyebrow green">DUE CARDS COMPLETE</span><h1>Keep the rhythm going.</h1><p>You have finished every card that was due when this review run began. Check again for any cards whose review time has arrived.</p><button class="primary-button" id="again">Check for due cards →</button><button class="secondary-button" id="home-button" style="margin-left:9px">Course roadmap</button></div></div>`;
-    $('#again').onclick = () => { state.recall = []; state.recallIndex = 0; review(); };
-    $('#home-button').onclick = () => goto('home');
-    return;
-  }
-  const prompt = item.kind === 'Method' ? 'Can you reconstruct the method and explain why each step works?' :
-    item.kind === 'Derivation' ? 'Can you write the next step, then reproduce the full derivation and justify it?' :
-    item.kind === 'Example' ? 'Can you work through the example again without looking?' :
-    item.kind === 'Definition' ? 'Can you state the definition precisely and explain its conditions?' :
-    item.supplementBlocks?.length ? 'Can you state the result and reconstruct the available proof steps?' :
-    item.proofBlocks?.length && !/not lectured/i.test(item.proofNote || '') ? 'Can you state the result and reconstruct its proof?' :
-    'Can you state the result and explain why it matters?';
-  const cardTitle = item.recallCue || item.title;
-  const pdf = state.data.course.source;
-  const blocks = item.kind === 'Method' || item.kind === 'Example' || item.kind === 'Derivation' ? (item.blocks || []) : (item.statementBlocks || item.blocks || []);
-  const hasProof = ['Definition','Theorem','Lemma','Proposition','Corollary'].includes(item.kind) && (item.proofBlocks || []).length > 0;
-  const finalIntervals = final14Mode(), intervalNames = finalIntervals ? ['15 minutes','6 hours','1 day','2 days','4 days','7 days'] : ['30 minutes','1 day','2 days','7 days','14 days','1 month'];
-  const stage = reviewStage(item);
-  const againStage = Math.max(0, stage - 1);
-  const gotStage = Math.min(stage + 1, intervalNames.length - 1);
-  root.innerHTML = `<div class="recall-wrap"><div class="recall-intro"><span class="eyebrow green">ACTIVE RECALL · ${esc(state.data.course.title.toUpperCase())}</span><h1>Build mathematical fluency.</h1><p>Continuous review: ${state.recall.length - state.recallIndex} due cards remain in this run. New chapter cards join after you finish reading.</p></div>
-    <article class="recall-card"><span class="recall-progress">CARD ${state.recallIndex + 1} OF ${state.recall.length}</span><span class="recall-kind">${esc(item.kind)}</span><h2>${esc(cardTitle)}<br><small style="font:12px var(--sans);color:#777c72">${prompt}</small></h2>
-    ${state.showAnswer ? `<div class="flashcard-answer"><section class="statement-block"><h3>${item.kind === 'Method' ? 'Method guide' : item.kind === 'Derivation' ? 'Derivation' : item.kind === 'Example' ? 'Worked example' : 'Statement'}</h3>${renderBlocks(blocks)}${['Method','Example','Derivation','Definition'].includes(item.kind) ? '' : `<p class="answer-status">${esc(item.proofNote)}</p>`}</section>${hasProof ? `<details class="proof-reveal"><summary>Reveal source proof</summary>${renderBlocks(item.proofBlocks)}</details>` : ''}${item.supplementBlocks?.length ? `<details class="proof-reveal supplement-reveal"><summary>Supplementary proof (added for study)</summary><p class="answer-status">This explanation fills a gap marked “Not lectured” in the source notes.</p>${renderBlocks(item.supplementBlocks)}</details>` : ''}${!hasProof && !item.supplementBlocks?.length && ['Theorem','Lemma','Proposition','Corollary'].includes(item.kind) ? '<p class="answer-status">The notes do not include a proof heading for this result.</p>' : ''}<a class="source-link" href="${esc(pdf)}#page=${item.page}&view=FitH" target="_blank">View source PDF page ${item.page} ↗</a></div>` : ''}
-    <div class="recall-controls">${state.showAnswer ? `<div class="rating-row"><button data-rate="again">Again · ${intervalNames[againStage]} <small>+4 XP · tricky topic</small></button><button data-rate="hard">Unsure · ${intervalNames[Math.max(0,stage)]} <small>Keep this interval</small></button><button data-rate="got">Got it · ${intervalNames[gotStage]}</button></div>` : `<label class="confidence-prompt" for="review-confidence">Before revealing, how confident are you?<select id="review-confidence">${[1,2,3,4,5].map(value=>`<option value="${value}" ${Number(state.confidenceRating)===value?'selected':''}>${value}/5</option>`).join('')}</select></label><button class="show-answer" id="show-answer">I’ve tried it · reveal answer <small>+5 XP</small></button>`}<button class="text-button" id="revisit-topic">Revisit this topic</button><a class="text-button" href="${esc(pdf)}#page=${item.page}&view=FitH" target="_blank">Source ↗</a></div></article><p style="text-align:center;color:#8b8d84;font-size:10px;margin-top:13px">Confidence is captured before the answer. Final-14 reviews use shorter intervals and prioritise weak cards.</p></div>`;
-  $('#review-confidence')?.addEventListener('change', event => { state.confidenceRating = Number(event.target.value) || 3; });
-  $('#show-answer')?.addEventListener('click', () => { state.confidenceRating = Number($('#review-confidence')?.value) || 3; awardXP(5,'practice',state.courseId,item.id,true); state.showAnswer = true; review(); });
-  $('#revisit-topic')?.addEventListener('click', () => { const owner=chapterForItem(item); if(owner)goto('learn',{chapter:owner.id,page:owner.range[0]}); });
-  document.querySelectorAll('[data-rate]').forEach(button => button.onclick = () => {
-    const now = Date.now(), previous = schedule[item.id] || {};
-    const oldStage = reviewStage(item), intervals = examAwareIntervals();
-    previous.confidenceHistory = Array.isArray(previous.confidenceHistory) ? previous.confidenceHistory : [];
-    previous.confidenceHistory.push({confidence:Number(state.confidenceRating)||3,correct:button.dataset.rate==='got',at:now});
-    previous.confidenceHistory = previous.confidenceHistory.slice(-30);
-    if (button.dataset.rate === 'got') {
-      progress[item.id] = true; previous.stage = Math.min(oldStage + 1, intervals.length - 1); clearTrickyItem(item);
-    } else if (button.dataset.rate === 'hard') { previous.stage = Math.max(0, oldStage); recordMistake(item); markTrickyItem(item); }
-    else { previous.stage = Math.max(0, oldStage - 1); recordMistake(item); markTrickyItem(item); awardXP(4,'tricky',state.courseId,item.id,true); }
-    previous.due = now + intervals[previous.stage];
-    schedule[item.id] = previous; saveProgress();
-    setStudyItem(recallStorageKey('schedule'), schedule);
-    state.recallIndex += 1; state.showAnswer = false; review();
   });
 }
 
@@ -1384,15 +1326,16 @@ function review() {
   const finalIntervals = final14Mode();
   const intervalNames = finalIntervals ? ['15 minutes','6 hours','1 day','2 days','4 days','7 days'] : ['30 minutes','1 day','2 days','7 days','14 days','1 month'];
   const againStage = Math.max(0, stage - 1), gotStage = Math.min(stage + 1, intervalNames.length - 1);
-  const blocks = ['method','derivation','worked-example'].includes(item.recallRole) || ['Method','Example','Derivation'].includes(item.kind) ? (item.blocks || []) : (item.statementBlocks || item.blocks || []);
-  const hasProof = ['Definition','Theorem','Lemma','Proposition','Corollary'].includes(item.kind) && (item.proofBlocks || []).length > 0;
+  const blocks = item.answerBlocks?.length ? item.answerBlocks : item.cardType === 'proof' ? ((item.proofBlocks || []).length ? item.proofBlocks : (item.blocks || item.statementBlocks || [])) : ['method','derivation','worked-example','counterexample'].includes(item.recallRole) || ['Method','Example','Derivation'].includes(item.kind) ? (item.blocks || []) : (item.statementBlocks || item.blocks || []);
+  const hasProof = item.cardType !== 'proof' && ['Definition','Theorem','Lemma','Proposition','Corollary','Claim'].includes(item.kind) && (item.proofBlocks || []).length > 0;
   const title = item.title || item.recallCue || 'Recall card';
-  const prompt = item.recallPrompt || item.recallCue || `Explain ${title} from memory.`;
+  const prompt = item.recallPrompt || 'Authored prompt missing — this card is excluded from normal review until corrected.';
   const checkedRubric = new Set(state.reviewRubric);
   const checkedErrors = new Set(state.reviewErrorTags);
   const rubricMarkup = (item.rubric || []).map((criterion, index) => `<label class="rubric-check"><input type="checkbox" data-review-rubric="${index}" ${checkedRubric.has(index) ? 'checked' : ''}><span>${esc(criterion)}</span></label>`).join('');
   const errorMarkup = RECALL_ERROR_TAGS.filter(([key]) => (item.commonErrorTags || []).includes(key)).map(([key, label]) => `<label class="error-tag-check"><input type="checkbox" data-review-error="${key}" ${checkedErrors.has(key) ? 'checked' : ''}><span>${esc(label)}</span></label>`).join('');
-  const answerMarkup = `<div class="flashcard-answer"><div class="typed-response-review"><span class="eyebrow">YOUR TYPED ATTEMPT</span><p>${state.reviewResponse.trim() ? safeText(state.reviewResponse) : '<em>No response entered.</em>'}</p></div><section class="statement-block"><h3>${item.recallRole === 'method' ? 'Method guide' : item.recallRole === 'derivation' ? 'Derivation' : item.recallRole === 'worked-example' ? 'Worked example' : 'Model answer'}</h3>${renderBlocks(blocks)}${['Method','Example','Derivation','Definition'].includes(item.kind) ? '' : `<p class="answer-status">${esc(item.proofNote || '')}</p>`}</section>${hasProof ? `<details class="proof-reveal"><summary>Reveal source proof</summary>${renderBlocks(item.proofBlocks)}</details>` : ''}${item.supplementBlocks?.length ? `<details class="proof-reveal supplement-reveal"><summary>Supplementary proof</summary>${renderBlocks(item.supplementBlocks)}</details>` : ''}<div class="rubric-panel"><div class="rubric-heading"><span class="eyebrow">SELF-CHECK RUBRIC</span><small>Tick every point your answer earned.</small></div><div class="rubric-list">${rubricMarkup}</div></div>${errorMarkup ? `<div class="error-tag-panel"><div class="rubric-heading"><span class="eyebrow">ERROR TAGS</span><small>Record what needs repair.</small></div><div class="error-tag-list">${errorMarkup}</div></div>` : ''}<a class="source-link" href="${esc(itemCourse.source)}#page=${item.page}&view=FitH" target="_blank">View source PDF page ${item.page} ↗</a></div>`;
+  const proofNotice = item.cardType === 'proof' && item.proofStatus === 'source-proof-missing' ? '<p class="answer-status proof-gap-warning">The source notes do not contain a captured proof for this result. This explicit proof card needs an editorial proof answer.</p>' : '';
+  const answerMarkup = `<div class="flashcard-answer"><div class="typed-response-review"><span class="eyebrow">YOUR TYPED ATTEMPT</span><p>${state.reviewResponse.trim() ? safeText(state.reviewResponse) : '<em>No response entered.</em>'}</p></div><section class="statement-block"><h3>${item.cardType === 'proof' ? 'Proof answer' : item.recallRole === 'method' ? 'Method guide' : item.recallRole === 'derivation' ? 'Derivation' : item.recallRole === 'worked-example' ? 'Worked example' : item.recallRole === 'counterexample' ? 'Counterexample' : 'Model answer'}</h3>${renderBlocks(blocks)}${proofNotice}${['Method','Example','Derivation','Definition'].includes(item.kind) ? '' : `<p class="answer-status">${esc(item.proofNote || '')}</p>`}</section>${hasProof ? `<details class="proof-reveal"><summary>Reveal source proof</summary>${renderBlocks(item.proofBlocks)}</details>` : ''}${item.supplementBlocks?.length ? `<details class="proof-reveal supplement-reveal"><summary>Supplementary proof</summary>${renderBlocks(item.supplementBlocks)}</details>` : ''}<div class="rubric-panel"><div class="rubric-heading"><span class="eyebrow">SELF-CHECK RUBRIC</span><small>Tick every point your answer earned.</small></div><div class="rubric-list">${rubricMarkup}</div></div>${errorMarkup ? `<div class="error-tag-panel"><div class="rubric-heading"><span class="eyebrow">ERROR TAGS</span><small>Record what needs repair.</small></div><div class="error-tag-list">${errorMarkup}</div></div>` : ''}<a class="source-link" href="${esc(itemCourse.source)}#page=${item.page}&view=FitH" target="_blank">View source PDF page ${item.page} ↗</a></div>`;
   const links = (item.examQuestionLinks || []).length ? `<div class="recall-links"><span class="eyebrow">EXAM CONNECTIONS</span><a class="text-button" href="${esc(routeHash('past-questions', itemCourseId))}">Review linked past-paper questions (${item.examQuestionLinks.length}) →</a></div>` : '';
   const prerequisiteLinks = (item.prerequisiteIds || []).map(id => id.split(':').slice(1).join(':')).filter(Boolean).map(id => `<button class="text-button" data-review-prereq="${esc(id)}">Prerequisite notes →</button>`).join('');
   root.innerHTML = `<div class="recall-wrap ${state.crossCourseMode ? 'mixed-review-wrap' : ''}"><div class="recall-intro"><span class="eyebrow green">${state.crossCourseMode ? 'MIXED FOUNDATION REVIEW' : 'ACTIVE RECALL'} · ${esc(itemCourse.title.toUpperCase())}</span><h1>${state.crossCourseMode ? 'Build transferable fluency.' : 'Build mathematical fluency.'}</h1><p>${state.recall.length - state.recallIndex} card${state.recall.length - state.recallIndex === 1 ? '' : 's'} remain · ${esc(item.outcomeLabel || owner?.name || 'Course foundation')} · ${esc(item.recallRole || item.kind)} · about ${item.expectedSeconds || 60}s</p></div><article class="recall-card reform-recall-card"><div class="reform-card-meta"><span class="recall-progress">CARD ${state.recallIndex + 1} OF ${state.recall.length}</span><span class="recall-kind">${esc(item.responseType || 'short-answer')} · DIFFICULTY ${item.difficulty || 3}/5</span></div><h2>${esc(title)}</h2><p class="reform-prompt">${esc(prompt)}</p>${state.showAnswer ? answerMarkup : `<label class="typed-response-label" for="review-response"><span>Type your response before revealing the model answer.</span><textarea id="review-response" rows="${item.responseType === 'proof-outline' || item.responseType === 'worked-method' ? 7 : 4}" placeholder="Write the answer, proof skeleton, formula, or method…">${esc(state.reviewResponse)}</textarea></label>`}<div class="recall-controls">${state.showAnswer ? `<div class="rating-row"><button data-rate="again">Again · ${intervalNames[againStage]} <small>Needs repair</small></button><button data-rate="hard">Unsure · ${intervalNames[Math.max(0,stage)]} <small>Keep interval</small></button><button data-rate="got">Got it · ${intervalNames[gotStage]}</button></div>` : `<label class="confidence-prompt" for="review-confidence">Before revealing, confidence<select id="review-confidence">${[1,2,3,4,5].map(value => `<option value="${value}" ${Number(state.confidenceRating) === value ? 'selected' : ''}>${value}/5</option>`).join('')}</select></label><button class="show-answer" id="submit-review">Submit attempt · reveal answer</button>`}</div><div class="recall-support-links">${prerequisiteLinks}${links}<button class="text-button" id="revisit-topic">Open source notes →</button></div></article><p class="review-footnote">Self-checking is intentional: compare your typed work with the rubric, then record the error type that should shape your next repair session.</p></div>`;

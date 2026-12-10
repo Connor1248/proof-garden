@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/publish.mjs",
+    "materialize:recall": "node scripts/materialize_recall_cards.mjs",
     "validate:recall": "node scripts/validate_recall_reform.mjs"
   },
   "devDependencies": {
