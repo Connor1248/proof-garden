@@ -37,6 +37,7 @@ let game = loadGameState();
 const $ = (selector, element = document) => element.querySelector(selector);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const unique = values => [...new Set((values || []).filter(Boolean))];
+const asRecord = value => value && typeof value === 'object' && !Array.isArray(value) ? value : {};
 const chapter = id => state.data.chapters.find(item => item.id === id);
 const entries = () => state.data.recallCards || [];
 const storageKey = name => `proof-garden:${state.courseId}:${name}`;
@@ -356,10 +357,10 @@ function pickRecallSet(ready) {
 
 function loadCourseStudy() {
   state.recallMigrationNotice = ensureRecallMigration(state.courseId);
-  progress = readStorage(recallStorageKey('progress'));
-  schedule = readStorage(recallStorageKey('schedule'));
-  readChapters = readStorage(storageKey('read-chapters'));
-  mistakes = readStorage(recallStorageKey('mistakes'));
+  progress = asRecord(readStorage(recallStorageKey('progress')));
+  schedule = asRecord(readStorage(recallStorageKey('schedule')));
+  readChapters = asRecord(readStorage(storageKey('read-chapters')));
+  mistakes = asRecord(readStorage(recallStorageKey('mistakes')));
   state.reviewHistory = readStorage(recallStorageKey('history'));
   if (!Array.isArray(state.reviewHistory)) state.reviewHistory = [];
   try { state.customCards = JSON.parse(getStudyItem(storageKey('custom-cards')) || '[]'); }
@@ -1038,6 +1039,14 @@ function renderBlocks(blocks = [], query = '') {
     return `<p>${content}</p>`;
   }).join('')}</div>`;
 }
+function answerBlockSize(blocks = []) {
+  return JSON.stringify(blocks || []).length;
+}
+function renderAnswerBlocks(blocks = [], label = 'Full model answer') {
+  const rendered = renderBlocks(blocks);
+  if (answerBlockSize(blocks) <= 4200) return rendered;
+  return `<details class="long-answer-reveal"><summary>${esc(label)} · long source answer</summary><p class="long-answer-note">This answer is kept complete for checking, but collapsed so you can first reconstruct the key steps from the rubric.</p>${rendered}</details>`;
+}
 
 function learn() {
   const requested = chapter(state.chapter) || state.data.chapters[0];
@@ -1221,7 +1230,7 @@ function customSession() {
     const title=item.title||item.recallCue, blocks=item.answerBlocks?.length?item.answerBlocks:item.cardType==='proof'?((item.proofBlocks||[]).length?item.proofBlocks:(item.blocks||item.statementBlocks||[])):['Method','Example','Derivation'].includes(item.kind)?(item.blocks||[]):(item.statementBlocks||item.blocks||[]);
     const hasProof=item.cardType!=='proof'&&['Theorem','Lemma','Proposition','Corollary','Claim'].includes(item.kind)&&(item.proofBlocks||[]).length>0;
     const hasSupplement=(item.supplementBlocks||[]).length>0;
-    root.innerHTML=`<div class="learn-head"><div><span class="eyebrow green">CUSTOM SESSION · ${esc(state.data.course.title.toUpperCase())}</span><h1>Practice selected cards</h1><p>No cards in this session enter the due queue or change their review intervals.</p></div><button class="secondary-button" id="end-course-session">End session</button></div><article class="recall-card custom-course-session-card"><div class="custom-study-meta"><span>${esc(item.kind.toUpperCase())} · CUSTOM SESSION</span><span>${state.courseSessionIndex+1} / ${state.courseSession.length}</span></div><h2>${esc(title)}<br><small style="font:12px var(--sans);color:#777c72">${prompt}</small></h2>${state.courseSessionShowAnswer?`<div class="flashcard-answer"><section class="statement-block"><h3>${item.kind==='Method'?'Method guide':item.kind==='Derivation'?'Derivation':item.kind==='Example'?'Worked example':'Statement'}</h3>${renderBlocks(blocks)}${['Method','Example','Derivation','Definition'].includes(item.kind)?'':`<p class="answer-status">${esc(item.proofNote||'')}</p>`}</section>${hasProof?`<details class="proof-reveal"><summary>Reveal source proof</summary>${renderBlocks(item.proofBlocks)}</details>`:''}${hasSupplement?`<details class="proof-reveal supplement-reveal"><summary>Supplementary proof</summary>${renderBlocks(item.supplementBlocks)}</details>`:''}<a class="source-link" href="${esc(state.data.course.source)}#page=${item.page}&view=FitH" target="_blank">Source PDF page ${item.page} ↗</a></div>`:''}<div class="recall-controls">${state.courseSessionShowAnswer?'<button class="custom-session-result" data-session-result="miss">Need another look</button><button class="custom-session-result known" data-session-result="known">I recalled it</button>':'<button class="show-answer" id="reveal-course-session">I’ve tried it · reveal answer <small>+5 XP</small></button>'}<button class="text-button" id="revisit-session-topic">${esc(owner?.name||'Topic')} · open notes</button></div><p class="custom-session-note">Your answers here do not change course review progress or scheduling.</p></article>`;
+    root.innerHTML=`<div class="learn-head"><div><span class="eyebrow green">CUSTOM SESSION · ${esc(state.data.course.title.toUpperCase())}</span><h1>Practice selected cards</h1><p>No cards in this session enter the due queue or change their review intervals.</p></div><button class="secondary-button" id="end-course-session">End session</button></div><article class="recall-card custom-course-session-card"><div class="custom-study-meta"><span>${esc(item.kind.toUpperCase())} · CUSTOM SESSION</span><span>${state.courseSessionIndex+1} / ${state.courseSession.length}</span></div><h2>${esc(title)}<br><small style="font:12px var(--sans);color:#777c72">${prompt}</small></h2>${state.courseSessionShowAnswer?`<div class="flashcard-answer"><section class="statement-block"><h3>${item.kind==='Method'?'Method guide':item.kind==='Derivation'?'Derivation':item.kind==='Example'?'Worked example':'Statement'}</h3>${renderAnswerBlocks(blocks, item.kind==='Derivation'?'Full derivation':'Full worked answer')}${['Method','Example','Derivation','Definition'].includes(item.kind)?'':`<p class="answer-status">${esc(item.proofNote||'')}</p>`}</section>${hasProof?`<details class="proof-reveal"><summary>Reveal source proof</summary>${renderBlocks(item.proofBlocks)}</details>`:''}${hasSupplement?`<details class="proof-reveal supplement-reveal"><summary>Supplementary proof</summary>${renderBlocks(item.supplementBlocks)}</details>`:''}<a class="source-link" href="${esc(state.data.course.source)}#page=${item.page}&view=FitH" target="_blank">Source PDF page ${item.page} ↗</a></div>`:''}<div class="recall-controls">${state.courseSessionShowAnswer?'<button class="custom-session-result" data-session-result="miss">Need another look</button><button class="custom-session-result known" data-session-result="known">I recalled it</button>':'<button class="show-answer" id="reveal-course-session">I’ve tried it · reveal answer <small>+5 XP</small></button>'}<button class="text-button" id="revisit-session-topic">${esc(owner?.name||'Topic')} · open notes</button></div><p class="custom-session-note">Your answers here do not change course review progress or scheduling.</p></article>`;
     $('#end-course-session').onclick=()=>{state.courseSession=null;state.courseSessionShowAnswer=false;customSession();};
     $('#reveal-course-session')?.addEventListener('click',()=>{awardXP(5,'practice',state.courseId,item.id,true);state.courseSessionShowAnswer=true;customSession();});
     $('#revisit-session-topic').onclick=()=>owner&&goto('learn',{chapter:owner.id,page:owner.range[0]});
@@ -1290,9 +1299,9 @@ function reviewStore(courseId) {
   ensureRecallMigration(courseId);
   const history = readStorage(recallStorageKey('history', courseId));
   return {
-    progress: readStorage(recallStorageKey('progress', courseId)),
-    schedule: readStorage(recallStorageKey('schedule', courseId)),
-    mistakes: readStorage(recallStorageKey('mistakes', courseId)),
+    progress: asRecord(readStorage(recallStorageKey('progress', courseId))),
+    schedule: asRecord(readStorage(recallStorageKey('schedule', courseId))),
+    mistakes: asRecord(readStorage(recallStorageKey('mistakes', courseId))),
     history: Array.isArray(history) ? history : []
   };
 }
@@ -1302,8 +1311,8 @@ function saveReviewStore(courseId, store) {
   setStudyItem(recallStorageKey('mistakes', courseId), store.mistakes);
   setStudyItem(recallStorageKey('history', courseId), store.history.slice(-2000));
 }
-function reviewStageFor(item, storeSchedule) {
-  const record = storeSchedule[item.id];
+function reviewStageFor(item, storeSchedule = {}) {
+  const record = asRecord(storeSchedule)[item.id];
   if (!record) return -1;
   if (Number.isInteger(record.stage)) return record.stage;
   return Math.max(0, Math.min(5, Number(record.streak || 0) - 1));
@@ -1335,6 +1344,10 @@ function reviewCompletion() {
   $('#review-complete-home').onclick = () => goto('roadmap');
 }
 function review() {
+  state.recall = Array.isArray(state.recall) ? state.recall : [];
+  state.recallIndex = Number.isInteger(state.recallIndex) && state.recallIndex >= 0 ? state.recallIndex : 0;
+  schedule = asRecord(schedule);
+  mistakes = asRecord(mistakes);
   if (!state.recall.length && !state.crossCourseMode) {
     const now = Date.now();
     const pauseNewCards = examDaysRemaining() !== null && examDaysRemaining() <= 5;
@@ -1375,7 +1388,7 @@ function review() {
   const rubricMarkup = (item.rubric || []).map((criterion, index) => `<label class="rubric-check"><input type="checkbox" data-review-rubric="${index}" ${checkedRubric.has(index) ? 'checked' : ''}><span>${esc(criterion)}</span></label>`).join('');
   const errorMarkup = RECALL_ERROR_TAGS.filter(([key]) => (item.commonErrorTags || []).includes(key)).map(([key, label]) => `<label class="error-tag-check"><input type="checkbox" data-review-error="${key}" ${checkedErrors.has(key) ? 'checked' : ''}><span>${esc(label)}</span></label>`).join('');
   const proofNotice = item.cardType === 'proof' && item.proofStatus === 'source-proof-missing' ? '<p class="answer-status proof-gap-warning">The source notes do not contain a captured proof for this result. This explicit proof card needs an editorial proof answer.</p>' : '';
-  const answerMarkup = `<div class="flashcard-answer"><div class="typed-response-review"><span class="eyebrow">YOUR TYPED ATTEMPT</span><p>${state.reviewResponse.trim() ? safeText(state.reviewResponse) : '<em>No response entered.</em>'}</p></div><section class="statement-block"><h3>${item.cardType === 'proof' ? 'Proof answer' : item.recallRole === 'method' ? 'Method guide' : item.recallRole === 'derivation' ? 'Derivation' : item.recallRole === 'worked-example' ? 'Worked example' : item.recallRole === 'counterexample' ? 'Counterexample' : 'Model answer'}</h3>${renderBlocks(blocks)}${proofNotice}${['Method','Example','Derivation','Definition'].includes(item.kind) ? '' : `<p class="answer-status">${esc(item.proofNote || '')}</p>`}</section>${hasProof ? `<details class="proof-reveal"><summary>Reveal source proof</summary>${renderBlocks(item.proofBlocks)}</details>` : ''}${item.supplementBlocks?.length ? `<details class="proof-reveal supplement-reveal"><summary>Supplementary proof</summary>${renderBlocks(item.supplementBlocks)}</details>` : ''}<div class="rubric-panel"><div class="rubric-heading"><span class="eyebrow">SELF-CHECK RUBRIC</span><small>Tick every point your answer earned.</small></div><div class="rubric-list">${rubricMarkup}</div></div>${errorMarkup ? `<div class="error-tag-panel"><div class="rubric-heading"><span class="eyebrow">ERROR TAGS</span><small>Record what needs repair.</small></div><div class="error-tag-list">${errorMarkup}</div></div>` : ''}<a class="source-link" href="${esc(itemCourse.source)}#page=${item.page}&view=FitH" target="_blank">View source PDF page ${item.page} ↗</a></div>`;
+  const answerMarkup = `<div class="flashcard-answer"><div class="typed-response-review"><span class="eyebrow">YOUR TYPED ATTEMPT</span><p>${state.reviewResponse.trim() ? safeText(state.reviewResponse) : '<em>No response entered.</em>'}</p></div><section class="statement-block"><h3>${item.cardType === 'proof' ? 'Proof answer' : item.recallRole === 'method' ? 'Method guide' : item.recallRole === 'derivation' ? 'Derivation' : item.recallRole === 'worked-example' ? 'Worked example' : item.recallRole === 'counterexample' ? 'Counterexample' : 'Model answer'}</h3>${renderAnswerBlocks(blocks, item.cardType === 'proof' ? 'Full proof' : item.recallRole === 'derivation' ? 'Full derivation' : 'Full model answer')}${proofNotice}${['Method','Example','Derivation','Definition'].includes(item.kind) ? '' : `<p class="answer-status">${esc(item.proofNote || '')}</p>`}</section>${hasProof ? `<details class="proof-reveal"><summary>Reveal source proof</summary>${renderBlocks(item.proofBlocks)}</details>` : ''}${item.supplementBlocks?.length ? `<details class="proof-reveal supplement-reveal"><summary>Supplementary proof</summary>${renderBlocks(item.supplementBlocks)}</details>` : ''}<div class="rubric-panel"><div class="rubric-heading"><span class="eyebrow">SELF-CHECK RUBRIC</span><small>Tick every point your answer earned.</small></div><div class="rubric-list">${rubricMarkup}</div></div>${errorMarkup ? `<div class="error-tag-panel"><div class="rubric-heading"><span class="eyebrow">ERROR TAGS</span><small>Record what needs repair.</small></div><div class="error-tag-list">${errorMarkup}</div></div>` : ''}<a class="source-link" href="${esc(itemCourse.source)}#page=${item.page}&view=FitH" target="_blank">View source PDF page ${item.page} ↗</a></div>`;
   const links = (item.examQuestionLinks || []).length ? `<div class="recall-links"><span class="eyebrow">EXAM CONNECTIONS</span><a class="text-button" href="${esc(routeHash('past-questions', itemCourseId))}">Review linked past-paper questions (${item.examQuestionLinks.length}) →</a></div>` : '';
   const prerequisiteLinks = (item.prerequisiteIds || []).map(id => id.split(':').slice(1).join(':')).filter(Boolean).map(id => `<button class="text-button" data-review-prereq="${esc(id)}">Prerequisite notes →</button>`).join('');
   const parentLinks = (item.parentResultIds || []).map(id => { const parent = (itemData.recallCards || []).find(card => card.sourceId === id && card.cardType === 'statement'); return parent ? `<button class="text-button" data-review-parent="${esc(id)}">Parent result: ${esc(parent.title)} →</button>` : ''; }).join('');
