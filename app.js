@@ -952,7 +952,19 @@ function pageTitle(page) {
     lines[0] || `Page ${page.n}`).slice(0, 88);
 }
 const mathVariationSelectors = /[\uFE00-\uFE0F\u{E0100}-\u{E01EF}]/gu;
-const formulaMarkers = /[∑∏∫√∞≤≥≠≈∈∉⊂⊆⊃⊇∀∃∂∇Δλμσφωαβγθ⟨⟩→↔]|\b(?:sin|cos|tan|log|ln|exp|det|rank|trace|Var|Cov|E|P)\b|[=^_]/;
+const formulaMarkers = /[∑∏∫√∞≤≥≠≈∈∉⊂⊆⊃⊇∀∃∂∇Δλμσφωαβγθ⟨⟩→↔]|\\(?:[A-Za-z]+|[{}])|\b(?:sin|cos|tan|log|ln|exp|det|rank|trace|Var|Cov|E|P)\b|[=^_]/;
+const latexSymbols = [
+  ['\\mathbb{R}', 'ℝ'], ['\\mathbb{N}', 'ℕ'], ['\\mathbb{Z}', 'ℤ'], ['\\mathbb{Q}', 'ℚ'], ['\\mathbb{C}', 'ℂ'],
+  ['\\varepsilon', 'ε'], ['\\epsilon', 'ϵ'], ['\\delta', 'δ'], ['\\Delta', 'Δ'], ['\\alpha', 'α'], ['\\beta', 'β'],
+  ['\\gamma', 'γ'], ['\\Gamma', 'Γ'], ['\\theta', 'θ'], ['\\Theta', 'Θ'], ['\\lambda', 'λ'], ['\\Lambda', 'Λ'],
+  ['\\mu', 'μ'], ['\\sigma', 'σ'], ['\\Sigma', 'Σ'], ['\\phi', 'φ'], ['\\varphi', 'ϕ'], ['\\omega', 'ω'], ['\\Omega', 'Ω'],
+  ['\\partial', '∂'], ['\\nabla', '∇'], ['\\infty', '∞'], ['\\sum', '∑'], ['\\prod', '∏'], ['\\int', '∫'],
+  ['\\leq', '≤'], ['\\le', '≤'], ['\\geq', '≥'], ['\\ge', '≥'], ['\\neq', '≠'], ['\\ne', '≠'], ['\\approx', '≈'],
+  ['\\in', '∈'], ['\\notin', '∉'], ['\\subseteq', '⊆'], ['\\subset', '⊂'], ['\\supseteq', '⊇'], ['\\supset', '⊃'],
+  ['\\forall', '∀'], ['\\exists', '∃'], ['\\Rightarrow', '⇒'], ['\\implies', '⇒'], ['\\iff', '⇔'], ['\\Leftrightarrow', '⇔'],
+  ['\\to', '→'], ['\\rightarrow', '→'], ['\\mapsto', '↦'], ['\\times', '×'], ['\\cdot', '·'], ['\\pm', '±'],
+  ['\\left', ''], ['\\right', ''], ['\\,', ' '], ['\\;', ' '], ['\\!', '']
+];
 function normalisePlainMath(text) {
   return String(text ?? '')
     .replace(mathVariationSelectors, '')
@@ -961,10 +973,22 @@ function normalisePlainMath(text) {
     .replace(/\s+([,.;:)])/g, '$1')
     .replace(/([(])\s+/g, '$1');
 }
+function readableMathHtml(text) {
+  let html = esc(normalisePlainMath(text));
+  latexSymbols.forEach(([token, replacement]) => { html = html.split(token).join(replacement); });
+  html = html.replace(/\\(?:mathrm|mathbf|text)\{([^{}]*)\}/g, '$1');
+  html = html.replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, '<span class="math-fraction"><span class="math-fraction-top">$1</span><span class="math-fraction-bottom">$2</span></span>');
+  html = html.replace(/([A-Za-z0-9)\]])\s*_\s*\{([^{}]+)\}/g, '$1<sub>$2</sub>');
+  html = html.replace(/([A-Za-z0-9)\]])\s*\^\s*\{([^{}]+)\}/g, '$1<sup>$2</sup>');
+  html = html.replace(/([A-Za-z0-9)\]])\s*_\s*([A-Za-z0-9]+)/g, '$1<sub>$2</sub>');
+  html = html.replace(/([A-Za-z0-9)\]])\s*\^\s*([A-Za-z0-9+\-]+)/g, '$1<sup>$2</sup>');
+  return html;
+}
 function renderTextPart(text, query = '') {
   const normalised = normalisePlainMath(text);
   const className = formulaMarkers.test(normalised) ? 'plain-answer-text formula-text' : 'plain-answer-text';
-  return `<span class="${className}">${highlight(normalised, query)}</span>`;
+  const content = query ? highlight(normalised, query) : (className.includes('formula-text') ? readableMathHtml(normalised) : safeText(normalised));
+  return `<span class="${className}" data-math-format="latex">${content}</span>`;
 }
 function highlight(text, query) {
   const html = safeText(text);
@@ -1006,10 +1030,10 @@ function navigateSearchMatch(index) {
 function renderBlocks(blocks = [], query = '') {
   return `<div class="typeset-copy">${blocks.map(block => {
     if (block.kind === 'heading') return `<h2 class="note-heading">${highlight(block.text, query)}</h2>`;
-    if (block.kind === 'math') return `<div class="math-row">${block.html || `<span class="math-fallback">${esc(block.latex)}</span>`}</div>`;
+    if (block.kind === 'math') return `<div class="math-row">${block.html || `<span class="math-fallback" data-math-format="latex">${readableMathHtml(block.latex)}</span>`}</div>`;
     const parts = block.parts?.length ? block.parts : [{kind:'text', text:block.text || ''}];
     const content = parts.map(part => part.kind === 'math'
-      ? (part.html || `<span class="math-fallback">${esc(part.latex)}</span>`)
+      ? (part.html || `<span class="math-fallback" data-math-format="latex">${readableMathHtml(part.latex)}</span>`)
       : renderTextPart(part.text, query)).join('');
     return `<p>${content}</p>`;
   }).join('')}</div>`;
