@@ -43,6 +43,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -109,6 +111,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -146,6 +150,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -208,6 +214,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -274,6 +282,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -345,6 +355,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -549,6 +561,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -607,6 +621,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -679,6 +695,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -743,6 +761,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>y</mi><mo>−</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>⋅</mo><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">∇</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi mathvariant=\"normal\">∇</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo>≥</mo><mn>0</mn><mi mathvariant=\"normal\">∀</mi><mi>x</mi><mo separator=\"true\">,</mo><mi>y</mi><mo>∈</mo><mi>D</mi><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>1.3</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(y -x) \\cdot (∇f(y) -∇f(x)) \\ge 0 \\forall x, y \\in D(f) (1.3)</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -917,6 +937,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -995,6 +1017,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1223,6 +1247,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1312,6 +1338,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1370,6 +1398,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1547,6 +1577,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1607,6 +1639,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1703,6 +1737,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1798,6 +1834,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1908,6 +1946,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1968,6 +2008,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2104,6 +2146,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2174,6 +2218,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2243,6 +2289,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2324,6 +2372,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2407,6 +2457,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2551,6 +2603,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2626,6 +2680,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2680,6 +2736,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2753,6 +2811,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2836,6 +2896,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3051,6 +3113,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3141,6 +3205,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3255,6 +3321,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3319,6 +3387,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">∂</mi><mi>L</mi><mi mathvariant=\"normal\">∂</mi><mi>Q</mi><mi>i</mi><mo>∑</mo><mo>=</mo><mi>c</mi><mi>o</mi><mi>n</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>n</mi><mi>t</mi><mi mathvariant=\"normal\">∂</mi><mtext>˙</mtext><mi>q</mi><mi>i</mi><mi mathvariant=\"normal\">∂</mi><mi>s</mi><mtext>⃓⃓⃓⃓</mtext><mi>s</mi><mo>=</mo><mn>0</mn><mi>i</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">∂L ∂Qi \\sum  = constant ∂˙qi ∂s ⃓⃓⃓⃓ s=0 i=1</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3524,6 +3594,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3624,6 +3696,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3708,6 +3782,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4085,6 +4161,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4199,6 +4277,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4258,6 +4338,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4408,6 +4490,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4467,6 +4551,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4553,6 +4639,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>≥</mo><mn>0</mn><mi mathvariant=\"normal\">∀</mi><mi>x</mi><mo>∈</mo><mo stretchy=\"false\">[</mo><mi>α</mi><mo separator=\"true\">,</mo><mi>β</mi><mo stretchy=\"false\">]</mo><mi mathvariant=\"normal\">∂</mi><msup><mi>y</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mn>2</mn><mtext>⃓⃓⃓⃓</mtext><mi>y</mi><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">\\ge 0 \\forall x \\in [\\alpha , \\beta ] ∂y^{\\prime}2 ⃓⃓⃓⃓ y=y_{0}</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4697,6 +4785,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4773,6 +4863,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4862,6 +4954,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4952,6 +5046,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5212,6 +5308,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5282,6 +5380,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5341,6 +5441,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5626,6 +5728,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -5727,6 +5830,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -5872,6 +5976,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -6017,6 +6122,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -6235,6 +6341,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -6466,6 +6573,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -6728,6 +6836,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -6996,6 +7105,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -7055,6 +7165,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7149,6 +7260,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7266,6 +7378,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7371,6 +7484,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7528,6 +7642,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7653,6 +7768,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7748,6 +7864,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7829,6 +7946,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>˙</mtext><mi>q</mi><mo>∗</mo><mi>i</mi><mo>=</mo><mtext>˙</mtext><mi>q</mi><mi>i</mi><mi mathvariant=\"normal\">∀</mi><mi>i</mi><mo>∈</mo><mrow><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mn>3</mn><mi>N</mi></mrow></mrow><annotation encoding=\"application/x-tex\">˙q∗i = ˙qi \\forall i \\in {1, 2, . . . , 3N}</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7910,6 +8028,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>˙</mtext><mi>q</mi><mo>∗</mo><mi>i</mi><mo>=</mo><mtext>˙</mtext><mi>q</mi><mi>i</mi><mi mathvariant=\"normal\">∀</mi><mi>i</mi><mo>∈</mo><mrow><mn>1</mn><mo separator=\"true\">,</mo><mn>2</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mn>3</mn><mi>N</mi></mrow></mrow><annotation encoding=\"application/x-tex\">˙q∗i = ˙qi \\forall i \\in {1, 2, . . . , 3N}</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -8082,6 +8201,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8299,6 +8419,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8395,6 +8516,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>q</mi><mo separator=\"true\">,</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo>−</mo><mtext>ˆ</mtext><mi>n</mi><mi>s</mi><mi>t</mi><mo separator=\"true\">,</mo><msub><mi>x</mi><mn>2</mn></msub><mo>−</mo><mtext>ˆ</mtext><mi>n</mi><mi>s</mi><mi>t</mi><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>x</mi><mi>N</mi><mo>−</mo><mtext>ˆ</mtext><mi>n</mi><mi>s</mi><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">Q(q, s) = (x -ˆnst, x_{2} -ˆnst, . . . , xN -ˆnst)</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8441,6 +8563,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>T</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo separator=\"true\">,</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>t</mi><mo>+</mo><mi>s</mi><mo>=</mo><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><mi>t</mi><mo>∗</mo><mo>=</mo><mi>t</mi><mo>+</mo><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">T(t, s) = t + s =\\implies t∗= t + s</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8543,6 +8666,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8594,6 +8718,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msup><mi>δ</mi><mn>2</mn></msup><mi>F</mi><mo stretchy=\"false\">[</mo><msub><mi>y</mi><mn>0</mn></msub><mo separator=\"true\">,</mo><mi>ξ</mi><mo stretchy=\"false\">]</mo><mo>≥</mo><mn>0</mn><mspace width=\"1em\"/><mi mathvariant=\"normal\">∀</mi><mtext> </mtext><mi>ξ</mi></mrow><annotation encoding=\"application/x-tex\">\\delta^2F[y_0,\\xi]\\geq 0\\quad\\forall\\,\\xi</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8748,6 +8873,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8890,6 +9016,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -9131,6 +9258,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9521,6 +9649,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>o</mi><mi>n</mi><mi>l</mi><mi>y</mi><mi>h</mi><mi>a</mi><mi>v</mi><mi>e</mi><mi>λ</mi><mi>n</mi><mo>≥</mo><mn>0</mn><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>∈</mo><mi mathvariant=\"double-struck\">N</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">only have \\lambda n \\ge 0 \\forall n \\in \\mathbb{N}.</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9918,6 +10047,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>o</mi><mi>n</mi><mi>l</mi><mi>y</mi><mi>h</mi><mi>a</mi><mi>v</mi><mi>e</mi><mi>λ</mi><mi>n</mi><mo>≥</mo><mn>0</mn><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>∈</mo><mi mathvariant=\"double-struck\">N</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">only have \\lambda n \\ge 0 \\forall n \\in \\mathbb{N}.</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -9980,6 +10110,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -10042,6 +10173,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -10109,6 +10241,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10196,6 +10329,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10305,6 +10439,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10404,6 +10539,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10483,6 +10619,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10612,6 +10749,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10691,6 +10829,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10760,6 +10899,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10817,6 +10957,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10884,6 +11025,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -10943,6 +11085,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -11002,6 +11145,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -11061,6 +11205,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -11120,6 +11265,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -11189,6 +11335,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -11248,6 +11395,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -11337,6 +11485,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -11396,6 +11545,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -11602,6 +11752,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -11674,6 +11825,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -11848,6 +12000,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -12076,6 +12229,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -12251,6 +12405,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -12347,6 +12502,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -12457,6 +12613,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -12593,6 +12750,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -12737,6 +12895,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -12952,6 +13111,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -13163,6 +13323,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -13546,6 +13707,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -13605,6 +13767,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -13664,6 +13827,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -13808,6 +13972,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -13897,6 +14062,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -14157,6 +14323,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",
@@ -14216,6 +14383,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The target is identified",
         "The key transformation is shown",

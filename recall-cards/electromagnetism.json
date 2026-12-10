@@ -23,6 +23,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -75,11 +77,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "to obtain Gauss’s law Z S E · dS = Q ε0 where Q = R V ρdV is the total charge in V . Gauss’s law is the integral version of (M1) and is valid generally. electric flux ∝total charge enclosed In special situations we can use Gauss’s law together with symmetry to deduce E from ρ, by choosing the Gaussian surface S appropriately. 2.1.1 Spherical symmetry Consider a spherically symmetric charge distribution, ρ(r) in spherical coordinates, with total charge Q contained within an outer radius R. To have spherical symmetry, the electric field should have the form E = E(r)er This will satisfy (M3’), as required. To find E(r), apply Gauss’s law to a sphere of radius r. If r > R then Z S E · dS = E(r) Z S er · dS = E(r) Z S dS = E(r)4πr2 = Q ε0 Thus E = Q 4πε0r2 er So the external electric field of a spherically symmetric body depends only on the total charge. The Lorentz force on a particle of charge q in r > R is F = qE = Qq 4πε0r2 er This is the Coulomb force between charged particles. The force is repulsive if the charges have the same sign (Qq > 0) and attractive if they have opposite signs (Qq < 0). In the limit R →0, we obtain the electric field of a point charge Q, corresponding to ρ = Qδ(x). Comparison with gravity There is a close analogy between the Coulomb force and the gravitational force between massive particles, F = −GMm r2 er Both involve an inverse-square law and the product of the charges / masses. However:  While gravity is always attractive, electric forces can be repulsive or attractive.  Gravity is very much weaker. For example, for two protons the ratio of the electric to gravitational forces is e2 4πε0Gm2ρ ≈1036 On the atomic scale, gravity is irrelevant. But + and −charges balance so accurately that on the planetary scale, gravity is dominant. 2.1.2 Cylindrical symmetry Consider a cylindrically symmetric charge distribution, ρ(r) in cylindrical polar coordi- nates, with total charge λ per unit length contained within an outer radius R. To have cylindrical symmetry, bfE = E(r)er (Will satisfy (M3’) as required.) To find E(r), apply Gauss’s law to a cylinder of radius r and arbitrary length L. If r > R then Z S E · dS = E(r) Z S er · dS = E(r) Z S (curved part) dS = E(r)2πrL = λL ε0 Thus E = λ 2πε0rer In the limit R →0 we obtain the electric field of a line charge λ per unit length, corresponding to ρ = λδ(x)δ(y) 2.1.3 Planar symmetry Planar charge distribution: ρ(z) in Cartesian coordinates, with total charge σ per unit area contained within a region −d < z < d of thickness 2d. Assume reflectional sym- metry, then ρ(z) is even. To have planar symmetry, E = E(z)ez. Will satisfy (M3’) as required. Reflectional symmetry implies E(−z) = −E(z). To find E(z) for z > 0, apply Gauss’s law to a “Gaussian pillbox” of hight 2z and arbitrary area A. If z > d then Z S E · dS = E(z)A −E(−z)A = 2E(z)A + σA ε0 Thus E = ( σ 2ε0 ez z > d −σ 2ε0 ez z < −d In the limit d →0 we obtained the electric field of a surface charge σ per unit area, corresponding to ρ = σδ(z) 2.1.4 Surface charge and discontinuity Let n be a unit vector normal to the charged surface, pointing from region 1 to region 2. In our example, n = ez. The discontinuity in E is given by [n · E] = σ ε0 (1) where σ is the surface charge density and [X] = X2 −X1 denotes a discontinuity. The tangential components are continuous: [n × E] = 0 (2) Start of lecture 3 2.2 The electrostatic potential For general ρ(x) we cannot determine E(x) using Gauss’s law alone. (M3’) implies that E can be written in terms of an electrostatic (or electric) potential Φ(x): E = −∇Φ The potential difference (or voltage) between two points x1 and x2 is Φ(x2) −Φ(x1) = Z dΦ = − Z x2 x1 E(x) · dx and is path-independent because ∇× E = 0. The electric force on a particle of charge q, F = qE = −q∇Φ is a conservative force associated with the potential energy U(x) = qΦ(x) (M1) implies that Φ satisfies Poisson’s equation −∇2Φ = ρ ε0 The solution can be written as an integral (over all space, assuming decay at infinity) Φ(x) = 4πε0 Z ρ(x′ |x −x′|d2x′ This is the convolution of ρ(x) with the potential of a unit point charge, 4πε0|x|, which is the solution of −∇2Φ = δ(x) ε0 satisfying Φ →0 as |x| →∞. E is unaffected if we add an arbitrary constant to Φ. We usually choose this such that Φ →0 as |x| →∞. If ρ(x) does not decay sufficiently rapidly, this may not be possible, for example a line charge Er ∝1 r and Φ ∝ln r. 2.2.1 Point Charge Potential due to a point charge q at the origin: Φ(x) = q 4πε0|x| = q 4πε0r 2.2.2 Electric Dipole Two equal and opposite charges at different positions. Without loss of generality, con- sider charges −q at x = 0 and +q at x = d. Potential due to the dipole: Φ(x) = q 4πε0 \u0012 −1 |x| + |x −d| \u0013 Apply Taylor’s theorem for a scalar field, f(x) = f(x) + (h · ∇)f(x) + 1 2(h · ∇)2f(x) + O(|h|3) to f(x) = |x| = 1 r: Φ(x) = q 4πε0 \u0012 −1 r + 1 r −(d · ∇)1 r + O(|d|2) \u0013 = q 4πε0 d · x |x|3 + O(|d|2) In the limit |d| →0 with qd finite, we obtain a point dipole with electric dipole moment p = qd, potential Φ(x) = p · x 4πε0|x|3 and electric field E = −∇Φ = 3(p · x)x −|x|3p 4πε0|x|5 In spherical polar coordinates aligned with p = pez, Φ = p cos θ 4πε0r2 Er = −∂Φ ∂r = 2p cos θ 4πε0r3 Eθ = −1 r ∂Φ ∂θ = p sin θ 4πε0r3 (Eϕ = 0) Note  Φ and E are not spherically symmetric.  They decrease more rapidly with r than for a point charge. A point dipole p at the origin corresponds to ρ(x) = −p · ∇δ(x) Φ(x) = p · ∇ \u0012 4πε0|x| \u0013 2.2.3 Field lines and equipotentials Electric field lines are the integral curves of E, being tangent to E everywhere. Since ∇· E = ρ ε0 , field lines begin on + charges and end on −charges. In electrostatics, E = −∇Φ, field lines are perpendicular to the equipotential surfaces Φ = const. 2.2.4 Dipole in an external field Consider a dipole p in an external electric field E = −∇Φ generated by distinct charges. With −q at x and +q at x + d, the potential energy of the dipole due to the external field is U = −qΦ(x) + qΦ(x + d) = q(d · ∇)Φ(x) + O(|d|3) In the limit of a point dipole, U = p · ∇Φ = −p · E and sis minimised when p is aligned with E. 2.2.5 Multipole Expansion For a general charge distribution ρ(x) confined to a ball {V : |x| < R}, Φ(x) = 4πε0 Z V ρ(x′) |x −x′|d3x′ External potential (|x| > R) – expand |x −x′| = 1 r −(x′ · ∇)1 r + 1 2(x′ · ∇)2 1 r + O(|x′|3) = 1 r \u0014 1 + x′ · x r2 + 3(x′ · x)2 −|x′|2|x|2 2r4 + O \u0012R3 r3 \u0013\u0015 Leads to the multipole expansion of the potential (see Example Sheet 1, Question 11) Φ(x) = 4πε0 \u0012Q r + p · x r3 + 1 Qijxixj r5 + · · · \u0013 First three multipole moments:  total charge (monopole - scalar) Q = R V ρ(x)d3x  electric dipole moment (vector) p = R V xρ(x)d3x.  electric quadripole moment (traceless symmetric 2nd order tensor) Qij = Z V (3xixj −|x|2δij)ρ(x)d3x For r ≫R, Φ and E look increasingly like those of a point charge Q, unless Q = 0, in which case they look like those of a point dipole, unless p = 0, etc (See Example Sheet 1, Question 11). Start of lecture 4 2.3 Electrostatic Energy The work done against the electric force F = qE in bringing a particle of charge q from infinity (where we assume Φ = 0) to x is Z x ∞ F · dx = +q Z x ∞ ∇Φ · dx = qΦ(x). Consider assembling a configuration of N point charges one by one. Particle i of charge qi is brought from ∞to xi while the previous particles remain fixed.  Particle 1: No work is involved: W1 = 0.  Particle 2: W2 = q2 \u0012 q1 4πε0|x1 −x2| \u0013  Particle 3: W3 = q3 \u0012 q1 4πε0|x3 −x1| + q2 4πε0|x3 −x2| \u0013 etc. Total work done: U = N X i=1 Wi = N X i=2 i−1 X j=1 qiqj 4πε0|xi −xj| Can be rewritten as U = 1 N X i=1 X j=1 j̸=i qiqj 4πε0|xi −xj| or alternatively U = 1 N X i=1 qiΦ(xi) Generalise to a continuous charge distribution ρ(x) occupying a finite volume V : U = 1 Z V ρ(xΦ(xd3x U = 1 Z V ρΦdV Using (M1) we have U = 1 Z V (ε0∇· E)ΦdV = ε0 Z V (∇· (ΦE) −E · ∇Φ)dV = ε0 Z S ΦE · dS + Z V ε0|E|2 dV Let S = ∂V be a sphere of radius R →∞. Then Φ = O(R−1) and E = O(R−2) on S, while the area of S is O(R2), so R S is O(R−1) and →0 as R →∞. Thus U = Z ε0|E|2 dV integrated over all space. This implies that energy is stored in the electric field even in a vaccum. Any of the expressions for U suggests that the self-energy of a point charge is infinite. We can discuss this as it is unchanging and causes no force. 2.4 Conductors In a conductor such as a metal, some charges (usually electrons) can move freely. In electrostatics we require E = 0, Φ = constant inside a conductor, hence ρ = 0. Otherwise free charges would move in response to the electric force and a current would flow. A surface charge density σ can exist on the surface of a conductor, which is an equipo- tential. Taking n to point out of the conductor, the condition [n · E] = σ ε0 implies n · E = σ ε0 immediately outside the conductor. The constant potential of a conductor can be set by connecting it to a battery or another conductor. An earthed (or grounded) conductor is connected to the ground, usually taken as Φ = 0. To find Φ(x) and E(x) due to a charge distribution ρ(x) in the presence of conductors with surfaces Si and potentials Φi, we solve Poisson’s equation −∇2Φ = ρ ε0 with Dirichlet boundary conditions Φ = Φi on Si. The solution depends linearly on ρ and {Φi}."
+              "text": "Editorial proof skeleton: rotational symmetry forces E to be radial and constant on each sphere. Apply Gauss's law to a sphere of radius r: E(r)·4πr²=Q_enclosed/ε₀. Therefore E(r)=Q_enclosed/(4πε₀r²) eᵣ outside the charge, with the enclosed-charge expression used inside."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -116,7 +120,7 @@
         }
       ],
       "sourcePage": 7,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-electrodynamics-exercise-5-faraday-s-law-of-induction--recall",
@@ -138,6 +142,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -197,6 +203,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -256,6 +264,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -315,6 +325,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -372,6 +384,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -431,6 +445,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -490,6 +506,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -549,6 +567,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -608,6 +628,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -667,6 +689,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -724,6 +748,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -781,6 +807,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -838,6 +866,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -895,6 +925,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -952,6 +984,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -1009,6 +1043,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1066,6 +1102,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -1123,6 +1161,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1180,6 +1220,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -1237,6 +1279,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1294,6 +1338,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -1351,6 +1397,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1408,6 +1456,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1465,6 +1515,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1522,6 +1574,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1579,6 +1633,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1636,6 +1692,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1695,6 +1753,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1754,6 +1814,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1813,6 +1875,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1872,6 +1936,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1931,6 +1997,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1990,6 +2058,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2049,6 +2119,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2108,6 +2180,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2167,6 +2241,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2226,6 +2302,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2285,6 +2363,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2344,6 +2424,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2403,6 +2485,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2462,6 +2546,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2521,6 +2607,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2580,6 +2668,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2639,6 +2729,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",

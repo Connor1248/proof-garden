@@ -23,6 +23,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -75,11 +77,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Suppose we have f ∈Cn+1[a, b] and x0, . . . , xn ∈[a, b] distinct. Let p ∈Pn[x] be the interpolant of (xi, f(xi)), then ∀x ∈[a, b], ∃ξ ∈[a, b] such that f(x) −p(x) = (n + 1)!f (n+1)(ξ) n Y i=0 (x −xi)"
+              "text": "Editorial proof skeleton: define the error g(t)=f(t)−p(t)−C∏ᵢ(t−xᵢ), choosing C so that g(x)=0. Apply Rolle's theorem n+1 times to obtain a point ξ with g⁽ⁿ⁺¹⁾(ξ)=0. Since p⁽ⁿ⁺¹⁾=0, solve for C and evaluate at the required x."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -116,7 +120,7 @@
         }
       ],
       "sourcePage": 3,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-what-is-numerical-analysis-remark-2-divided-differences--recall",
@@ -138,6 +142,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -195,6 +201,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -252,6 +260,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -310,6 +320,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -367,6 +379,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -425,6 +439,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -482,6 +498,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -540,6 +558,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -599,6 +619,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -659,6 +681,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -718,6 +742,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -778,6 +804,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -837,6 +865,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -897,6 +927,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -956,6 +988,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1016,6 +1050,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1075,6 +1111,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1135,6 +1173,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1194,6 +1234,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1254,6 +1296,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1313,6 +1357,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1373,6 +1419,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1432,6 +1480,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1492,6 +1542,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1546,11 +1598,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "f(x) = n X k=0 f (k)(a)(x −a)k k! + 1 n! Z x a (x −θ)nf (n+1)(θ) dθ Then L(f) = L(r) where r is the remainder term r(x) = 1 n! Z x a (x −θ)nf (n+1)(θ) dθ = 1 n! Z b a (x −θ)n +f (n+1)(θ) dθ with (x −θ)n + = ( (x −θ)n, for x ≥θ 0, for x ≤θ Deﬁnition 3.1. The Peano kernel is K(θ) = L(x 7→(x −θ)n +). Assuming everything is nice enough so that the integral over [a, b] commutes with L, then essentially L(f) = 1 n! Z b a K(θ)f (n+1)(θ) dθ This is known as the Peano Kernel Theorem, which allows us to obtain a bound on L(f) given useful bounds on f (n+1)."
+              "text": "Editorial proof skeleton: apply Taylor's theorem with integral remainder to f and use exactness of L on polynomials of degree at most n. Interchange L and the remainder integral, then identify K(θ)=L[x↦(x−θ)₊ⁿ]. This gives L(f)=1/n!∫K(θ)f⁽ⁿ⁺¹⁾(θ)dθ."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1589,7 +1643,7 @@
         }
       ],
       "sourcePage": 10,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-ordinary-differential-equations-theorem-4-1-one-step-methods--recall",
@@ -1611,6 +1665,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1670,6 +1726,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1730,6 +1788,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1789,6 +1849,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1849,6 +1911,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1908,6 +1972,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1968,6 +2034,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2027,6 +2095,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2087,6 +2157,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2146,6 +2218,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2205,6 +2279,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2265,6 +2341,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2324,6 +2402,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2384,6 +2464,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2443,6 +2525,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2503,6 +2587,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2562,6 +2648,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2622,6 +2710,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2679,6 +2769,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -2736,6 +2828,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2795,6 +2889,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2854,6 +2950,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2913,6 +3011,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2972,6 +3072,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3031,6 +3133,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3090,6 +3194,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3149,6 +3255,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3208,6 +3316,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3267,6 +3377,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3326,6 +3438,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -3385,6 +3499,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3444,6 +3560,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3503,6 +3621,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3562,6 +3682,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -3621,6 +3743,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3680,6 +3804,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -3739,6 +3865,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3798,6 +3926,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3857,6 +3987,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3916,6 +4048,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3975,6 +4109,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4034,6 +4170,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4093,6 +4231,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4152,6 +4292,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4209,6 +4351,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4266,6 +4410,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4323,6 +4469,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4380,6 +4528,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4437,6 +4587,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -4494,6 +4646,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4553,6 +4707,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4612,6 +4768,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4671,6 +4829,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -4730,6 +4890,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4789,6 +4951,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4848,6 +5012,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -4907,6 +5073,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4966,6 +5134,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -5025,6 +5195,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -5084,6 +5256,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -5143,6 +5317,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -5202,6 +5378,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -5261,6 +5439,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -5320,6 +5500,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",

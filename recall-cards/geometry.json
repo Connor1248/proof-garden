@@ -23,6 +23,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -79,6 +81,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -135,6 +139,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -192,6 +198,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -250,6 +258,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -307,6 +317,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -365,6 +377,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -422,6 +436,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -480,6 +496,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -532,11 +550,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "P/ ∼(with the quotient topology) is a topological surface. Start of lecture 3 The torus T 2 as [0, 1]2/ ∼. P = [0, 1] × [0, 1]. If p ∈interior(P) we pick δ > 0 small so that Bδ(p) lies in the interior(P). Now argue as before: the quotient map is injective on Bδ(P) and homeomorphism on its interior. If p ∈edge(P): Say p = (0, y0) ∼(1, y0) = p′. Take δ small enough so half discs of radius δ as shown don’t meet the vertices. Define a map as (x, y) 7→ ( (x, y −y0) on U (x −1, y −y0) on V Recall: If X = A ∪B, A, B closed and f : A →Y and g: B →Y are continuous, and g|A∩B = g|A∩B then they define a continuous map on X. fu and fV are continuous on U, V ⊂[0, 1]2, they induce continuous maps on qU and qV . (q: [0, 1]2 →[0, 1]2/ ∼). In T 2, 1 2 discs, qU and qV overlap, but our maps agree as they are compatible with the equivalence relation. So fU and fV “glue” to give a continuous map on an open neighbourhood of [p] ∈T 2 to R2. Now the “usual argument” (pass to closed disc, use Topological Inverse Function Theorem pass back to interior) shows that if [p] ∈T 2 lies in edge(P), it has a neighbourhood homeomorphic to a disc. Finally at a vertex of [0, 1]2 and analogously we get that a vertex has a neighbourhood homeomorphic to a sic and [0, 1]2/ ∼is a topological surface. For a general polygon: similar idea. Same situation as T 2 for interior points and points on edges. How about vertices? If v ∈vertex(P) has k vertices in its equivalence class, there exist k sectors in P. Any sector can be identified with our favourite sector (for example a quarter circle is homemorphic to a semi circle). In (∗) we get an open disc neighbourhood of v (red dots) via If we have k = 1, we must have either But this quotient space is homemorphic to D2 ⊂R2. These open neighbourhoods of points in P/ ∼show that P is locally homeomorphic to a disc."
+              "text": "Editorial proof skeleton: for an interior point of the polygon use a small disc; for an edge point use two half-discs identified by the quotient; for a vertex use the finitely many sectors meeting at that vertex and straighten their cyclic union to a disc. The quotient maps give compatible Euclidean neighbourhoods, so the quotient is a surface."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -573,7 +593,7 @@
         }
       ],
       "sourcePage": 10,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-surfaces-7-8-lectures-exercise-7-surfaces-7-8-lectures--recall",
@@ -595,6 +615,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -652,6 +674,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -709,6 +733,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -767,6 +793,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -823,6 +851,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -879,6 +909,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -931,11 +963,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "(i) Every compact topological surface admits subdivisions and triangulation. (ii) The Euler characteristic, denote by χ(Σ), does not depend on the choice of subdivision and defines a topological invariant of the surface (depends on on the homeomorphism type of Σ)."
+              "text": "Editorial proof skeleton: triangulate a compact surface using finitely many coordinate discs and refine overlaps. Any two triangulations are related by elementary subdivisions and their inverses; each subdivision adds one vertex and one edge, or one edge and one face, so V−E+F is unchanged. Hence χ is well-defined and topological."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -972,7 +1006,7 @@
         }
       ],
       "sourcePage": 16,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-surfaces-7-8-lectures-remark-12-triangulations-and-euler-characteristic--recall",
@@ -994,6 +1028,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1051,6 +1087,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1107,6 +1145,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1163,6 +1203,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1219,6 +1261,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1275,6 +1319,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1331,6 +1377,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1387,6 +1435,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1443,6 +1493,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1499,6 +1551,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1555,6 +1609,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1611,6 +1667,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1663,11 +1721,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For a subset Σ ⊂R3, the following are equivalent (TFAE): (a) Σ is a smooth surface in R3 (b) Σ is locally the graph of a smooth function over one of the coordinate planes, i.e. ∀p ∈Σ there exists open p ∈B ⊂R3 and open V ⊂R2 such that Σ ∩B = {(x, y, g(x, y)) : (g : V →R), g smooth} (or the graph over the xz or yz plane locally). (c) Σ is locally cut out by a smooth function with non-zero derivative, i.e. ∀p ∈Σ, there exists p ∈B ⊂Rn (B open) and f : B →R such that Σ ∩B = f−1(0) and Df|x ̸= 0 for all x ∈B. (d) Σ is locally the image of an allowable parametrisation i.e. if p ∈Σ, there exists open p ∈U ⊂Σ and σ : V →U smooth such that σ is a homeomorphism and Dσ|x has rank 2 for all x ∈V ."
+              "text": "Editorial proof skeleton: the implicit-function theorem turns a local defining function with non-zero derivative into a graph over a coordinate plane. A graph is visibly a smooth surface and supplies a defining function by subtracting the graphing function. Smooth coordinate changes preserve these descriptions, proving the equivalence."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1704,7 +1764,7 @@
         }
       ],
       "sourcePage": 21,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-surfaces-7-8-lectures-remark-24-abstract-smooth-surfaces--recall",
@@ -1726,6 +1786,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1783,6 +1845,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1835,11 +1899,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let U ⊂Rn be open and let f : U →Rn be a continuously differentiable map. Let p ∈U, f(p) = q and suppose Df|p is invertible. Then there is an open neighbourhood V of q and a differentiable map g : V →Rn, g(q) = p with image an open neighbourhood U′ ⊂U of p such that f ◦g = idV and g ◦f = idU. If f is smooth, then so is g."
+              "text": "Editorial proof skeleton: after translating and applying the invertible linear map Df(p), write f(p+h)=f(p)+h+r(h) with r(h)=o(|h|). On a sufficiently small ball the associated fixed-point map is a contraction, so each nearby q has a unique h. The inverse is differentiable with derivative Df(p)⁻¹; smoothness follows by differentiating the identity."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1876,7 +1942,7 @@
         }
       ],
       "sourcePage": 22,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-surfaces-7-8-lectures-remark-26-abstract-smooth-surfaces--recall",
@@ -1898,6 +1964,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -1955,6 +2023,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2012,6 +2082,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2070,6 +2142,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2127,6 +2201,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2185,6 +2261,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2222,6 +2300,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2259,6 +2339,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2297,6 +2379,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2336,6 +2420,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2373,6 +2459,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2411,6 +2499,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2450,6 +2540,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2487,6 +2579,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2524,6 +2618,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2562,6 +2658,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2601,6 +2699,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2658,6 +2758,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2712,11 +2814,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If γ : (a, b) →R3 and γ′(t) ̸= 0 for all t, then γ can be paramaterised by arc-length, i.e. a parameter such that ∥γ′(s)∥= 1 for all s. Start of lecture 9 Σ ⊂R3, σ : V →U ⊂Σ allowable. If γ : (a, b) →U is smooth, write γ(t) = σ(u(t), v(t)) with (u, v) : (a, b) →V smooth. Then γ′(t) = σuu′(t) + σvv′(t) then ∥γ′(t)∥2 = E(u′(t))2 + 2Fu′(t)v′(t) + G(v′(T))2 where E = ⟨σu, σu⟩= ∥σu∥2 F = ⟨σu, σv⟩= ⟨σv, σu⟩ G = ⟨σv, σv⟩= ∥σv∥2 (smooth functions on V ). They depend only on σ and not γ."
+              "text": "Editorial proof skeleton: define arc length s(t)=∫_{t₀}ᵗ|γ′(u)|du. Since γ′ never vanishes, s′(t)>0, so s has a smooth local inverse t(s). Reparameterizing by γ(t(s)) gives |dγ/ds|=|γ′(t)|/s′(t)=1."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2755,7 +2859,7 @@
         }
       ],
       "sourcePage": 34,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-surfaces-in-3-space-definition-39-surfaces-in-3-space--recall",
@@ -2777,6 +2881,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2835,6 +2941,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -2894,6 +3002,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2952,6 +3062,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3010,6 +3122,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3069,6 +3183,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3129,6 +3245,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3188,6 +3306,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3247,6 +3367,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3307,6 +3429,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3366,6 +3490,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3426,6 +3552,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3484,6 +3612,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3542,6 +3672,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3601,6 +3733,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3661,6 +3795,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -3720,6 +3856,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3778,6 +3916,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3837,6 +3977,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3897,6 +4039,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3956,6 +4100,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4016,6 +4162,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4074,6 +4222,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4133,6 +4283,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4191,6 +4343,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4249,6 +4403,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4308,6 +4464,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4368,6 +4526,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -4427,6 +4587,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4486,6 +4648,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4546,6 +4710,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4605,6 +4771,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4665,6 +4833,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4719,11 +4889,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The Guass curvature of a smooth surface in R3 is an isometry invariant i.e. if f : Σ1 →Σ2 is an isometry, then κ1(p) = κ2(f(p)) ∀p ∈Σ1 In fact, κ can be computed exclusively in terms of Ip even though it was defined using Ip and Ip. The second result is a global result:"
+              "text": "Editorial proof skeleton: express the Levi-Civita connection and curvature in local coordinates using the first fundamental form. Eliminating the second fundamental form via the Gauss equations writes K entirely in terms of the metric coefficients and their first and second derivatives. An isometry preserves the metric, hence preserves K."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4762,7 +4934,7 @@
         }
       ],
       "sourcePage": 56,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-surfaces-in-3-space-theorem-70-gauss-bonnet-theorem--recall",
@@ -4784,6 +4956,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4843,6 +5017,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4903,6 +5079,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4961,6 +5139,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5019,6 +5199,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5077,6 +5259,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5136,6 +5320,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5196,6 +5382,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5255,6 +5443,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5315,6 +5505,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5374,6 +5566,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5434,6 +5628,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5488,11 +5684,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let Σ be a smooth surface in R3. For p ∈Σ and v ∈TpΣ, there is ε > 0 and a unique geodesic γ : (−ε, ε) →Σ with initial conditions γ(0) = p and ˙γ(0) = v. Moreover, γ depends smoothly on (p, v). Start of lecture 17 The local existence of geodesics gives rise to parametrisations with very nice properties. Fix p ∈Σ. Consider a geodesic arc γ going through p and parametrised by arc-length. For t small enough, let γt be the unique geodesic such that  γt(0) = γ(t)  γ′ t(0) is orthogonal to γ′(t) and has unit length. Define σ(u, v) = γv(u) for u ∈(−ε, ε), v ∈(−ε, ε)."
+              "text": "Editorial proof skeleton: in local coordinates the geodesic equation is a smooth second-order ODE with initial data γ(0)=p and γ′(0)=v. Existence and uniqueness for ODEs gives a unique local solution, and smooth dependence on initial data gives the final assertion."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5531,7 +5729,7 @@
         }
       ],
       "sourcePage": 68,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-geodesics-lemma-3-5-geodesics--recall",
@@ -5553,6 +5751,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5612,6 +5812,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5672,6 +5874,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5731,6 +5935,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5791,6 +5997,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5850,6 +6058,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5910,6 +6120,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -5969,6 +6181,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6027,6 +6241,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6085,6 +6301,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6143,6 +6361,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -6202,6 +6422,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -6261,6 +6483,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6320,6 +6544,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6380,6 +6606,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6439,6 +6667,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6499,6 +6729,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -6558,6 +6790,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6616,6 +6850,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6675,6 +6911,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6735,6 +6973,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6794,6 +7034,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6854,6 +7096,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6913,6 +7157,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6973,6 +7219,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7032,6 +7280,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7092,6 +7342,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7150,6 +7402,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7209,6 +7463,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7269,6 +7525,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7328,6 +7586,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7388,6 +7648,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7446,6 +7708,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7505,6 +7769,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7565,6 +7831,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7623,6 +7891,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7682,6 +7952,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7741,6 +8013,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7801,6 +8075,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7860,6 +8136,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7918,6 +8196,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -7977,6 +8257,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8035,6 +8317,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8093,6 +8377,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8152,6 +8438,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8212,6 +8500,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8271,6 +8561,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8331,6 +8623,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8390,6 +8684,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8450,6 +8746,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8509,6 +8807,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8568,6 +8868,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8627,6 +8929,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8687,6 +8991,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8741,11 +9047,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let Σ be an abstract smooth surface with Riemannian metric g. Take a geodesic polygon R on Σ, i.e. it is homeomorphic to a disc and its boundary is decomposed into finitely many geodesic arcs. Then Z R κdA = n X i=1 αi −(n −2)π where n = # of arcs, and αi are the internal angles of the polygon."
+              "text": "Editorial proof skeleton: triangulate the geodesic polygon and apply the smooth Gauss–Bonnet formula to each triangle. Interior edge and angle terms cancel when the triangles are summed; geodesic edges have zero geodesic curvature. The remaining corner angles and curvature integral give ∫R K dA=∑αᵢ−(n−2)π."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8784,7 +9092,7 @@
         }
       ],
       "sourcePage": 102,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-further-topics-theorem-5-2-global-gauss-bonnet--recall",
@@ -8806,6 +9114,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8860,11 +9170,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If Σ is a compact smooth surface with Rie- mannian metric g, then Z Σ κdA = 2πχ(Σ)"
+              "text": "Editorial proof skeleton: triangulate the compact surface into geodesic polygons and sum local Gauss–Bonnet. Edge terms cancel and the angle contribution is 2πV−πE, while the polygon count contributes 2πF. The result is ∫ΣK dA=2π(V−E+F)=2πχ(Σ)."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8903,7 +9215,7 @@
         }
       ],
       "sourcePage": 102,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-further-topics-remark-118-further-topics--recall",
@@ -8925,6 +9237,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -8984,6 +9298,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9043,6 +9359,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9097,11 +9415,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The map H →{flat metrics on T 2}/Dilations descends to a map H/ SL(2, Z) →{flat metrics on T 2}/Dilations and Diffomorphisms+ which is a bijection . We say that H/ SL(2, Z) is the moduli space of flat metrics of T 2."
+              "text": "Editorial proof skeleton: represent a flat torus as C/Λ and scale the lattice so one generator is 1 and the other lies in the upper half-plane. Changing the ordered lattice basis acts by SL(2,Z); rotations and positive dilations give the stated equivalence. Reduction of lattice bases gives existence and uniqueness of the resulting moduli point."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9140,7 +9460,7 @@
         }
       ],
       "sourcePage": 107,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "note-surfaces-in-3-space-example-42-surfaces-in-3-space--recall",
@@ -9162,6 +9482,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9221,6 +9543,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9280,6 +9604,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9339,6 +9665,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9398,6 +9726,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9457,6 +9787,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9516,6 +9848,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9575,6 +9909,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9634,6 +9970,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -9693,6 +10031,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",

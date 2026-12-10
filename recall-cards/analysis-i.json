@@ -23,6 +23,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -79,6 +81,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -135,6 +139,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -192,6 +198,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -250,6 +258,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -306,6 +316,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -362,6 +374,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -420,6 +434,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -479,6 +495,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -539,6 +557,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -597,6 +617,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -656,6 +678,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -716,6 +740,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -775,6 +801,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -835,6 +863,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -893,6 +923,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -932,6 +964,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -991,6 +1025,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1051,6 +1087,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1110,6 +1148,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1170,6 +1210,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1229,6 +1271,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1289,6 +1333,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1347,6 +1393,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1406,6 +1454,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1466,6 +1516,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1525,6 +1577,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1585,6 +1639,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1644,6 +1700,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1704,6 +1762,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1763,6 +1823,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1823,6 +1885,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1877,11 +1941,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 4. Integration 1A Analysis I We therefore have: ˆ β α f(g(t))g′(t) dt = ˆ β α dh dt dt = h(β) −h(α) by theorem 4.15 = F(g(β)) −F(g(α)) = F(b) −F(a) = ˆ b a f(x) dx □ 4.4.3 Taylor’s Theorem and Mean Value Theorem for Integrals Theorem 4.18 (Taylor’s Theorem: Integral Remainder): Suppose f ∈Cn([a, a + h]). Let Rn,f,a(h) be the Taylor remainder (definition 3.6), then: Rn,f,a(h) = hn (n −1)! ˆ 1 0 (1 −t)n−1f (n)(a + th) dt = 1 (n −1)! ˆ h 0 (h −u)n−1f (n)(a + u) du That is: f(a + h) = n−1 ∑︂ k=0 f (k)(a) k! hk + 1 (n −1)! ˆ h 0 (h −u)n−1f (n)(a + u) du Remark: By the extreme value theorem, since f(n) is continuous, ∃Mn = supx∈[0,h] ⃓⃓f (n)(a + x) ⃓⃓. So by the above the remainder then satisfies: |Rn,f,a(h)| ≤hn n! ⃓⃓⃓⃓ ˆ 1 0 · · · dx ⃓⃓⃓⃓= hn n! Mn Hence Rn,f,a(h) →0 as h →0 for fixed n. If we know that supn≥0 Mn = M < ∞, then we have that: |Rn,f,a(h)| ≤Mhn n! →0 as n →∞for all |h| < 1 so we would know that f is analytic around a. We can in fact generalise this to f : X ⊆C →C where X contains the line segment: [a, a + h] = {a + th : t ∈[0, 1]} The reason we don’t make a big deal about this is because in C, differentiability implies smoothness. This allows us to estimate Mn as a function of n, if we then plug this into the above, then we can conclude that differentiable functions in C are always analytic. This is explored rigorously in IB Complex Analysis. 76"
+              "text": "Editorial proof skeleton: write the Taylor remainder in integral form by applying the fundamental theorem of calculus repeatedly to f. Substitute u = th in the remainder integral, then integrate the derivative of the composite F(g(t)) using the chain rule. The endpoint terms give the stated integral remainder and the mean-value form follows by continuity."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1920,7 +1986,7 @@
         }
       ],
       "sourcePage": 77,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "definition-analysis-i-45--recall",
@@ -1942,6 +2008,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2000,6 +2068,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2058,6 +2128,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2116,6 +2188,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2175,6 +2249,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2235,6 +2311,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2293,6 +2371,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2349,6 +2429,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2405,6 +2487,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2461,6 +2545,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2517,6 +2603,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2574,6 +2662,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2632,6 +2722,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2689,6 +2781,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2747,6 +2841,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2804,6 +2900,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2862,6 +2960,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2918,6 +3018,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2975,6 +3077,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3033,6 +3137,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3090,6 +3196,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3148,6 +3256,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3205,6 +3315,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3263,6 +3375,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3319,6 +3433,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3376,6 +3492,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3434,6 +3552,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3490,6 +3610,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3547,6 +3669,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3605,6 +3729,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3662,6 +3788,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3720,6 +3848,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3777,6 +3907,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3835,6 +3967,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3892,6 +4026,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3950,6 +4086,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4006,6 +4144,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4063,6 +4203,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4121,6 +4263,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4178,6 +4322,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4236,6 +4382,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4293,6 +4441,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4351,6 +4501,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4407,6 +4559,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4464,6 +4618,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4522,6 +4678,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4579,6 +4737,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4637,6 +4797,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4694,6 +4856,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4752,6 +4916,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4809,6 +4975,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4867,6 +5035,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4924,6 +5094,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4982,6 +5154,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5039,6 +5213,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5097,6 +5273,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5154,6 +5332,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5212,6 +5392,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5269,6 +5451,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5327,6 +5511,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5384,6 +5570,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5442,6 +5630,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5498,6 +5688,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5555,6 +5747,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5613,6 +5807,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5670,6 +5866,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5728,6 +5926,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5786,6 +5986,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5845,6 +6047,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5905,6 +6109,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5963,6 +6169,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6021,6 +6229,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6080,6 +6290,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6140,6 +6352,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6199,6 +6413,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6259,6 +6475,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6318,6 +6536,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6378,6 +6598,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6436,6 +6658,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6494,6 +6718,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6553,6 +6779,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6613,6 +6841,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6672,6 +6902,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6732,6 +6964,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6791,6 +7025,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6851,6 +7087,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6909,6 +7147,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6967,6 +7207,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7026,6 +7268,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7086,6 +7330,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7145,6 +7391,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7205,6 +7453,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7263,6 +7513,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7322,6 +7574,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7382,6 +7636,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7440,6 +7696,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7499,6 +7757,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7559,6 +7819,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7599,6 +7861,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7640,6 +7904,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7699,6 +7965,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7759,6 +8027,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7799,6 +8069,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7840,6 +8112,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7899,6 +8173,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7959,6 +8235,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8018,6 +8296,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8078,6 +8358,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8118,6 +8400,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8159,6 +8443,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8218,6 +8504,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8278,6 +8566,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8337,6 +8627,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8397,6 +8689,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8456,6 +8750,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8516,6 +8812,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8575,6 +8873,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8635,6 +8935,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8693,6 +8995,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8751,6 +9055,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8809,6 +9115,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8867,6 +9175,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8925,6 +9235,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8984,6 +9296,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9044,6 +9358,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9103,6 +9419,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9163,6 +9481,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9221,6 +9541,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9279,6 +9601,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9337,6 +9661,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9395,6 +9721,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9453,6 +9781,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9500,6 +9830,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9548,6 +9880,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9595,6 +9929,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9643,6 +9979,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9702,6 +10040,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9762,6 +10102,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9809,6 +10151,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9857,6 +10201,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9916,6 +10262,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9976,6 +10324,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10035,6 +10385,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10095,6 +10447,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10153,6 +10507,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10200,6 +10556,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10248,6 +10606,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10307,6 +10667,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10367,6 +10729,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10426,6 +10790,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10486,6 +10852,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10545,6 +10913,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10605,6 +10975,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10664,6 +11036,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10724,6 +11098,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10771,6 +11147,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10819,6 +11197,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10878,6 +11258,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10938,6 +11320,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10997,6 +11381,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11057,6 +11443,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11104,6 +11492,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11152,6 +11542,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11211,6 +11603,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11271,6 +11665,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11330,6 +11726,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11390,6 +11788,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11449,6 +11849,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11509,6 +11911,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11568,6 +11972,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11628,6 +12034,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11687,6 +12095,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11747,6 +12157,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -11805,6 +12217,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -11863,6 +12277,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11922,6 +12338,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11982,6 +12400,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12041,6 +12461,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12101,6 +12523,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -12159,6 +12583,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -12217,6 +12643,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12264,6 +12692,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12312,6 +12742,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -12370,6 +12802,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -12428,6 +12862,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -12486,6 +12922,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12545,6 +12983,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12605,6 +13045,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12664,6 +13106,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12724,6 +13168,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12783,6 +13229,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12843,6 +13291,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12902,6 +13352,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12962,6 +13414,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13021,6 +13475,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13081,6 +13537,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13140,6 +13598,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13200,6 +13660,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13259,6 +13721,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13319,6 +13783,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -13377,6 +13843,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13436,6 +13904,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13496,6 +13966,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -13554,6 +14026,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13613,6 +14087,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13673,6 +14149,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -13731,6 +14209,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13790,6 +14270,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13850,6 +14332,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13909,6 +14393,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13969,6 +14455,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14028,6 +14516,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14088,6 +14578,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -14146,6 +14638,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -14204,6 +14698,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14263,6 +14759,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14323,6 +14821,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14382,6 +14882,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14442,6 +14944,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14501,6 +15005,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14561,6 +15067,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14620,6 +15128,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14680,6 +15190,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14739,6 +15251,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14799,6 +15313,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -14857,6 +15373,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14916,6 +15434,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14976,6 +15496,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15033,6 +15555,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -15090,6 +15614,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15147,6 +15673,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -15204,6 +15732,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15261,6 +15791,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -15318,6 +15850,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15377,6 +15911,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15436,6 +15972,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15495,6 +16033,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15542,6 +16082,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15601,6 +16143,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15641,6 +16185,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15700,6 +16246,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15759,6 +16307,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15818,6 +16368,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15871,6 +16423,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15930,6 +16484,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15989,6 +16545,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16048,6 +16606,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16107,6 +16667,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16154,6 +16716,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16213,6 +16777,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16272,6 +16838,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16331,6 +16899,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16390,6 +16960,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16449,6 +17021,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16489,6 +17063,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -16529,6 +17105,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16588,6 +17166,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16645,6 +17225,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -16702,6 +17284,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16759,6 +17343,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -16816,6 +17402,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16873,6 +17461,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16930,6 +17520,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16987,6 +17579,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -17044,6 +17638,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17101,6 +17697,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17158,6 +17756,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17215,6 +17815,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17274,6 +17876,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17333,6 +17937,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17392,6 +17998,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17451,6 +18059,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17510,6 +18120,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17569,6 +18181,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17628,6 +18242,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -17687,6 +18303,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17746,6 +18364,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17805,6 +18425,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -17864,6 +18486,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17923,6 +18547,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17982,6 +18608,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18041,6 +18669,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -18100,6 +18730,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18159,6 +18791,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18218,6 +18852,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18277,6 +18913,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18336,6 +18974,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18395,6 +19035,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18454,6 +19096,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18513,6 +19157,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18572,6 +19218,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18631,6 +19279,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18690,6 +19340,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18749,6 +19401,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18808,6 +19462,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -18867,6 +19523,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18926,6 +19584,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -18985,6 +19645,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19044,6 +19706,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -19101,6 +19765,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -19158,6 +19824,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -19198,6 +19866,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -19257,6 +19927,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",

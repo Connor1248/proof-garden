@@ -53,6 +53,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -106,6 +108,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>F</mi><mi>o</mi><mi>r</mi><mi>e</mi><mi>v</mi><mi>e</mi><mi>r</mi><mi>y</mi><mi>a</mi><mo>∈</mo><mi>F</mi><mo separator=\"true\">,</mo><mn>0</mn><mo>⋅</mo><mi>a</mi><mo>=</mo><mn>0.</mn></mrow><annotation encoding=\"application/x-tex\">For every a \\in F, 0 \\cdot a = 0.</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -188,6 +192,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -246,6 +252,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -320,6 +328,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -396,6 +406,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -486,6 +498,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -679,6 +693,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -765,6 +781,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -892,6 +910,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -947,6 +967,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>F</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>n</mi><mi>y</mi><mi>U</mi><mo separator=\"true\">,</mo><mi>W</mi><mo>≤</mo><mi>V</mi><mo separator=\"true\">,</mo><mi>w</mi><mi>e</mi><mi>h</mi><mi>a</mi><mi>v</mi><mi>e</mi><mi>U</mi><mo>∩</mo><mi>W</mi><mo>≤</mo><mi>V</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">For any U, W \\le V , we have U \\cap W \\le V .</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1064,6 +1086,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1138,6 +1162,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>U</mi><mo>+</mo><mi>W</mi><mo>=</mo><mrow><mi>u</mi><mo>+</mo><mi>w</mi><mo>:</mo><mi>u</mi><mo>∈</mo><mi>U</mi><mo separator=\"true\">,</mo><mi>w</mi><mo>∈</mo><mi>W</mi></mrow></mrow><annotation encoding=\"application/x-tex\">U + W = {u + w : u \\in U, w \\in W}</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1191,6 +1217,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>F</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>l</mi><mi>U</mi><mo separator=\"true\">,</mo><mi>W</mi><mo>≤</mo><mi>V</mi><mo separator=\"true\">,</mo><mi>w</mi><mi>e</mi><mi>h</mi><mi>a</mi><mi>v</mi><mi>e</mi><mi>U</mi><mo>+</mo><mi>W</mi><mo>≤</mo><mi>V</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">For all U, W \\le V , we have U + W \\le V .</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1293,6 +1321,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1381,6 +1411,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1447,6 +1479,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1523,6 +1557,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1633,6 +1669,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1691,6 +1729,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1748,6 +1788,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1837,6 +1879,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>i</mi><mi>m</mi><mi>α</mi><mo>=</mo><mrow><mi>w</mi><mo>∈</mo><mi>W</mi><mo>:</mo><mi mathvariant=\"normal\">∃</mi><mi>v</mi><mo>∈</mo><mi>V</mi><mi>w</mi><mi>i</mi><mi>t</mi><mi>h</mi><mi>α</mi><mo stretchy=\"false\">(</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>w</mi></mrow><mo>⊂</mo><mi>e</mi><mi>q</mi><mi>W</mi></mrow><annotation encoding=\"application/x-tex\">im \\alpha  = {w \\in W : \\exists v \\in V with \\alpha (v) = w} \\subset eq W</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1903,6 +1947,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2000,6 +2046,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2083,6 +2131,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2149,6 +2199,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2256,6 +2308,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2330,6 +2384,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>π</mi><mi>W</mi><mo>:</mo><mi>V</mi><mo>→</mo><mi>V</mi><mi mathvariant=\"normal\">/</mi><mi>W</mi><mo separator=\"true\">,</mo><mi>v</mi><mo>↦</mo><mi>v</mi><mo>+</mo><mi>W</mi></mrow><annotation encoding=\"application/x-tex\">\\pi W : V \\to V/W, v \\mapsto v + W</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2396,6 +2452,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2490,6 +2548,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2573,6 +2633,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2755,6 +2817,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2829,6 +2893,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2918,6 +2984,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2986,6 +3054,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3055,6 +3125,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3146,6 +3218,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3214,6 +3288,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3282,6 +3358,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3387,6 +3465,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3447,6 +3527,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3506,6 +3588,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3576,6 +3660,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3812,6 +3898,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3882,6 +3970,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4031,6 +4121,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4091,6 +4183,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4194,6 +4288,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4268,6 +4364,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4348,6 +4446,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4513,6 +4613,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4593,6 +4695,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4737,6 +4841,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4807,6 +4913,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4875,6 +4983,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5110,6 +5220,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5186,6 +5298,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mi mathvariant=\"normal\">/</mi><mi>U</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>U</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">dim(V/U) = dim(V ) -dim(U)</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5260,6 +5374,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5330,6 +5446,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5449,6 +5567,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5555,6 +5675,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5873,6 +5995,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5953,6 +6077,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6092,6 +6218,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6172,6 +6300,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6236,6 +6366,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>V</mi><mo>∼</mo><mo>=</mo><mi>W</mi><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>W</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">V ∼= W \\iff dim(V ) = dim(W)</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6305,6 +6437,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6375,6 +6509,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6531,6 +6667,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6591,6 +6729,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6649,6 +6789,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6723,6 +6865,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6808,6 +6952,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6908,6 +7054,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6984,6 +7132,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>U</mi><mo>+</mo><mi>W</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>U</mi><mo stretchy=\"false\">)</mo><mo>+</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>W</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>U</mi><mo>∩</mo><mi>W</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">dim(U + W) = dim(U) + dim(W) -dim(U \\cap W)</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7053,6 +7203,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7133,6 +7285,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7211,6 +7365,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7279,6 +7435,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7375,6 +7533,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7435,6 +7595,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7494,6 +7656,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7569,6 +7733,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7702,6 +7868,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7860,6 +8028,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7920,6 +8090,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8026,6 +8198,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8132,6 +8306,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8190,6 +8366,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8259,6 +8437,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8386,6 +8566,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>f</mi><mi>o</mi><mi>r</mi><mi>s</mi><mi>o</mi><mi>m</mi><mi>e</mi><msup><mi>r</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>∈</mo><mi mathvariant=\"double-struck\">N</mi><mo separator=\"true\">,</mo><mi>t</mi><mi>h</mi><mi>e</mi><mi>n</mi><msup><mi>r</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo>=</mo><mi>r</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">for some r^{\\prime} \\in \\mathbb{N}, then r^{\\prime} = r.</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8530,6 +8712,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8610,6 +8794,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8668,6 +8854,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8857,6 +9045,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8937,6 +9127,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9055,6 +9247,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9133,6 +9327,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9272,6 +9468,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9373,6 +9571,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9468,6 +9668,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9578,6 +9780,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9720,6 +9924,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9800,6 +10006,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9969,6 +10177,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10039,6 +10249,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10127,6 +10339,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10186,6 +10400,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10266,6 +10482,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10324,6 +10542,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10382,6 +10602,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10492,6 +10714,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10562,6 +10786,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10861,6 +11087,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10941,6 +11169,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11165,6 +11395,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11327,6 +11559,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11381,113 +11615,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For each "
-            },
-            {
-              "kind": "math",
-              "latex": "n \\in \\mathbb{N}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>∈</mo><mi mathvariant=\"double-struck\">N</mi></mrow><annotation encoding=\"application/x-tex\">n \\in \\mathbb{N}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", there exists a unique function det : Mn×n(F) →F satisfying the following: i. Alternating - If there exists i ̸= j such that "
-            },
-            {
-              "kind": "math",
-              "latex": "ci = cj",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mi>i</mi><mo>=</mo><mi>c</mi><mi>j</mi></mrow><annotation encoding=\"application/x-tex\">ci = cj</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", then det "
-            },
-            {
-              "kind": "math",
-              "latex": "A = 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">A = 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ii. Multilinear - For each i and for any A with columns "
-            },
-            {
-              "kind": "math",
-              "latex": "c_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">c_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", . . . , "
-            },
-            {
-              "kind": "math",
-              "latex": "cn \\in Fn",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mi>n</mi><mo>∈</mo><mi>F</mi><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">cn \\in Fn</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", the column substitution maps defined as: dA,i : "
-            },
-            {
-              "kind": "math",
-              "latex": "Fn \\to F",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mi>n</mi><mo>→</mo><mi>F</mi></mrow><annotation encoding=\"application/x-tex\">Fn \\to F</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", v ↦→det(["
-            },
-            {
-              "kind": "math",
-              "latex": "c_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">c_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "math",
-              "latex": "| \\cdot \\cdot \\cdot |",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mo>⋅</mo><mo>⋅</mo><mo>⋅</mo><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">| \\cdot \\cdot \\cdot |</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "ci−1"
-            },
-            {
-              "kind": "math",
-              "latex": "|v|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>v</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|v|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "ci+1"
-            },
-            {
-              "kind": "math",
-              "latex": "| \\cdot \\cdot \\cdot |",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mo>⋅</mo><mo>⋅</mo><mo>⋅</mo><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">| \\cdot \\cdot \\cdot |</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "cn]) are linear. iii. Normalised - det "
-            },
-            {
-              "kind": "math",
-              "latex": "In = 1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>I</mi><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">In = 1</annotation></semantics></math></span>"
+              "text": "Editorial proof skeleton: induct on n. Multilinearity and alternation reduce a determinant to the signed sum of minors obtained by expanding along a column; normalization fixes the determinant of the identity. Any function satisfying the three axioms obeys the same expansion, so induction proves uniqueness, while the expansion constructs existence."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11526,7 +11660,7 @@
         }
       ],
       "sourcePage": 46,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "definition-4-1--recall",
@@ -11558,6 +11692,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -11626,6 +11762,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11918,6 +12056,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12004,6 +12144,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>d</mi><mi>e</mi><mi>t</mi><mi>A</mi><mo>=</mo><mi>d</mi><mi>e</mi><mi>t</mi><mo stretchy=\"false\">(</mo><msub><mi>E</mi><mn>1</mn></msub><mo stretchy=\"false\">)</mo><mo>⋅</mo><mo>⋅</mo><mo>⋅</mo><mi>d</mi><mi>e</mi><mi>t</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mi>l</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">det A = det(E_{1}) \\cdot \\cdot \\cdot det(El)</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12103,6 +12245,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12179,6 +12323,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12316,6 +12462,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12382,6 +12530,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12536,6 +12686,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12596,6 +12748,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12649,6 +12803,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12703,6 +12859,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12762,6 +12920,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12822,6 +12982,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -12891,6 +13053,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -12951,6 +13115,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -13009,6 +13175,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13068,6 +13236,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13128,6 +13298,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -13186,6 +13358,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13302,6 +13476,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13392,6 +13568,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13643,6 +13821,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13709,6 +13889,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -13768,6 +13950,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -13848,6 +14032,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -13932,6 +14118,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14127,6 +14315,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14203,6 +14393,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mi>d</mi><mi>j</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mi>i</mi><mi>j</mi><mo>=</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>i</mi><mo>+</mo><mi>j</mi><mi>d</mi><mi>e</mi><mi>t</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mtext>ˆ︁</mtext><mi>j</mi><mi>i</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">adj(A)ij = (-1)i+j det(Aˆ︁ji)</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -14264,6 +14456,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mi>d</mi><mi>j</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mi>A</mi><mo>=</mo><mi>A</mi><mi>a</mi><mi>d</mi><mi>j</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo stretchy=\"false\">(</mo><mi>d</mi><mi>e</mi><mi>t</mi><mi>A</mi><mo stretchy=\"false\">)</mo><mi>I</mi><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">adj(A)A = A adj(A) = (det A)In</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14383,6 +14577,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14465,6 +14661,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -14533,6 +14731,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14707,6 +14907,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14767,6 +14969,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -14863,6 +15067,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -14923,6 +15129,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -14981,6 +15189,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -15040,6 +15250,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -15115,6 +15327,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -15173,6 +15387,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -15232,6 +15448,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -15332,6 +15550,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -15390,6 +15610,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -15495,6 +15717,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -15555,6 +15779,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -15614,6 +15840,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -15690,6 +15918,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mrow><mi>θ</mi><mo>∈</mo><mi>V</mi><mo>∗</mo><mo>:</mo><mi>θ</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><mi mathvariant=\"normal\">∀</mi><mi>s</mi><mo>∈</mo><mi>S</mi></mrow></mrow><annotation encoding=\"application/x-tex\">S_{0} = {\\theta  \\in V ∗: \\theta (s) = 0 \\forall s \\in S}</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -15778,6 +16008,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -15872,6 +16104,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -15942,6 +16176,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -16123,6 +16359,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -16193,6 +16431,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -16308,6 +16548,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -16368,6 +16610,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -16426,6 +16670,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -16532,6 +16778,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -16592,6 +16840,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -16840,6 +17090,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -16900,6 +17152,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -16980,6 +17234,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -17040,6 +17296,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>V</mi><mo>∗</mo><mo>∗</mo><mo>=</mo><mo stretchy=\"false\">(</mo><mi>V</mi><mo>∗</mo><mo stretchy=\"false\">)</mo><mo>∗</mo><mo>=</mo><mi>L</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo>∗</mo><mo separator=\"true\">,</mo><mi>F</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">V ∗∗= (V ∗)∗= L(V ∗, F)</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -17123,6 +17381,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -17229,6 +17489,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -17270,6 +17532,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -17366,6 +17630,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>T</mi><mi>h</mi><mi>e</mi><mi>r</mi><mi>e</mi><mi>f</mi><mi>o</mi><mi>r</mi><mi>e</mi><mo separator=\"true\">,</mo><mi>B</mi><mo>∗</mo><mo>=</mo><mrow><mi>v</mi><mo>∗</mo><mn>1</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>v</mi><mo>∗</mo><mi>n</mi></mrow><mo>=</mo><mrow><mi>θ</mi><mn>1</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>θ</mi><mi>n</mi></mrow><mo>=</mo><mi mathvariant=\"double-struck\">C</mi><mi mathvariant=\"normal\">.</mi><mtext>□</mtext></mrow><annotation encoding=\"application/x-tex\">Therefore, B∗= {v∗1, . . . , v∗n} = {\\theta 1, . . . , \\theta n} = \\mathbb{C}. □</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -17436,6 +17702,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -17551,6 +17819,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -17646,6 +17916,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -17704,6 +17976,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -17797,6 +18071,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -17909,6 +18185,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -17996,6 +18274,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -18150,6 +18430,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -18267,6 +18549,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -18320,6 +18604,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -18374,6 +18660,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -18524,6 +18812,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -18619,6 +18909,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -18681,6 +18973,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -18795,6 +19089,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -18880,6 +19176,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -18945,6 +19243,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mn>0</mn><mo>=</mo><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><mi>f</mi><mo>=</mo><mi>g</mi><mi mathvariant=\"normal\">.</mi><mtext>□</mtext></mrow><annotation encoding=\"application/x-tex\">0 =\\implies f = g. □</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -19025,6 +19325,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -19084,6 +19386,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -19144,6 +19448,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -19222,6 +19528,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -19290,6 +19598,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -19363,6 +19673,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -19421,6 +19733,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -19500,6 +19814,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -19560,6 +19876,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -19766,6 +20084,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -19826,6 +20146,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -19885,6 +20207,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -19955,6 +20279,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -20055,6 +20381,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -20289,6 +20617,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -20347,6 +20677,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -20453,6 +20785,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -20523,6 +20857,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -20678,6 +21014,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -20735,6 +21073,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>E</mi><mi>v</mi><mi>e</mi><mi>r</mi><mi>y</mi><mi>A</mi><mo>∈</mo><msub><mi>M</mi><mrow><mi>n</mi><mo>×</mo><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"double-struck\">C</mi><mo stretchy=\"false\">)</mo><mi>i</mi><mi>s</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>a</mi><mi>n</mi><mi>g</mi><mi>u</mi><mi>l</mi><mi>a</mi><mi>r</mi><mi>i</mi><mi>s</mi><mi>a</mi><mi>b</mi><mi>l</mi><mi>e</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">Every A \\in M_{n\\times n}(\\mathbb{C}) is triangularisable.</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -20794,6 +21134,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -20937,6 +21279,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -20995,6 +21339,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -21030,11 +21376,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The minimal polynomial of α, mα as obtained above, is unique. To prove this, we first need the following lemma."
+              "text": "Editorial proof skeleton: let p and q be monic annihilating polynomials of least degree for α. Divide p by q; the remainder has smaller degree and also annihilates α, so minimality forces the remainder to vanish. Thus p=q."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -21054,7 +21402,7 @@
       ],
       "examQuestionLinks": [],
       "sourcePage": 78,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "lemma-6-11--recall",
@@ -21073,6 +21421,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>F</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>n</mi><mi>y</mi><mi>f</mi><mo>∈</mo><mi>I</mi><mi>α</mi><mo separator=\"true\">,</mo><mi>m</mi><mi>α</mi><mi mathvariant=\"normal\">∣</mi><mi>f</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">For any f \\in I\\alpha , m\\alpha  | f.</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -21192,6 +21542,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -21262,6 +21614,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -21446,6 +21800,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -21506,6 +21862,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -21565,6 +21923,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -21625,6 +21985,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -21683,6 +22045,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -21762,6 +22126,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -21842,6 +22208,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -21979,6 +22347,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -22049,6 +22419,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -22150,6 +22522,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -22210,6 +22584,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -22299,6 +22675,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -22359,6 +22737,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -22579,6 +22959,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -22655,6 +23037,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>F</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>l</mi><mi>e</mi><mi>i</mi><mi>g</mi><mi>e</mi><mi>n</mi><mi>v</mi><mi>a</mi><mi>l</mi><mi>u</mi><mi>e</mi><mi>s</mi><mi>λ</mi><mo>∈</mo><mi mathvariant=\"double-struck\">C</mi><mo separator=\"true\">,</mo><mi>a</mi><mi>λ</mi><mo>=</mo><mi>g</mi><mi>λ</mi></mrow><annotation encoding=\"application/x-tex\">For all eigenvalues \\lambda  \\in \\mathbb{C}, a\\lambda  = g\\lambda</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -22804,6 +23188,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -22852,6 +23238,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -22910,6 +23298,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -23010,6 +23400,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -23070,6 +23462,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -23241,6 +23635,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -23301,6 +23697,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -23404,6 +23802,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -23472,6 +23872,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -23541,6 +23943,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -23611,6 +24015,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -23695,6 +24101,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -23786,6 +24194,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>V</mi><mi>i</mi><mo>=</mo><mi>k</mi><mi>e</mi><mi>r</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">(</mo><mi>α</mi><mo>−</mo><mi>λ</mi><mi>i</mi><mi>i</mi><mi>d</mi><mi>V</mi><mo stretchy=\"false\">)</mo><mi>c</mi><mi>i</mi><mo stretchy=\"false\">)</mo><mo>≤</mo><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">Vi = ker((\\alpha  -\\lambda iidV )ci) \\le V</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -23854,6 +24264,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -24040,6 +24452,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -24100,6 +24514,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -24159,6 +24575,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -24219,6 +24637,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -24338,6 +24758,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -24448,6 +24870,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -24532,6 +24956,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">[</mo><mi>φ</mi><mo stretchy=\"false\">]</mo><mi>B</mi><mo separator=\"true\">,</mo><mi mathvariant=\"double-struck\">C</mi><mo>=</mo><mo stretchy=\"false\">(</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mi>i</mi><mo separator=\"true\">,</mo><mi>c</mi><mi>j</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mi>i</mi><mi>j</mi><mo>∈</mo><msub><mi>M</mi><mrow><mi>m</mi><mo>×</mo><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>F</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">[φ]B,\\mathbb{C} = (φ(bi, cj))ij \\in M_{m\\times n}(F)</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -24635,6 +25061,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -24871,6 +25299,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -24941,6 +25371,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -25047,6 +25479,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -25117,6 +25551,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -25185,6 +25621,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -25279,6 +25717,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>φ</mi><mi>L</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><mi>v</mi><mo stretchy=\"false\">]</mo><mo>=</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo separator=\"true\">,</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>φ</mi><mi>R</mi><mo stretchy=\"false\">(</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><mi>u</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">φL(u)[v] = φ(u, v) = φR(v)[u]</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -25377,6 +25817,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -25487,6 +25929,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -25557,6 +26001,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -25615,6 +26061,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -25762,6 +26210,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -25838,6 +26288,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>r</mi><mi>a</mi><mi>n</mi><mi>k</mi><mi>φ</mi><mi>L</mi><mo>=</mo><mi>r</mi><mi>a</mi><mi>n</mi><mi>k</mi><mi>φ</mi><mo>=</mo><mi>r</mi><mi>a</mi><mi>n</mi><mi>k</mi><mi>φ</mi><mi>R</mi></mrow><annotation encoding=\"application/x-tex\">rank φL = rank φ = rank φR</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -25897,6 +26349,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -26098,6 +26552,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -26156,6 +26612,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -26214,6 +26672,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -26273,6 +26733,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -26395,6 +26857,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mrow><mi>v</mi><mo>∈</mo><mi>V</mi><mo>:</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo separator=\"true\">,</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><mi mathvariant=\"normal\">∀</mi><mi>u</mi><mo>∈</mo><mi>V</mi></mrow></mrow><annotation encoding=\"application/x-tex\">= {v \\in V : φ(u, v) = 0 \\forall u \\in V }</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -26469,6 +26933,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>V</mi><mo>×</mo><mi>V</mi><mo>→</mo><mi>F</mi><mi>s</mi><mi>u</mi><mi>c</mi><mi>h</mi><mi>t</mi><mi>h</mi><mi>a</mi><mi>t</mi><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>v</mi><mo separator=\"true\">,</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mi>f</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>l</mi><mi>v</mi><mo>∈</mo><mi>V</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">V \\times V \\to F such that Q(v) = φ(v, v) for all v \\in V .</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -26577,6 +27043,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -26707,6 +27175,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -26777,6 +27247,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -26926,6 +27398,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -26986,6 +27460,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -27055,6 +27531,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -27218,6 +27696,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>i</mi><mo>=</mo><mn>1</mn><mi>i</mi><mo>=</mo><mn>1</mn><mi>j</mi><mo>=</mo><mi>p</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">i=1 i=1 j=p+1</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -27468,6 +27948,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -27578,6 +28060,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -27657,6 +28141,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -27711,51 +28197,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a finite dimensional R-vector space and φ : V × "
-            },
-            {
-              "kind": "math",
-              "latex": "V \\to \\mathbb{R}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>→</mo><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">V \\to \\mathbb{R}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is a symmetric bilinear form with bases B and B′ for V such that: ⎛ Ip O O ⎞ ⎛ Ip′ O O ⎞ [φ]"
-            },
-            {
-              "kind": "math",
-              "latex": "B = O -Iq",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>B</mi><mo>=</mo><mi>O</mi><mo>−</mo><mi>I</mi><mi>q</mi></mrow><annotation encoding=\"application/x-tex\">B = O -Iq</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " O [φ]B′ = O −Iq′ O ⎝ ⎠and ⎝ ⎠ O O O O O O then "
-            },
-            {
-              "kind": "math",
-              "latex": "p = p",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>p</mi><mo>=</mo><mi>p</mi></mrow><annotation encoding=\"application/x-tex\">p = p</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "′ and "
-            },
-            {
-              "kind": "math",
-              "latex": "q = q",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>q</mi><mo>=</mo><mi>q</mi></mrow><annotation encoding=\"application/x-tex\">q = q</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "′"
+              "text": "Editorial proof skeleton: diagonalize the symmetric bilinear form by completing squares, obtaining a diagonal form with p positive and q negative entries. Under a change of basis the dimension of a maximal subspace on which φ is positive definite, and similarly negative definite, is unchanged. Hence p=p′ and q=q′."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -27794,7 +28242,7 @@
         }
       ],
       "sourcePage": 105,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "definition-7-12--recall",
@@ -27832,6 +28280,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>σ</mi><mo stretchy=\"false\">(</mo><mi>φ</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>p</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding=\"application/x-tex\">\\sigma (φ) = p -q</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -27890,6 +28340,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -27949,6 +28401,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -28059,6 +28513,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -28148,6 +28604,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -28228,6 +28686,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -28300,6 +28760,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -28470,6 +28932,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -28585,6 +29049,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -28669,6 +29135,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">[</mo><mi>φ</mi><mo stretchy=\"false\">]</mo><mi>B</mi><mo separator=\"true\">,</mo><mi mathvariant=\"double-struck\">C</mi><mo>=</mo><mo stretchy=\"false\">(</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mi>i</mi><mo separator=\"true\">,</mo><mi>c</mi><mi>j</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mi>i</mi><mi>j</mi><mo>∈</mo><msub><mi>M</mi><mrow><mi>m</mi><mo>×</mo><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"double-struck\">C</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">[φ]B,\\mathbb{C} = (φ(bi, cj))ij \\in M_{m\\times n}(\\mathbb{C})</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -28772,6 +29240,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -28831,6 +29301,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -28901,6 +29373,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -28960,6 +29434,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -29036,6 +29512,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>v</mi><mo separator=\"true\">,</mo><mi>w</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>w</mi><mo separator=\"true\">,</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∀</mi><mi>v</mi><mo separator=\"true\">,</mo><mi>w</mi><mo>∈</mo><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">φ(v, w) = φ(w, v) \\forall v, w \\in V</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -29114,6 +29592,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -29182,6 +29662,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -29282,6 +29764,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -29363,6 +29847,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo separator=\"true\">,</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>4</mn><mo stretchy=\"false\">(</mo><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo>−</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo>+</mo><mi>i</mi><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo>+</mo><mi>i</mi><mi>v</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>i</mi><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo>−</mo><mi>i</mi><mi>v</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">φ(u, v) = 4(Q(u + v) -Q(u -v) + iQ(u + iv) -iQ(u -iv))</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -29422,6 +29908,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -29492,6 +29980,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -29687,6 +30177,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -29747,6 +30239,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -29805,6 +30299,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -29863,6 +30359,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -29931,6 +30429,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -30050,6 +30550,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -30105,6 +30607,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mo stretchy=\"false\">⟨</mo><mi>v</mi><mo separator=\"true\">,</mo><mi>w</mi><mo stretchy=\"false\">⟩</mo><mi mathvariant=\"normal\">∣</mi><mo>≤</mo><mi mathvariant=\"normal\">∥</mi><mi>v</mi><mi mathvariant=\"normal\">∥</mi><mi mathvariant=\"normal\">∥</mi><mi>w</mi><mi mathvariant=\"normal\">∥</mi></mrow><annotation encoding=\"application/x-tex\">|⟨v, w⟩| \\le \\|v\\|\\|w\\|</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -30234,6 +30738,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -30291,6 +30797,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">∥</mi><mi>v</mi><mo>+</mo><mi>w</mi><mi mathvariant=\"normal\">∥</mi><mo>≤</mo><mi mathvariant=\"normal\">∥</mi><mi>v</mi><mi mathvariant=\"normal\">∥</mi><mo>+</mo><mi mathvariant=\"normal\">∥</mi><mi>w</mi><mi mathvariant=\"normal\">∥</mi></mrow><annotation encoding=\"application/x-tex\">\\|v + w\\|\\le \\|v\\|+ \\|w\\|</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -30371,6 +30879,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -30459,6 +30969,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -30548,6 +31060,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -30659,6 +31173,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -30746,6 +31262,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -30875,6 +31393,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -30935,6 +31455,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -31048,6 +31570,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -31102,6 +31626,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -31171,6 +31697,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -31267,6 +31795,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -31345,6 +31875,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -31469,6 +32001,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -31539,6 +32073,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -31633,6 +32169,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -31759,6 +32297,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>π</mi><mi>W</mi><mo>:</mo><mi>V</mi><mo>→</mo><mi>V</mi><mo separator=\"true\">,</mo><mi>v</mi><mo>↦</mo><mi>w</mi></mrow><annotation encoding=\"application/x-tex\">\\pi W : V \\to V, v \\mapsto w</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -31872,6 +32412,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -32014,6 +32556,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -32074,6 +32618,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -32157,6 +32703,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -32211,36 +32759,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If α ∈L(V, W), and B and C are orthonormal bases for V and W respectively then: i. There exists a unique linear map α∗: "
-            },
-            {
-              "kind": "math",
-              "latex": "W \\to V",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>→</mo><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">W \\to V</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " such that:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "⟨\\alpha (v), w⟩W = ⟨v, \\alpha ∗(w)⟩V \\forall v \\in V, w \\in W (8.1)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">⟨</mo><mi>α</mi><mo stretchy=\"false\">(</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo separator=\"true\">,</mo><mi>w</mi><mo stretchy=\"false\">⟩</mo><mi>W</mi><mo>=</mo><mo stretchy=\"false\">⟨</mo><mi>v</mi><mo separator=\"true\">,</mo><mi>α</mi><mo>∗</mo><mo stretchy=\"false\">(</mo><mi>w</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⟩</mo><mi>V</mi><mi mathvariant=\"normal\">∀</mi><mi>v</mi><mo>∈</mo><mi>V</mi><mo separator=\"true\">,</mo><mi>w</mi><mo>∈</mo><mi>W</mi><mo stretchy=\"false\">(</mo><mn>8.1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">⟨\\alpha (v), w⟩W = ⟨v, \\alpha ∗(w)⟩V \\forall v \\in V, w \\in W (8.1)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "ii. Moreover: [α∗]CB = ([α]BC)T"
+              "text": "Editorial proof skeleton: in orthonormal bases define α* by the transpose matrix [α*]=[α]ᵀ. The coordinate inner-product formula gives ⟨αv,w⟩=⟨v,α*w⟩. If another map has the same property, its inner product with every v is zero, so it equals α*; this also proves the matrix formula."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -32279,7 +32804,7 @@
         }
       ],
       "sourcePage": 118,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "definition-8-10--recall",
@@ -32301,6 +32826,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -32374,6 +32901,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -32486,6 +33015,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -32556,6 +33087,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -32660,6 +33193,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -32720,6 +33255,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -32798,6 +33335,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -32872,6 +33411,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -32932,6 +33473,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -33037,6 +33580,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -33107,6 +33652,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -33176,6 +33723,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -33236,6 +33785,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -33366,6 +33917,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -33426,6 +33979,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -33480,11 +34035,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If α ∈L(V, V ) is self-adjoint, then V has an orthonormal basis consisting of eigenvectors of α with real eigenvalues. To show this, we first need a few supplementary lemmas."
+              "text": "Editorial proof skeleton: a self-adjoint map has a real eigenvalue by maximizing the Rayleigh quotient on the unit sphere. The orthogonal complement of an eigenvector is invariant under the map. Induct on dim V, choosing an orthonormal eigenbasis of the complement; self-adjointness makes the remaining eigenvalues real."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -33523,7 +34080,7 @@
         }
       ],
       "sourcePage": 123,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "lemma-8-12--recall",
@@ -33555,6 +34112,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -33654,6 +34213,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -33714,6 +34275,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -33918,6 +34481,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -34018,6 +34583,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -34175,6 +34742,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -34275,6 +34844,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -34477,6 +35048,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -34572,6 +35145,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -34611,6 +35186,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -34768,6 +35345,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -34838,6 +35417,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -34912,6 +35493,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -35025,6 +35608,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mrow><mi>α</mi><mo>∈</mo><mi>L</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo separator=\"true\">,</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>:</mo><mo stretchy=\"false\">[</mo><mi>α</mi><mo stretchy=\"false\">]</mo><mi>B</mi><mi>B</mi><mi>i</mi><mi>s</mi><mi>u</mi><mi>n</mi><mi>i</mi><mi>t</mi><mi>a</mi><mi>r</mi><mi>y</mi><mi>f</mi><mi>o</mi><mi>r</mi><mi>s</mi><mi>o</mi><mi>m</mi><mi>e</mi><mi>o</mi><mi>r</mi><mi>t</mi><mi>h</mi><mi>o</mi><mi>g</mi><mi>o</mi><mi>n</mi><mi>a</mi><mi>l</mi><mi>b</mi><mi>a</mi><mi>s</mi><mi>i</mi><mi>s</mi><mi>B</mi><mi>o</mi><mi>f</mi><mi>V</mi></mrow></mrow><annotation encoding=\"application/x-tex\">= {\\alpha  \\in L(V, V ) : [\\alpha ]BB is unitary for some orthogonal basis B of V }</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -35083,6 +35668,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -35142,6 +35729,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -35208,6 +35797,8 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>A</mi><mi>l</mi><mi>l</mi><mi>e</mi><mi>i</mi><mi>g</mi><mi>e</mi><mi>n</mi><mi>v</mi><mi>a</mi><mi>l</mi><mi>u</mi><mi>e</mi><mi>s</mi><mi>λ</mi><mo>∈</mo><mi>F</mi><mi>o</mi><mi>f</mi><mi>α</mi><mi>s</mi><mi>a</mi><mi>t</mi><mi>i</mi><mi>s</mi><mi>f</mi><mi>y</mi><mi mathvariant=\"normal\">∣</mi><mi>λ</mi><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mn>1.</mn></mrow><annotation encoding=\"application/x-tex\">All eigenvalues \\lambda  \\in F of \\alpha  satisfy |\\lambda | = 1.</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -35330,6 +35921,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Proof included in these notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -35390,6 +35983,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -35481,6 +36075,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -35542,6 +36137,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -35659,6 +36255,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -35801,6 +36398,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36053,6 +36651,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36195,6 +36794,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36262,6 +36862,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36431,6 +37032,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">⟨</mo><mi>T</mi><mo stretchy=\"false\">⟩</mo><mo>=</mo><mrow><mi>g</mi><mo>∈</mo><mi>V</mi><mo>:</mo><mi>g</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><mi>f</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>l</mi><mi>n</mi><mi>s</mi><mi>u</mi><mi>f</mi><mi>f</mi><mi>i</mi><mi>c</mi><mi>i</mi><mi>e</mi><mi>n</mi><mi>t</mi><mi>l</mi><mi>y</mi><mi>l</mi><mi>a</mi><mi>r</mi><mi>g</mi><mi>e</mi></mrow></mrow><annotation encoding=\"application/x-tex\">⟨T⟩= {g \\in V : g(n) = 0 for all n sufficiently large}</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36552,6 +37154,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36666,6 +37269,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36725,6 +37329,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36800,6 +37405,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mi mathvariant=\"normal\">/</mi><mi>W</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mi>W</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>n</mi><mo>−</mo><mi>m</mi><mo>=</mo><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><mi>V</mi><mi mathvariant=\"normal\">/</mi><mi>W</mi><mo>∼</mo><mo>=</mo><mi>F</mi><mi>n</mi><mo>−</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">dim(V/W) = dim(V ) -dim(W) = n -m =\\implies V/W ∼= Fn-m</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36869,6 +37475,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -36928,6 +37535,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -37037,6 +37645,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -37096,6 +37705,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -37232,6 +37842,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -37403,6 +38014,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -37574,6 +38186,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -37658,6 +38271,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -37767,6 +38381,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -37856,6 +38471,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -37945,6 +38561,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -38075,6 +38692,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mi>λ</mi><mo>=</mo><mi>n</mi><mo separator=\"true\">,</mo><mi>g</mi><mi>λ</mi><mo>=</mo><mn>1</mn><mo separator=\"true\">,</mo><mi>c</mi><mi>λ</mi><mo>=</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">a\\lambda  = n, g\\lambda  = 1, c\\lambda  = n</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -38205,6 +38823,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mi>λ</mi><mo>=</mo><mi>n</mi><mo separator=\"true\">,</mo><mi>g</mi><mi>λ</mi><mo>=</mo><mn>1</mn><mo separator=\"true\">,</mo><mi>c</mi><mi>λ</mi><mo>=</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">a\\lambda  = n, g\\lambda  = 1, c\\lambda  = n</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -38335,6 +38954,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -38409,6 +39029,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -38513,6 +39134,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -38707,6 +39329,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -38867,6 +39490,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -38996,6 +39620,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -39219,6 +39844,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -39368,6 +39994,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -39517,6 +40144,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -39698,6 +40326,7 @@
           "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>φ</mi><mo stretchy=\"false\">(</mo><msup><mi>v</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo separator=\"true\">,</mo><msup><mi>v</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mi>λ</mi><mn>2</mn><mi>j</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">φ(v^{\\prime}, v^{\\prime}) = -\\lambda 2j \\le 0</annotation></semantics></math></span>"
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -39778,6 +40407,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -39872,6 +40502,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -40014,6 +40645,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -40224,6 +40856,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -40303,6 +40936,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -40400,6 +41034,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -40479,6 +41114,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -40674,6 +41310,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -40753,6 +41390,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -40862,6 +41500,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -40991,6 +41630,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41070,6 +41710,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41139,6 +41780,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41196,6 +41838,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41275,6 +41918,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41332,6 +41976,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41401,6 +42046,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41470,6 +42116,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41529,6 +42176,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41588,6 +42236,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41635,6 +42284,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41694,6 +42344,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -41753,6 +42404,7 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",

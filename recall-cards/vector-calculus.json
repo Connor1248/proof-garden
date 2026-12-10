@@ -23,6 +23,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -75,11 +77,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 1. Preliminaries 1A Vector Calculus 1.2 The Chain Rule Recall from Differential Equations that if f is a function of x(t) then: d dt (f(x(t))) = ∂f ∂x dx dt + ∂f ∂y dy dt + ∂f ∂z dz dt = ∂f ∂xi dxi dt If instead x = x(u) where u = (u1, u2, u3) ≡(u, v, w) then: df du = ∂f ∂x ∂x ∂u + ∂f ∂y ∂y ∂u + ∂f ∂z ∂z ∂u and similarly for ∂f/∂v and ∂f/∂w. More generally: ∂f ∂ui = ∂f ∂xj ∂xj ∂ui 1.3 Taylor’s Theorem Recall from Differential Equations that for a small δx: f(x + δx) = f(x + δx, y + δy, z + δz) = f(x, y, z) + df dx δx + ∂f ∂y δy + ∂f ∂z δz + 1 2! (︃ δx ∂ ∂x + δy ∂ ∂y + δz ∂ ∂z )︃2 f + · · · or in suffix notation: f(x + δx) = f(x) + ∂f ∂xi δxi + O(|δx|2) as the order term contains (δx)2, (δy)2 and (δz)2. 1.4 Infinitesimals 1.4.1 Infinitesimals in 1D In one dimension, if δx is a small change in x, then we have: δf ≡f(x + δx) −f(x) = f′(x)δx + O(δx2) If δx is small then δx2 is negligible so δf ≈f′(x)δx. As δx →0, both δx and δf become the infinitesimals dx and df. dx2 is then vanishingly small so: df = f ′(x) dx We can then write df dx = f ′(x). Infinitesimals also have their own product and quotient rules: d(fg) = g df + f dg and d(f/g) = g df −f dg g2 1.4.2 Infinitesimal Vectors In higher dimensions, an infinitesimal vector is one whose components are all infinitesimals. For example, dx = (dx, dy, dz), we then have: df = ∂f ∂xi dxi (1.2) The modulus of an infinitesimal vector can be calculated with: |dx| = |dx| √︄ 1 + (︃dy dx )︃2 + (︃dz dx )︃2 5"
+              "text": "Editorial proof skeleton: apply the one-variable chain rule to f(x(u₁,u₂,u₃)) and sum over the intermediate coordinates. For the Taylor expansion, apply the one-variable Taylor theorem to the function t↦f(x+tδx) and rewrite the directional derivatives as δxᵢ∂ᵢ."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -116,7 +120,7 @@
         }
       ],
       "sourcePage": 6,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "definition-vector-calculus-10--recall",
@@ -138,6 +142,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -184,6 +190,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -236,6 +244,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -294,6 +304,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -353,6 +365,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -413,6 +427,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -472,6 +488,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -532,6 +550,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -590,6 +610,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -648,6 +670,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -706,6 +730,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -764,6 +790,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -822,6 +850,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -880,6 +910,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -938,6 +970,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -996,6 +1030,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1042,6 +1078,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1100,6 +1138,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1158,6 +1198,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -1216,6 +1258,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1275,6 +1319,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1335,6 +1381,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1394,6 +1442,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1454,6 +1504,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1508,11 +1560,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Integral Theorems 1A Vector Calculus L1 A1 L2 A2 Infinitesimally close So the sum of the integrals around the boundary of each half is: ˛ ∂A1 Q dy + ˛ ∂A2 Q dy = ˛ ∂A Q dy + ˆ L1 Q dy + ˆ L2 Q dy = ˛ ∂A Q dy + ˆ L1 Q dy − ˆ L1 Q dy = ˛ ∂A Q dy We can split up ´ A ∂P ∂y dx dy using a similar technique and so the result follows for non-simple shapes too. Example 6.1 (Area of an ellipse): Let A be the elliptical region x2 a2 + y2 b2 ≤1 and let P = −1 2y, Q = 1 2x. We see that ∂Q ∂x −∂P ∂y = 1 and so: ˆ A (︃∂Q ∂x −∂P ∂y )︃ dx dy = ˆ A 1 dx dy = Area of A By Greens theorem, this area integral will be the same as the line integral around the boundary ellipse ∂A. We can parameterise ∂A using (a cos t, b sin t) for t ∈[0, 2π) and so: ˛ ∂A (P dx + Q dy) = ˆ 2π 0 (︃ −1 2b sin t(−a sin t) + 1 2a cos t(b cos t) )︃ dt = πab Thus the area of A is πab. 6.1.2 Multiple Boundary Curves Sometimes an area might have two more more boundary curves. In this case, we can express A as: ∂A = ⋃︂ i Ci To use Green’s theorem here, we have to traverse the outer boundary, say C1, anti-clockwise, but the inner boundaries, say C2 etc, clockwise. C1 C2 A C1 −C2 A A2 57"
+              "text": "Editorial proof skeleton: split the region into two pieces and apply Green's theorem to each. The integrals over the newly created internal boundary are traversed in opposite directions and cancel, leaving only the original outer boundary. Repeat for finitely many pieces."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1551,7 +1605,7 @@
         }
       ],
       "sourcePage": 58,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "theorem-vector-calculus-66--recall",
@@ -1573,6 +1627,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1632,6 +1688,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1692,6 +1750,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1751,6 +1811,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1811,6 +1873,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1865,11 +1929,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Integral Theorems 1A Vector Calculus We can use cylindrical polar coordinates, and so S becomes z = ρ4 and: x = ⎛ ⎝ ρ cos ϕ ρ sin ϕ ρ4 ⎞ ⎠ with ρ ∈[0, 1] and ϕ ∈[0, 2π]. To figure out what this looks like, since the surface is radially symmetric, consider the curve z = x4, x ≥0 in the (x, z)-plane. The surface is then just the surface of revolution of this. To find the vector surface element, we can use equation (5.1): dS = − ⎛ ⎝ cos ϕ sin ϕ 4ρ3 ⎞ ⎠× ⎛ ⎝ −ρ sin ϕ ρ cos ϕ 0 ⎞ ⎠dρ dϕ = ⎛ ⎝ 4ρ4 cos ϕ 4ρ4 sin ϕ −ρ ⎞ ⎠dρ dϕ where we chose the −sign so we get the downwards-facing normal. Note this is not an “outwards” facing normal as the surface is open so does not have a notion of being inside or outside. Now: ∇× F = ⎛ ⎝ 0 0 −x2 ⎞ ⎠= ⎛ ⎝ 0 0 −ρ2 cos2 ϕ ⎞ ⎠ and so: ˆ S ∇× F · dS = ˆ 1 ρ=0 ˆ 2π ϕ=0 ρ3 cos2 ϕ dϕ dρ = π 4 Boundary Integral The boundary C = ∂S is just the curve x2 + y2 = 1, z = 1, or in cylindrical polars ρ = 1, z = 1, ϕ ∈[0, 2π). To figure out which direction we use, the right hand rule tells us that we must traverse C in the direction of decreasing ϕ. We can parameterise C as x = cos ϕ, y = sin ϕ, z = 1 where ϕ decreases from 2π to 0. Therefore, the line integral over C is: ˛ C F · dx = ˆ 0 2π ⎛ ⎝ x2y 0 0 ⎞ ⎠· ⎛ ⎝ −sin ϕ cos ϕ 0 ⎞ ⎠dϕ = ˆ 2π 0 cos2 ϕ sin2 ϕ dϕ = π 4 So they agree, as expected. 6.2.2 Closed Surfaces Although we stated that Stokes’ Theorem is for open surfaces, it also applies to closed surfaces S. However, for a closed surface S, ∂S = ∅and so the line integral over ∂S is 0. This means that: ‹ S ∇× F · dS = 0 6.2.3 Multiple Boundary Curves Similarly to how in Green’s Theorem we have to consider what happens when an area has multiple boundary curves, an open surface may have multiple boundary curves. We have to apply the right hand rul"
+              "text": "Editorial proof skeleton: apply Stokes' theorem to the surface pieces and note that the boundary curves cancel in opposite orientations. For a closed surface the entire boundary is empty, so the total circulation of a curl is zero."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -1908,7 +1974,7 @@
         }
       ],
       "sourcePage": 61,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "theorem-vector-calculus-69--recall",
@@ -1930,6 +1996,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -1984,11 +2052,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Integral Theorems 1A Vector Calculus We can use cylindrical polar coordinates, and so S becomes z = ρ4 and: x = ⎛ ⎝ ρ cos ϕ ρ sin ϕ ρ4 ⎞ ⎠ with ρ ∈[0, 1] and ϕ ∈[0, 2π]. To figure out what this looks like, since the surface is radially symmetric, consider the curve z = x4, x ≥0 in the (x, z)-plane. The surface is then just the surface of revolution of this. To find the vector surface element, we can use equation (5.1): dS = − ⎛ ⎝ cos ϕ sin ϕ 4ρ3 ⎞ ⎠× ⎛ ⎝ −ρ sin ϕ ρ cos ϕ 0 ⎞ ⎠dρ dϕ = ⎛ ⎝ 4ρ4 cos ϕ 4ρ4 sin ϕ −ρ ⎞ ⎠dρ dϕ where we chose the −sign so we get the downwards-facing normal. Note this is not an “outwards” facing normal as the surface is open so does not have a notion of being inside or outside. Now: ∇× F = ⎛ ⎝ 0 0 −x2 ⎞ ⎠= ⎛ ⎝ 0 0 −ρ2 cos2 ϕ ⎞ ⎠ and so: ˆ S ∇× F · dS = ˆ 1 ρ=0 ˆ 2π ϕ=0 ρ3 cos2 ϕ dϕ dρ = π 4 Boundary Integral The boundary C = ∂S is just the curve x2 + y2 = 1, z = 1, or in cylindrical polars ρ = 1, z = 1, ϕ ∈[0, 2π). To figure out which direction we use, the right hand rule tells us that we must traverse C in the direction of decreasing ϕ. We can parameterise C as x = cos ϕ, y = sin ϕ, z = 1 where ϕ decreases from 2π to 0. Therefore, the line integral over C is: ˛ C F · dx = ˆ 0 2π ⎛ ⎝ x2y 0 0 ⎞ ⎠· ⎛ ⎝ −sin ϕ cos ϕ 0 ⎞ ⎠dϕ = ˆ 2π 0 cos2 ϕ sin2 ϕ dϕ = π 4 So they agree, as expected. 6.2.2 Closed Surfaces Although we stated that Stokes’ Theorem is for open surfaces, it also applies to closed surfaces S. However, for a closed surface S, ∂S = ∅and so the line integral over ∂S is 0. This means that: ‹ S ∇× F · dS = 0 6.2.3 Multiple Boundary Curves Similarly to how in Green’s Theorem we have to consider what happens when an area has multiple boundary curves, an open surface may have multiple boundary curves. We have to apply the right hand rul"
+              "text": "Editorial proof skeleton: parameterize the surface, compute the oriented surface element from the cross product of tangent vectors, and substitute the transformed curl. Integrate first in the angular variable; symmetry removes the odd terms and the remaining radial integral gives the stated value."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2027,7 +2097,7 @@
         }
       ],
       "sourcePage": 61,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "theorem-vector-calculus-70--recall",
@@ -2049,6 +2119,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2103,11 +2175,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Integral Theorems 1A Vector Calculus We can use cylindrical polar coordinates, and so S becomes z = ρ4 and: x = ⎛ ⎝ ρ cos ϕ ρ sin ϕ ρ4 ⎞ ⎠ with ρ ∈[0, 1] and ϕ ∈[0, 2π]. To figure out what this looks like, since the surface is radially symmetric, consider the curve z = x4, x ≥0 in the (x, z)-plane. The surface is then just the surface of revolution of this. To find the vector surface element, we can use equation (5.1): dS = − ⎛ ⎝ cos ϕ sin ϕ 4ρ3 ⎞ ⎠× ⎛ ⎝ −ρ sin ϕ ρ cos ϕ 0 ⎞ ⎠dρ dϕ = ⎛ ⎝ 4ρ4 cos ϕ 4ρ4 sin ϕ −ρ ⎞ ⎠dρ dϕ where we chose the −sign so we get the downwards-facing normal. Note this is not an “outwards” facing normal as the surface is open so does not have a notion of being inside or outside. Now: ∇× F = ⎛ ⎝ 0 0 −x2 ⎞ ⎠= ⎛ ⎝ 0 0 −ρ2 cos2 ϕ ⎞ ⎠ and so: ˆ S ∇× F · dS = ˆ 1 ρ=0 ˆ 2π ϕ=0 ρ3 cos2 ϕ dϕ dρ = π 4 Boundary Integral The boundary C = ∂S is just the curve x2 + y2 = 1, z = 1, or in cylindrical polars ρ = 1, z = 1, ϕ ∈[0, 2π). To figure out which direction we use, the right hand rule tells us that we must traverse C in the direction of decreasing ϕ. We can parameterise C as x = cos ϕ, y = sin ϕ, z = 1 where ϕ decreases from 2π to 0. Therefore, the line integral over C is: ˛ C F · dx = ˆ 0 2π ⎛ ⎝ x2y 0 0 ⎞ ⎠· ⎛ ⎝ −sin ϕ cos ϕ 0 ⎞ ⎠dϕ = ˆ 2π 0 cos2 ϕ sin2 ϕ dϕ = π 4 So they agree, as expected. 6.2.2 Closed Surfaces Although we stated that Stokes’ Theorem is for open surfaces, it also applies to closed surfaces S. However, for a closed surface S, ∂S = ∅and so the line integral over ∂S is 0. This means that: ‹ S ∇× F · dS = 0 6.2.3 Multiple Boundary Curves Similarly to how in Green’s Theorem we have to consider what happens when an area has multiple boundary curves, an open surface may have multiple boundary curves. We have to apply the right hand rul"
+              "text": "Editorial proof skeleton: use the divergence theorem or Stokes' theorem on the indicated surface, split the boundary into the listed pieces, and keep the outward orientation on each. The cap and curved-surface contributions reduce to elementary symmetric integrals, which combine to the stated result."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2146,7 +2220,7 @@
         }
       ],
       "sourcePage": 61,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "theorem-vector-calculus-71--recall",
@@ -2168,6 +2242,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2227,6 +2303,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2287,6 +2365,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2346,6 +2426,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2406,6 +2488,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2460,11 +2544,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Integral Theorems 1A Vector Calculus from section 5.5.3 that the vector surface element on a sphere is dS = +R2 sin θ ⎛ ⎝ sin θ cos ϕ sin θ sin ϕ cos θ ⎞ ⎠dθ dϕ So: ˆ ∂VR F · dS = ˆ ∂VR ⎛ ⎝ R sin θ sin ϕ R sin θ cos ϕ R6 cos6 θ ⎞ ⎠· R2 sin θ ⎛ ⎝ sin θ cos ϕ sin θ sin ϕ cos θ ⎞ ⎠dθ dϕ = ˆ π θ=0 ˆ 2π ϕ=0 (2R3 sin2 θ sin ϕ cos ϕ + R8 cos7 θ) sin θ dθ dϕ Both of these terms vanish to 0. Firstly: ˆ 2π 0 sin ϕ cos ϕ dϕ = − ˆ π −π sin(π −x) cos(π −x) dx = ˆ π −π sin x cos x dx = 0 as it is an odd function and the bounds are symmetric about 0. Secondly: ˆ π 0 cos7 θ sin θ dθ = 0 as the integrand is odd about π/2 and the bounds are symmetric about π/2. Advice: In exam questions, look out for cases where integrals vanish due to symmetry. For m, n ∈N0, we have: ˆ 2π 0 sin2m+1 ϕ cosn ϕ dϕ = ˆ 2π 0 sinm ϕ cos2n+1 ϕ dϕ = 0 and ˆ π 0 sinm θ cos2n+1 θ dθ = 0 For example, if presented with: ˆ π θ=0 ˆ 1 ρ=0 ρ3(1 −ρ2)3e−ρ sin2 θ cos θ dρ dθ you might be tempted to separate and start integrating over ρ without considering that the θ integral is just 0. 6.3.2 Extended Example Question: Find the flux of F(x) = x through the surface S given by: y2 + z2 = β2(x + 1)2 where β is a positive constant, x takes values in the range 1 ≤x ≤2 and the normal points away from the x-axis. Confirm your result for the flux result using the divergence theorem. We first observe that for each fixed x, we have y2 + z2 = c2 where c = β(x + 1). This means for each fixed x, we have a circle, and as x increase, the radius of this circle increases linearly. So S is an open cone with apex at (−1, 0, 0) with the x-axis as its axis, restricted to 1 ≤x ≤2. 64"
+              "text": "Editorial proof skeleton: parameterize the sphere and compute its outward normal surface element. The flux separates into angular integrals; terms odd under reflection integrate to zero. The surviving terms give the stated flux and demonstrate the symmetry shortcut used in exams."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2503,7 +2589,7 @@
         }
       ],
       "sourcePage": 65,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "theorem-vector-calculus-74--recall",
@@ -2525,6 +2611,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2579,11 +2667,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Integral Theorems 1A Vector Calculus To find F1, the normal of the end cap at x = 1 is n = (−1, 0, 0) and so: F1 = ˆ x=1 y2+z2≤4β2 ⎛ ⎝ x y z ⎞ ⎠· ⎛ ⎝ −1 0 0 ⎞ ⎠dy dz = − ˆ y2+z2≤4β2 dy dz = −π(2β)2 since the area of the cap is π(2β)2. Similarly for the other cap, however here n = (1, 0, 0): F2 = ˆ x=2 y2+z2≤9β2 ⎛ ⎝ x y z ⎞ ⎠· ⎛ ⎝ 1 0 0 ⎞ ⎠dy dz = ˆ y2+z2≤9β2 2 dy dz = 2π(3β)2 Finally: FS = πβ2(19 −4 −19) = 5πβ2 which is the same result as calculating the flux directly. 6.3.3 Multiple Boundary Surfaces If V contains one or more holes, then ∂V will consist of two or more boundary surfaces. To apply the divergence theorem, we need the normals to point outwards of V , so the normals will point into the holes. For example, in this cross-section of a volume V with boundary surfaces S1 and S2: S1 S2 V n n We saw in section 6.1.2 that having multiple boundaries can allow us to traverse around a discontinuity in the domain. A similar technique can also be applied using the divergence theorem by removing a small volume around the singularity to avoid integrating over it. Example 6.4 (Spherical Annulus): Apply the divergence theorem to a spherical annulus V = {x ∈R3 : a < |x| < b}. ∂V consists of two spheres, |x| = a and |x| = b. For the normals to point outwards of V , we need dS = er dS on |x| = b but dS = −er dS on |x| = a. Hence: ˆ V ∇· F dV = ˆ |x|=b F(x) · er dS − ˆ |x|=a F(x) · er dS Warning: Suppose we have a volume V with outer surface S1 and inner surface S2. Some people would write the divergence theorem as: ˆ V ∇· F dV = ˆ S1 F · dS + ˆ S2 F · dS with dS pointing out of V in both cases, that is outwards for S1 and inwards for S2. Whereas others would write: ˆ V ∇· F dV = ˆ S1 F · dS − ˆ S2 F · dS with dS being outwards from both S1 and S2. It is important to"
+              "text": "Editorial proof skeleton: apply the divergence theorem to the volume with all boundary components. Orient the inner boundary normals into the hole, compute each cap and curved-surface flux separately, and add them. The result agrees with the direct volume integral of the divergence."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2622,7 +2712,7 @@
         }
       ],
       "sourcePage": 67,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "theorem-vector-calculus-75--recall",
@@ -2644,6 +2734,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2703,6 +2795,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2763,6 +2857,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2822,6 +2918,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -2882,6 +2980,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -2940,6 +3040,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -2994,11 +3096,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Integral Theorems 1A Vector Calculus Use of Simply Connectedness: Note: The content of this section is non-examinable. Here, we used simply connectedness to guarantee the existence of a surface S that span C. If the domain D is not simply connected, then there are some closed curves that cannot be spanned by a surface lying entirely in D. 6.5 Coordinate Independent Definitions of Vector Dif- ferential Operators Note: The content of this section is non-examinable. Earlier, we defined grad with respect to the standard basis, but also in a coordinate inde- pendent way, using df = ∇f · dx. However, we still only have definitions for div and curl using the standard basis. Divergence It can be shown using the Divergence Theorem (theorem 6.3) that: ∇· F|x = lim ε→0 1 Vε ˆ ∂Vε F · dS where Vε is a small volume (or the volume of such a volume) of maximum linear dimension ε that contains x. Curl It can be shown using Stokes’ Theorem (theorem 6.2) that: k · (∇× F)|x = lim ε→0 1 Sε(k) ˛ ∂Sε(k) F · dx where Sε(k) is a small open surface (or the area of such a surface) of maximum linear dimension ε that contains x and has normal n = k at x. We can then find the components with respect to an arbitrary orthonormal basis by taking k to be each of the basis vectors in turn. Finding Div and Curl in Orthogonal Curvilinear Coordinate Systems In section 3.4.1, we saw divergence and curl for an arbitrary orthogonal curvilinear co- ordinate system. The above two coordinate independent forms can be used to derive these identities, the details of which are not included in this course. 6.6 Green’s Identities and Other Corollaries 6.6.1 Green’s Identities Theorem 6.4 (Green’s First Identity): If ϕ and ψ are scalar fields defined in a closed volume V with surface ∂V and outward normal n,"
+              "text": "Editorial proof skeleton: apply Stokes' theorem to replace the surface integral of a curl by the circulation around its boundary. In a simply connected domain the boundary curve spans a surface inside the domain; changing the spanning surface changes the integral by a closed-surface flux, which vanishes by the divergence theorem."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3037,7 +3141,7 @@
         }
       ],
       "sourcePage": 69,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "theorem-vector-calculus-79--recall",
@@ -3059,6 +3163,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3113,11 +3219,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Integral Theorems 1A Vector Calculus Use of Simply Connectedness: Note: The content of this section is non-examinable. Here, we used simply connectedness to guarantee the existence of a surface S that span C. If the domain D is not simply connected, then there are some closed curves that cannot be spanned by a surface lying entirely in D. 6.5 Coordinate Independent Definitions of Vector Dif- ferential Operators Note: The content of this section is non-examinable. Earlier, we defined grad with respect to the standard basis, but also in a coordinate inde- pendent way, using df = ∇f · dx. However, we still only have definitions for div and curl using the standard basis. Divergence It can be shown using the Divergence Theorem (theorem 6.3) that: ∇· F|x = lim ε→0 1 Vε ˆ ∂Vε F · dS where Vε is a small volume (or the volume of such a volume) of maximum linear dimension ε that contains x. Curl It can be shown using Stokes’ Theorem (theorem 6.2) that: k · (∇× F)|x = lim ε→0 1 Sε(k) ˛ ∂Sε(k) F · dx where Sε(k) is a small open surface (or the area of such a surface) of maximum linear dimension ε that contains x and has normal n = k at x. We can then find the components with respect to an arbitrary orthonormal basis by taking k to be each of the basis vectors in turn. Finding Div and Curl in Orthogonal Curvilinear Coordinate Systems In section 3.4.1, we saw divergence and curl for an arbitrary orthogonal curvilinear co- ordinate system. The above two coordinate independent forms can be used to derive these identities, the details of which are not included in this course. 6.6 Green’s Identities and Other Corollaries 6.6.1 Green’s Identities Theorem 6.4 (Green’s First Identity): If ϕ and ψ are scalar fields defined in a closed volume V with surface ∂V and outward normal n,"
+              "text": "Editorial proof skeleton: integrate the coordinate identity for the divergence or curl over a small region and use the divergence/Stokes theorem. Divide by the region's volume or area and shrink it to the point; continuity gives the coordinate-independent limit."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3156,7 +3264,7 @@
         }
       ],
       "sourcePage": 69,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "theorem-vector-calculus-80--recall",
@@ -3178,6 +3286,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3237,6 +3347,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3297,6 +3409,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3356,6 +3470,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3416,6 +3532,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3475,6 +3593,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3535,6 +3655,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3589,11 +3711,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Integral Theorems 1A Vector Calculus Amp`ere-Maxwell Law Note: The content of this section is non-examinable. Similarly, also for a fixed open surface S, we have: d dt ˆ S E · dS = ˆ S ∂E ∂t · dS We can then apply equation (6.4), the differential form of the Amp`ere-Maxwell Law, to yield: d dt ˆ S E · dS = ˆ S 1 ε0 (︃1 µ0 ∇× B −J )︃ · dS = 1 ε0µ0 ˆ S ∇× B · dS −1 ε0 ˆ S J · dS = 1 ε0µ0 ˛ ∂S B · dx −1 ε0 ˆ S J · dS by Stokes’ Theorem This is the integral form of the Amp`ere-Maxwell Law. We see that if E is constant in time, the left hand side vanishes and so we see that the electric current causes circulation of the magnetic field. 6.7.2 Continuity Equations In Maxwell’s Equations If we take the divergence of equation (6.4), we see that: ∇· (∇× B) = µ0 (︃ ∇· J + ε0∇· ∂E ∂t )︃ = µ0 (︃ ∇· J + ε0 ∂ ∂t(∇· E) )︃ where we can exchange ∂ ∂t and ∇since ∂ ∂t and ∂ ∂xi commute. Recall from section 2.10 that for any vector field F, we have ∇· (∇× F) = 0. Thus: ∇· J + ε0 ∂ ∂t(∇· E) = 0 Finally, applying equation (6.1), we have: ∂ρ ∂t + ∇· J = 0 (6.5) This is the continuity equation for electric charge so represents the conservation of charge. If we integrate this over a fixed volume V , we see that: ˆ V ∂ρ ∂t dV = d dt ˆ V ρ dV = d dt QV since QV is the total charge in the volume. Furthermore: ˆ V ∇· J dV = ˆ ∂V J · dS Therefore, combining the above: d dt QV = − ˆ ∂V J · n dS So the rate at which the total charge in V decreases is equal to the net flux of current out of V . This represents the conservation of charge, that is, the charge in V only changes because currents carry charge into or out of the volume. We know this because J represents the charge moving across a unit area in a unit time and, since only the component of J perpendicular to the surface actually resul"
+              "text": "Editorial proof skeleton: take the divergence of the flux equation and use ∇·(∇×B)=0. Substitute Gauss's law ∇·E=ρ/ε₀ and commute the time derivative with divergence. The result is ∂ρ/∂t+∇·J=0."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3632,7 +3756,7 @@
         }
       ],
       "sourcePage": 73,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "definition-vector-calculus-85--recall",
@@ -3654,6 +3778,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3700,6 +3826,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3754,11 +3882,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 7. Laplace’s and Poisson’s Equations 1A Vector Calculus Using f = ∇2ϕ, we have that: FR = ˆ |x|≤R ∇2ϕ dV = ˆ |x|=R ∇ϕ · dS by divergence theorem (theorem 6.3) = ˆ |x|=R ϕ′(r)er · er dS as n = er = ϕ′(R) ˆ |x|=R dS as ϕ′(r) = ϕ′(R) on the boundary = 4πR2ϕ′(R) as surface area of the sphere is 4πR2 Therefore we have: ϕ′(R) = 1 4πR2 FR = 1 R2 ˆ R 0 r2f(r) dr Note: If we only want ∇ϕ, we can stop here and apply identity ∇ϕ = ϕ′(r)er. To get ϕ(r), we need to integrate. Relabel R ↦→r and r ↦→r′ where r′ is just a new dummy variable. ϕ(r) = ˆ ϕ′(r) dr = ˆ [︃1 r2 ˆ r 0 r′2f(r′) dr′ ]︃ dr A very common boundary condition is ϕ(r) →0 as r →∞. If this is the case, then we can add limits to the indefinite integral: ϕ(r) = ϕ(r) −lim a→∞ϕ(a) = − ˆ ∞ r 1 R2 [︃1 r2 ˆ r 0 r′2f(r′) dr′ ]︃ dR Exams: You are not expected/permitted to directly quote these results, you should be able to apply the method to specific situations instead of just reciting and applying the formula. Despite this, it is advisable to remember that ϕ′(R) = 1 4πR2 FR to give yourself a target to work towards. 7.3.2 Cylindrical Symmetries We can also apply a similar method if we instead have a radial cylindrical symmetry f = f(ρ). We again assume that ϕ is also radially symmetric and so ϕ = ϕ(ρ) and ∇ϕ = ϕ′(ρ)eρ. Note: To show that ∇ϕ(ρ) = ϕ′(ρ)eρ, we can use grad in cylindrical polar coordinates from section 3.4.2. In this case, we then instead consider the total source strength within a cylinder CR of radius R and height 1. FR = ˆ CR f(ρ) dV = ˆ R ρ=0 ˆ 2π ϕ=0 ˆ 1 z=0 f(ρ) · ρ dz dϕ dρ = 2π ˆ R 0 ρf(ρ) dρ Similarly to in the spherical case: FR = ˆ CR ∇2ϕ dV = ˆ ∂CR ∇ϕ · dS = ˆ ∂CR ϕ′(ρ)eρ · dS 79"
+              "text": "Editorial proof skeleton: use the divergence theorem on a ball or cylinder whose boundary follows the symmetry. The radial field is constant on the curved boundary and has zero flux through orthogonal caps, so solving the resulting scalar equation gives the radial derivative and then the potential."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3797,7 +3927,7 @@
         }
       ],
       "sourcePage": 80,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "theorem-vector-calculus-93--recall",
@@ -3819,6 +3949,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -3873,11 +4005,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 7. Laplace’s and Poisson’s Equations 1A Vector Calculus Since the divergence theorem (theorem 6.3) requires a closed surface, we need to consider the flux integrals over both the curved part and circular caps of ∂CR. For the curved part: ˆ curved ϕ′(ρ)eρ · dS = R ˆ curved ϕ′(ρ)eρ · eρ dS as n = Reρ = Rϕ′(R) ˆ curved dS = 2πRϕ′(R) as curved surface area is 2πR The flux integrals through the circular caps of ∂CR disappear as n = ±ez and eρ · ez = 0. Therefore: 2πRϕ′(R) = 2π ˆ R 0 ρf(ρ) dρ =⇒ϕ′(R) = 1 R ˆ R 0 ρf(ρ) dρ We can then either find ∇ϕ using ∇ϕ = ϕ′(ρ)eρ or integrate to find ϕ(ρ). Remark: Since 2D plane polar coordinates are just cylindrical polars with z = 0, this is also the solution for two dimensional plane polar radial symmetry in R2 as it already has no z dependence. 7.3.3 Examples Example 7.3 (Charged Ball): Find the electric potential produced by the charge density: ρ(r) = {︄ ρ0 if r ≤a 0 if r > a for constant ρ0, that is, a ball of charge of radius a. From equation (7.1), we have that ∇2ϕ = −ρ ε0 and so we have Poisson’s equation ∇2ψ = f with: f(r) = {︄ −ρ0 ε0 r ≤a 0 r > a We first find the total source strength FR: FR = ˆ |x|≤R f(r) dV = {︄ −ρ0 ε0 · 4 3πR3 R ≤a −ρ0 ε0 · 4 3πa3 R > a utilising that the volume at radius R is 4 3πR3. After applying Gauss’s Flux method for spherical symmetries (section 7.3.1), we have: ϕ′(R) = 1 4πR2 FR = {︄ −ρ0 3ε0 R R ≤a −ρ0a3 3ε0R2 R > a After integrating we have: ϕ(r) = {︄ −ρo 6ε0 r2 + c1 r ≤a ρ0a3 3ε0r + c2 r > a for constants c1 and c2. We must also have that ϕ is is continuous, otherwise ∇ϕ and therefore E would be infinite at discontinuities which is unphysical. We also know that ϕ →0 as r →∞by convention and so c2 = 0 and c1 = ρ0a2 2ε0 . Therefore the final solution is: ϕ(r) = {︄ρ0 6ε0 (3a2 −r) r ≤a ρ0a3 3ε0"
+              "text": "Editorial proof skeleton: choose the symmetry-adapted surface, compute the normal element, and apply the divergence theorem. The angular integral vanishes by parity, leaving a one-dimensional radial integral; integrate once more if the potential rather than its gradient is required."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -3916,7 +4050,7 @@
         }
       ],
       "sourcePage": 81,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "definition-vector-calculus-105--recall",
@@ -3938,6 +4072,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -3996,6 +4132,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4043,6 +4181,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4091,6 +4231,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4150,6 +4292,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4210,6 +4354,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4269,6 +4415,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4329,6 +4477,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4375,6 +4525,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4429,11 +4581,13 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 8. Cartesian Tensors 1A Vector Calculus Since L and ω are vectors, the relationship Li = Iijωj tells us that Iij must be a tensor by the Quotient Theorem (section 8.4.1). Remark: Alternatively, instead of appealing to the Quotient theorem, we know that Iij is a tensor because xkxkδij and xixj are tensors (since they are inner/outer products – section 8.3), ρ and dV are scalars unaffected by the rotation, and integral of a tensor is also a tensor. From its definition, we see also that it is symmetric by definition and so can be diagonalised. The above is the inertia tensor about the origin, but we can instead define it about a general point a as: Iij(a) = ˆ V ρ(x)(|x −a|2δij −(xi −ai)(xj −xj)) dV Note: In Dynamics and Relativity, the moment of inertia about a particular axis is defined as ´ V ρ(x)r2 ⊥dV where r⊥is the perpendicular distance to the axis of rotation. When in the standard basis, the components I11, I22, I33 of the inertia tensor are just the moments of inertia about the x, y, and z axes respectively. 8.6.3 Worked Example Question: A cube of uniform density and mass M occupies V = {x ∈R3 : x, y, z ∈ [0, a]}. Find its inertia tensor about the origin and then calculate its principal axes. We can calculate the components directly: I12 = ˆ V M a3 (xkxkδ12 −x1x2) dV = −M a3 ˆ a 0 ˆ a 0 ˆ a 0 xy dx dy dz = −1 4Ma2 and similarly: I11 = ˆ V M a3 (x2 + y2 + z2 −x2) dV = M a3 ˆ a 0 ˆ a 0 ˆ a 0 (y2 + z2) dx dy dz = 2 3Ma2 Using the symmetry of the cube and the tensor, the other components follow and so: (Iij) = ⎛ ⎝ 2 3 −1 4 −1 4 −1 4 2 3 −1 4 −1 4 −1 4 2 3 ⎞ ⎠Ma2 We can easily, but tediously, calculate the eigenvalues to show that the principal values of the tensor are 1 6Ma2, 11 12Ma2, and 11 12Ma2. It can then be easily shown that the first principal axis is"
+              "text": "Editorial proof skeleton: write angular momentum as L=∫x×v ρdV and substitute rigid rotation v=ω×x. Use the vector triple-product identity to obtain Lᵢ=Iᵢⱼωⱼ, where Iᵢⱼ=∫ρ(|x|²δᵢⱼ−xᵢxⱼ)dV. Symmetry follows immediately from the definition."
             }
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Editorial proof skeleton added because the source notes did not include a captured proof.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -4472,7 +4626,7 @@
         }
       ],
       "sourcePage": 99,
-      "proofStatus": "source-proof-missing"
+      "proofStatus": "editorial-proof"
     },
     {
       "id": "definition-vector-calculus-129--recall",
@@ -4494,6 +4648,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4552,6 +4708,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4604,6 +4762,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4662,6 +4822,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4720,6 +4882,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4778,6 +4942,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4824,6 +4990,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4882,6 +5050,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -4928,6 +5098,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -4987,6 +5159,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5047,6 +5221,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5106,6 +5282,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5166,6 +5344,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5225,6 +5405,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5285,6 +5467,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5343,6 +5527,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5402,6 +5588,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5462,6 +5650,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5520,6 +5710,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5578,6 +5770,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5637,6 +5831,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5697,6 +5893,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5755,6 +5953,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5807,6 +6007,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -5853,6 +6055,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -5912,6 +6116,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -5972,6 +6178,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6030,6 +6238,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6076,6 +6286,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6134,6 +6346,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6192,6 +6406,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6250,6 +6466,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6308,6 +6526,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6366,6 +6586,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6424,6 +6646,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6482,6 +6706,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6528,6 +6754,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6586,6 +6814,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6645,6 +6875,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6705,6 +6937,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -6764,6 +6998,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -6824,6 +7060,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6882,6 +7120,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6940,6 +7180,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -6998,6 +7240,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7057,6 +7301,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7117,6 +7363,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7175,6 +7423,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7234,6 +7484,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7294,6 +7546,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7352,6 +7606,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7398,6 +7654,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7456,6 +7714,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7515,6 +7775,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7575,6 +7837,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7634,6 +7898,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7694,6 +7960,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7753,6 +8021,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7813,6 +8083,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -7871,6 +8143,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -7930,6 +8204,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -7990,6 +8266,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8049,6 +8327,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8109,6 +8389,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8167,6 +8449,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8226,6 +8510,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8286,6 +8572,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8344,6 +8632,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8402,6 +8692,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8460,6 +8752,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -8518,6 +8812,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8577,6 +8873,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8637,6 +8935,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8696,6 +8996,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8756,6 +9058,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8815,6 +9119,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8875,6 +9181,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -8934,6 +9242,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -8994,6 +9304,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9053,6 +9365,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9113,6 +9427,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9172,6 +9488,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9232,6 +9550,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9290,6 +9610,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9348,6 +9670,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9406,6 +9730,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9464,6 +9790,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9522,6 +9850,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9581,6 +9911,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9641,6 +9973,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9700,6 +10034,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9760,6 +10096,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -9818,6 +10156,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9877,6 +10217,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -9937,6 +10279,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -9996,6 +10340,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10056,6 +10402,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10114,6 +10462,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10172,6 +10522,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10231,6 +10583,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10291,6 +10645,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10343,6 +10699,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10402,6 +10760,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10462,6 +10822,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10514,6 +10876,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10573,6 +10937,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10633,6 +10999,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10685,6 +11053,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10744,6 +11114,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -10804,6 +11176,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10862,6 +11236,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -10920,6 +11296,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -10979,6 +11357,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11039,6 +11419,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11098,6 +11480,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11158,6 +11542,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11217,6 +11603,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11277,6 +11665,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -11335,6 +11725,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11394,6 +11786,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11454,6 +11848,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11513,6 +11909,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Source proof extracted from the notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11573,6 +11971,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11632,6 +12032,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11692,6 +12094,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11751,6 +12155,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11811,6 +12217,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The definition is stated precisely",
         "All hypotheses and conditions are included",
@@ -11869,6 +12277,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The statement and conclusion are accurate",
         "All hypotheses are identified",
@@ -11928,6 +12338,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The starting definitions or known results are correct",
         "The decisive intermediate argument is present",
@@ -11988,6 +12400,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12045,6 +12459,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -12102,6 +12518,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12147,6 +12565,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -12192,6 +12612,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12249,6 +12671,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -12306,6 +12730,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12363,6 +12789,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -12420,6 +12848,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12477,6 +12907,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12515,6 +12947,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12553,6 +12987,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12610,6 +13046,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12669,6 +13107,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12728,6 +13168,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12787,6 +13229,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12846,6 +13290,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12905,6 +13351,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -12964,6 +13412,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -13023,6 +13473,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13082,6 +13534,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13141,6 +13595,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -13200,6 +13656,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13240,6 +13698,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -13280,6 +13740,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13339,6 +13801,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13398,6 +13862,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13457,6 +13923,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13516,6 +13984,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13575,6 +14045,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13634,6 +14106,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13674,6 +14148,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13714,6 +14190,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13773,6 +14251,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13832,6 +14312,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13891,6 +14373,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -13950,6 +14434,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14009,6 +14495,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14068,6 +14556,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14108,6 +14598,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14167,6 +14659,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14207,6 +14701,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -14247,6 +14743,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14306,6 +14804,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14365,6 +14865,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14424,6 +14926,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14483,6 +14987,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -14542,6 +15048,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14601,6 +15109,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14660,6 +15170,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14719,6 +15231,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -14778,6 +15292,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14818,6 +15334,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -14858,6 +15376,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14898,6 +15418,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -14957,6 +15479,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15016,6 +15540,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15056,6 +15582,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15115,6 +15643,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -15174,6 +15704,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15233,6 +15765,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -15292,6 +15826,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15351,6 +15887,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -15410,6 +15948,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15469,6 +16009,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15528,6 +16070,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -15587,6 +16131,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15646,6 +16192,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -15705,6 +16253,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15764,6 +16314,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15823,6 +16375,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15882,6 +16436,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -15941,6 +16497,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16000,6 +16558,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -16059,6 +16619,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16118,6 +16680,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16177,6 +16741,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -16236,6 +16802,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16295,6 +16863,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -16354,6 +16924,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16401,6 +16973,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -16448,6 +17022,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16495,6 +17071,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16548,6 +17126,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16607,6 +17187,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -16666,6 +17248,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16725,6 +17309,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16784,6 +17370,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16843,6 +17431,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16902,6 +17492,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -16961,6 +17553,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17020,6 +17614,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17079,6 +17675,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17138,6 +17736,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17197,6 +17797,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -17256,6 +17858,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17315,6 +17919,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -17374,6 +17980,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17433,6 +18041,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -17492,6 +18102,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17532,6 +18144,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17579,6 +18193,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17638,6 +18254,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17697,6 +18315,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17756,6 +18376,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17815,6 +18437,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17874,6 +18498,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17933,6 +18559,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -17992,6 +18620,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18051,6 +18681,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -18110,6 +18742,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18169,6 +18803,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -18228,6 +18864,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18287,6 +18925,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18346,6 +18986,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18386,6 +19028,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18445,6 +19089,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18504,6 +19150,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18563,6 +19211,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18622,6 +19272,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18662,6 +19314,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -18702,6 +19356,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18761,6 +19417,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18820,6 +19478,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18879,6 +19539,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18938,6 +19600,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -18997,6 +19661,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19056,6 +19722,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19115,6 +19783,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19174,6 +19844,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19233,6 +19905,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19292,6 +19966,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19351,6 +20027,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -19410,6 +20088,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19469,6 +20149,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19528,6 +20210,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -19587,6 +20271,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19646,6 +20332,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19686,6 +20374,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19745,6 +20435,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -19804,6 +20496,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19844,6 +20538,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19884,6 +20580,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -19924,6 +20622,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -19983,6 +20683,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -20042,6 +20744,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -20101,6 +20805,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -20160,6 +20866,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -20219,6 +20927,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -20266,6 +20976,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The example satisfies the stated context",
         "It breaks the tempting but false claim",
@@ -20313,6 +21025,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "No proof heading detected in the source notes.",
       "rubric": [
         "The setup is correct",
         "The decisive steps are shown",
@@ -20372,6 +21086,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20431,6 +21147,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20471,6 +21189,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20530,6 +21250,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20589,6 +21311,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Use the source page for the full derivation or proof.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20648,6 +21372,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20705,6 +21431,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20764,6 +21492,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20823,6 +21553,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20882,6 +21614,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -20941,6 +21675,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21000,6 +21736,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21059,6 +21797,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21118,6 +21858,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21177,6 +21919,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21236,6 +21980,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21295,6 +22041,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21354,6 +22102,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21413,6 +22163,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21472,6 +22224,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21531,6 +22285,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21590,6 +22346,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21649,6 +22407,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21708,6 +22468,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21767,6 +22529,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",
@@ -21826,6 +22590,8 @@
           ]
         }
       ],
+      "answerFormat": "latex-mixed",
+      "proofNote": "Method prompt extracted from the course notes.",
       "rubric": [
         "The method is selected for a stated reason",
         "The steps are ordered and reproducible",

@@ -951,6 +951,21 @@ function pageTitle(page) {
     lines.find(line => /^(Definition|Theorem|Lemma|Proposition|Corollary)\b/.test(line)) ||
     lines[0] || `Page ${page.n}`).slice(0, 88);
 }
+const mathVariationSelectors = /[\uFE00-\uFE0F\u{E0100}-\u{E01EF}]/gu;
+const formulaMarkers = /[∑∏∫√∞≤≥≠≈∈∉⊂⊆⊃⊇∀∃∂∇Δλμσφωαβγθ⟨⟩→↔]|\b(?:sin|cos|tan|log|ln|exp|det|rank|trace|Var|Cov|E|P)\b|[=^_]/;
+function normalisePlainMath(text) {
+  return String(text ?? '')
+    .replace(mathVariationSelectors, '')
+    .replace(/[\u200B\u200C\u200D]/g, '')
+    .replace(/\u00A0/g, ' ')
+    .replace(/\s+([,.;:)])/g, '$1')
+    .replace(/([(])\s+/g, '$1');
+}
+function renderTextPart(text, query = '') {
+  const normalised = normalisePlainMath(text);
+  const className = formulaMarkers.test(normalised) ? 'plain-answer-text formula-text' : 'plain-answer-text';
+  return `<span class="${className}">${highlight(normalised, query)}</span>`;
+}
 function highlight(text, query) {
   const html = safeText(text);
   if (!query) return html;
@@ -992,9 +1007,10 @@ function renderBlocks(blocks = [], query = '') {
   return `<div class="typeset-copy">${blocks.map(block => {
     if (block.kind === 'heading') return `<h2 class="note-heading">${highlight(block.text, query)}</h2>`;
     if (block.kind === 'math') return `<div class="math-row">${block.html || `<span class="math-fallback">${esc(block.latex)}</span>`}</div>`;
-    const content = (block.parts || []).map(part => part.kind === 'math'
+    const parts = block.parts?.length ? block.parts : [{kind:'text', text:block.text || ''}];
+    const content = parts.map(part => part.kind === 'math'
       ? (part.html || `<span class="math-fallback">${esc(part.latex)}</span>`)
-      : highlight(part.text, query)).join('');
+      : renderTextPart(part.text, query)).join('');
     return `<p>${content}</p>`;
   }).join('')}</div>`;
 }

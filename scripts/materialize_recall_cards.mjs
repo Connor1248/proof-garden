@@ -6,6 +6,8 @@ const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const outputDir = path.join(root, 'recall-cards');
 const courses = JSON.parse(fs.readFileSync(path.join(root, 'courses.json'), 'utf8'));
 const pastQuestions = JSON.parse(fs.readFileSync(path.join(root, 'past-questions.json'), 'utf8'));
+const editorialPath = path.join(outputDir, 'editorial-proof-overrides.json');
+const editorialProofs = fs.existsSync(editorialPath) ? JSON.parse(fs.readFileSync(editorialPath, 'utf8')).proofs || {} : {};
 const formalKinds = new Set(['Definition', 'Theorem', 'Lemma', 'Proposition', 'Corollary', 'Claim']);
 const proofKinds = new Set(['Theorem', 'Lemma', 'Proposition', 'Corollary', 'Claim']);
 const stopWords = new Set('the and for with from into this that what which where when does about state explain show prove use using each their your its are was can how why under between then than only one two three'.split(' '));
@@ -48,6 +50,7 @@ function answerBlocks(item, role) {
 }
 function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suffix = 'recall') {
   const title = item.title || item.number || 'this topic';
+  const editorialAnswer = suffix === 'proof' ? editorialProofs[course.id]?.[item.id] : null;
   let prompt;
   if (role === 'definition') prompt = `State the definition “${title}” precisely, including every condition and piece of notation.`;
   else if (role === 'proof') prompt = `Prove “${title}” from memory. State the starting definitions or known results, the decisive intermediate claim, and where each hypothesis is used.`;
@@ -68,7 +71,9 @@ function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suf
     recallRole: role,
     responseType: responseType(role),
     prompt,
-    answerBlocks: answerBlocks(item, role),
+    answerBlocks: editorialAnswer ? [{kind: 'paragraph', parts: [{kind: 'text', text: editorialAnswer}]}] : answerBlocks(item, role),
+    answerFormat: 'latex-mixed',
+    proofNote: editorialAnswer ? 'Editorial proof skeleton added because the source notes did not include a captured proof.' : item.proofNote,
     rubric: rubric(role),
     commonErrorTags: errorsByRole[role] || errorsByRole['exam-application'],
     difficulty,
@@ -78,7 +83,7 @@ function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suf
     prerequisiteIds: chapterIndex > 0 && chapters?.[chapterIndex - 1] ? [`${course.id}:${chapters[chapterIndex - 1].id}`] : [],
     examQuestionLinks: examLinks(item, rows),
     sourcePage: item.page,
-    proofStatus: suffix === 'proof' ? ((item.proofBlocks || []).length ? 'source-proof-available' : /\bproof\s*\.?/i.test(item.text || '') ? 'source-text-proof-available' : 'source-proof-missing') : undefined
+    proofStatus: suffix === 'proof' ? (editorialAnswer ? 'editorial-proof' : (item.proofBlocks || []).length ? 'source-proof-available' : /\bproof\s*\.?/i.test(item.text || '') ? 'source-text-proof-available' : 'source-proof-missing') : undefined
   };
 }
 
