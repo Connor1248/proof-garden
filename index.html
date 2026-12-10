@@ -32,7 +32,7 @@
         <div class="breadcrumb">MY LIBRARY <span>/</span> <b id="active-course">ALL COURSES</b></div>
         <div class="top-actions">
           <span class="streak" id="streak-label">🔥 0 day streak</span><span class="xp-pill" id="xp-label">✦ 0 XP</span>
-          <button type="button" class="account-entry" id="account-entry" aria-haspopup="dialog" disabled>Sign in</button>
+          <button type="button" class="account-entry" id="account-entry" disabled>This device</button>
           <div class="profile-wrap">
             <button class="avatar" id="profile-button" aria-label="Study profile" title="Study profile" aria-expanded="false" aria-controls="profile-menu">∫</button>
             <div class="profile-menu" id="profile-menu" hidden>
@@ -59,24 +59,6 @@
     </main>
   </div>
   <dialog id="reset-dialog"><form method="dialog" class="dialog-card" id="reset-form"><button type="button" class="dialog-close" id="reset-close" aria-label="Close">×</button><span class="eyebrow">STUDY PROGRESS</span><h2>Reset progress</h2><label class="reset-label" for="reset-scope">Choose what to reset</label><select id="reset-scope" class="reset-scope"><option value="course">This course</option><option value="all">All courses</option></select><p id="reset-description" class="reset-description"></p><div class="reset-actions"><button type="button" class="secondary-button" id="reset-cancel">Cancel</button><button type="submit" class="danger-button" id="reset-confirm">Reset this course</button></div></form></dialog>
-  <dialog id="account-dialog" aria-labelledby="account-title" aria-describedby="account-description">
-    <form class="dialog-card account-card" id="account-form">
-      <button type="button" class="dialog-close" id="account-close" aria-label="Close">×</button>
-      <span class="eyebrow">PROOF GARDEN · STUDY ACCOUNT</span>
-      <h2 id="account-title">Sign in</h2>
-      <p id="account-description">Pick up all your progress, study year, exam plan, and custom cards on any device.</p>
-      <label id="account-email-label" for="account-email">Email</label>
-      <input id="account-email" type="email" autocomplete="email" required>
-      <label id="account-password-label" for="account-password">Password</label>
-      <input id="account-password" type="password" autocomplete="current-password" required>
-      <p class="account-message" id="account-message" role="status" hidden></p>
-      <button type="submit" class="primary-button" id="account-submit">Sign in</button>
-      <div class="account-links">
-        <button type="button" class="account-link" id="account-switch">Create account</button>
-        <button type="button" class="account-link" id="account-forgot">Forgot password?</button>
-      </div>
-    </form>
-  </dialog>
   <style>
     .profile-setting{display:grid;gap:5px;padding:7px 11px;color:#687066;font:10px Consolas,monospace}.profile-setting select{width:100%;padding:6px 7px;border:1px solid #e8e6de;border-radius:5px;background:#fffefa;color:#232720;font-size:11px}.profile-check-setting{display:flex;align-items:center;gap:6px;padding:7px 11px;color:#687066;font:10px Consolas,monospace}.profile-check-setting input{accent-color:#426b4b}
     body.access-large-text{font-size:16px}body.access-large-text .nav-item,body.access-large-text .past-question-row{font-size:15px}body.access-high-contrast{--muted:#50574d;--line:#c9cec4;--paper:#f7f7f3;--white:#fff}body[data-reader-width="wide"] .chapter-paper-card,body[data-reader-width="wide"] .recall-card{max-width:1000px}body[data-reader-width="compact"] .chapter-paper-card,body[data-reader-width="compact"] .recall-card{max-width:680px}

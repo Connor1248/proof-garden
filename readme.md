@@ -1,24 +1,17 @@
 # Proof Garden
 
-A free study site seeded with twenty-four Cambridge courses: eight Part IA courses plus sixteen Part IB courses, including Complex Analysis, Complex Methods, Electromagnetism, Fluid Dynamics, Geometry, Groups/Rings/Modules, Numerical Analysis, Statistics, and Topological Spaces. Search, course pages, and review sessions run in the browser. Guest progress stays in that browser. An optional account syncs chapter completion, review schedules, custom cards, past question attempts, XP, and streaks across devices. Accounts keep their data separate.
+A free study site seeded with twenty-four Cambridge courses: eight Part IA courses plus sixteen Part IB courses, including Complex Analysis, Complex Methods, Electromagnetism, Fluid Dynamics, Geometry, Groups/Rings/Modules, Numerical Analysis, Statistics, and Topological Spaces. Search, course pages, and review sessions run in the browser. Progress is saved locally on this laptop.
 
-Use **Sign in** in the header to create an account or sign in with email and password. New accounts confirm their email. If you studied as a guest, open the study profile menu after signing in and choose **Copy all browser progress**. This one-time copy includes the selected study year, exam plan, playlists, schedules, question history, custom cards, and other progress; it leaves the guest data in place. **Reset progress** affects the current account or guest profile, not both.
+There is no sign-in or cloud account. Keep using the same browser on this laptop to retain progress. **Reset progress** can clear one course or all locally saved progress.
 
 ## Run or deploy
 
 Install dependencies with `npm ci` on Node.js 24, then run `npm run build`. The build writes a self-contained static site to `dist/`.
 
-The app is intentionally host-agnostic. Guest study does not require a server: progress is saved in the browser's local storage. Optional cross-device sync uses Supabase Auth and one row of Postgres data per account. It does not use Netlify or a Netlify token. The included GitHub Actions workflow builds `dist/` and publishes it to Pages whenever the `main` branch changes.
+The app is intentionally host-agnostic. It does not require a server, account, API key, or database: study progress is saved in the browser's local storage on this laptop. It does not use Netlify or Supabase. The included GitHub Actions workflow builds `dist/` and publishes it to Pages whenever the `main` branch changes.
 
 To publish it, create a GitHub repository, push this folder to its `main` branch, then enable **Settings → Pages → GitHub Actions**. GitHub supplies the workflow token automatically; no Netlify token or secret is needed. Your site will be available at `https://<your-github-name>.github.io/<repository-name>/`.
 
-### Enable cross-device sync
-
-1. Create a Supabase project on the Free plan.
-2. In **SQL Editor**, run `supabase/migrations/20261210000000_create_study_progress.sql`.
-3. In **Authentication → URL Configuration**, add your GitHub Pages URL to the allowed redirect URLs.
-4. Copy `supabase-config.example.js` to `supabase-config.js` and fill in the Project URL and **publishable** key from **Project Settings → API**. Never use a `service_role` key in this file.
-5. Commit and push. New accounts can then sign in from any device and the app will sync progress automatically, while offline changes remain available locally.
 
 Stop the local server by pressing Ctrl+C in PowerShell.
 
