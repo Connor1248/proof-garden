@@ -35,6 +35,8 @@ for (const course of catalog) {
     ids.add(card.id);
     const linkedSourceIds = Array.isArray(card.sourceIds) && card.sourceIds.length ? card.sourceIds : [card.sourceId];
     if (!linkedSourceIds.includes(card.sourceId) || linkedSourceIds.some(sourceId => !sourceIds.has(sourceId))) errors.push(`${course.id}:${card.id}: missing or invalid source links`);
+    if ((card.parentResultIds || []).some(parentId => !sourceIds.has(parentId))) errors.push(`${course.id}:${card.id}: missing parent-result link`);
+    if (card.kind === 'Corollary' && card.cardType === 'statement' && !card.parentResultIds?.length) errors.push(`${course.id}:${card.id}: corollary missing parent-result link`);
     if (!RECALL_ROLES.includes(card.recallRole)) errors.push(`${course.id}:${card.id}: invalid role ${card.recallRole}`);
     if (!RESPONSE_TYPES.includes(card.responseType)) errors.push(`${course.id}:${card.id}: invalid response type ${card.responseType}`);
     if (!card.prompt || !card.rubric?.length || !card.answerBlocks?.length) errors.push(`${course.id}:${card.id}: missing explicit prompt, model answer, or rubric`);

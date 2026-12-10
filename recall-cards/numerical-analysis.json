@@ -9,6 +9,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-theorem-1-1-divided-differences"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Divided Differences",
       "kind": "Theorem",
       "cardType": "statement",
@@ -71,6 +72,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-theorem-1-1-divided-differences"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Divided Differences",
       "kind": "Theorem",
       "cardType": "proof",
@@ -134,6 +136,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-remark-2-divided-differences"
       ],
+      "parentResultIds": [],
       "title": "Remark about Divided Differences",
       "kind": "Remark",
       "cardType": "statement",
@@ -196,6 +199,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-theorem-1-2-newton-interpolation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Newton Interpolation",
       "kind": "Theorem",
       "cardType": "statement",
@@ -258,6 +262,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-theorem-1-2-newton-interpolation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Newton Interpolation",
       "kind": "Theorem",
       "cardType": "proof",
@@ -321,6 +326,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-theorem-1-3-newton-interpolation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Newton Interpolation",
       "kind": "Theorem",
       "cardType": "statement",
@@ -383,6 +389,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-theorem-1-3-newton-interpolation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Newton Interpolation",
       "kind": "Theorem",
       "cardType": "proof",
@@ -446,6 +453,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-theorem-1-4-newton-interpolation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Newton Interpolation",
       "kind": "Theorem",
       "cardType": "statement",
@@ -508,6 +516,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-theorem-1-4-newton-interpolation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Newton Interpolation",
       "kind": "Theorem",
       "cardType": "proof",
@@ -571,6 +580,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-1-orthogonality-in-general"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Orthogonality in General",
       "kind": "Theorem",
       "cardType": "statement",
@@ -635,6 +645,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-1-orthogonality-in-general"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Orthogonality in General",
       "kind": "Theorem",
       "cardType": "proof",
@@ -700,6 +711,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-2-least-square-polynomial-fitting"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Least-Square Polynomial Fitting",
       "kind": "Theorem",
       "cardType": "statement",
@@ -764,6 +776,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-2-least-square-polynomial-fitting"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Least-Square Polynomial Fitting",
       "kind": "Theorem",
       "cardType": "proof",
@@ -829,6 +842,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-3-least-square-polynomial-fitting"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Least-Square Polynomial Fitting",
       "kind": "Theorem",
       "cardType": "statement",
@@ -893,6 +907,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-3-least-square-polynomial-fitting"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Least-Square Polynomial Fitting",
       "kind": "Theorem",
       "cardType": "proof",
@@ -958,6 +973,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-4-weierstrass-theorem"
       ],
+      "parentResultIds": [],
       "title": "Weierstrass’ Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1022,6 +1038,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-4-weierstrass-theorem"
       ],
+      "parentResultIds": [],
       "title": "Weierstrass’ Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1087,6 +1104,9 @@
       "sourceIds": [
         "note-orthogonal-polynomials-corollary-2-5-least-square-polynomial-fitting"
       ],
+      "parentResultIds": [
+        "note-orthogonal-polynomials-theorem-2-4-weierstrass-theorem"
+      ],
       "title": "Corollary about Least-Square Polynomial Fitting",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1150,6 +1170,9 @@
       "sourceId": "note-orthogonal-polynomials-corollary-2-5-least-square-polynomial-fitting",
       "sourceIds": [
         "note-orthogonal-polynomials-corollary-2-5-least-square-polynomial-fitting"
+      ],
+      "parentResultIds": [
+        "note-orthogonal-polynomials-theorem-2-4-weierstrass-theorem"
       ],
       "title": "Corollary about Least-Square Polynomial Fitting",
       "kind": "Corollary",
@@ -1216,6 +1239,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-6-parseval-s-identity"
       ],
+      "parentResultIds": [],
       "title": "Parseval’s Identity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1280,6 +1304,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-6-parseval-s-identity"
       ],
+      "parentResultIds": [],
       "title": "Parseval’s Identity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1345,6 +1370,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-7-gaussian-quadrature"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Gaussian Quadrature",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1409,6 +1435,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-7-gaussian-quadrature"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Gaussian Quadrature",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1474,6 +1501,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-8-gaussian-quadrature"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Gaussian Quadrature",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1538,6 +1566,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-theorem-2-8-gaussian-quadrature"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Gaussian Quadrature",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1603,6 +1632,7 @@
       "sourceIds": [
         "note-the-peano-kernel-theorem-theorem-18-the-peano-kernel-theorem"
       ],
+      "parentResultIds": [],
       "title": "Theorem about The Peano Kernel Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1667,6 +1697,7 @@
       "sourceIds": [
         "note-the-peano-kernel-theorem-theorem-18-the-peano-kernel-theorem"
       ],
+      "parentResultIds": [],
       "title": "Theorem about The Peano Kernel Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1732,6 +1763,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-theorem-4-1-one-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Theorem about One-Step Methods",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1796,6 +1828,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-theorem-4-1-one-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Theorem about One-Step Methods",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1861,6 +1894,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-theorem-4-2-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Multi-Step Methods",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1925,6 +1959,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-theorem-4-2-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Multi-Step Methods",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1990,6 +2025,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-theorem-4-3-the-dahlquist-equivalence-theorem"
       ],
+      "parentResultIds": [],
       "title": "The Dahlquist Equivalence Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2054,6 +2090,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-theorem-4-3-the-dahlquist-equivalence-theorem"
       ],
+      "parentResultIds": [],
       "title": "The Dahlquist Equivalence Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2119,6 +2156,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-theorem-4-4-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Multi-Step Methods",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2183,6 +2221,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-theorem-4-4-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Multi-Step Methods",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2248,6 +2287,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-remark-32-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Remark about Multi-Step Methods",
       "kind": "Remark",
       "cardType": "statement",
@@ -2312,6 +2352,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-theorem-5-1-lu-factorisation-and-its-generalisations"
       ],
+      "parentResultIds": [],
       "title": "Theorem about LU Factorisation and its Generalisations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2376,6 +2417,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-theorem-5-1-lu-factorisation-and-its-generalisations"
       ],
+      "parentResultIds": [],
       "title": "Theorem about LU Factorisation and its Generalisations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2441,6 +2483,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-theorem-5-2-lu-factorisation-and-its-generalisations"
       ],
+      "parentResultIds": [],
       "title": "Theorem about LU Factorisation and its Generalisations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2505,6 +2548,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-theorem-5-2-lu-factorisation-and-its-generalisations"
       ],
+      "parentResultIds": [],
       "title": "Theorem about LU Factorisation and its Generalisations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2570,6 +2614,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-theorem-5-3-qr-factorisation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about QR Factorisation",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2634,6 +2679,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-theorem-5-3-qr-factorisation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about QR Factorisation",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2699,6 +2745,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-theorem-5-4-linear-least-squares"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Linear Least Squares",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2763,6 +2810,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-theorem-5-4-linear-least-squares"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Linear Least Squares",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2828,6 +2876,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-example-1-1-runge-s-example"
       ],
+      "parentResultIds": [],
       "title": "Runge’s Example",
       "kind": "Example",
       "cardType": "statement",
@@ -2890,6 +2939,7 @@
       "sourceIds": [
         "note-what-is-numerical-analysis-example-1-1-runge-s-example"
       ],
+      "parentResultIds": [],
       "title": "Runge’s Example",
       "kind": "Example",
       "cardType": "counterexample",
@@ -2952,6 +3002,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-example-2-1-orthogonality-in-general"
       ],
+      "parentResultIds": [],
       "title": "Example about Orthogonality in General",
       "kind": "Example",
       "cardType": "statement",
@@ -3016,6 +3067,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-example-2-2-least-square-polynomial-fitting"
       ],
+      "parentResultIds": [],
       "title": "Example about Least-Square Polynomial Fitting",
       "kind": "Example",
       "cardType": "statement",
@@ -3080,6 +3132,7 @@
       "sourceIds": [
         "note-orthogonal-polynomials-example-2-3-gaussian-quadrature"
       ],
+      "parentResultIds": [],
       "title": "Example about Gaussian Quadrature",
       "kind": "Example",
       "cardType": "statement",
@@ -3144,6 +3197,7 @@
       "sourceIds": [
         "note-the-peano-kernel-theorem-example-3-1-the-peano-kernel-theorem"
       ],
+      "parentResultIds": [],
       "title": "Example about The Peano Kernel Theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -3208,6 +3262,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-3-2-one-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about One-Step Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -3272,6 +3327,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-1-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Multi-Step Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -3336,6 +3392,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-2-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Multi-Step Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -3400,6 +3457,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-3-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Multi-Step Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -3464,6 +3522,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-4-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Multi-Step Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -3528,6 +3587,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-5-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Multi-Step Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -3592,6 +3652,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-5-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Multi-Step Methods",
       "kind": "Example",
       "cardType": "counterexample",
@@ -3656,6 +3717,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-6-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Multi-Step Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -3720,6 +3782,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-7-multi-step-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Multi-Step Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -3784,6 +3847,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-8-stiff-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Stiff Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -3848,6 +3912,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-8-stiff-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Stiff Equations",
       "kind": "Example",
       "cardType": "counterexample",
@@ -3912,6 +3977,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-9-stiff-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Stiff Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -3976,6 +4042,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-9-stiff-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Stiff Equations",
       "kind": "Example",
       "cardType": "counterexample",
@@ -4040,6 +4107,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-10-stiff-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Stiff Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -4104,6 +4172,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-11-stiff-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Stiff Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -4168,6 +4237,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-example-4-12-implementation-of-ode-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Implementation of ODE Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -4232,6 +4302,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-example-5-1-lu-factorisation-and-its-generalisations"
       ],
+      "parentResultIds": [],
       "title": "Example about LU Factorisation and its Generalisations",
       "kind": "Example",
       "cardType": "statement",
@@ -4296,6 +4367,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-example-5-2-qr-factorisation"
       ],
+      "parentResultIds": [],
       "title": "Example about QR Factorisation",
       "kind": "Example",
       "cardType": "statement",
@@ -4360,6 +4432,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-example-5-3-qr-factorisation"
       ],
+      "parentResultIds": [],
       "title": "Example about QR Factorisation",
       "kind": "Example",
       "cardType": "statement",
@@ -4424,6 +4497,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-example-5-4-qr-factorisation"
       ],
+      "parentResultIds": [],
       "title": "Example about QR Factorisation",
       "kind": "Example",
       "cardType": "statement",
@@ -4488,6 +4562,7 @@
       "sourceIds": [
         "section-what-is-numerical-analysis-what-is-numerical-analysis-1"
       ],
+      "parentResultIds": [],
       "title": "What is Numerical Analysis?",
       "kind": "Example",
       "cardType": "statement",
@@ -4550,6 +4625,7 @@
       "sourceIds": [
         "section-what-is-numerical-analysis-polynomial-interpolation-2"
       ],
+      "parentResultIds": [],
       "title": "Polynomial Interpolation",
       "kind": "Example",
       "cardType": "statement",
@@ -4612,6 +4688,7 @@
       "sourceIds": [
         "section-what-is-numerical-analysis-the-interpolation-problem-3"
       ],
+      "parentResultIds": [],
       "title": "The Interpolation Problem",
       "kind": "Example",
       "cardType": "statement",
@@ -4674,6 +4751,7 @@
       "sourceIds": [
         "section-what-is-numerical-analysis-the-lagrange-formula-4"
       ],
+      "parentResultIds": [],
       "title": "The Lagrange Formula",
       "kind": "Example",
       "cardType": "statement",
@@ -4736,6 +4814,7 @@
       "sourceIds": [
         "section-what-is-numerical-analysis-error-size-5"
       ],
+      "parentResultIds": [],
       "title": "Error Size",
       "kind": "Example",
       "cardType": "statement",
@@ -4798,6 +4877,7 @@
       "sourceIds": [
         "section-what-is-numerical-analysis-error-size-5"
       ],
+      "parentResultIds": [],
       "title": "Error Size",
       "kind": "Example",
       "cardType": "counterexample",
@@ -4860,6 +4940,7 @@
       "sourceIds": [
         "section-orthogonal-polynomials-orthogonal-polynomials-8"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Polynomials",
       "kind": "Example",
       "cardType": "statement",
@@ -4924,6 +5005,7 @@
       "sourceIds": [
         "section-orthogonal-polynomials-a-three-step-recurrence-10"
       ],
+      "parentResultIds": [],
       "title": "A Three-Step Recurrence",
       "kind": "Example",
       "cardType": "statement",
@@ -4988,6 +5070,7 @@
       "sourceIds": [
         "section-orthogonal-polynomials-least-square-fitting-to-discrete-function-values-12"
       ],
+      "parentResultIds": [],
       "title": "Least-Square Fitting to Discrete Function Values",
       "kind": "Example",
       "cardType": "statement",
@@ -5052,6 +5135,7 @@
       "sourceIds": [
         "section-orthogonal-polynomials-least-square-fitting-to-discrete-function-values-12"
       ],
+      "parentResultIds": [],
       "title": "Least-Square Fitting to Discrete Function Values",
       "kind": "Example",
       "cardType": "counterexample",
@@ -5116,6 +5200,7 @@
       "sourceIds": [
         "section-ordinary-differential-equations-ordinary-differential-equations-15"
       ],
+      "parentResultIds": [],
       "title": "Ordinary Differential Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -5180,6 +5265,7 @@
       "sourceIds": [
         "section-ordinary-differential-equations-runge-kutta-methods-18"
       ],
+      "parentResultIds": [],
       "title": "Runge-Kutta Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -5244,6 +5330,7 @@
       "sourceIds": [
         "section-ordinary-differential-equations-runge-kutta-methods-18"
       ],
+      "parentResultIds": [],
       "title": "Runge-Kutta Methods",
       "kind": "Example",
       "cardType": "counterexample",
@@ -5308,6 +5395,7 @@
       "sourceIds": [
         "section-numerical-linear-algebra-numerical-linear-algebra-22"
       ],
+      "parentResultIds": [],
       "title": "Numerical Linear Algebra",
       "kind": "Example",
       "cardType": "statement",
@@ -5372,6 +5460,7 @@
       "sourceIds": [
         "section-numerical-linear-algebra-lu-factorisation-and-its-generalisations-23"
       ],
+      "parentResultIds": [],
       "title": "LU Factorisation and its Generalisations",
       "kind": "Example",
       "cardType": "statement",
@@ -5436,6 +5525,7 @@
       "sourceIds": [
         "section-numerical-linear-algebra-qr-factorisation-24"
       ],
+      "parentResultIds": [],
       "title": "QR Factorisation",
       "kind": "Example",
       "cardType": "statement",
@@ -5500,6 +5590,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-method-34-stiff-equations"
       ],
+      "parentResultIds": [],
       "title": "Method about Stiff Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -5564,6 +5655,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-method-35-stiff-equations"
       ],
+      "parentResultIds": [],
       "title": "Method about Stiff Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -5628,6 +5720,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-method-40-implementation-of-ode-methods"
       ],
+      "parentResultIds": [],
       "title": "Method about Implementation of ODE Methods",
       "kind": "Method",
       "cardType": "statement",
@@ -5692,6 +5785,7 @@
       "sourceIds": [
         "note-ordinary-differential-equations-method-41-solving-nonlinear-equations"
       ],
+      "parentResultIds": [],
       "title": "Method about Solving Nonlinear Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -5756,6 +5850,7 @@
       "sourceIds": [
         "note-numerical-linear-algebra-method-42-lu-factorisation-and-its-generalisations"
       ],
+      "parentResultIds": [],
       "title": "Method about LU Factorisation and its Generalisations",
       "kind": "Method",
       "cardType": "statement",

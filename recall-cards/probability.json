@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-probability-1"
       ],
+      "parentResultIds": [],
       "title": "Probability Spaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -70,6 +71,7 @@
       "sourceIds": [
         "definition-probability-2"
       ],
+      "parentResultIds": [],
       "title": "Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -112,6 +114,7 @@
       "sourceIds": [
         "definition-probability-4"
       ],
+      "parentResultIds": [],
       "title": "Continuity of Probability Measures",
       "kind": "Definition",
       "cardType": "statement",
@@ -173,6 +176,7 @@
       "sourceIds": [
         "definition-probability-11"
       ],
+      "parentResultIds": [],
       "title": "Derangements",
       "kind": "Definition",
       "cardType": "statement",
@@ -215,6 +219,7 @@
       "sourceIds": [
         "theorem-probability-13"
       ],
+      "parentResultIds": [],
       "title": "Independence of Events",
       "kind": "Theorem",
       "cardType": "statement",
@@ -277,6 +282,7 @@
       "sourceIds": [
         "theorem-probability-13"
       ],
+      "parentResultIds": [],
       "title": "Independence of Events",
       "kind": "Theorem",
       "cardType": "proof",
@@ -340,6 +346,7 @@
       "sourceIds": [
         "theorem-probability-14"
       ],
+      "parentResultIds": [],
       "title": "Independence",
       "kind": "Theorem",
       "cardType": "statement",
@@ -402,6 +409,7 @@
       "sourceIds": [
         "theorem-probability-14"
       ],
+      "parentResultIds": [],
       "title": "Independence",
       "kind": "Theorem",
       "cardType": "proof",
@@ -465,6 +473,7 @@
       "sourceIds": [
         "definition-probability-15"
       ],
+      "parentResultIds": [],
       "title": "Conditional Probability",
       "kind": "Definition",
       "cardType": "statement",
@@ -526,6 +535,7 @@
       "sourceIds": [
         "definition-probability-18"
       ],
+      "parentResultIds": [],
       "title": "Discrete Probability Distributions",
       "kind": "Definition",
       "cardType": "statement",
@@ -589,6 +599,7 @@
       "sourceIds": [
         "definition-probability-19"
       ],
+      "parentResultIds": [],
       "title": "Definition about Discrete Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -652,6 +663,7 @@
       "sourceIds": [
         "definition-probability-20"
       ],
+      "parentResultIds": [],
       "title": "Bernoulli Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -715,6 +727,7 @@
       "sourceIds": [
         "definition-probability-21"
       ],
+      "parentResultIds": [],
       "title": "Binomial Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -778,6 +791,7 @@
       "sourceIds": [
         "definition-probability-22"
       ],
+      "parentResultIds": [],
       "title": "Multinomial Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -841,6 +855,7 @@
       "sourceIds": [
         "definition-probability-23"
       ],
+      "parentResultIds": [],
       "title": "Geometric Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -904,6 +919,7 @@
       "sourceIds": [
         "definition-probability-26"
       ],
+      "parentResultIds": [],
       "title": "Definition about Discrete Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -967,6 +983,7 @@
       "sourceIds": [
         "proposition-probability-31"
       ],
+      "parentResultIds": [],
       "title": "Covariance",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1031,6 +1048,7 @@
       "sourceIds": [
         "proposition-probability-31"
       ],
+      "parentResultIds": [],
       "title": "Covariance",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1096,6 +1114,7 @@
       "sourceIds": [
         "definition-probability-40"
       ],
+      "parentResultIds": [],
       "title": "Conditional Expectation",
       "kind": "Definition",
       "cardType": "statement",
@@ -1159,6 +1178,7 @@
       "sourceIds": [
         "lemma-probability-41"
       ],
+      "parentResultIds": [],
       "title": "Random Walks",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1223,6 +1243,7 @@
       "sourceIds": [
         "lemma-probability-41"
       ],
+      "parentResultIds": [],
       "title": "Random Walks",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1288,6 +1309,7 @@
       "sourceIds": [
         "definition-probability-42"
       ],
+      "parentResultIds": [],
       "title": "Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1332,6 +1354,7 @@
       "sourceIds": [
         "definition-probability-43"
       ],
+      "parentResultIds": [],
       "title": "Gambler's Ruin",
       "kind": "Definition",
       "cardType": "statement",
@@ -1376,6 +1399,7 @@
       "sourceIds": [
         "definition-probability-45"
       ],
+      "parentResultIds": [],
       "title": "Definition about Discrete Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -1439,6 +1463,7 @@
       "sourceIds": [
         "theorem-probability-46"
       ],
+      "parentResultIds": [],
       "title": "Random Length Sums",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1503,6 +1528,7 @@
       "sourceIds": [
         "theorem-probability-46"
       ],
+      "parentResultIds": [],
       "title": "Random Length Sums",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1568,6 +1594,7 @@
       "sourceIds": [
         "theorem-probability-47"
       ],
+      "parentResultIds": [],
       "title": "Branching Processes",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1632,6 +1659,7 @@
       "sourceIds": [
         "theorem-probability-47"
       ],
+      "parentResultIds": [],
       "title": "Branching Processes",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1697,6 +1725,7 @@
       "sourceIds": [
         "theorem-probability-48"
       ],
+      "parentResultIds": [],
       "title": "Setup",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1761,6 +1790,7 @@
       "sourceIds": [
         "theorem-probability-48"
       ],
+      "parentResultIds": [],
       "title": "Setup",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1826,6 +1856,7 @@
       "sourceIds": [
         "theorem-probability-49"
       ],
+      "parentResultIds": [],
       "title": "Properties",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1890,6 +1921,7 @@
       "sourceIds": [
         "theorem-probability-49"
       ],
+      "parentResultIds": [],
       "title": "Properties",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1955,6 +1987,7 @@
       "sourceIds": [
         "definition-probability-52"
       ],
+      "parentResultIds": [],
       "title": "Continuous Random Variables and Density Functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -2018,6 +2051,7 @@
       "sourceIds": [
         "definition-probability-58"
       ],
+      "parentResultIds": [],
       "title": "Variance",
       "kind": "Definition",
       "cardType": "statement",
@@ -2081,6 +2115,7 @@
       "sourceIds": [
         "definition-probability-59"
       ],
+      "parentResultIds": [],
       "title": "The Normal Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -2144,6 +2179,7 @@
       "sourceIds": [
         "definition-probability-60"
       ],
+      "parentResultIds": [],
       "title": "Definition about Continuous Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -2207,6 +2243,7 @@
       "sourceIds": [
         "lemma-probability-63"
       ],
+      "parentResultIds": [],
       "title": "The Median",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2265,6 +2302,7 @@
       "sourceIds": [
         "lemma-probability-63"
       ],
+      "parentResultIds": [],
       "title": "The Median",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2324,6 +2362,7 @@
       "sourceIds": [
         "definition-probability-67"
       ],
+      "parentResultIds": [],
       "title": "Conditional Density and Expectation",
       "kind": "Definition",
       "cardType": "statement",
@@ -2387,6 +2426,7 @@
       "sourceIds": [
         "lemma-probability-72"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Distribution",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2451,6 +2491,7 @@
       "sourceIds": [
         "lemma-probability-72"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Distribution",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2516,6 +2557,7 @@
       "sourceIds": [
         "lemma-probability-73"
       ],
+      "parentResultIds": [],
       "title": "Normal Distribution",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2580,6 +2622,7 @@
       "sourceIds": [
         "lemma-probability-73"
       ],
+      "parentResultIds": [],
       "title": "Normal Distribution",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2645,6 +2688,7 @@
       "sourceIds": [
         "definition-probability-74"
       ],
+      "parentResultIds": [],
       "title": "Multivariate Moment Generating Functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -2708,6 +2752,7 @@
       "sourceIds": [
         "definition-probability-80"
       ],
+      "parentResultIds": [],
       "title": "Convergence in Probability",
       "kind": "Definition",
       "cardType": "statement",
@@ -2771,6 +2816,7 @@
       "sourceIds": [
         "theorem-probability-82"
       ],
+      "parentResultIds": [],
       "title": "Central Limit Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2835,6 +2881,7 @@
       "sourceIds": [
         "theorem-probability-82"
       ],
+      "parentResultIds": [],
       "title": "Central Limit Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2900,6 +2947,7 @@
       "sourceIds": [
         "theorem-probability-85"
       ],
+      "parentResultIds": [],
       "title": "Central Limit Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2964,6 +3012,7 @@
       "sourceIds": [
         "theorem-probability-85"
       ],
+      "parentResultIds": [],
       "title": "Central Limit Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3029,6 +3078,7 @@
       "sourceIds": [
         "theorem-probability-86"
       ],
+      "parentResultIds": [],
       "title": "Applications",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3093,6 +3143,7 @@
       "sourceIds": [
         "theorem-probability-86"
       ],
+      "parentResultIds": [],
       "title": "Applications",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3158,6 +3209,7 @@
       "sourceIds": [
         "theorem-probability-87"
       ],
+      "parentResultIds": [],
       "title": "Sampling Error",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3222,6 +3274,7 @@
       "sourceIds": [
         "theorem-probability-87"
       ],
+      "parentResultIds": [],
       "title": "Sampling Error",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3287,6 +3340,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-1-subset-complement"
       ],
+      "parentResultIds": [],
       "title": "Subset Complement",
       "kind": "Definition",
       "cardType": "statement",
@@ -3336,6 +3390,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-2-algebra"
       ],
+      "parentResultIds": [],
       "title": "σ-algebra",
       "kind": "Definition",
       "cardType": "statement",
@@ -3378,6 +3433,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-3-probability-measure"
       ],
+      "parentResultIds": [],
       "title": "Probability Measure",
       "kind": "Definition",
       "cardType": "statement",
@@ -3439,6 +3495,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-4-probability-space"
       ],
+      "parentResultIds": [],
       "title": "Probability Space",
       "kind": "Definition",
       "cardType": "statement",
@@ -3500,6 +3557,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-5-outcomes-and-events"
       ],
+      "parentResultIds": [],
       "title": "Outcomes and Events",
       "kind": "Definition",
       "cardType": "statement",
@@ -3561,6 +3619,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-1-countable-subadditivity"
       ],
+      "parentResultIds": [],
       "title": "Countable Subadditivity",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3604,6 +3663,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-1-countable-subadditivity"
       ],
+      "parentResultIds": [],
       "title": "Countable Subadditivity",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3648,6 +3708,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-6-increasing-and-decreasing-sequences-in-f"
       ],
+      "parentResultIds": [],
       "title": "Increasing and Decreasing Sequences in F",
       "kind": "Definition",
       "cardType": "statement",
@@ -3709,6 +3770,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-2-continuity-of-probability-measures"
       ],
+      "parentResultIds": [],
       "title": "Continuity of Probability Measures",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3771,6 +3833,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-2-continuity-of-probability-measures"
       ],
+      "parentResultIds": [],
       "title": "Continuity of Probability Measures",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3834,6 +3897,9 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-corollary-1-2-1-continuity-of-probability-measures"
       ],
+      "parentResultIds": [
+        "formal-fundamentals-of-probability-proposition-1-2-continuity-of-probability-measures"
+      ],
       "title": "Corollary about Fundamentals of Probability",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3895,6 +3961,9 @@
       "sourceId": "formal-fundamentals-of-probability-corollary-1-2-1-continuity-of-probability-measures",
       "sourceIds": [
         "formal-fundamentals-of-probability-corollary-1-2-1-continuity-of-probability-measures"
+      ],
+      "parentResultIds": [
+        "formal-fundamentals-of-probability-proposition-1-2-continuity-of-probability-measures"
       ],
       "title": "Corollary about Fundamentals of Probability",
       "kind": "Corollary",
@@ -3959,6 +4028,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-3-inclusion-exclusion-formula"
       ],
+      "parentResultIds": [],
       "title": "Inclusion-Exclusion Formula",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4021,6 +4091,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-3-inclusion-exclusion-formula"
       ],
+      "parentResultIds": [],
       "title": "Inclusion-Exclusion Formula",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4084,6 +4155,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-4-bofferoni-inequalities"
       ],
+      "parentResultIds": [],
       "title": "Bofferoni Inequalities",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4146,6 +4218,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-4-bofferoni-inequalities"
       ],
+      "parentResultIds": [],
       "title": "Bofferoni Inequalities",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4209,6 +4282,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-7-multinomial-coefficient"
       ],
+      "parentResultIds": [],
       "title": "Multinomial Coefficient",
       "kind": "Definition",
       "cardType": "statement",
@@ -4251,6 +4325,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-8-increasing-and-strictly-increasing-functions"
       ],
+      "parentResultIds": [],
       "title": "Increasing and Strictly Increasing Functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -4312,6 +4387,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-5-increasing-functions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Fundamentals of Probability",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4374,6 +4450,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-5-increasing-functions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Fundamentals of Probability",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4437,6 +4514,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-7-surjective-functions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Fundamentals of Probability",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4499,6 +4577,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-7-surjective-functions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Fundamentals of Probability",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4562,6 +4641,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-9-derangement"
       ],
+      "parentResultIds": [],
       "title": "Derangement",
       "kind": "Definition",
       "cardType": "statement",
@@ -4604,6 +4684,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-8-derangements"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Fundamentals of Probability",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4666,6 +4747,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-8-derangements"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Fundamentals of Probability",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4729,6 +4811,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-theorem-1-9-stirling-s-formula"
       ],
+      "parentResultIds": [],
       "title": "Stirling’s Formula",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4791,6 +4874,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-theorem-1-9-stirling-s-formula"
       ],
+      "parentResultIds": [],
       "title": "Stirling’s Formula",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4854,6 +4938,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-lemma-1-10-stirling-s-formula"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Fundamentals of Probability",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4916,6 +5001,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-lemma-1-10-stirling-s-formula"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Fundamentals of Probability",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4979,6 +5065,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-definition-1-10-independent-events"
       ],
+      "parentResultIds": [],
       "title": "Independent Events",
       "kind": "Definition",
       "cardType": "statement",
@@ -5040,6 +5127,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-lemma-1-11-independence"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Fundamentals of Probability",
       "kind": "Lemma",
       "cardType": "statement",
@@ -5102,6 +5190,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-lemma-1-11-independence"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Fundamentals of Probability",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5165,6 +5254,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-lemma-1-12-conditional-probability"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Fundamentals of Probability",
       "kind": "Lemma",
       "cardType": "statement",
@@ -5227,6 +5317,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-lemma-1-12-conditional-probability"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Fundamentals of Probability",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5290,6 +5381,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-13-countable-additivity-for-conditional-probabilities"
       ],
+      "parentResultIds": [],
       "title": "Countable Additivity for Conditional Probabilities",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5352,6 +5444,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-13-countable-additivity-for-conditional-probabilities"
       ],
+      "parentResultIds": [],
       "title": "Countable Additivity for Conditional Probabilities",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5415,6 +5508,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-14-law-of-total-probability"
       ],
+      "parentResultIds": [],
       "title": "Law of Total Probability",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5477,6 +5571,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-14-law-of-total-probability"
       ],
+      "parentResultIds": [],
       "title": "Law of Total Probability",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5540,6 +5635,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-15-bayes-formula"
       ],
+      "parentResultIds": [],
       "title": "Bayes’ Formula",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5602,6 +5698,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-proposition-1-15-bayes-formula"
       ],
+      "parentResultIds": [],
       "title": "Bayes’ Formula",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5665,6 +5762,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-38-bernoulli-distribution"
       ],
+      "parentResultIds": [],
       "title": "Definition about Discrete Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -5728,6 +5826,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-1-discrete-probability-distribution"
       ],
+      "parentResultIds": [],
       "title": "Discrete Probability Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -5791,6 +5890,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-6-poisson-distibution"
       ],
+      "parentResultIds": [],
       "title": "Poisson Distibution",
       "kind": "Definition",
       "cardType": "statement",
@@ -5854,6 +5954,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-45-definition"
       ],
+      "parentResultIds": [],
       "title": "Definition about Discrete Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -5917,6 +6018,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-7-random-variable"
       ],
+      "parentResultIds": [],
       "title": "Random Variable",
       "kind": "Definition",
       "cardType": "statement",
@@ -5980,6 +6082,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-8-probability-distribution-function"
       ],
+      "parentResultIds": [],
       "title": "Probability Distribution Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -6043,6 +6146,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-9-n-dimensional-random-variable"
       ],
+      "parentResultIds": [],
       "title": "n-dimensional Random Variable",
       "kind": "Definition",
       "cardType": "statement",
@@ -6106,6 +6210,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-10-discrete-random-variable"
       ],
+      "parentResultIds": [],
       "title": "Discrete Random Variable",
       "kind": "Definition",
       "cardType": "statement",
@@ -6169,6 +6274,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-11-probability-mass-function"
       ],
+      "parentResultIds": [],
       "title": "Probability Mass Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -6232,6 +6338,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-12-independent-discrete-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Independent Discrete Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -6295,6 +6402,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-1-discrete-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6359,6 +6467,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-1-discrete-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6424,6 +6533,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-13-non-negative-random-variable"
       ],
+      "parentResultIds": [],
       "title": "Non-negative Random Variable",
       "kind": "Definition",
       "cardType": "statement",
@@ -6487,6 +6597,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-14-expectation-for-non-negative-discrete-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Expectation for non-negative discrete random variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -6550,6 +6661,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-15-expectation-of-a-possibly-negative-discrete-random-variable"
       ],
+      "parentResultIds": [],
       "title": "Expectation of a possibly negative discrete random variable",
       "kind": "Definition",
       "cardType": "statement",
@@ -6613,6 +6725,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-16-integrable-random-variable"
       ],
+      "parentResultIds": [],
       "title": "Integrable random variable",
       "kind": "Definition",
       "cardType": "statement",
@@ -6676,6 +6789,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-3-basic-properties-of-expectation"
       ],
+      "parentResultIds": [],
       "title": "Basic Properties of Expectation",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6740,6 +6854,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-3-basic-properties-of-expectation"
       ],
+      "parentResultIds": [],
       "title": "Basic Properties of Expectation",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6805,6 +6920,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-4-countably-infinite-expectation-sum"
       ],
+      "parentResultIds": [],
       "title": "Countably Infinite Expectation Sum",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6869,6 +6985,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-4-countably-infinite-expectation-sum"
       ],
+      "parentResultIds": [],
       "title": "Countably Infinite Expectation Sum",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6934,6 +7051,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-5-expectation-of-a-function-of-a-r-v"
       ],
+      "parentResultIds": [],
       "title": "Expectation of a function of a r.v.",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6998,6 +7116,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-5-expectation-of-a-function-of-a-r-v"
       ],
+      "parentResultIds": [],
       "title": "Expectation of a function of a r.v.",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7063,6 +7182,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-6-expectation-of-a-discrete-r-v-in-n"
       ],
+      "parentResultIds": [],
       "title": "Expectation of a discrete r.v. in N",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7127,6 +7247,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-6-expectation-of-a-discrete-r-v-in-n"
       ],
+      "parentResultIds": [],
       "title": "Expectation of a discrete r.v. in N",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7192,6 +7313,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-17-r-th-moment"
       ],
+      "parentResultIds": [],
       "title": "r-th moment",
       "kind": "Definition",
       "cardType": "statement",
@@ -7255,6 +7377,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-18-variance"
       ],
+      "parentResultIds": [],
       "title": "Variance",
       "kind": "Definition",
       "cardType": "statement",
@@ -7318,6 +7441,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-19-standard-deviation"
       ],
+      "parentResultIds": [],
       "title": "Standard-Deviation",
       "kind": "Definition",
       "cardType": "statement",
@@ -7381,6 +7505,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-7-properties-of-variance"
       ],
+      "parentResultIds": [],
       "title": "Properties of Variance",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7445,6 +7570,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-7-properties-of-variance"
       ],
+      "parentResultIds": [],
       "title": "Properties of Variance",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7510,6 +7636,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-20-covariance"
       ],
+      "parentResultIds": [],
       "title": "Covariance",
       "kind": "Definition",
       "cardType": "statement",
@@ -7573,6 +7700,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-8-properties-of-covariance"
       ],
+      "parentResultIds": [],
       "title": "Properties of Covariance",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7637,6 +7765,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-8-properties-of-covariance"
       ],
+      "parentResultIds": [],
       "title": "Properties of Covariance",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7702,6 +7831,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-9-expectation-of-product"
       ],
+      "parentResultIds": [],
       "title": "Expectation of Product",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7766,6 +7896,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-9-expectation-of-product"
       ],
+      "parentResultIds": [],
       "title": "Expectation of Product",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7831,6 +7962,9 @@
       "sourceIds": [
         "formal-discrete-random-variables-corollary-2-9-1-covariance"
       ],
+      "parentResultIds": [
+        "formal-discrete-random-variables-lemma-2-9-expectation-of-product"
+      ],
       "title": "Corollary about Discrete Random Variables",
       "kind": "Corollary",
       "cardType": "statement",
@@ -7894,6 +8028,9 @@
       "sourceId": "formal-discrete-random-variables-corollary-2-9-1-covariance",
       "sourceIds": [
         "formal-discrete-random-variables-corollary-2-9-1-covariance"
+      ],
+      "parentResultIds": [
+        "formal-discrete-random-variables-lemma-2-9-expectation-of-product"
       ],
       "title": "Corollary about Discrete Random Variables",
       "kind": "Corollary",
@@ -7960,6 +8097,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-10-markov-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Markov’s Inequality",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8024,6 +8162,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-10-markov-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Markov’s Inequality",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8089,6 +8228,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-11-chebyshev-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Chebyshev’s Inequality",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8153,6 +8293,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-11-chebyshev-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Chebyshev’s Inequality",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8218,6 +8359,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-12-cauchy-schwarz-inequality"
       ],
+      "parentResultIds": [],
       "title": "Cauchy-Schwarz Inequality",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8282,6 +8424,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-12-cauchy-schwarz-inequality"
       ],
+      "parentResultIds": [],
       "title": "Cauchy-Schwarz Inequality",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8347,6 +8490,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-13-jensen-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8411,6 +8555,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-13-jensen-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8476,6 +8621,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-21-convex-function"
       ],
+      "parentResultIds": [],
       "title": "Convex Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -8539,6 +8685,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-14-jensen-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8603,6 +8750,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-14-jensen-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8668,6 +8816,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-15-jensen-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Jensen’s Inequality",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8732,6 +8881,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-15-jensen-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Jensen’s Inequality",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8797,6 +8947,9 @@
       "sourceIds": [
         "formal-discrete-random-variables-corollary-2-15-1-jensen-s-inequality"
       ],
+      "parentResultIds": [
+        "formal-discrete-random-variables-proposition-2-15-jensen-s-inequality"
+      ],
       "title": "Corollary about Discrete Random Variables",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8860,6 +9013,9 @@
       "sourceId": "formal-discrete-random-variables-corollary-2-15-1-jensen-s-inequality",
       "sourceIds": [
         "formal-discrete-random-variables-corollary-2-15-1-jensen-s-inequality"
+      ],
+      "parentResultIds": [
+        "formal-discrete-random-variables-proposition-2-15-jensen-s-inequality"
       ],
       "title": "Corollary about Discrete Random Variables",
       "kind": "Corollary",
@@ -8926,6 +9082,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-22-joint-distribution"
       ],
+      "parentResultIds": [],
       "title": "Joint Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -8989,6 +9146,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-23-marginal-distribution"
       ],
+      "parentResultIds": [],
       "title": "Marginal Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -9052,6 +9210,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-24-conditional-distribution"
       ],
+      "parentResultIds": [],
       "title": "Conditional Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -9115,6 +9274,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-16-convolution"
       ],
+      "parentResultIds": [],
       "title": "Convolution",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9160,6 +9320,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-16-convolution"
       ],
+      "parentResultIds": [],
       "title": "Convolution",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9206,6 +9367,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-17-law-of-total-expectation"
       ],
+      "parentResultIds": [],
       "title": "Law of Total Expectation",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9270,6 +9432,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-17-law-of-total-expectation"
       ],
+      "parentResultIds": [],
       "title": "Law of Total Expectation",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9335,6 +9498,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-26-expectation-of-x-given-y"
       ],
+      "parentResultIds": [],
       "title": "Expectation of X given Y",
       "kind": "Definition",
       "cardType": "statement",
@@ -9398,6 +9562,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-18-properties-of-conditional-expectation-of-2-r-v-s"
       ],
+      "parentResultIds": [],
       "title": "Properties of conditional expectation of 2 r.v.s",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9462,6 +9627,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-18-properties-of-conditional-expectation-of-2-r-v-s"
       ],
+      "parentResultIds": [],
       "title": "Properties of conditional expectation of 2 r.v.s",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9527,6 +9693,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-27-stochastic-process"
       ],
+      "parentResultIds": [],
       "title": "Stochastic Process",
       "kind": "Definition",
       "cardType": "statement",
@@ -9590,6 +9757,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-28-random-walk"
       ],
+      "parentResultIds": [],
       "title": "Random Walk",
       "kind": "Definition",
       "cardType": "statement",
@@ -9653,6 +9821,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-29-simple-random-walk-on-z"
       ],
+      "parentResultIds": [],
       "title": "Simple Random Walk on Z",
       "kind": "Definition",
       "cardType": "statement",
@@ -9716,6 +9885,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-30-time-to-absorption"
       ],
+      "parentResultIds": [],
       "title": "Time to Absorption",
       "kind": "Definition",
       "cardType": "statement",
@@ -9779,6 +9949,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-31-probability-generating-function"
       ],
+      "parentResultIds": [],
       "title": "Probability Generating Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -9842,6 +10013,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-19-uniqueness-of-pgfs"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of pgfs",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9906,6 +10078,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-19-uniqueness-of-pgfs"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of pgfs",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9971,6 +10144,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-20-definition-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10035,6 +10209,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-20-definition-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10100,6 +10275,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-21-definition-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10164,6 +10340,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-21-definition-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10229,6 +10406,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-22-random-length-sums"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10293,6 +10471,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-22-random-length-sums"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10358,6 +10537,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-23-random-length-sums"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10422,6 +10602,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-lemma-2-23-random-length-sums"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Discrete Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10487,6 +10668,9 @@
       "sourceIds": [
         "formal-discrete-random-variables-corollary-2-23-1-random-length-sums"
       ],
+      "parentResultIds": [
+        "formal-discrete-random-variables-lemma-2-23-random-length-sums"
+      ],
       "title": "Corollary about Discrete Random Variables",
       "kind": "Corollary",
       "cardType": "statement",
@@ -10550,6 +10734,9 @@
       "sourceId": "formal-discrete-random-variables-corollary-2-23-1-random-length-sums",
       "sourceIds": [
         "formal-discrete-random-variables-corollary-2-23-1-random-length-sums"
+      ],
+      "parentResultIds": [
+        "formal-discrete-random-variables-lemma-2-23-random-length-sums"
       ],
       "title": "Corollary about Discrete Random Variables",
       "kind": "Corollary",
@@ -10616,6 +10803,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-24-properties"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10680,6 +10868,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-24-properties"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10745,6 +10934,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-25-properties"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10809,6 +10999,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-25-properties"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10874,6 +11065,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-definition-2-32-extinction-probability"
       ],
+      "parentResultIds": [],
       "title": "Extinction Probability",
       "kind": "Definition",
       "cardType": "statement",
@@ -10937,6 +11129,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-26-properties"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Discrete Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11001,6 +11194,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-proposition-2-26-properties"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Discrete Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11066,6 +11260,9 @@
       "sourceIds": [
         "formal-discrete-random-variables-corollary-2-26-1-properties"
       ],
+      "parentResultIds": [
+        "formal-discrete-random-variables-proposition-2-26-properties"
+      ],
       "title": "Corollary about Discrete Random Variables",
       "kind": "Corollary",
       "cardType": "statement",
@@ -11129,6 +11326,9 @@
       "sourceId": "formal-discrete-random-variables-corollary-2-26-1-properties",
       "sourceIds": [
         "formal-discrete-random-variables-corollary-2-26-1-properties"
+      ],
+      "parentResultIds": [
+        "formal-discrete-random-variables-proposition-2-26-properties"
       ],
       "title": "Corollary about Discrete Random Variables",
       "kind": "Corollary",
@@ -11195,6 +11395,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-27-properties"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11259,6 +11460,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-theorem-2-27-properties"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Discrete Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -11324,6 +11526,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-1-properties-of-pdfs"
       ],
+      "parentResultIds": [],
       "title": "Properties of PDFs",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11376,6 +11579,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-1-properties-of-pdfs"
       ],
+      "parentResultIds": [],
       "title": "Properties of PDFs",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11429,6 +11633,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-1-continuous-random-variable"
       ],
+      "parentResultIds": [],
       "title": "Continuous Random Variable",
       "kind": "Definition",
       "cardType": "statement",
@@ -11492,6 +11697,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-2-probability-density-function"
       ],
+      "parentResultIds": [],
       "title": "Probability Density Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -11555,6 +11761,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-2-properties-of-probability-density-functions"
       ],
+      "parentResultIds": [],
       "title": "Properties of probability density functions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11619,6 +11826,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-2-properties-of-probability-density-functions"
       ],
+      "parentResultIds": [],
       "title": "Properties of probability density functions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11684,6 +11892,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-3-uniform-distribution"
       ],
+      "parentResultIds": [],
       "title": "Uniform Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -11747,6 +11956,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-4-exponential-distribution"
       ],
+      "parentResultIds": [],
       "title": "Exponential Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -11810,6 +12020,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-5-memorylessness-property"
       ],
+      "parentResultIds": [],
       "title": "Memorylessness Property",
       "kind": "Definition",
       "cardType": "statement",
@@ -11861,6 +12072,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-3-exponential-distribution"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11925,6 +12137,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-3-exponential-distribution"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -11990,6 +12203,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-6-expectation"
       ],
+      "parentResultIds": [],
       "title": "Definition about Continuous Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -12053,6 +12267,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-4-law-of-the-unconscious-statistician"
       ],
+      "parentResultIds": [],
       "title": "Law of the unconscious statistician",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12117,6 +12332,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-4-law-of-the-unconscious-statistician"
       ],
+      "parentResultIds": [],
       "title": "Law of the unconscious statistician",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12182,6 +12398,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-5-expectation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12246,6 +12463,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-5-expectation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12311,6 +12529,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-132-definition"
       ],
+      "parentResultIds": [],
       "title": "Definition about Continuous Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -12374,6 +12593,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-6-definition"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12438,6 +12658,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-6-definition"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12503,6 +12724,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-8-transforming-distributions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12567,6 +12789,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-8-transforming-distributions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12632,6 +12855,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-9-transformations-of-normal-distributions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12696,6 +12920,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-9-transformations-of-normal-distributions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12761,6 +12986,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-9-standard-normal"
       ],
+      "parentResultIds": [],
       "title": "Standard Normal",
       "kind": "Definition",
       "cardType": "statement",
@@ -12824,6 +13050,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-10-the-median"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12888,6 +13115,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-10-the-median"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12953,6 +13181,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-10-median"
       ],
+      "parentResultIds": [],
       "title": "Median",
       "kind": "Definition",
       "cardType": "statement",
@@ -13010,6 +13239,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-11-multivariate-distribution"
       ],
+      "parentResultIds": [],
       "title": "Multivariate Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -13073,6 +13303,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-12-independence"
       ],
+      "parentResultIds": [],
       "title": "Independence",
       "kind": "Definition",
       "cardType": "statement",
@@ -13117,6 +13348,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-11-multivariate-distributions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13181,6 +13413,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-11-multivariate-distributions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13246,6 +13479,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-13-marginal-density-for-continuous"
       ],
+      "parentResultIds": [],
       "title": "Marginal Density for Continuous",
       "kind": "Definition",
       "cardType": "statement",
@@ -13309,6 +13543,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-12-convolutions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13373,6 +13608,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-12-convolutions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13438,6 +13674,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-14-conditional-density-and-expectation"
       ],
+      "parentResultIds": [],
       "title": "Definition about Continuous Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -13501,6 +13738,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-13-law-of-total-probability-for-densities"
       ],
+      "parentResultIds": [],
       "title": "Law of total probability for densities",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13565,6 +13803,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-13-law-of-total-probability-for-densities"
       ],
+      "parentResultIds": [],
       "title": "Law of total probability for densities",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13630,6 +13869,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-15-conditional-expectation-for-2-continuous-r-v-s"
       ],
+      "parentResultIds": [],
       "title": "Conditional expectation for 2 continuous r.v.s",
       "kind": "Definition",
       "cardType": "statement",
@@ -13693,6 +13933,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-14-conditional-density-and-expectation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13757,6 +13998,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-14-conditional-density-and-expectation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13822,6 +14064,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-16-order-statistic"
       ],
+      "parentResultIds": [],
       "title": "Order Statistic",
       "kind": "Definition",
       "cardType": "statement",
@@ -13879,6 +14122,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-17-moment-generating-function"
       ],
+      "parentResultIds": [],
       "title": "Moment Generating Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -13942,6 +14186,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-15-gamma-distribution"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14006,6 +14251,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-15-gamma-distribution"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14071,6 +14317,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-17-gamma-distribution"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14135,6 +14382,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-17-gamma-distribution"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14200,6 +14448,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-18-gamma-distribution"
       ],
+      "parentResultIds": [],
       "title": "Gamma Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -14263,6 +14512,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-18-gamma-distribution"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14327,6 +14577,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-18-gamma-distribution"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14392,6 +14643,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-19-moment-generating-function-of"
       ],
+      "parentResultIds": [],
       "title": "Moment Generating Function of Γ",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14456,6 +14708,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-19-moment-generating-function-of"
       ],
+      "parentResultIds": [],
       "title": "Moment Generating Function of Γ",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14521,6 +14774,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-20-normal-distribution"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14585,6 +14839,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-20-normal-distribution"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14650,6 +14905,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-19-multivariate-moment-generating-function"
       ],
+      "parentResultIds": [],
       "title": "Multivariate Moment Generating Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -14713,6 +14969,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-21-multivariate-moment-generating-functions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14777,6 +15034,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-theorem-3-21-multivariate-moment-generating-functions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Continuous Random Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14842,6 +15100,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-22-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14906,6 +15165,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-22-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14971,6 +15231,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-20-gaussian-in-r"
       ],
+      "parentResultIds": [],
       "title": "Gaussian in R",
       "kind": "Definition",
       "cardType": "statement",
@@ -15022,6 +15283,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-21-gaussian-in-rn"
       ],
+      "parentResultIds": [],
       "title": "Gaussian in Rn",
       "kind": "Definition",
       "cardType": "statement",
@@ -15073,6 +15335,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-23-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -15137,6 +15400,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-23-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -15202,6 +15466,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-22-expectation-and-variance-of-random-vector"
       ],
+      "parentResultIds": [],
       "title": "Expectation and Variance of Random Vector",
       "kind": "Definition",
       "cardType": "statement",
@@ -15265,6 +15530,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-24-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -15329,6 +15595,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-24-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -15394,6 +15661,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-26-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -15458,6 +15726,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-26-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -15523,6 +15792,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-23-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Definition about Continuous Random Variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -15586,6 +15856,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-27-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -15650,6 +15921,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-27-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -15715,6 +15987,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-28-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -15779,6 +16052,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-28-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -15844,6 +16118,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-29-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -15908,6 +16183,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-29-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -15973,6 +16249,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-definition-3-24-correlation"
       ],
+      "parentResultIds": [],
       "title": "Correlation",
       "kind": "Definition",
       "cardType": "statement",
@@ -16036,6 +16313,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-31-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -16100,6 +16378,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-31-multidimensional-gaussian-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -16165,6 +16444,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-33-general-distributions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -16229,6 +16509,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-33-general-distributions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -16294,6 +16575,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-34-box-muller-transform"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "statement",
@@ -16358,6 +16640,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-lemma-3-34-box-muller-transform"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuous Random Variables",
       "kind": "Lemma",
       "cardType": "proof",
@@ -16423,6 +16706,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-35-rejection-sampling"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "statement",
@@ -16487,6 +16771,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-proposition-3-35-rejection-sampling"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Continuous Random Variables",
       "kind": "Proposition",
       "cardType": "proof",
@@ -16552,6 +16837,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-theorem-4-1-weak-law-of-large-numbers"
       ],
+      "parentResultIds": [],
       "title": "Weak Law of Large Numbers",
       "kind": "Theorem",
       "cardType": "statement",
@@ -16616,6 +16902,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-theorem-4-1-weak-law-of-large-numbers"
       ],
+      "parentResultIds": [],
       "title": "Weak Law of Large Numbers",
       "kind": "Theorem",
       "cardType": "proof",
@@ -16681,6 +16968,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-definition-4-2-convergence-almost-surely"
       ],
+      "parentResultIds": [],
       "title": "Convergence Almost Surely",
       "kind": "Definition",
       "cardType": "statement",
@@ -16725,6 +17013,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-proposition-4-2-convergence-almost-surely-convergence-in-probability"
       ],
+      "parentResultIds": [],
       "title": "Convergence almost surely =⇒Convergence in probability",
       "kind": "Proposition",
       "cardType": "statement",
@@ -16789,6 +17078,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-proposition-4-2-convergence-almost-surely-convergence-in-probability"
       ],
+      "parentResultIds": [],
       "title": "Convergence almost surely =⇒Convergence in probability",
       "kind": "Proposition",
       "cardType": "proof",
@@ -16854,6 +17144,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-theorem-4-3-strong-law-of-large-numbers-slln"
       ],
+      "parentResultIds": [],
       "title": "Strong Law of Large Numbers – SLLN",
       "kind": "Theorem",
       "cardType": "statement",
@@ -16918,6 +17209,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-theorem-4-3-strong-law-of-large-numbers-slln"
       ],
+      "parentResultIds": [],
       "title": "Strong Law of Large Numbers – SLLN",
       "kind": "Theorem",
       "cardType": "proof",
@@ -16983,6 +17275,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-definition-4-3-convergence-in-distribution"
       ],
+      "parentResultIds": [],
       "title": "Convergence in Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -17046,6 +17339,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-proposition-4-4-convergence-in-probability-convergence-in-distribution"
       ],
+      "parentResultIds": [],
       "title": "Convergence in probability =⇒Convergence in distribution",
       "kind": "Proposition",
       "cardType": "statement",
@@ -17110,6 +17404,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-proposition-4-4-convergence-in-probability-convergence-in-distribution"
       ],
+      "parentResultIds": [],
       "title": "Convergence in probability =⇒Convergence in distribution",
       "kind": "Proposition",
       "cardType": "proof",
@@ -17175,6 +17470,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-theorem-4-5-continuity-property-of-mgfs"
       ],
+      "parentResultIds": [],
       "title": "Continuity Property of mgfs",
       "kind": "Theorem",
       "cardType": "statement",
@@ -17239,6 +17535,7 @@
       "sourceIds": [
         "formal-convergence-of-random-variables-theorem-4-5-continuity-property-of-mgfs"
       ],
+      "parentResultIds": [],
       "title": "Continuity Property of mgfs",
       "kind": "Theorem",
       "cardType": "proof",
@@ -17304,6 +17601,7 @@
       "sourceIds": [
         "example-probability-3"
       ],
+      "parentResultIds": [],
       "title": "Properties of Probability Measures",
       "kind": "Example",
       "cardType": "statement",
@@ -17366,6 +17664,7 @@
       "sourceIds": [
         "example-probability-5"
       ],
+      "parentResultIds": [],
       "title": "Examples of Probability Spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -17428,6 +17727,7 @@
       "sourceIds": [
         "example-probability-6"
       ],
+      "parentResultIds": [],
       "title": "Principle of Inclusion Exclusion",
       "kind": "Example",
       "cardType": "statement",
@@ -17484,6 +17784,7 @@
       "sourceIds": [
         "example-probability-7"
       ],
+      "parentResultIds": [],
       "title": "Combinatorial Analysis",
       "kind": "Example",
       "cardType": "statement",
@@ -17534,6 +17835,7 @@
       "sourceIds": [
         "example-probability-8"
       ],
+      "parentResultIds": [],
       "title": "Multinomial Coefficients",
       "kind": "Example",
       "cardType": "statement",
@@ -17577,6 +17879,7 @@
       "sourceIds": [
         "example-probability-9"
       ],
+      "parentResultIds": [],
       "title": "Increasing Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -17639,6 +17942,7 @@
       "sourceIds": [
         "example-probability-10"
       ],
+      "parentResultIds": [],
       "title": "Surjective Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -17701,6 +18005,7 @@
       "sourceIds": [
         "example-probability-12"
       ],
+      "parentResultIds": [],
       "title": "Stirling's Formula",
       "kind": "Example",
       "cardType": "statement",
@@ -17763,6 +18068,7 @@
       "sourceIds": [
         "example-probability-16"
       ],
+      "parentResultIds": [],
       "title": "Bayes' Formula",
       "kind": "Example",
       "cardType": "statement",
@@ -17825,6 +18131,7 @@
       "sourceIds": [
         "example-probability-16"
       ],
+      "parentResultIds": [],
       "title": "Bayes' Formula",
       "kind": "Example",
       "cardType": "counterexample",
@@ -17887,6 +18194,7 @@
       "sourceIds": [
         "example-probability-17"
       ],
+      "parentResultIds": [],
       "title": "Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -17930,6 +18238,7 @@
       "sourceIds": [
         "example-probability-17"
       ],
+      "parentResultIds": [],
       "title": "Examples",
       "kind": "Example",
       "cardType": "counterexample",
@@ -17973,6 +18282,7 @@
       "sourceIds": [
         "example-probability-24"
       ],
+      "parentResultIds": [],
       "title": "Poisson Distribution",
       "kind": "Example",
       "cardType": "statement",
@@ -18037,6 +18347,7 @@
       "sourceIds": [
         "example-probability-24"
       ],
+      "parentResultIds": [],
       "title": "Poisson Distribution",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18101,6 +18412,7 @@
       "sourceIds": [
         "example-probability-25"
       ],
+      "parentResultIds": [],
       "title": "Random Variables",
       "kind": "Example",
       "cardType": "statement",
@@ -18165,6 +18477,7 @@
       "sourceIds": [
         "example-probability-27"
       ],
+      "parentResultIds": [],
       "title": "Discrete Random Variables",
       "kind": "Example",
       "cardType": "statement",
@@ -18229,6 +18542,7 @@
       "sourceIds": [
         "example-probability-28"
       ],
+      "parentResultIds": [],
       "title": "Expectation",
       "kind": "Example",
       "cardType": "statement",
@@ -18293,6 +18607,7 @@
       "sourceIds": [
         "example-probability-29"
       ],
+      "parentResultIds": [],
       "title": "Indicator Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -18357,6 +18672,7 @@
       "sourceIds": [
         "example-probability-30"
       ],
+      "parentResultIds": [],
       "title": "Variance",
       "kind": "Example",
       "cardType": "statement",
@@ -18421,6 +18737,7 @@
       "sourceIds": [
         "example-probability-32"
       ],
+      "parentResultIds": [],
       "title": "Probabilistic Inequalities",
       "kind": "Example",
       "cardType": "statement",
@@ -18485,6 +18802,7 @@
       "sourceIds": [
         "example-probability-32"
       ],
+      "parentResultIds": [],
       "title": "Probabilistic Inequalities",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18549,6 +18867,7 @@
       "sourceIds": [
         "example-probability-33"
       ],
+      "parentResultIds": [],
       "title": "Markov's Inequality",
       "kind": "Example",
       "cardType": "statement",
@@ -18613,6 +18932,7 @@
       "sourceIds": [
         "example-probability-33"
       ],
+      "parentResultIds": [],
       "title": "Markov's Inequality",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18677,6 +18997,7 @@
       "sourceIds": [
         "example-probability-34"
       ],
+      "parentResultIds": [],
       "title": "Chebyshev's Inequality",
       "kind": "Example",
       "cardType": "statement",
@@ -18741,6 +19062,7 @@
       "sourceIds": [
         "example-probability-35"
       ],
+      "parentResultIds": [],
       "title": "Cauchy-Schwarz Inequality",
       "kind": "Example",
       "cardType": "statement",
@@ -18805,6 +19127,7 @@
       "sourceIds": [
         "example-probability-36"
       ],
+      "parentResultIds": [],
       "title": "Jensen's Inequality",
       "kind": "Example",
       "cardType": "statement",
@@ -18869,6 +19192,7 @@
       "sourceIds": [
         "example-probability-37"
       ],
+      "parentResultIds": [],
       "title": "Joint Distributions and Conditional Expectation",
       "kind": "Example",
       "cardType": "statement",
@@ -18933,6 +19257,7 @@
       "sourceIds": [
         "example-probability-38"
       ],
+      "parentResultIds": [],
       "title": "Joint and Conditional Distributions",
       "kind": "Example",
       "cardType": "statement",
@@ -18997,6 +19322,7 @@
       "sourceIds": [
         "example-probability-39"
       ],
+      "parentResultIds": [],
       "title": "Convolutions",
       "kind": "Example",
       "cardType": "statement",
@@ -19042,6 +19368,7 @@
       "sourceIds": [
         "example-probability-44"
       ],
+      "parentResultIds": [],
       "title": "Probability Generating Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -19106,6 +19433,7 @@
       "sourceIds": [
         "example-probability-50"
       ],
+      "parentResultIds": [],
       "title": "Introducing Continuous Probability",
       "kind": "Example",
       "cardType": "statement",
@@ -19170,6 +19498,7 @@
       "sourceIds": [
         "example-probability-51"
       ],
+      "parentResultIds": [],
       "title": "Probability Distribution Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -19234,6 +19563,7 @@
       "sourceIds": [
         "example-probability-53"
       ],
+      "parentResultIds": [],
       "title": "Basic Continuous Distributions",
       "kind": "Example",
       "cardType": "statement",
@@ -19298,6 +19628,7 @@
       "sourceIds": [
         "example-probability-54"
       ],
+      "parentResultIds": [],
       "title": "Uniform Distribution",
       "kind": "Example",
       "cardType": "statement",
@@ -19362,6 +19693,7 @@
       "sourceIds": [
         "example-probability-55"
       ],
+      "parentResultIds": [],
       "title": "Exponential Distribution",
       "kind": "Example",
       "cardType": "statement",
@@ -19426,6 +19758,7 @@
       "sourceIds": [
         "example-probability-56"
       ],
+      "parentResultIds": [],
       "title": "Expectation and Variance",
       "kind": "Example",
       "cardType": "statement",
@@ -19490,6 +19823,7 @@
       "sourceIds": [
         "example-probability-57"
       ],
+      "parentResultIds": [],
       "title": "Expectation",
       "kind": "Example",
       "cardType": "statement",
@@ -19554,6 +19888,7 @@
       "sourceIds": [
         "example-probability-61"
       ],
+      "parentResultIds": [],
       "title": "Transforming Distributions",
       "kind": "Example",
       "cardType": "statement",
@@ -19618,6 +19953,7 @@
       "sourceIds": [
         "example-probability-62"
       ],
+      "parentResultIds": [],
       "title": "Transformations of Normal Distributions",
       "kind": "Example",
       "cardType": "statement",
@@ -19682,6 +20018,7 @@
       "sourceIds": [
         "example-probability-64"
       ],
+      "parentResultIds": [],
       "title": "Multivariate Density Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -19746,6 +20083,7 @@
       "sourceIds": [
         "example-probability-65"
       ],
+      "parentResultIds": [],
       "title": "Multivariate Distributions",
       "kind": "Example",
       "cardType": "statement",
@@ -19810,6 +20148,7 @@
       "sourceIds": [
         "example-probability-66"
       ],
+      "parentResultIds": [],
       "title": "Convolutions",
       "kind": "Example",
       "cardType": "statement",
@@ -19855,6 +20194,7 @@
       "sourceIds": [
         "example-probability-68"
       ],
+      "parentResultIds": [],
       "title": "Order Statistics",
       "kind": "Example",
       "cardType": "statement",
@@ -19914,6 +20254,7 @@
         "example-probability-69",
         "example-probability-70"
       ],
+      "parentResultIds": [],
       "title": "Moment Generating Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -19978,6 +20319,7 @@
       "sourceIds": [
         "example-probability-71"
       ],
+      "parentResultIds": [],
       "title": "Gamma Distribution",
       "kind": "Example",
       "cardType": "statement",
@@ -20042,6 +20384,7 @@
       "sourceIds": [
         "example-probability-75"
       ],
+      "parentResultIds": [],
       "title": "Multidimensional Gaussian Random Variables",
       "kind": "Example",
       "cardType": "statement",
@@ -20106,6 +20449,7 @@
       "sourceIds": [
         "example-probability-76"
       ],
+      "parentResultIds": [],
       "title": "Simulation of Random Variables",
       "kind": "Example",
       "cardType": "statement",
@@ -20170,6 +20514,7 @@
       "sourceIds": [
         "example-probability-77"
       ],
+      "parentResultIds": [],
       "title": "General Distributions",
       "kind": "Example",
       "cardType": "statement",
@@ -20234,6 +20579,7 @@
       "sourceIds": [
         "example-probability-78"
       ],
+      "parentResultIds": [],
       "title": "Box Muller Transform",
       "kind": "Example",
       "cardType": "statement",
@@ -20279,6 +20625,7 @@
       "sourceIds": [
         "example-probability-78"
       ],
+      "parentResultIds": [],
       "title": "Box Muller Transform",
       "kind": "Example",
       "cardType": "counterexample",
@@ -20324,6 +20671,7 @@
       "sourceIds": [
         "example-probability-79"
       ],
+      "parentResultIds": [],
       "title": "Rejection Sampling",
       "kind": "Example",
       "cardType": "statement",
@@ -20369,6 +20717,7 @@
       "sourceIds": [
         "example-probability-81"
       ],
+      "parentResultIds": [],
       "title": "Convergence Almost Surely",
       "kind": "Example",
       "cardType": "statement",
@@ -20414,6 +20763,7 @@
       "sourceIds": [
         "example-probability-83"
       ],
+      "parentResultIds": [],
       "title": "Prelude",
       "kind": "Example",
       "cardType": "statement",
@@ -20459,6 +20809,7 @@
       "sourceIds": [
         "example-probability-84"
       ],
+      "parentResultIds": [],
       "title": "Convergence in Distribution",
       "kind": "Example",
       "cardType": "statement",
@@ -20523,6 +20874,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-1-6-sided-die"
       ],
+      "parentResultIds": [],
       "title": "6-Sided Die",
       "kind": "Example",
       "cardType": "statement",
@@ -20585,6 +20937,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-2-picking-elements"
       ],
+      "parentResultIds": [],
       "title": "Picking Elements",
       "kind": "Example",
       "cardType": "statement",
@@ -20647,6 +21000,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-3-picking-balls"
       ],
+      "parentResultIds": [],
       "title": "Picking Balls",
       "kind": "Example",
       "cardType": "statement",
@@ -20709,6 +21063,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-4-deck-of-cards"
       ],
+      "parentResultIds": [],
       "title": "Deck of Cards",
       "kind": "Example",
       "cardType": "statement",
@@ -20771,6 +21126,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-5-largest-digit"
       ],
+      "parentResultIds": [],
       "title": "Largest Digit",
       "kind": "Example",
       "cardType": "statement",
@@ -20833,6 +21189,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-6-birthday-problem"
       ],
+      "parentResultIds": [],
       "title": "Birthday Problem",
       "kind": "Example",
       "cardType": "statement",
@@ -20895,6 +21252,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-7-independence"
       ],
+      "parentResultIds": [],
       "title": "Example about Independence",
       "kind": "Example",
       "cardType": "statement",
@@ -20957,6 +21315,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-8-false-positives"
       ],
+      "parentResultIds": [],
       "title": "False Positives",
       "kind": "Example",
       "cardType": "statement",
@@ -21019,6 +21378,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-8-false-positives"
       ],
+      "parentResultIds": [],
       "title": "False Positives",
       "kind": "Example",
       "cardType": "counterexample",
@@ -21081,6 +21441,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-9-examples"
       ],
+      "parentResultIds": [],
       "title": "Example about Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -21143,6 +21504,7 @@
       "sourceIds": [
         "formal-fundamentals-of-probability-example-1-10-simpson-s-paradox"
       ],
+      "parentResultIds": [],
       "title": "Simpson’s Paradox",
       "kind": "Example",
       "cardType": "statement",
@@ -21205,6 +21567,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-1-indicator-functions"
       ],
+      "parentResultIds": [],
       "title": "Indicator Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -21269,6 +21632,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-2-discrete-random-variables"
       ],
+      "parentResultIds": [],
       "title": "Example about Discrete Random Variables",
       "kind": "Example",
       "cardType": "statement",
@@ -21333,6 +21697,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-3-expectation-of-binomial-distributed-variable"
       ],
+      "parentResultIds": [],
       "title": "Expectation of Binomial Distributed Variable",
       "kind": "Example",
       "cardType": "statement",
@@ -21397,6 +21762,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-4-expectation-of-poisson-distributed-variable"
       ],
+      "parentResultIds": [],
       "title": "Expectation of Poisson Distributed Variable",
       "kind": "Example",
       "cardType": "statement",
@@ -21461,6 +21827,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-5-expectation-of-indicator-function"
       ],
+      "parentResultIds": [],
       "title": "Expectation of Indicator Function",
       "kind": "Example",
       "cardType": "statement",
@@ -21525,6 +21892,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-6-covariance"
       ],
+      "parentResultIds": [],
       "title": "Example about Covariance",
       "kind": "Example",
       "cardType": "statement",
@@ -21589,6 +21957,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-7-markov-s-inequality"
       ],
+      "parentResultIds": [],
       "title": "Example about Markov's Inequality",
       "kind": "Example",
       "cardType": "statement",
@@ -21653,6 +22022,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-8-am-gm-inequality"
       ],
+      "parentResultIds": [],
       "title": "AM-GM Inequality",
       "kind": "Example",
       "cardType": "statement",
@@ -21717,6 +22087,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-9-sum-of-poisson-r-v-s"
       ],
+      "parentResultIds": [],
       "title": "Sum of Poisson r.v.s",
       "kind": "Example",
       "cardType": "statement",
@@ -21781,6 +22152,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-10-conditonal-expectation-of-r-v"
       ],
+      "parentResultIds": [],
       "title": "Conditonal Expectation of r.v.",
       "kind": "Example",
       "cardType": "statement",
@@ -21845,6 +22217,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-11-example-2-10-revisited"
       ],
+      "parentResultIds": [],
       "title": "Example 2.10 revisited",
       "kind": "Example",
       "cardType": "statement",
@@ -21909,6 +22282,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-12-pgf-for-a-binomial-distribution"
       ],
+      "parentResultIds": [],
       "title": "pgf for a binomial distribution",
       "kind": "Example",
       "cardType": "statement",
@@ -21973,6 +22347,7 @@
       "sourceIds": [
         "formal-discrete-random-variables-example-2-13-using-pgfs-to-determine-distributions"
       ],
+      "parentResultIds": [],
       "title": "Using pgfs to determine distributions",
       "kind": "Example",
       "cardType": "statement",
@@ -22037,6 +22412,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-example-3-1-relation-to-geometric-distribution"
       ],
+      "parentResultIds": [],
       "title": "Relation to Geometric Distribution",
       "kind": "Example",
       "cardType": "statement",
@@ -22101,6 +22477,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-example-3-2-variance"
       ],
+      "parentResultIds": [],
       "title": "Example about Variance",
       "kind": "Example",
       "cardType": "statement",
@@ -22165,6 +22542,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-example-3-3-the-median"
       ],
+      "parentResultIds": [],
       "title": "Example about The Median",
       "kind": "Example",
       "cardType": "statement",
@@ -22229,6 +22607,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-example-3-5-order-statistics"
       ],
+      "parentResultIds": [],
       "title": "Example about Order Statistics",
       "kind": "Example",
       "cardType": "statement",
@@ -22293,6 +22672,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-example-3-6-sum-of-r-v-s"
       ],
+      "parentResultIds": [],
       "title": "Sum of Γ r.v.s",
       "kind": "Example",
       "cardType": "statement",
@@ -22357,6 +22737,7 @@
       "sourceIds": [
         "formal-continuous-random-variables-example-3-7-sum-of-normal-distributions"
       ],
+      "parentResultIds": [],
       "title": "Sum of Normal Distributions",
       "kind": "Example",
       "cardType": "statement",

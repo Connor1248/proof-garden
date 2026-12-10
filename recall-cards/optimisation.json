@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-1-1"
       ],
+      "parentResultIds": [],
       "title": "Optimal Solution and Value",
       "kind": "Definition",
       "cardType": "statement",
@@ -70,6 +71,7 @@
       "sourceIds": [
         "definition-1-2"
       ],
+      "parentResultIds": [],
       "title": "Feasible Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -196,6 +198,7 @@
       "sourceIds": [
         "definition-1-3"
       ],
+      "parentResultIds": [],
       "title": "Convex Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -277,6 +280,7 @@
       "sourceIds": [
         "definition-1-4"
       ],
+      "parentResultIds": [],
       "title": "Convex Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -373,6 +377,7 @@
       "sourceIds": [
         "theorem-1-1"
       ],
+      "parentResultIds": [],
       "title": "First-order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -461,6 +466,7 @@
       "sourceIds": [
         "theorem-1-1"
       ],
+      "parentResultIds": [],
       "title": "First-order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -764,6 +770,7 @@
       "sourceIds": [
         "definition-1-5"
       ],
+      "parentResultIds": [],
       "title": "Hessian",
       "kind": "Definition",
       "cardType": "statement",
@@ -813,6 +820,7 @@
       "sourceIds": [
         "definition-1-6"
       ],
+      "parentResultIds": [],
       "title": "Positive Semi-definite",
       "kind": "Definition",
       "cardType": "statement",
@@ -894,6 +902,7 @@
       "sourceIds": [
         "theorem-1-2"
       ],
+      "parentResultIds": [],
       "title": "Second-order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -966,6 +975,7 @@
       "sourceIds": [
         "theorem-1-2"
       ],
+      "parentResultIds": [],
       "title": "Second-order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1070,6 +1080,7 @@
       "sourceIds": [
         "definition-1-7"
       ],
+      "parentResultIds": [],
       "title": "β-smooth",
       "kind": "Definition",
       "cardType": "statement",
@@ -1132,6 +1143,7 @@
       "sourceIds": [
         "definition-1-8"
       ],
+      "parentResultIds": [],
       "title": "α-strong convexity",
       "kind": "Definition",
       "cardType": "statement",
@@ -1201,6 +1213,7 @@
       "sourceIds": [
         "theorem-1-3"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.3",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1293,6 +1306,7 @@
       "sourceIds": [
         "theorem-1-3"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.3",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1402,6 +1416,9 @@
       "sourceIds": [
         "corollary-1-3-1"
       ],
+      "parentResultIds": [
+        "theorem-1-3"
+      ],
       "title": "Corollary 1.3.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1463,6 +1480,9 @@
       "sourceId": "corollary-1-3-1",
       "sourceIds": [
         "corollary-1-3-1"
+      ],
+      "parentResultIds": [
+        "theorem-1-3"
       ],
       "title": "Corollary 1.3.1",
       "kind": "Corollary",
@@ -1567,6 +1587,9 @@
       "sourceIds": [
         "corollary-1-3-2"
       ],
+      "parentResultIds": [
+        "corollary-1-3-1"
+      ],
       "title": "Corollary 1.3.2",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1643,6 +1666,9 @@
       "sourceId": "corollary-1-3-2",
       "sourceIds": [
         "corollary-1-3-2"
+      ],
+      "parentResultIds": [
+        "corollary-1-3-1"
       ],
       "title": "Corollary 1.3.2",
       "kind": "Corollary",
@@ -1819,6 +1845,7 @@
       "sourceIds": [
         "theorem-1-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1921,6 +1948,7 @@
       "sourceIds": [
         "theorem-1-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2029,6 +2057,7 @@
       "sourceIds": [
         "definition-1-9"
       ],
+      "parentResultIds": [],
       "title": "Matrix Norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -2125,6 +2154,7 @@
       "sourceIds": [
         "definition-1-10"
       ],
+      "parentResultIds": [],
       "title": "ℓ-Lipschtiz Hessian",
       "kind": "Definition",
       "cardType": "statement",
@@ -2180,6 +2210,7 @@
       "sourceIds": [
         "theorem-1-5"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.5",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2248,6 +2279,7 @@
       "sourceIds": [
         "theorem-1-5"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.5",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2311,6 +2343,7 @@
       "sourceIds": [
         "definition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Lagrangian",
       "kind": "Definition",
       "cardType": "statement",
@@ -2439,6 +2472,7 @@
       "sourceIds": [
         "theorem-2-1"
       ],
+      "parentResultIds": [],
       "title": "Lagrange Sufficiency Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2513,6 +2547,7 @@
       "sourceIds": [
         "theorem-2-1"
       ],
+      "parentResultIds": [],
       "title": "Lagrange Sufficiency Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2696,6 +2731,7 @@
       "sourceIds": [
         "definition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Dual Objective Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -2779,6 +2815,7 @@
       "sourceIds": [
         "definition-2-3"
       ],
+      "parentResultIds": [],
       "title": "Dual Problem",
       "kind": "Definition",
       "cardType": "statement",
@@ -2842,6 +2879,7 @@
       "sourceIds": [
         "theorem-2-2"
       ],
+      "parentResultIds": [],
       "title": "Weak Duality",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2910,6 +2948,7 @@
       "sourceIds": [
         "theorem-2-2"
       ],
+      "parentResultIds": [],
       "title": "Weak Duality",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3015,6 +3054,7 @@
       "sourceIds": [
         "definition-2-4"
       ],
+      "parentResultIds": [],
       "title": "Duality Gap and Strong Duality",
       "kind": "Definition",
       "cardType": "statement",
@@ -3082,6 +3122,7 @@
       "sourceIds": [
         "theorem-2-3"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.3",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3146,6 +3187,7 @@
       "sourceIds": [
         "theorem-2-3"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.3",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3327,6 +3369,7 @@
       "sourceIds": [
         "definition-2-5"
       ],
+      "parentResultIds": [],
       "title": "Supporting Hyperplane",
       "kind": "Definition",
       "cardType": "statement",
@@ -3407,6 +3450,7 @@
       "sourceIds": [
         "definition-2-6"
       ],
+      "parentResultIds": [],
       "title": "Value Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -3496,6 +3540,7 @@
       "sourceIds": [
         "theorem-2-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3560,6 +3605,7 @@
       "sourceIds": [
         "theorem-2-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3823,6 +3869,7 @@
       "sourceIds": [
         "theorem-2-5"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.5",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3938,6 +3985,7 @@
       "sourceIds": [
         "theorem-2-5"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.5",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4003,6 +4051,7 @@
       "sourceIds": [
         "definition-3-1"
       ],
+      "parentResultIds": [],
       "title": "Linear Program",
       "kind": "Definition",
       "cardType": "statement",
@@ -4066,6 +4115,7 @@
       "sourceIds": [
         "theorem-3-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4182,6 +4232,7 @@
       "sourceIds": [
         "theorem-3-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4614,6 +4665,7 @@
       "sourceIds": [
         "theorem-3-2"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4688,6 +4740,7 @@
       "sourceIds": [
         "theorem-3-2"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4892,6 +4945,7 @@
       "sourceIds": [
         "definition-3-2"
       ],
+      "parentResultIds": [],
       "title": "Standard Form of an LP",
       "kind": "Definition",
       "cardType": "statement",
@@ -4955,6 +5009,7 @@
       "sourceIds": [
         "definition-3-3"
       ],
+      "parentResultIds": [],
       "title": "Extreme Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -5054,6 +5109,7 @@
       "sourceIds": [
         "lemma-3-3"
       ],
+      "parentResultIds": [],
       "title": "Lemma 3.3",
       "kind": "Lemma",
       "cardType": "statement",
@@ -5118,6 +5174,7 @@
       "sourceIds": [
         "lemma-3-3"
       ],
+      "parentResultIds": [],
       "title": "Lemma 3.3",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5183,6 +5240,7 @@
       "sourceIds": [
         "definition-3-4"
       ],
+      "parentResultIds": [],
       "title": "Basic Solution",
       "kind": "Definition",
       "cardType": "statement",
@@ -5256,6 +5314,7 @@
       "sourceIds": [
         "definition-3-5"
       ],
+      "parentResultIds": [],
       "title": "Basic Feasible Solution",
       "kind": "Definition",
       "cardType": "statement",
@@ -5389,6 +5448,7 @@
       "sourceIds": [
         "definition-3-6"
       ],
+      "parentResultIds": [],
       "title": "Variable Names",
       "kind": "Definition",
       "cardType": "statement",
@@ -5468,6 +5528,7 @@
       "sourceIds": [
         "theorem-3-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5547,6 +5608,7 @@
       "sourceIds": [
         "theorem-3-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5978,6 +6040,7 @@
       "sourceIds": [
         "theorem-3-5"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.5",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6057,6 +6120,7 @@
       "sourceIds": [
         "theorem-3-5"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.5",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6222,6 +6286,9 @@
       "sourceIds": [
         "corollary-3-5-1"
       ],
+      "parentResultIds": [
+        "theorem-3-5"
+      ],
       "title": "Corollary 3.5.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6285,6 +6352,9 @@
       "sourceId": "corollary-3-5-1",
       "sourceIds": [
         "corollary-3-5-1"
+      ],
+      "parentResultIds": [
+        "theorem-3-5"
       ],
       "title": "Corollary 3.5.1",
       "kind": "Corollary",
@@ -6351,6 +6421,7 @@
       "sourceIds": [
         "definition-3-7"
       ],
+      "parentResultIds": [],
       "title": "Vector of reduced costs",
       "kind": "Definition",
       "cardType": "statement",
@@ -6460,6 +6531,7 @@
       "sourceIds": [
         "definition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Two Person Zero-Sum Game",
       "kind": "Definition",
       "cardType": "statement",
@@ -6523,6 +6595,7 @@
       "sourceIds": [
         "definition-4-2"
       ],
+      "parentResultIds": [],
       "title": "Payoff Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -6592,6 +6665,7 @@
       "sourceIds": [
         "lemma-4-1"
       ],
+      "parentResultIds": [],
       "title": "Lemma 4.1",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6672,6 +6746,7 @@
       "sourceIds": [
         "lemma-4-1"
       ],
+      "parentResultIds": [],
       "title": "Lemma 4.1",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6814,6 +6889,7 @@
       "sourceIds": [
         "definition-4-3"
       ],
+      "parentResultIds": [],
       "title": "Saddle Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -6903,6 +6979,7 @@
       "sourceIds": [
         "proposition-4-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6992,6 +7069,7 @@
       "sourceIds": [
         "proposition-4-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7182,6 +7260,7 @@
       "sourceIds": [
         "definition-4-4"
       ],
+      "parentResultIds": [],
       "title": "Strategy",
       "kind": "Definition",
       "cardType": "statement",
@@ -7245,6 +7324,7 @@
       "sourceIds": [
         "definition-4-5"
       ],
+      "parentResultIds": [],
       "title": "Pure and Mixed Strategies",
       "kind": "Definition",
       "cardType": "statement",
@@ -7308,6 +7388,7 @@
       "sourceIds": [
         "theorem-4-3"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.3",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7372,6 +7453,7 @@
       "sourceIds": [
         "theorem-4-3"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.3",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7601,6 +7683,9 @@
       "sourceIds": [
         "corollary-4-3-1"
       ],
+      "parentResultIds": [
+        "theorem-4-3"
+      ],
       "title": "Optimal Strategies",
       "kind": "Corollary",
       "cardType": "statement",
@@ -7709,6 +7794,9 @@
       "sourceId": "corollary-4-3-1",
       "sourceIds": [
         "corollary-4-3-1"
+      ],
+      "parentResultIds": [
+        "theorem-4-3"
       ],
       "title": "Optimal Strategies",
       "kind": "Corollary",
@@ -7855,6 +7943,7 @@
       "sourceIds": [
         "definition-4-6"
       ],
+      "parentResultIds": [],
       "title": "Directed Graph",
       "kind": "Definition",
       "cardType": "statement",
@@ -7948,6 +8037,7 @@
       "sourceIds": [
         "definition-4-7"
       ],
+      "parentResultIds": [],
       "title": "Flow",
       "kind": "Definition",
       "cardType": "statement",
@@ -8015,6 +8105,7 @@
       "sourceIds": [
         "definition-4-8"
       ],
+      "parentResultIds": [],
       "title": "Flow Vector, Source & Sink Vertices",
       "kind": "Definition",
       "cardType": "statement",
@@ -8108,6 +8199,7 @@
       "sourceIds": [
         "definition-4-9"
       ],
+      "parentResultIds": [],
       "title": "Cost Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -8191,6 +8283,7 @@
       "sourceIds": [
         "definition-4-10"
       ],
+      "parentResultIds": [],
       "title": "Capacity Constraints",
       "kind": "Definition",
       "cardType": "statement",
@@ -8274,6 +8367,7 @@
       "sourceIds": [
         "definition-4-11"
       ],
+      "parentResultIds": [],
       "title": "Minimum Cost Flow",
       "kind": "Definition",
       "cardType": "statement",
@@ -8337,6 +8431,7 @@
       "sourceIds": [
         "definition-4-12"
       ],
+      "parentResultIds": [],
       "title": "Transport Problem",
       "kind": "Definition",
       "cardType": "statement",
@@ -8400,6 +8495,7 @@
       "sourceIds": [
         "theorem-4-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8480,6 +8576,7 @@
       "sourceIds": [
         "theorem-4-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8791,6 +8888,7 @@
       "sourceIds": [
         "theorem-4-5"
       ],
+      "parentResultIds": [],
       "title": "Optimality Conditions",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8870,6 +8968,7 @@
       "sourceIds": [
         "theorem-4-5"
       ],
+      "parentResultIds": [],
       "title": "Optimality Conditions",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8996,6 +9095,7 @@
       "sourceIds": [
         "definition-4-13"
       ],
+      "parentResultIds": [],
       "title": "Spanning Tree",
       "kind": "Definition",
       "cardType": "statement",
@@ -9040,6 +9140,7 @@
       "sourceIds": [
         "theorem-4-6"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.6",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9104,6 +9205,7 @@
       "sourceIds": [
         "theorem-4-6"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.6",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9169,6 +9271,7 @@
       "sourceIds": [
         "definition-4-14"
       ],
+      "parentResultIds": [],
       "title": "Max-Flow Problem",
       "kind": "Definition",
       "cardType": "statement",
@@ -9232,6 +9335,7 @@
       "sourceIds": [
         "definition-4-15"
       ],
+      "parentResultIds": [],
       "title": "Cut",
       "kind": "Definition",
       "cardType": "statement",
@@ -9276,6 +9380,7 @@
       "sourceIds": [
         "definition-4-16"
       ],
+      "parentResultIds": [],
       "title": "Cut Capacity",
       "kind": "Definition",
       "cardType": "statement",
@@ -9360,6 +9465,7 @@
       "sourceIds": [
         "theorem-4-7"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.7",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9444,6 +9550,7 @@
       "sourceIds": [
         "theorem-4-7"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.7",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9664,6 +9771,7 @@
       "sourceIds": [
         "theorem-4-8"
       ],
+      "parentResultIds": [],
       "title": "Max-Flow Min-Cut Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9743,6 +9851,7 @@
       "sourceIds": [
         "theorem-4-8"
       ],
+      "parentResultIds": [],
       "title": "Max-Flow Min-Cut Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9883,6 +9992,7 @@
       "sourceIds": [
         "example-1-1"
       ],
+      "parentResultIds": [],
       "title": "Example 1.1",
       "kind": "Example",
       "cardType": "statement",
@@ -10027,6 +10137,7 @@
       "sourceIds": [
         "example-2-1"
       ],
+      "parentResultIds": [],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -10466,6 +10577,7 @@
       "sourceIds": [
         "example-2-2"
       ],
+      "parentResultIds": [],
       "title": "Example 2.2",
       "kind": "Example",
       "cardType": "statement",
@@ -10995,6 +11107,7 @@
       "sourceIds": [
         "example-2-2"
       ],
+      "parentResultIds": [],
       "title": "Example 2.2",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11524,6 +11637,7 @@
       "sourceIds": [
         "example-4-1"
       ],
+      "parentResultIds": [],
       "title": "Example 4.1",
       "kind": "Example",
       "cardType": "statement",
@@ -11647,6 +11761,7 @@
       "sourceIds": [
         "example-4-2"
       ],
+      "parentResultIds": [],
       "title": "Example 4.2",
       "kind": "Example",
       "cardType": "statement",
@@ -11758,6 +11873,7 @@
       "sourceIds": [
         "example-4-2"
       ],
+      "parentResultIds": [],
       "title": "Example 4.2",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11869,6 +11985,7 @@
       "sourceIds": [
         "example-4-3"
       ],
+      "parentResultIds": [],
       "title": "Example 4.3",
       "kind": "Example",
       "cardType": "statement",
@@ -12010,6 +12127,7 @@
       "sourceIds": [
         "example-4-3"
       ],
+      "parentResultIds": [],
       "title": "Example 4.3",
       "kind": "Example",
       "cardType": "counterexample",
@@ -12151,6 +12269,7 @@
       "sourceIds": [
         "example-4-4"
       ],
+      "parentResultIds": [],
       "title": "Example 4.4",
       "kind": "Example",
       "cardType": "statement",
@@ -12336,6 +12455,7 @@
       "sourceIds": [
         "example-4-5"
       ],
+      "parentResultIds": [],
       "title": "Example 4.5",
       "kind": "Example",
       "cardType": "statement",
@@ -12417,6 +12537,7 @@
       "sourceIds": [
         "method-1"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Minimising Convex Functions",
       "kind": "Method",
       "cardType": "statement",
@@ -12508,6 +12629,7 @@
       "sourceIds": [
         "method-2"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Lagrange's Method",
       "kind": "Method",
       "cardType": "statement",
@@ -12597,6 +12719,7 @@
       "sourceIds": [
         "method-3"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Linear Programming",
       "kind": "Method",
       "cardType": "statement",
@@ -12776,6 +12899,7 @@
       "sourceIds": [
         "method-4"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Applications of Linear Programs",
       "kind": "Method",
       "cardType": "statement",
@@ -12839,6 +12963,7 @@
       "sourceIds": [
         "curated-method-1"
       ],
+      "parentResultIds": [],
       "title": "Check convexity and global optimality",
       "kind": "Method",
       "cardType": "statement",
@@ -12900,6 +13025,7 @@
       "sourceIds": [
         "curated-method-2"
       ],
+      "parentResultIds": [],
       "title": "Choose and run gradient descent",
       "kind": "Method",
       "cardType": "statement",
@@ -12961,6 +13087,7 @@
       "sourceIds": [
         "curated-method-3"
       ],
+      "parentResultIds": [],
       "title": "Apply Newton’s method",
       "kind": "Method",
       "cardType": "statement",
@@ -13022,6 +13149,7 @@
       "sourceIds": [
         "curated-method-4"
       ],
+      "parentResultIds": [],
       "title": "Set up a logarithmic barrier method",
       "kind": "Method",
       "cardType": "statement",
@@ -13083,6 +13211,7 @@
       "sourceIds": [
         "curated-method-5"
       ],
+      "parentResultIds": [],
       "title": "Run the Lagrange method for constrained optimisation",
       "kind": "Method",
       "cardType": "statement",
@@ -13146,6 +13275,7 @@
       "sourceIds": [
         "curated-method-6"
       ],
+      "parentResultIds": [],
       "title": "Construct and use a dual problem",
       "kind": "Method",
       "cardType": "statement",
@@ -13209,6 +13339,7 @@
       "sourceIds": [
         "curated-method-7"
       ],
+      "parentResultIds": [],
       "title": "Convert a linear program to standard form",
       "kind": "Method",
       "cardType": "statement",
@@ -13272,6 +13403,7 @@
       "sourceIds": [
         "curated-method-8"
       ],
+      "parentResultIds": [],
       "title": "Use the simplex tableau",
       "kind": "Method",
       "cardType": "statement",
@@ -13335,6 +13467,7 @@
       "sourceIds": [
         "curated-method-9"
       ],
+      "parentResultIds": [],
       "title": "Solve a two-player zero-sum game as a linear program",
       "kind": "Method",
       "cardType": "statement",
@@ -13398,6 +13531,7 @@
       "sourceIds": [
         "curated-method-10"
       ],
+      "parentResultIds": [],
       "title": "Find a minimum-cost flow or maximum flow",
       "kind": "Method",
       "cardType": "statement",

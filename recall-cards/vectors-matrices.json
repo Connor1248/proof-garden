@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-vectors-matrices-1"
       ],
+      "parentResultIds": [],
       "title": "Basic Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -58,6 +59,7 @@
       "sourceIds": [
         "definition-vectors-matrices-2"
       ],
+      "parentResultIds": [],
       "title": "The Argand Diagram",
       "kind": "Definition",
       "cardType": "statement",
@@ -113,6 +115,7 @@
       "sourceIds": [
         "definition-vectors-matrices-5"
       ],
+      "parentResultIds": [],
       "title": "Definitions and Properties",
       "kind": "Definition",
       "cardType": "statement",
@@ -174,6 +177,7 @@
       "sourceIds": [
         "definition-vectors-matrices-6"
       ],
+      "parentResultIds": [],
       "title": "Roots of Unity",
       "kind": "Definition",
       "cardType": "statement",
@@ -229,6 +233,7 @@
       "sourceIds": [
         "definition-vectors-matrices-7"
       ],
+      "parentResultIds": [],
       "title": "Logarithm and Complex Powers",
       "kind": "Definition",
       "cardType": "statement",
@@ -290,6 +295,7 @@
       "sourceIds": [
         "definition-vectors-matrices-8"
       ],
+      "parentResultIds": [],
       "title": "Complex Logarithm",
       "kind": "Definition",
       "cardType": "statement",
@@ -351,6 +357,7 @@
       "sourceIds": [
         "definition-vectors-matrices-9"
       ],
+      "parentResultIds": [],
       "title": "Complex Powers",
       "kind": "Definition",
       "cardType": "statement",
@@ -412,6 +419,7 @@
       "sourceIds": [
         "definition-vectors-matrices-10"
       ],
+      "parentResultIds": [],
       "title": "Lines and Circles",
       "kind": "Definition",
       "cardType": "statement",
@@ -473,6 +481,7 @@
       "sourceIds": [
         "definition-vectors-matrices-11"
       ],
+      "parentResultIds": [],
       "title": "Lines",
       "kind": "Definition",
       "cardType": "statement",
@@ -534,6 +543,7 @@
       "sourceIds": [
         "definition-vectors-matrices-13"
       ],
+      "parentResultIds": [],
       "title": "Definition about Basics Of Vectors",
       "kind": "Definition",
       "cardType": "statement",
@@ -597,6 +607,7 @@
       "sourceIds": [
         "definition-vectors-matrices-14"
       ],
+      "parentResultIds": [],
       "title": "Introductory Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -641,6 +652,7 @@
       "sourceIds": [
         "definition-vectors-matrices-22"
       ],
+      "parentResultIds": [],
       "title": "Definition about Basics Of Vectors",
       "kind": "Definition",
       "cardType": "statement",
@@ -704,6 +716,7 @@
       "sourceIds": [
         "definition-vectors-matrices-34"
       ],
+      "parentResultIds": [],
       "title": "Levi-Civita Epsilon",
       "kind": "Definition",
       "cardType": "statement",
@@ -761,6 +774,7 @@
       "sourceIds": [
         "definition-vectors-matrices-40"
       ],
+      "parentResultIds": [],
       "title": "Definitions for Real Vectors",
       "kind": "Definition",
       "cardType": "statement",
@@ -824,6 +838,7 @@
       "sourceIds": [
         "definition-vectors-matrices-41"
       ],
+      "parentResultIds": [],
       "title": "2D Cross Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -887,6 +902,7 @@
       "sourceIds": [
         "definition-vectors-matrices-42"
       ],
+      "parentResultIds": [],
       "title": "Generalised Complex Vectors",
       "kind": "Definition",
       "cardType": "statement",
@@ -950,6 +966,7 @@
       "sourceIds": [
         "definition-vectors-matrices-43"
       ],
+      "parentResultIds": [],
       "title": "Definitions for Complex Vectors",
       "kind": "Definition",
       "cardType": "statement",
@@ -1013,6 +1030,7 @@
       "sourceIds": [
         "definition-vectors-matrices-45"
       ],
+      "parentResultIds": [],
       "title": "More on General Vector Spaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1076,6 +1094,7 @@
       "sourceIds": [
         "definition-vectors-matrices-46"
       ],
+      "parentResultIds": [],
       "title": "Subspaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1127,6 +1146,7 @@
       "sourceIds": [
         "definition-vectors-matrices-47"
       ],
+      "parentResultIds": [],
       "title": "Linear Independence and Dependence",
       "kind": "Definition",
       "cardType": "statement",
@@ -1190,6 +1210,7 @@
       "sourceIds": [
         "definition-vectors-matrices-49"
       ],
+      "parentResultIds": [],
       "title": "Linear Maps",
       "kind": "Definition",
       "cardType": "statement",
@@ -1253,6 +1274,7 @@
       "sourceIds": [
         "definition-vectors-matrices-54"
       ],
+      "parentResultIds": [],
       "title": "Matrices In General",
       "kind": "Definition",
       "cardType": "statement",
@@ -1316,6 +1338,7 @@
       "sourceIds": [
         "definition-vectors-matrices-55"
       ],
+      "parentResultIds": [],
       "title": "Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1360,6 +1383,7 @@
       "sourceIds": [
         "definition-vectors-matrices-59"
       ],
+      "parentResultIds": [],
       "title": "Trace",
       "kind": "Definition",
       "cardType": "statement",
@@ -1423,6 +1447,7 @@
       "sourceIds": [
         "definition-vectors-matrices-60"
       ],
+      "parentResultIds": [],
       "title": "Decomposition of a Square Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -1486,6 +1511,7 @@
       "sourceIds": [
         "definition-vectors-matrices-61"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal and Unitary Matrices",
       "kind": "Definition",
       "cardType": "statement",
@@ -1549,6 +1575,7 @@
       "sourceIds": [
         "proposition-vectors-matrices-67"
       ],
+      "parentResultIds": [],
       "title": "Determinants in n Dimensions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1613,6 +1640,7 @@
       "sourceIds": [
         "proposition-vectors-matrices-67"
       ],
+      "parentResultIds": [],
       "title": "Determinants in n Dimensions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1678,6 +1706,7 @@
       "sourceIds": [
         "theorem-vectors-matrices-76"
       ],
+      "parentResultIds": [],
       "title": "Introduction",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1742,6 +1771,7 @@
       "sourceIds": [
         "theorem-vectors-matrices-76"
       ],
+      "parentResultIds": [],
       "title": "Introduction",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1807,6 +1837,7 @@
       "sourceIds": [
         "definition-vectors-matrices-88"
       ],
+      "parentResultIds": [],
       "title": "Cayley-Hamilton Theorem",
       "kind": "Definition",
       "cardType": "statement",
@@ -1870,6 +1901,7 @@
       "sourceIds": [
         "proposition-vectors-matrices-94"
       ],
+      "parentResultIds": [],
       "title": "Symmetries and Transformation Groups",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1934,6 +1966,7 @@
       "sourceIds": [
         "proposition-vectors-matrices-94"
       ],
+      "parentResultIds": [],
       "title": "Symmetries and Transformation Groups",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1999,6 +2032,7 @@
       "sourceIds": [
         "proposition-vectors-matrices-95"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Transformations and Rotations",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2063,6 +2097,7 @@
       "sourceIds": [
         "proposition-vectors-matrices-95"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Transformations and Rotations",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2128,6 +2163,7 @@
       "sourceIds": [
         "formal-complex-numbers-definition-1-1-complex-number"
       ],
+      "parentResultIds": [],
       "title": "Complex Number",
       "kind": "Definition",
       "cardType": "statement",
@@ -2189,6 +2225,7 @@
       "sourceIds": [
         "formal-complex-numbers-definition-1-2-complex-conjugate"
       ],
+      "parentResultIds": [],
       "title": "Complex Conjugate",
       "kind": "Definition",
       "cardType": "statement",
@@ -2250,6 +2287,7 @@
       "sourceIds": [
         "formal-complex-numbers-definition-1-3-modulus-of-a-complex-number"
       ],
+      "parentResultIds": [],
       "title": "Modulus of a Complex Number",
       "kind": "Definition",
       "cardType": "statement",
@@ -2311,6 +2349,7 @@
       "sourceIds": [
         "formal-complex-numbers-definition-1-4-argument-of-a-complex-number"
       ],
+      "parentResultIds": [],
       "title": "Argument of a Complex Number",
       "kind": "Definition",
       "cardType": "statement",
@@ -2372,6 +2411,7 @@
       "sourceIds": [
         "formal-complex-numbers-proposition-1-1-properties-and-consequences"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Complex Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2434,6 +2474,7 @@
       "sourceIds": [
         "formal-complex-numbers-proposition-1-1-properties-and-consequences"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Complex Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2497,6 +2538,7 @@
       "sourceIds": [
         "formal-complex-numbers-theorem-1-2-fundemental-theorem-of-algebra"
       ],
+      "parentResultIds": [],
       "title": "Fundemental Theorem of Algebra",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2559,6 +2601,7 @@
       "sourceIds": [
         "formal-complex-numbers-theorem-1-2-fundemental-theorem-of-algebra"
       ],
+      "parentResultIds": [],
       "title": "Fundemental Theorem of Algebra",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2622,6 +2665,7 @@
       "sourceIds": [
         "formal-complex-numbers-proposition-1-3-properties-and-consequences"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Complex Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2684,6 +2728,7 @@
       "sourceIds": [
         "formal-complex-numbers-proposition-1-3-properties-and-consequences"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Complex Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2747,6 +2792,7 @@
       "sourceIds": [
         "formal-complex-numbers-theorem-1-4-de-moivre-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "De Moivre’s Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2809,6 +2855,7 @@
       "sourceIds": [
         "formal-complex-numbers-theorem-1-4-de-moivre-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "De Moivre’s Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2872,6 +2919,7 @@
       "sourceIds": [
         "formal-complex-numbers-lemma-1-5-properties-and-consequences"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Complex Numbers",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2934,6 +2982,7 @@
       "sourceIds": [
         "formal-complex-numbers-lemma-1-5-properties-and-consequences"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Complex Numbers",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2997,6 +3046,7 @@
       "sourceIds": [
         "formal-complex-numbers-lemma-1-6-definitions-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Complex Numbers",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3059,6 +3109,7 @@
       "sourceIds": [
         "formal-complex-numbers-lemma-1-6-definitions-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Complex Numbers",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3122,6 +3173,7 @@
       "sourceIds": [
         "formal-complex-numbers-definition-1-5-n-th-root-of-unity"
       ],
+      "parentResultIds": [],
       "title": "N-th Root of Unity",
       "kind": "Definition",
       "cardType": "statement",
@@ -3177,6 +3229,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-1-vector-space"
       ],
+      "parentResultIds": [],
       "title": "Vector Space",
       "kind": "Definition",
       "cardType": "statement",
@@ -3240,6 +3293,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-2-linear-combination"
       ],
+      "parentResultIds": [],
       "title": "Linear Combination",
       "kind": "Definition",
       "cardType": "statement",
@@ -3303,6 +3357,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-3-span"
       ],
+      "parentResultIds": [],
       "title": "Span",
       "kind": "Definition",
       "cardType": "statement",
@@ -3347,6 +3402,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-4-parallel"
       ],
+      "parentResultIds": [],
       "title": "Parallel",
       "kind": "Definition",
       "cardType": "statement",
@@ -3410,6 +3466,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-5-unit-vector"
       ],
+      "parentResultIds": [],
       "title": "Unit Vector",
       "kind": "Definition",
       "cardType": "statement",
@@ -3473,6 +3530,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-6-scalar-product"
       ],
+      "parentResultIds": [],
       "title": "Scalar Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -3536,6 +3594,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-7-orthogonal"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal",
       "kind": "Definition",
       "cardType": "statement",
@@ -3599,6 +3658,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-8-projection"
       ],
+      "parentResultIds": [],
       "title": "Projection",
       "kind": "Definition",
       "cardType": "statement",
@@ -3650,6 +3710,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-9-inner-product"
       ],
+      "parentResultIds": [],
       "title": "Inner Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -3713,6 +3774,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-10-norm"
       ],
+      "parentResultIds": [],
       "title": "Norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -3776,6 +3838,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-theorem-2-1-cauchy-schwarz-inequality"
       ],
+      "parentResultIds": [],
       "title": "Cauchy-Schwarz Inequality",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3840,6 +3903,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-theorem-2-1-cauchy-schwarz-inequality"
       ],
+      "parentResultIds": [],
       "title": "Cauchy-Schwarz Inequality",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3905,6 +3969,9 @@
       "sourceIds": [
         "formal-basics-of-vectors-corollary-2-1-1-triangle-inequality"
       ],
+      "parentResultIds": [
+        "formal-basics-of-vectors-theorem-2-1-cauchy-schwarz-inequality"
+      ],
       "title": "Triangle Inequality",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3968,6 +4035,9 @@
       "sourceId": "formal-basics-of-vectors-corollary-2-1-1-triangle-inequality",
       "sourceIds": [
         "formal-basics-of-vectors-corollary-2-1-1-triangle-inequality"
+      ],
+      "parentResultIds": [
+        "formal-basics-of-vectors-theorem-2-1-cauchy-schwarz-inequality"
       ],
       "title": "Triangle Inequality",
       "kind": "Corollary",
@@ -4034,6 +4104,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-28-geometric-uses"
       ],
+      "parentResultIds": [],
       "title": "Definition about Basics Of Vectors",
       "kind": "Definition",
       "cardType": "statement",
@@ -4097,6 +4168,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-11-vector-product"
       ],
+      "parentResultIds": [],
       "title": "Vector Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -4160,6 +4232,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-12-right-handed-orthonormal-basis"
       ],
+      "parentResultIds": [],
       "title": "Right-Handed Orthonormal Basis",
       "kind": "Definition",
       "cardType": "statement",
@@ -4223,6 +4296,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-13-vector-triple-product"
       ],
+      "parentResultIds": [],
       "title": "Definition about Basics Of Vectors",
       "kind": "Definition",
       "cardType": "statement",
@@ -4286,6 +4360,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-14-vector-triple-product"
       ],
+      "parentResultIds": [],
       "title": "Vector Triple Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -4349,6 +4424,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-15-kronecker-delta"
       ],
+      "parentResultIds": [],
       "title": "Kronecker Delta",
       "kind": "Definition",
       "cardType": "statement",
@@ -4406,6 +4482,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-lemma-2-2-component-expression-for-the-cross-product"
       ],
+      "parentResultIds": [],
       "title": "Component Expression for the Cross Product",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4470,6 +4547,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-lemma-2-2-component-expression-for-the-cross-product"
       ],
+      "parentResultIds": [],
       "title": "Component Expression for the Cross Product",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4535,6 +4613,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-18-complex-inner-product"
       ],
+      "parentResultIds": [],
       "title": "Complex Inner Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -4598,6 +4677,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-19-standard-inner-product-on-cn"
       ],
+      "parentResultIds": [],
       "title": "Standard Inner Product on Cn",
       "kind": "Definition",
       "cardType": "statement",
@@ -4661,6 +4741,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-20-norm"
       ],
+      "parentResultIds": [],
       "title": "Norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -4724,6 +4805,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-21-orthogonal"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal",
       "kind": "Definition",
       "cardType": "statement",
@@ -4787,6 +4869,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-22-subspace"
       ],
+      "parentResultIds": [],
       "title": "Subspace",
       "kind": "Definition",
       "cardType": "statement",
@@ -4844,6 +4927,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-23-linearly-independant"
       ],
+      "parentResultIds": [],
       "title": "Linearly Independant",
       "kind": "Definition",
       "cardType": "statement",
@@ -4907,6 +4991,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-proposition-2-3-bases-and-dimension"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Basics Of Vectors",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4971,6 +5056,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-proposition-2-3-bases-and-dimension"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Basics Of Vectors",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5036,6 +5122,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-24-basis"
       ],
+      "parentResultIds": [],
       "title": "Basis",
       "kind": "Definition",
       "cardType": "statement",
@@ -5099,6 +5186,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-theorem-2-4-bases-and-dimension"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Basics Of Vectors",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5163,6 +5251,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-theorem-2-4-bases-and-dimension"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Basics Of Vectors",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5228,6 +5317,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-definition-2-25-dimension"
       ],
+      "parentResultIds": [],
       "title": "Dimension",
       "kind": "Definition",
       "cardType": "statement",
@@ -5291,6 +5381,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-proposition-2-5-bases-and-dimension"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Basics Of Vectors",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5355,6 +5446,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-proposition-2-5-bases-and-dimension"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Basics Of Vectors",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5420,6 +5512,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-1-linear-map"
       ],
+      "parentResultIds": [],
       "title": "Linear Map",
       "kind": "Definition",
       "cardType": "statement",
@@ -5483,6 +5576,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-2-domain-and-codomain"
       ],
+      "parentResultIds": [],
       "title": "Domain and Codomain",
       "kind": "Definition",
       "cardType": "statement",
@@ -5527,6 +5621,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-3-image"
       ],
+      "parentResultIds": [],
       "title": "Image",
       "kind": "Definition",
       "cardType": "statement",
@@ -5590,6 +5685,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-4-kernel"
       ],
+      "parentResultIds": [],
       "title": "Kernel",
       "kind": "Definition",
       "cardType": "statement",
@@ -5653,6 +5749,7 @@
       "sourceIds": [
         "formal-matrices-proposition-3-1-linear-maps"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrices",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5717,6 +5814,7 @@
       "sourceIds": [
         "formal-matrices-proposition-3-1-linear-maps"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrices",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5782,6 +5880,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-5-rank"
       ],
+      "parentResultIds": [],
       "title": "Rank",
       "kind": "Definition",
       "cardType": "statement",
@@ -5845,6 +5944,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-6-nullity"
       ],
+      "parentResultIds": [],
       "title": "Nullity",
       "kind": "Definition",
       "cardType": "statement",
@@ -5908,6 +6008,7 @@
       "sourceIds": [
         "formal-matrices-theorem-3-2-rank-nullity-theorem"
       ],
+      "parentResultIds": [],
       "title": "Rank-nullity Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5972,6 +6073,7 @@
       "sourceIds": [
         "formal-matrices-theorem-3-2-rank-nullity-theorem"
       ],
+      "parentResultIds": [],
       "title": "Rank-nullity Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6037,6 +6139,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-7-m-n-matrix"
       ],
+      "parentResultIds": [],
       "title": "m × n Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -6100,6 +6203,7 @@
       "sourceIds": [
         "formal-matrices-proposition-3-3-transpose-and-hermitian-conjugate"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrices",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6164,6 +6268,7 @@
       "sourceIds": [
         "formal-matrices-proposition-3-3-transpose-and-hermitian-conjugate"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrices",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6229,6 +6334,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-8-transpose-and-hermitian-conjugate"
       ],
+      "parentResultIds": [],
       "title": "Definition about Matrices",
       "kind": "Definition",
       "cardType": "statement",
@@ -6292,6 +6398,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-9-symmetric-and-antisymmetric"
       ],
+      "parentResultIds": [],
       "title": "Symmetric and Antisymmetric",
       "kind": "Definition",
       "cardType": "statement",
@@ -6355,6 +6462,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-10-hermitian-conjugate"
       ],
+      "parentResultIds": [],
       "title": "Hermitian Conjugate",
       "kind": "Definition",
       "cardType": "statement",
@@ -6418,6 +6526,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-11-hermitian-and-anti-hermitian"
       ],
+      "parentResultIds": [],
       "title": "Hermitian and Anti-Hermitian",
       "kind": "Definition",
       "cardType": "statement",
@@ -6481,6 +6590,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-13-orthogonal-matrix"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -6544,6 +6654,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-14-unitary-matrix"
       ],
+      "parentResultIds": [],
       "title": "Unitary Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -6607,6 +6718,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-15-permutation"
       ],
+      "parentResultIds": [],
       "title": "Permutation",
       "kind": "Definition",
       "cardType": "statement",
@@ -6651,6 +6763,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-16-fixed-point"
       ],
+      "parentResultIds": [],
       "title": "Fixed Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -6714,6 +6827,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-17-disjoint"
       ],
+      "parentResultIds": [],
       "title": "Disjoint",
       "kind": "Definition",
       "cardType": "statement",
@@ -6758,6 +6872,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-18-two-cycle"
       ],
+      "parentResultIds": [],
       "title": "Two-Cycle",
       "kind": "Definition",
       "cardType": "statement",
@@ -6802,6 +6917,7 @@
       "sourceIds": [
         "formal-matrices-proposition-3-4-permutations"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrices",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6866,6 +6982,7 @@
       "sourceIds": [
         "formal-matrices-proposition-3-4-permutations"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrices",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6931,6 +7048,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-19-permutation-sign"
       ],
+      "parentResultIds": [],
       "title": "Permutation Sign",
       "kind": "Definition",
       "cardType": "statement",
@@ -6988,6 +7106,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-20-levi-civitia-epsilon"
       ],
+      "parentResultIds": [],
       "title": "Levi-Civitia Epsilon",
       "kind": "Definition",
       "cardType": "statement",
@@ -7045,6 +7164,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-21-alternating-form"
       ],
+      "parentResultIds": [],
       "title": "Alternating Form",
       "kind": "Definition",
       "cardType": "statement",
@@ -7108,6 +7228,7 @@
       "sourceIds": [
         "formal-matrices-proposition-3-5-determinants-in-n-dimensions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrices",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7172,6 +7293,7 @@
       "sourceIds": [
         "formal-matrices-proposition-3-5-determinants-in-n-dimensions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrices",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7237,6 +7359,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-22-determinant"
       ],
+      "parentResultIds": [],
       "title": "Determinant",
       "kind": "Definition",
       "cardType": "statement",
@@ -7300,6 +7423,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-23-minor"
       ],
+      "parentResultIds": [],
       "title": "Minor",
       "kind": "Definition",
       "cardType": "statement",
@@ -7344,6 +7468,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-24-cofactor"
       ],
+      "parentResultIds": [],
       "title": "Cofactor",
       "kind": "Definition",
       "cardType": "statement",
@@ -7388,6 +7513,7 @@
       "sourceIds": [
         "formal-matrices-theorem-3-6-laplace-expansion-formula"
       ],
+      "parentResultIds": [],
       "title": "Laplace Expansion Formula",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7452,6 +7578,7 @@
       "sourceIds": [
         "formal-matrices-theorem-3-6-laplace-expansion-formula"
       ],
+      "parentResultIds": [],
       "title": "Laplace Expansion Formula",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7517,6 +7644,7 @@
       "sourceIds": [
         "formal-matrices-definition-3-25-adjugate"
       ],
+      "parentResultIds": [],
       "title": "Adjugate",
       "kind": "Definition",
       "cardType": "statement",
@@ -7568,6 +7696,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-1-fundemental-theorem-of-algebra"
       ],
+      "parentResultIds": [],
       "title": "Fundemental Theorem of Algebra",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7632,6 +7761,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-1-fundemental-theorem-of-algebra"
       ],
+      "parentResultIds": [],
       "title": "Fundemental Theorem of Algebra",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7697,6 +7827,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-1-multiplicity"
       ],
+      "parentResultIds": [],
       "title": "Multiplicity",
       "kind": "Definition",
       "cardType": "statement",
@@ -7748,6 +7879,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-2-eigenvector-and-eigenvalue"
       ],
+      "parentResultIds": [],
       "title": "Eigenvector and Eigenvalue",
       "kind": "Definition",
       "cardType": "statement",
@@ -7811,6 +7943,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-3-characteristic-polynomial"
       ],
+      "parentResultIds": [],
       "title": "Characteristic Polynomial",
       "kind": "Definition",
       "cardType": "statement",
@@ -7874,6 +8007,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-4-eigenspace"
       ],
+      "parentResultIds": [],
       "title": "Eigenspace",
       "kind": "Definition",
       "cardType": "statement",
@@ -7925,6 +8059,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-5-algebraic-multiplicity"
       ],
+      "parentResultIds": [],
       "title": "Algebraic Multiplicity",
       "kind": "Definition",
       "cardType": "statement",
@@ -7988,6 +8123,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-6-geometric-multiplicity"
       ],
+      "parentResultIds": [],
       "title": "Geometric Multiplicity",
       "kind": "Definition",
       "cardType": "statement",
@@ -8045,6 +8181,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-2-eigenspaces-and-multiplicity"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Eigenvalues and Eigenvectors",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8109,6 +8246,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-2-eigenspaces-and-multiplicity"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Eigenvalues and Eigenvectors",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8174,6 +8312,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-7-eigenspaces-and-multiplicity"
       ],
+      "parentResultIds": [],
       "title": "Definition about Eigenvalues and Eigenvectors",
       "kind": "Definition",
       "cardType": "statement",
@@ -8237,6 +8376,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-3-diagonalisble-matrix"
       ],
+      "parentResultIds": [],
       "title": "Diagonalisble Matrix",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8301,6 +8441,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-3-diagonalisble-matrix"
       ],
+      "parentResultIds": [],
       "title": "Diagonalisble Matrix",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8366,6 +8507,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-4-linearly-independent-eigenvectors"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Eigenvalues and Eigenvectors",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8430,6 +8572,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-4-linearly-independent-eigenvectors"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Eigenvalues and Eigenvectors",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8495,6 +8638,9 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-corollary-4-4-1-linearly-independent-eigenvectors"
       ],
+      "parentResultIds": [
+        "formal-eigenvalues-and-eigenvectors-theorem-4-4-linearly-independent-eigenvectors"
+      ],
       "title": "Corollary about Eigenvalues and Eigenvectors",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8558,6 +8704,9 @@
       "sourceId": "formal-eigenvalues-and-eigenvectors-corollary-4-4-1-linearly-independent-eigenvectors",
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-corollary-4-4-1-linearly-independent-eigenvectors"
+      ],
+      "parentResultIds": [
+        "formal-eigenvalues-and-eigenvectors-theorem-4-4-linearly-independent-eigenvectors"
       ],
       "title": "Corollary about Eigenvalues and Eigenvectors",
       "kind": "Corollary",
@@ -8624,6 +8773,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-5-a-sufficient-but-not-necessary-condition"
       ],
+      "parentResultIds": [],
       "title": "A sufficient but not necessary condition",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8688,6 +8838,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-5-a-sufficient-but-not-necessary-condition"
       ],
+      "parentResultIds": [],
       "title": "A sufficient but not necessary condition",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8753,6 +8904,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-6-a-necessary-and-sufficient-condition"
       ],
+      "parentResultIds": [],
       "title": "A necessary and sufficient condition",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8817,6 +8969,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-6-a-necessary-and-sufficient-condition"
       ],
+      "parentResultIds": [],
       "title": "A necessary and sufficient condition",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8882,6 +9035,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-8-similarity"
       ],
+      "parentResultIds": [],
       "title": "Definition about Eigenvalues and Eigenvectors",
       "kind": "Definition",
       "cardType": "statement",
@@ -8945,6 +9099,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-7-similarity"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Eigenvalues and Eigenvectors",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9009,6 +9164,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-7-similarity"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Eigenvalues and Eigenvectors",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9074,6 +9230,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-8-hermitian-and-symmetric-matrices"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Eigenvalues and Eigenvectors",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9138,6 +9295,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-8-hermitian-and-symmetric-matrices"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Eigenvalues and Eigenvectors",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9203,6 +9361,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-9-unitary-and-orthogonal-diagonalisation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Eigenvalues and Eigenvectors",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9267,6 +9426,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-9-unitary-and-orthogonal-diagonalisation"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Eigenvalues and Eigenvectors",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9332,6 +9492,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-10-change-of-basis-formula"
       ],
+      "parentResultIds": [],
       "title": "Change of Basis Formula",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9396,6 +9557,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-10-change-of-basis-formula"
       ],
+      "parentResultIds": [],
       "title": "Change of Basis Formula",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9461,6 +9623,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-11-cayley-hamilton-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cayley-Hamilton Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9525,6 +9688,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-11-cayley-hamilton-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cayley-Hamilton Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9590,6 +9754,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-9-quadratic-form"
       ],
+      "parentResultIds": [],
       "title": "Quadratic Form",
       "kind": "Definition",
       "cardType": "statement",
@@ -9653,6 +9818,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-10-conic-sections"
       ],
+      "parentResultIds": [],
       "title": "Conic Sections",
       "kind": "Definition",
       "cardType": "statement",
@@ -9697,6 +9863,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-12-jordan-normal-forms-in-c2"
       ],
+      "parentResultIds": [],
       "title": "Jordan normal forms in C2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9761,6 +9928,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-proposition-4-12-jordan-normal-forms-in-c2"
       ],
+      "parentResultIds": [],
       "title": "Jordan normal forms in C2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9826,6 +9994,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-13-jordan-normal-forms-in-cn"
       ],
+      "parentResultIds": [],
       "title": "Jordan normal forms in Cn",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9890,6 +10059,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-theorem-4-13-jordan-normal-forms-in-cn"
       ],
+      "parentResultIds": [],
       "title": "Jordan normal forms in Cn",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9955,6 +10125,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-11-orthogonal-group"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -10018,6 +10189,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-12-special-orthogonal-group"
       ],
+      "parentResultIds": [],
       "title": "Special Orthogonal Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -10081,6 +10253,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-13-minkowski-space"
       ],
+      "parentResultIds": [],
       "title": "Minkowski Space",
       "kind": "Definition",
       "cardType": "statement",
@@ -10132,6 +10305,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-definition-4-14-lorentz-group"
       ],
+      "parentResultIds": [],
       "title": "Lorentz Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -10183,6 +10357,7 @@
       "sourceIds": [
         "example-vectors-matrices-3"
       ],
+      "parentResultIds": [],
       "title": "Properties and Consequences",
       "kind": "Example",
       "cardType": "statement",
@@ -10245,6 +10420,7 @@
       "sourceIds": [
         "example-vectors-matrices-4"
       ],
+      "parentResultIds": [],
       "title": "Exponential and Trigonometric Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -10307,6 +10483,7 @@
       "sourceIds": [
         "example-vectors-matrices-12"
       ],
+      "parentResultIds": [],
       "title": "Circles",
       "kind": "Example",
       "cardType": "statement",
@@ -10350,6 +10527,7 @@
       "sourceIds": [
         "example-vectors-matrices-12"
       ],
+      "parentResultIds": [],
       "title": "Circles",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10393,6 +10571,7 @@
       "sourceIds": [
         "example-vectors-matrices-15"
       ],
+      "parentResultIds": [],
       "title": "Geometric View",
       "kind": "Example",
       "cardType": "statement",
@@ -10445,6 +10624,7 @@
       "sourceIds": [
         "example-vectors-matrices-16"
       ],
+      "parentResultIds": [],
       "title": "Linear Combination and Span",
       "kind": "Example",
       "cardType": "statement",
@@ -10509,6 +10689,7 @@
       "sourceIds": [
         "example-vectors-matrices-17"
       ],
+      "parentResultIds": [],
       "title": "Scalar and Inner Products",
       "kind": "Example",
       "cardType": "statement",
@@ -10573,6 +10754,7 @@
       "sourceIds": [
         "example-vectors-matrices-18"
       ],
+      "parentResultIds": [],
       "title": "Geometric Viewpoint in 3 dimensions",
       "kind": "Example",
       "cardType": "statement",
@@ -10637,6 +10819,7 @@
       "sourceIds": [
         "example-vectors-matrices-19"
       ],
+      "parentResultIds": [],
       "title": "Inner Products",
       "kind": "Example",
       "cardType": "statement",
@@ -10701,6 +10884,7 @@
       "sourceIds": [
         "example-vectors-matrices-20"
       ],
+      "parentResultIds": [],
       "title": "Orthonormal Bases",
       "kind": "Example",
       "cardType": "statement",
@@ -10765,6 +10949,7 @@
       "sourceIds": [
         "example-vectors-matrices-21"
       ],
+      "parentResultIds": [],
       "title": "Vector Product",
       "kind": "Example",
       "cardType": "statement",
@@ -10829,6 +11014,7 @@
       "sourceIds": [
         "example-vectors-matrices-23"
       ],
+      "parentResultIds": [],
       "title": "Geometric Uses",
       "kind": "Example",
       "cardType": "statement",
@@ -10887,6 +11073,7 @@
       "sourceIds": [
         "example-vectors-matrices-24"
       ],
+      "parentResultIds": [],
       "title": "Component Expressions",
       "kind": "Example",
       "cardType": "statement",
@@ -10951,6 +11138,7 @@
       "sourceIds": [
         "example-vectors-matrices-25"
       ],
+      "parentResultIds": [],
       "title": "Triple Products",
       "kind": "Example",
       "cardType": "statement",
@@ -11015,6 +11203,7 @@
       "sourceIds": [
         "example-vectors-matrices-25"
       ],
+      "parentResultIds": [],
       "title": "Triple Products",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11079,6 +11268,7 @@
       "sourceIds": [
         "example-vectors-matrices-26"
       ],
+      "parentResultIds": [],
       "title": "Scalar Triple Product",
       "kind": "Example",
       "cardType": "statement",
@@ -11143,6 +11333,7 @@
       "sourceIds": [
         "example-vectors-matrices-26"
       ],
+      "parentResultIds": [],
       "title": "Scalar Triple Product",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11207,6 +11398,7 @@
       "sourceIds": [
         "example-vectors-matrices-27"
       ],
+      "parentResultIds": [],
       "title": "Vector Triple Product",
       "kind": "Example",
       "cardType": "statement",
@@ -11271,6 +11463,7 @@
       "sourceIds": [
         "example-vectors-matrices-27"
       ],
+      "parentResultIds": [],
       "title": "Vector Triple Product",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11335,6 +11528,7 @@
       "sourceIds": [
         "example-vectors-matrices-28"
       ],
+      "parentResultIds": [],
       "title": "Lines, Planes, and Vector Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -11399,6 +11593,7 @@
       "sourceIds": [
         "example-vectors-matrices-29"
       ],
+      "parentResultIds": [],
       "title": "Lines",
       "kind": "Example",
       "cardType": "statement",
@@ -11463,6 +11658,7 @@
       "sourceIds": [
         "example-vectors-matrices-30"
       ],
+      "parentResultIds": [],
       "title": "Planes",
       "kind": "Example",
       "cardType": "statement",
@@ -11527,6 +11723,7 @@
       "sourceIds": [
         "example-vectors-matrices-31"
       ],
+      "parentResultIds": [],
       "title": "Vector Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -11591,6 +11788,7 @@
       "sourceIds": [
         "example-vectors-matrices-32"
       ],
+      "parentResultIds": [],
       "title": "Suffix Notation and Summation Convention",
       "kind": "Example",
       "cardType": "statement",
@@ -11655,6 +11853,7 @@
       "sourceIds": [
         "example-vectors-matrices-33"
       ],
+      "parentResultIds": [],
       "title": "Kronecker Delta",
       "kind": "Example",
       "cardType": "statement",
@@ -11713,6 +11912,7 @@
       "sourceIds": [
         "example-vectors-matrices-35"
       ],
+      "parentResultIds": [],
       "title": "Einstein's Summation Convention",
       "kind": "Example",
       "cardType": "statement",
@@ -11777,6 +11977,7 @@
       "sourceIds": [
         "example-vectors-matrices-36"
       ],
+      "parentResultIds": [],
       "title": "Useful Identities",
       "kind": "Example",
       "cardType": "statement",
@@ -11829,6 +12030,7 @@
       "sourceIds": [
         "example-vectors-matrices-37"
       ],
+      "parentResultIds": [],
       "title": "Applications of Suffix Notation and Summation Convention",
       "kind": "Example",
       "cardType": "statement",
@@ -11893,6 +12095,7 @@
       "sourceIds": [
         "example-vectors-matrices-38"
       ],
+      "parentResultIds": [],
       "title": "Application to Spherical Trigonometry*",
       "kind": "Example",
       "cardType": "statement",
@@ -11945,6 +12148,7 @@
       "sourceIds": [
         "example-vectors-matrices-39"
       ],
+      "parentResultIds": [],
       "title": "Generalised Real Vectors",
       "kind": "Example",
       "cardType": "statement",
@@ -12009,6 +12213,7 @@
       "sourceIds": [
         "example-vectors-matrices-39"
       ],
+      "parentResultIds": [],
       "title": "Generalised Real Vectors",
       "kind": "Example",
       "cardType": "counterexample",
@@ -12073,6 +12278,7 @@
       "sourceIds": [
         "example-vectors-matrices-44"
       ],
+      "parentResultIds": [],
       "title": "From Complex to Real Inner Products",
       "kind": "Example",
       "cardType": "statement",
@@ -12137,6 +12343,7 @@
       "sourceIds": [
         "example-vectors-matrices-48"
       ],
+      "parentResultIds": [],
       "title": "Bases and Dimension",
       "kind": "Example",
       "cardType": "statement",
@@ -12201,6 +12408,7 @@
       "sourceIds": [
         "example-vectors-matrices-50"
       ],
+      "parentResultIds": [],
       "title": "Matrices as Linear Maps",
       "kind": "Example",
       "cardType": "statement",
@@ -12265,6 +12473,7 @@
       "sourceIds": [
         "example-vectors-matrices-51"
       ],
+      "parentResultIds": [],
       "title": "Geometric Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -12323,6 +12532,7 @@
       "sourceIds": [
         "example-vectors-matrices-52"
       ],
+      "parentResultIds": [],
       "title": "Examples in 2D",
       "kind": "Example",
       "cardType": "statement",
@@ -12375,6 +12585,7 @@
       "sourceIds": [
         "example-vectors-matrices-53"
       ],
+      "parentResultIds": [],
       "title": "Examples in 3D",
       "kind": "Example",
       "cardType": "statement",
@@ -12427,6 +12638,7 @@
       "sourceIds": [
         "example-vectors-matrices-56"
       ],
+      "parentResultIds": [],
       "title": "Matrix Multiplication",
       "kind": "Example",
       "cardType": "statement",
@@ -12491,6 +12703,7 @@
       "sourceIds": [
         "example-vectors-matrices-57"
       ],
+      "parentResultIds": [],
       "title": "Matrix Inverses",
       "kind": "Example",
       "cardType": "statement",
@@ -12555,6 +12768,7 @@
       "sourceIds": [
         "example-vectors-matrices-58"
       ],
+      "parentResultIds": [],
       "title": "Transpose and Hermitian Conjugate",
       "kind": "Example",
       "cardType": "statement",
@@ -12619,6 +12833,7 @@
       "sourceIds": [
         "example-vectors-matrices-58"
       ],
+      "parentResultIds": [],
       "title": "Transpose and Hermitian Conjugate",
       "kind": "Example",
       "cardType": "counterexample",
@@ -12683,6 +12898,7 @@
       "sourceIds": [
         "example-vectors-matrices-62"
       ],
+      "parentResultIds": [],
       "title": "Determinants",
       "kind": "Example",
       "cardType": "statement",
@@ -12741,6 +12957,7 @@
       "sourceIds": [
         "example-vectors-matrices-63"
       ],
+      "parentResultIds": [],
       "title": "Determinants in 2D",
       "kind": "Example",
       "cardType": "statement",
@@ -12799,6 +13016,7 @@
       "sourceIds": [
         "example-vectors-matrices-64"
       ],
+      "parentResultIds": [],
       "title": "Determinants in 3D",
       "kind": "Example",
       "cardType": "statement",
@@ -12857,6 +13075,7 @@
       "sourceIds": [
         "example-vectors-matrices-65"
       ],
+      "parentResultIds": [],
       "title": "Permutations",
       "kind": "Example",
       "cardType": "statement",
@@ -12902,6 +13121,7 @@
       "sourceIds": [
         "example-vectors-matrices-66"
       ],
+      "parentResultIds": [],
       "title": "Alternating Forms",
       "kind": "Example",
       "cardType": "statement",
@@ -12966,6 +13186,7 @@
       "sourceIds": [
         "example-vectors-matrices-66"
       ],
+      "parentResultIds": [],
       "title": "Alternating Forms",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13030,6 +13251,7 @@
       "sourceIds": [
         "example-vectors-matrices-68"
       ],
+      "parentResultIds": [],
       "title": "Minors and Cofactors",
       "kind": "Example",
       "cardType": "statement",
@@ -13082,6 +13304,7 @@
       "sourceIds": [
         "example-vectors-matrices-69"
       ],
+      "parentResultIds": [],
       "title": "Determinants of Block Matrices",
       "kind": "Example",
       "cardType": "statement",
@@ -13146,6 +13369,7 @@
       "sourceIds": [
         "example-vectors-matrices-70"
       ],
+      "parentResultIds": [],
       "title": "Systems of Linear Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -13210,6 +13434,7 @@
       "sourceIds": [
         "example-vectors-matrices-71"
       ],
+      "parentResultIds": [],
       "title": "System of Two Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -13274,6 +13499,7 @@
       "sourceIds": [
         "example-vectors-matrices-72"
       ],
+      "parentResultIds": [],
       "title": "General Case",
       "kind": "Example",
       "cardType": "statement",
@@ -13338,6 +13564,7 @@
       "sourceIds": [
         "example-vectors-matrices-73"
       ],
+      "parentResultIds": [],
       "title": "Geometric Interpretation of the Homogeneous Case",
       "kind": "Example",
       "cardType": "statement",
@@ -13402,6 +13629,7 @@
       "sourceIds": [
         "example-vectors-matrices-74"
       ],
+      "parentResultIds": [],
       "title": "Geometric Interpretation of the General Case",
       "kind": "Example",
       "cardType": "statement",
@@ -13466,6 +13694,7 @@
       "sourceIds": [
         "example-vectors-matrices-75"
       ],
+      "parentResultIds": [],
       "title": "Gaussian Elimination",
       "kind": "Example",
       "cardType": "statement",
@@ -13518,6 +13747,7 @@
       "sourceIds": [
         "example-vectors-matrices-77"
       ],
+      "parentResultIds": [],
       "title": "Eigenspaces and Multiplicity",
       "kind": "Example",
       "cardType": "statement",
@@ -13582,6 +13812,7 @@
       "sourceIds": [
         "example-vectors-matrices-78"
       ],
+      "parentResultIds": [],
       "title": "Diagonalisation and Similarity",
       "kind": "Example",
       "cardType": "statement",
@@ -13634,6 +13865,7 @@
       "sourceIds": [
         "example-vectors-matrices-79"
       ],
+      "parentResultIds": [],
       "title": "Linearly Independent Eigenvectors",
       "kind": "Example",
       "cardType": "statement",
@@ -13698,6 +13930,7 @@
       "sourceIds": [
         "example-vectors-matrices-80"
       ],
+      "parentResultIds": [],
       "title": "Criteria For Diagonalisability",
       "kind": "Example",
       "cardType": "statement",
@@ -13743,6 +13976,7 @@
       "sourceIds": [
         "example-vectors-matrices-81"
       ],
+      "parentResultIds": [],
       "title": "Similarity",
       "kind": "Example",
       "cardType": "statement",
@@ -13795,6 +14029,7 @@
       "sourceIds": [
         "example-vectors-matrices-82"
       ],
+      "parentResultIds": [],
       "title": "Hermitian and Symmetric Matrices",
       "kind": "Example",
       "cardType": "statement",
@@ -13859,6 +14094,7 @@
       "sourceIds": [
         "example-vectors-matrices-83"
       ],
+      "parentResultIds": [],
       "title": "Gram-Schmidt Orthogonalisation",
       "kind": "Example",
       "cardType": "statement",
@@ -13904,6 +14140,7 @@
       "sourceIds": [
         "example-vectors-matrices-84"
       ],
+      "parentResultIds": [],
       "title": "Unitary and Orthogonal Diagonalisation",
       "kind": "Example",
       "cardType": "statement",
@@ -13968,6 +14205,7 @@
       "sourceIds": [
         "example-vectors-matrices-85"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Diagonalisation",
       "kind": "Example",
       "cardType": "statement",
@@ -14032,6 +14270,7 @@
       "sourceIds": [
         "example-vectors-matrices-86"
       ],
+      "parentResultIds": [],
       "title": "Change of Basis",
       "kind": "Example",
       "cardType": "statement",
@@ -14096,6 +14335,7 @@
       "sourceIds": [
         "example-vectors-matrices-87"
       ],
+      "parentResultIds": [],
       "title": "Changes in Vector Components Under Change of Basis",
       "kind": "Example",
       "cardType": "statement",
@@ -14160,6 +14400,7 @@
       "sourceIds": [
         "example-vectors-matrices-89"
       ],
+      "parentResultIds": [],
       "title": "Quadratic Forms",
       "kind": "Example",
       "cardType": "statement",
@@ -14224,6 +14465,7 @@
       "sourceIds": [
         "example-vectors-matrices-90"
       ],
+      "parentResultIds": [],
       "title": "Quadrics and Conics",
       "kind": "Example",
       "cardType": "statement",
@@ -14269,6 +14511,7 @@
       "sourceIds": [
         "example-vectors-matrices-91"
       ],
+      "parentResultIds": [],
       "title": "Quadrics",
       "kind": "Example",
       "cardType": "statement",
@@ -14314,6 +14557,7 @@
       "sourceIds": [
         "example-vectors-matrices-92"
       ],
+      "parentResultIds": [],
       "title": "Conics",
       "kind": "Example",
       "cardType": "statement",
@@ -14359,6 +14603,7 @@
       "sourceIds": [
         "example-vectors-matrices-92"
       ],
+      "parentResultIds": [],
       "title": "Conics",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14404,6 +14649,7 @@
       "sourceIds": [
         "example-vectors-matrices-93"
       ],
+      "parentResultIds": [],
       "title": "Jordan Canonical/Normal Forms",
       "kind": "Example",
       "cardType": "statement",
@@ -14468,6 +14714,7 @@
       "sourceIds": [
         "example-vectors-matrices-96"
       ],
+      "parentResultIds": [],
       "title": "2D Minkowski Space and Lorentz Transformations",
       "kind": "Example",
       "cardType": "statement",
@@ -14526,6 +14773,7 @@
       "sourceIds": [
         "formal-complex-numbers-example-1-1-complex-logarithm"
       ],
+      "parentResultIds": [],
       "title": "Example about Complex Logarithm",
       "kind": "Example",
       "cardType": "statement",
@@ -14588,6 +14836,7 @@
       "sourceIds": [
         "formal-complex-numbers-example-1-2-lines"
       ],
+      "parentResultIds": [],
       "title": "Example about Lines",
       "kind": "Example",
       "cardType": "statement",
@@ -14650,6 +14899,7 @@
       "sourceIds": [
         "formal-complex-numbers-example-1-2-lines"
       ],
+      "parentResultIds": [],
       "title": "Example about Lines",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14712,6 +14962,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-example-2-1-finding-the-intersection-between-a-line-and-a-plane"
       ],
+      "parentResultIds": [],
       "title": "Finding the Intersection Between a Line and a Plane",
       "kind": "Example",
       "cardType": "statement",
@@ -14776,6 +15027,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-example-2-2-shortest-distance-between-two-lines"
       ],
+      "parentResultIds": [],
       "title": "Shortest Distance Between Two Lines",
       "kind": "Example",
       "cardType": "statement",
@@ -14840,6 +15092,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-example-2-3-applications-of-suffix-notation-and-summation-convention"
       ],
+      "parentResultIds": [],
       "title": "Example about Applications of Suffix Notation and Summation Convention",
       "kind": "Example",
       "cardType": "statement",
@@ -14904,6 +15157,7 @@
       "sourceIds": [
         "formal-basics-of-vectors-example-2-4-linear-independence-and-dependence"
       ],
+      "parentResultIds": [],
       "title": "Example about Linear Independence and Dependence",
       "kind": "Example",
       "cardType": "statement",
@@ -14968,6 +15222,7 @@
       "sourceIds": [
         "formal-matrices-example-3-1-linear-maps"
       ],
+      "parentResultIds": [],
       "title": "Example about Linear Maps",
       "kind": "Example",
       "cardType": "statement",
@@ -15032,6 +15287,7 @@
       "sourceIds": [
         "formal-matrices-example-3-2-matrices-as-linear-maps"
       ],
+      "parentResultIds": [],
       "title": "Example about Matrices as Linear Maps",
       "kind": "Example",
       "cardType": "statement",
@@ -15096,6 +15352,7 @@
       "sourceIds": [
         "formal-matrices-example-3-4-matrices-as-linear-maps"
       ],
+      "parentResultIds": [],
       "title": "Example about Matrices as Linear Maps",
       "kind": "Example",
       "cardType": "statement",
@@ -15160,6 +15417,7 @@
       "sourceIds": [
         "formal-matrices-example-3-5-matrix-multiplication"
       ],
+      "parentResultIds": [],
       "title": "Example about Matrix Multiplication",
       "kind": "Example",
       "cardType": "statement",
@@ -15224,6 +15482,7 @@
       "sourceIds": [
         "formal-matrices-example-3-5-matrix-multiplication"
       ],
+      "parentResultIds": [],
       "title": "Example about Matrix Multiplication",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15288,6 +15547,7 @@
       "sourceIds": [
         "formal-matrices-example-3-6-inverses-of-geometric-transforms"
       ],
+      "parentResultIds": [],
       "title": "Inverses of Geometric Transforms",
       "kind": "Example",
       "cardType": "statement",
@@ -15346,6 +15606,7 @@
       "sourceIds": [
         "formal-matrices-example-3-7-orthogonal-matrices-in-r2"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Matrices in R2",
       "kind": "Example",
       "cardType": "statement",
@@ -15410,6 +15671,7 @@
       "sourceIds": [
         "formal-matrices-example-3-8-simplifying-permutations"
       ],
+      "parentResultIds": [],
       "title": "Simplifying Permutations",
       "kind": "Example",
       "cardType": "statement",
@@ -15462,6 +15724,7 @@
       "sourceIds": [
         "formal-matrices-example-3-9-permutations"
       ],
+      "parentResultIds": [],
       "title": "Example about Permutations",
       "kind": "Example",
       "cardType": "statement",
@@ -15514,6 +15777,7 @@
       "sourceIds": [
         "formal-matrices-example-3-11-minors-and-cofactors"
       ],
+      "parentResultIds": [],
       "title": "Example about Minors and Cofactors",
       "kind": "Example",
       "cardType": "statement",
@@ -15572,6 +15836,7 @@
       "sourceIds": [
         "formal-matrices-example-3-11-minors-and-cofactors"
       ],
+      "parentResultIds": [],
       "title": "Example about Minors and Cofactors",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15630,6 +15895,7 @@
       "sourceIds": [
         "formal-matrices-example-3-12-general-case"
       ],
+      "parentResultIds": [],
       "title": "Example about General Case",
       "kind": "Example",
       "cardType": "statement",
@@ -15694,6 +15960,7 @@
       "sourceIds": [
         "formal-matrices-example-3-13-unique-solution"
       ],
+      "parentResultIds": [],
       "title": "Unique Solution",
       "kind": "Example",
       "cardType": "statement",
@@ -15758,6 +16025,7 @@
       "sourceIds": [
         "formal-matrices-example-3-14-overdetermined-system"
       ],
+      "parentResultIds": [],
       "title": "Overdetermined System",
       "kind": "Example",
       "cardType": "statement",
@@ -15822,6 +16090,7 @@
       "sourceIds": [
         "formal-matrices-example-3-14-overdetermined-system"
       ],
+      "parentResultIds": [],
       "title": "Overdetermined System",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15886,6 +16155,7 @@
       "sourceIds": [
         "formal-matrices-example-3-15-underdetermined-system"
       ],
+      "parentResultIds": [],
       "title": "Underdetermined System",
       "kind": "Example",
       "cardType": "statement",
@@ -15950,6 +16220,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-example-4-1-introduction"
       ],
+      "parentResultIds": [],
       "title": "Example about Introduction",
       "kind": "Example",
       "cardType": "statement",
@@ -16002,6 +16273,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-example-4-2-eigenspaces-and-multiplicity"
       ],
+      "parentResultIds": [],
       "title": "Example about Eigenspaces and Multiplicity",
       "kind": "Example",
       "cardType": "statement",
@@ -16066,6 +16338,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-example-4-2-eigenspaces-and-multiplicity"
       ],
+      "parentResultIds": [],
       "title": "Example about Eigenspaces and Multiplicity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16130,6 +16403,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-example-4-3-orthogonal-diagonalisation"
       ],
+      "parentResultIds": [],
       "title": "Example about Orthogonal Diagonalisation",
       "kind": "Example",
       "cardType": "statement",
@@ -16194,6 +16468,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-example-4-4-quadratic-forms-in-2d"
       ],
+      "parentResultIds": [],
       "title": "Quadratic Forms in 2D",
       "kind": "Example",
       "cardType": "statement",
@@ -16258,6 +16533,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-example-4-5-quadratic-forms-in-3d"
       ],
+      "parentResultIds": [],
       "title": "Quadratic Forms in 3D",
       "kind": "Example",
       "cardType": "statement",
@@ -16322,6 +16598,7 @@
       "sourceIds": [
         "formal-eigenvalues-and-eigenvectors-example-4-5-quadratic-forms-in-3d"
       ],
+      "parentResultIds": [],
       "title": "Quadratic Forms in 3D",
       "kind": "Example",
       "cardType": "counterexample",

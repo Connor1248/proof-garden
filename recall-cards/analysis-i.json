@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-analysis-i-1"
       ],
+      "parentResultIds": [],
       "title": "Sequences",
       "kind": "Definition",
       "cardType": "statement",
@@ -70,6 +71,7 @@
       "sourceIds": [
         "definition-analysis-i-2"
       ],
+      "parentResultIds": [],
       "title": "Convergence and Divergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -131,6 +133,7 @@
       "sourceIds": [
         "theorem-analysis-i-5"
       ],
+      "parentResultIds": [],
       "title": "Bolzano-Weierstrass Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -193,6 +196,7 @@
       "sourceIds": [
         "theorem-analysis-i-5"
       ],
+      "parentResultIds": [],
       "title": "Bolzano-Weierstrass Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -256,6 +260,7 @@
       "sourceIds": [
         "definition-analysis-i-7"
       ],
+      "parentResultIds": [],
       "title": "Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -317,6 +322,7 @@
       "sourceIds": [
         "definition-analysis-i-8"
       ],
+      "parentResultIds": [],
       "title": "Basics of Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -378,6 +384,7 @@
       "sourceIds": [
         "definition-analysis-i-13"
       ],
+      "parentResultIds": [],
       "title": "Limit Definition",
       "kind": "Definition",
       "cardType": "statement",
@@ -441,6 +448,7 @@
       "sourceIds": [
         "lemma-analysis-i-15"
       ],
+      "parentResultIds": [],
       "title": "Continuity of Functions",
       "kind": "Lemma",
       "cardType": "statement",
@@ -505,6 +513,7 @@
       "sourceIds": [
         "lemma-analysis-i-15"
       ],
+      "parentResultIds": [],
       "title": "Continuity of Functions",
       "kind": "Lemma",
       "cardType": "proof",
@@ -570,6 +579,7 @@
       "sourceIds": [
         "definition-analysis-i-16"
       ],
+      "parentResultIds": [],
       "title": "Continuity Definition",
       "kind": "Definition",
       "cardType": "statement",
@@ -633,6 +643,7 @@
       "sourceIds": [
         "theorem-analysis-i-19"
       ],
+      "parentResultIds": [],
       "title": "Extreme Value Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -697,6 +708,7 @@
       "sourceIds": [
         "theorem-analysis-i-19"
       ],
+      "parentResultIds": [],
       "title": "Extreme Value Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -762,6 +774,7 @@
       "sourceIds": [
         "theorem-analysis-i-20"
       ],
+      "parentResultIds": [],
       "title": "Intermediate Value Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -826,6 +839,7 @@
       "sourceIds": [
         "theorem-analysis-i-20"
       ],
+      "parentResultIds": [],
       "title": "Intermediate Value Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -891,6 +905,7 @@
       "sourceIds": [
         "definition-analysis-i-21"
       ],
+      "parentResultIds": [],
       "title": "Basics",
       "kind": "Definition",
       "cardType": "statement",
@@ -954,6 +969,7 @@
       "sourceIds": [
         "definition-analysis-i-22"
       ],
+      "parentResultIds": [],
       "title": "Definition about Differentiation",
       "kind": "Definition",
       "cardType": "statement",
@@ -998,6 +1014,7 @@
       "sourceIds": [
         "theorem-analysis-i-24"
       ],
+      "parentResultIds": [],
       "title": "Mean Value Theorems",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1062,6 +1079,7 @@
       "sourceIds": [
         "theorem-analysis-i-24"
       ],
+      "parentResultIds": [],
       "title": "Mean Value Theorems",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1127,6 +1145,7 @@
       "sourceIds": [
         "theorem-analysis-i-25"
       ],
+      "parentResultIds": [],
       "title": "Higher Derivatives",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1191,6 +1210,7 @@
       "sourceIds": [
         "theorem-analysis-i-25"
       ],
+      "parentResultIds": [],
       "title": "Higher Derivatives",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1256,6 +1276,7 @@
       "sourceIds": [
         "proposition-analysis-i-32"
       ],
+      "parentResultIds": [],
       "title": "Continuous Functions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1320,6 +1341,7 @@
       "sourceIds": [
         "proposition-analysis-i-32"
       ],
+      "parentResultIds": [],
       "title": "Continuous Functions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1385,6 +1407,7 @@
       "sourceIds": [
         "definition-analysis-i-33"
       ],
+      "parentResultIds": [],
       "title": "Piecewise Continuous Functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1448,6 +1471,7 @@
       "sourceIds": [
         "lemma-analysis-i-35"
       ],
+      "parentResultIds": [],
       "title": "Properties of Integrals",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1512,6 +1536,7 @@
       "sourceIds": [
         "lemma-analysis-i-35"
       ],
+      "parentResultIds": [],
       "title": "Properties of Integrals",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1577,6 +1602,7 @@
       "sourceIds": [
         "lemma-analysis-i-36"
       ],
+      "parentResultIds": [],
       "title": "Properties of Infimum and Supremum",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1641,6 +1667,7 @@
       "sourceIds": [
         "lemma-analysis-i-36"
       ],
+      "parentResultIds": [],
       "title": "Properties of Infimum and Supremum",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1706,6 +1733,7 @@
       "sourceIds": [
         "theorem-analysis-i-40"
       ],
+      "parentResultIds": [],
       "title": "Fundamental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1770,6 +1798,7 @@
       "sourceIds": [
         "theorem-analysis-i-40"
       ],
+      "parentResultIds": [],
       "title": "Fundamental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1835,6 +1864,9 @@
       "sourceIds": [
         "corollary-analysis-i-41"
       ],
+      "parentResultIds": [
+        "theorem-analysis-i-40"
+      ],
       "title": "Corollaries of the FTC",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1898,6 +1930,9 @@
       "sourceId": "corollary-analysis-i-41",
       "sourceIds": [
         "corollary-analysis-i-41"
+      ],
+      "parentResultIds": [
+        "theorem-analysis-i-40"
       ],
       "title": "Corollaries of the FTC",
       "kind": "Corollary",
@@ -1964,6 +1999,7 @@
       "sourceIds": [
         "theorem-analysis-i-42"
       ],
+      "parentResultIds": [],
       "title": "Taylor's Theorem and Mean Value Theorem for Integrals",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2028,6 +2064,7 @@
       "sourceIds": [
         "theorem-analysis-i-42"
       ],
+      "parentResultIds": [],
       "title": "Taylor's Theorem and Mean Value Theorem for Integrals",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2093,6 +2130,7 @@
       "sourceIds": [
         "definition-analysis-i-45"
       ],
+      "parentResultIds": [],
       "title": "Convergence Tests for Improper Integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -2156,6 +2194,7 @@
       "sourceIds": [
         "definition-analysis-i-47"
       ],
+      "parentResultIds": [],
       "title": "Series and Sequences of Functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -2219,6 +2258,7 @@
       "sourceIds": [
         "definition-analysis-i-49"
       ],
+      "parentResultIds": [],
       "title": "Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -2282,6 +2322,7 @@
       "sourceIds": [
         "proposition-analysis-i-53"
       ],
+      "parentResultIds": [],
       "title": "Trigonometric Functions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2346,6 +2387,7 @@
       "sourceIds": [
         "proposition-analysis-i-53"
       ],
+      "parentResultIds": [],
       "title": "Trigonometric Functions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2411,6 +2453,7 @@
       "sourceIds": [
         "definition-analysis-i-54"
       ],
+      "parentResultIds": [],
       "title": "Definition about Power Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -2474,6 +2517,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-1-sequence"
       ],
+      "parentResultIds": [],
       "title": "Sequence",
       "kind": "Definition",
       "cardType": "statement",
@@ -2535,6 +2579,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-2-convergence"
       ],
+      "parentResultIds": [],
       "title": "Convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -2596,6 +2641,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-3-divergence-to-infinity"
       ],
+      "parentResultIds": [],
       "title": "Divergence to infinity",
       "kind": "Definition",
       "cardType": "statement",
@@ -2657,6 +2703,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-4-floor-and-ceiling-functions"
       ],
+      "parentResultIds": [],
       "title": "Floor and Ceiling functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -2718,6 +2765,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-1-uniqueness-of-limits"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of Limits",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2780,6 +2828,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-1-uniqueness-of-limits"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of Limits",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2843,6 +2892,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-2-sandwich-theorems"
       ],
+      "parentResultIds": [],
       "title": "Sandwich Theorems",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2905,6 +2955,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-2-sandwich-theorems"
       ],
+      "parentResultIds": [],
       "title": "Sandwich Theorems",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2968,6 +3019,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-3-limit-laws-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Numerical Sequences and Series",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3030,6 +3082,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-3-limit-laws-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Numerical Sequences and Series",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3093,6 +3146,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-5-bounded-sequence"
       ],
+      "parentResultIds": [],
       "title": "Bounded Sequence",
       "kind": "Definition",
       "cardType": "statement",
@@ -3154,6 +3208,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-4-boundedness-of-convergent-sequences"
       ],
+      "parentResultIds": [],
       "title": "Boundedness of Convergent Sequences",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3216,6 +3271,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-4-boundedness-of-convergent-sequences"
       ],
+      "parentResultIds": [],
       "title": "Boundedness of Convergent Sequences",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3279,6 +3335,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-5-addition-and-multiplication-of-limits"
       ],
+      "parentResultIds": [],
       "title": "Addition and Multiplication of Limits",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3341,6 +3398,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-5-addition-and-multiplication-of-limits"
       ],
+      "parentResultIds": [],
       "title": "Addition and Multiplication of Limits",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3404,6 +3462,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-6-convergence-of-reciprocal-sequence"
       ],
+      "parentResultIds": [],
       "title": "Convergence of Reciprocal Sequence",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3466,6 +3525,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-6-convergence-of-reciprocal-sequence"
       ],
+      "parentResultIds": [],
       "title": "Convergence of Reciprocal Sequence",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3529,6 +3589,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-6-monotone-sequence"
       ],
+      "parentResultIds": [],
       "title": "Monotone Sequence",
       "kind": "Definition",
       "cardType": "statement",
@@ -3590,6 +3651,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-7-monotone-convergence-theorem"
       ],
+      "parentResultIds": [],
       "title": "Monotone Convergence Theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3652,6 +3714,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-7-monotone-convergence-theorem"
       ],
+      "parentResultIds": [],
       "title": "Monotone Convergence Theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3715,6 +3778,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-7-subsequence"
       ],
+      "parentResultIds": [],
       "title": "Subsequence",
       "kind": "Definition",
       "cardType": "statement",
@@ -3776,6 +3840,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-8-convergence-of-subsequences"
       ],
+      "parentResultIds": [],
       "title": "Convergence of Subsequences",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3838,6 +3903,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-8-convergence-of-subsequences"
       ],
+      "parentResultIds": [],
       "title": "Convergence of Subsequences",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3901,6 +3967,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-9-monotone-sequences"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Numerical Sequences and Series",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3963,6 +4030,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-9-monotone-sequences"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Numerical Sequences and Series",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4026,6 +4094,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-10-nested-interval-property"
       ],
+      "parentResultIds": [],
       "title": "Nested Interval Property",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4088,6 +4157,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-10-nested-interval-property"
       ],
+      "parentResultIds": [],
       "title": "Nested Interval Property",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4151,6 +4221,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-theorem-1-11-bolzano-weierstrass-theorem"
       ],
+      "parentResultIds": [],
       "title": "Bolzano-Weierstrass Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4213,6 +4284,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-theorem-1-11-bolzano-weierstrass-theorem"
       ],
+      "parentResultIds": [],
       "title": "Bolzano-Weierstrass Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4276,6 +4348,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-8-cauchy-sequence"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Sequence",
       "kind": "Definition",
       "cardType": "statement",
@@ -4337,6 +4410,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-12-cauchy-bounded"
       ],
+      "parentResultIds": [],
       "title": "Cauchy =⇒Bounded",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4399,6 +4473,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-12-cauchy-bounded"
       ],
+      "parentResultIds": [],
       "title": "Cauchy =⇒Bounded",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4462,6 +4537,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-13-monotone-sequences"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Numerical Sequences and Series",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4524,6 +4600,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-13-monotone-sequences"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Numerical Sequences and Series",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4587,6 +4664,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-theorem-1-15-completeness-of-r-and-c"
       ],
+      "parentResultIds": [],
       "title": "Completeness of R and C",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4649,6 +4727,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-theorem-1-15-completeness-of-r-and-c"
       ],
+      "parentResultIds": [],
       "title": "Completeness of R and C",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4712,6 +4791,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-9-series-and-convergence-of-series"
       ],
+      "parentResultIds": [],
       "title": "Series and Convergence of Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -4773,6 +4853,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-16-basics-of-series"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Numerical Sequences and Series",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4835,6 +4916,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-16-basics-of-series"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Numerical Sequences and Series",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4898,6 +4980,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-18-n-th-term-test"
       ],
+      "parentResultIds": [],
       "title": "n-th term test",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4960,6 +5043,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-18-n-th-term-test"
       ],
+      "parentResultIds": [],
       "title": "n-th term test",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5023,6 +5107,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-19-comparison-test"
       ],
+      "parentResultIds": [],
       "title": "Comparison Test",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5085,6 +5170,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-19-comparison-test"
       ],
+      "parentResultIds": [],
       "title": "Comparison Test",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5148,6 +5234,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-20-root-test"
       ],
+      "parentResultIds": [],
       "title": "Root Test",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5210,6 +5297,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-20-root-test"
       ],
+      "parentResultIds": [],
       "title": "Root Test",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5273,6 +5361,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-21-ratio-test"
       ],
+      "parentResultIds": [],
       "title": "Ratio Test",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5335,6 +5424,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-21-ratio-test"
       ],
+      "parentResultIds": [],
       "title": "Ratio Test",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5398,6 +5488,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-22-integral-test"
       ],
+      "parentResultIds": [],
       "title": "Integral Test",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5460,6 +5551,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-22-integral-test"
       ],
+      "parentResultIds": [],
       "title": "Integral Test",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5523,6 +5615,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-23-cauchy-condensation-test"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Condensation Test",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5585,6 +5678,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-23-cauchy-condensation-test"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Condensation Test",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5648,6 +5742,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-24-alternating-series-test"
       ],
+      "parentResultIds": [],
       "title": "Alternating Series Test",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5710,6 +5805,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-24-alternating-series-test"
       ],
+      "parentResultIds": [],
       "title": "Alternating Series Test",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5773,6 +5869,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-25-dirichlet-test"
       ],
+      "parentResultIds": [],
       "title": "Dirichlet Test",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5835,6 +5932,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-25-dirichlet-test"
       ],
+      "parentResultIds": [],
       "title": "Dirichlet Test",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5898,6 +5996,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-definition-1-10-absolute-convergence"
       ],
+      "parentResultIds": [],
       "title": "Absolute Convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -5959,6 +6058,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-26-absolute-convergence-convergence"
       ],
+      "parentResultIds": [],
       "title": "Absolute convergence =⇒Convergence",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6021,6 +6121,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-lemma-1-26-absolute-convergence-convergence"
       ],
+      "parentResultIds": [],
       "title": "Absolute convergence =⇒Convergence",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6084,6 +6185,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-27-rearrangements-under-absolute-convergence"
       ],
+      "parentResultIds": [],
       "title": "Rearrangements under absolute convergence",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6146,6 +6248,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-proposition-1-27-rearrangements-under-absolute-convergence"
       ],
+      "parentResultIds": [],
       "title": "Rearrangements under absolute convergence",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6209,6 +6312,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-definition-2-1-accumulation-point"
       ],
+      "parentResultIds": [],
       "title": "Accumulation Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -6272,6 +6376,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-1-limit-definition"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuity of Functions",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6336,6 +6441,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-1-limit-definition"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuity of Functions",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6401,6 +6507,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-definition-2-2-limit-of-a-function"
       ],
+      "parentResultIds": [],
       "title": "Limit of a function",
       "kind": "Definition",
       "cardType": "statement",
@@ -6464,6 +6571,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-definition-2-3-divergence-to-infinity-of-a-function"
       ],
+      "parentResultIds": [],
       "title": "Divergence to infinity of a function",
       "kind": "Definition",
       "cardType": "statement",
@@ -6527,6 +6635,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-2-limit-properties"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuity of Functions",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6591,6 +6700,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-2-limit-properties"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Continuity of Functions",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6656,6 +6766,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-3-uniqueness-of-limits"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of Limits",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6720,6 +6831,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-3-uniqueness-of-limits"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of Limits",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6785,6 +6897,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-4-limit-laws"
       ],
+      "parentResultIds": [],
       "title": "Limit Laws",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6849,6 +6962,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-4-limit-laws"
       ],
+      "parentResultIds": [],
       "title": "Limit Laws",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6914,6 +7028,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-definition-2-4-continuity"
       ],
+      "parentResultIds": [],
       "title": "Continuity",
       "kind": "Definition",
       "cardType": "statement",
@@ -6977,6 +7092,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-definition-2-5-sequential-continuity"
       ],
+      "parentResultIds": [],
       "title": "Sequential Continuity",
       "kind": "Definition",
       "cardType": "statement",
@@ -7040,6 +7156,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-proposition-2-5-equivalence-of-sequential-and-standard-continuity"
       ],
+      "parentResultIds": [],
       "title": "Equivalence of Sequential and Standard Continuity",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7104,6 +7221,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-proposition-2-5-equivalence-of-sequential-and-standard-continuity"
       ],
+      "parentResultIds": [],
       "title": "Equivalence of Sequential and Standard Continuity",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7169,6 +7287,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-6-continuity-laws"
       ],
+      "parentResultIds": [],
       "title": "Continuity Laws",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7233,6 +7352,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-6-continuity-laws"
       ],
+      "parentResultIds": [],
       "title": "Continuity Laws",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7298,6 +7418,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-7-continuity-under-composition"
       ],
+      "parentResultIds": [],
       "title": "Continuity Under Composition",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7362,6 +7483,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-lemma-2-7-continuity-under-composition"
       ],
+      "parentResultIds": [],
       "title": "Continuity Under Composition",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7427,6 +7549,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-definition-2-6-closed-set"
       ],
+      "parentResultIds": [],
       "title": "Closed Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -7490,6 +7613,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-definition-2-7-bounded-set"
       ],
+      "parentResultIds": [],
       "title": "Bounded Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -7553,6 +7677,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-proposition-2-8-continuity-preserves-bounded-closed-sets"
       ],
+      "parentResultIds": [],
       "title": "Continuity Preserves Bounded Closed Sets",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7617,6 +7742,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-proposition-2-8-continuity-preserves-bounded-closed-sets"
       ],
+      "parentResultIds": [],
       "title": "Continuity Preserves Bounded Closed Sets",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7682,6 +7808,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-theorem-2-9-extreme-value-theorem"
       ],
+      "parentResultIds": [],
       "title": "Extreme Value Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7746,6 +7873,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-theorem-2-9-extreme-value-theorem"
       ],
+      "parentResultIds": [],
       "title": "Extreme Value Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7811,6 +7939,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-definition-2-8-monotone-function"
       ],
+      "parentResultIds": [],
       "title": "Monotone Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -7874,6 +8003,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-proposition-2-11-inverse-function-theorem-version-1"
       ],
+      "parentResultIds": [],
       "title": "Inverse Function Theorem – Version 1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7938,6 +8068,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-proposition-2-11-inverse-function-theorem-version-1"
       ],
+      "parentResultIds": [],
       "title": "Inverse Function Theorem – Version 1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8003,6 +8134,7 @@
       "sourceIds": [
         "formal-differentiation-definition-3-1-differentiable"
       ],
+      "parentResultIds": [],
       "title": "Differentiable",
       "kind": "Definition",
       "cardType": "statement",
@@ -8066,6 +8198,7 @@
       "sourceIds": [
         "formal-differentiation-lemma-3-1-differentiation-rules"
       ],
+      "parentResultIds": [],
       "title": "Differentiation Rules",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8130,6 +8263,7 @@
       "sourceIds": [
         "formal-differentiation-lemma-3-1-differentiation-rules"
       ],
+      "parentResultIds": [],
       "title": "Differentiation Rules",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8195,6 +8329,7 @@
       "sourceIds": [
         "formal-differentiation-lemma-3-2-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Differentiation",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8240,6 +8375,7 @@
       "sourceIds": [
         "formal-differentiation-lemma-3-2-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Differentiation",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8286,6 +8422,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-3-chain-rule"
       ],
+      "parentResultIds": [],
       "title": "Chain Rule",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8350,6 +8487,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-3-chain-rule"
       ],
+      "parentResultIds": [],
       "title": "Chain Rule",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8415,6 +8553,7 @@
       "sourceIds": [
         "formal-differentiation-lemma-3-4-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Differentiation",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8460,6 +8599,7 @@
       "sourceIds": [
         "formal-differentiation-lemma-3-4-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Differentiation",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8506,6 +8646,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-5-rolle-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Rolle’s Theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8570,6 +8711,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-5-rolle-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Rolle’s Theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8635,6 +8777,7 @@
       "sourceIds": [
         "formal-differentiation-theorem-3-6-mean-value-theorem"
       ],
+      "parentResultIds": [],
       "title": "Mean Value Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8699,6 +8842,7 @@
       "sourceIds": [
         "formal-differentiation-theorem-3-6-mean-value-theorem"
       ],
+      "parentResultIds": [],
       "title": "Mean Value Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8764,6 +8908,9 @@
       "sourceIds": [
         "formal-differentiation-corollary-3-6-1-rules-for-differentiation"
       ],
+      "parentResultIds": [
+        "formal-differentiation-theorem-3-6-mean-value-theorem"
+      ],
       "title": "Corollary about Differentiation",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8808,6 +8955,9 @@
       "sourceId": "formal-differentiation-corollary-3-6-1-rules-for-differentiation",
       "sourceIds": [
         "formal-differentiation-corollary-3-6-1-rules-for-differentiation"
+      ],
+      "parentResultIds": [
+        "formal-differentiation-theorem-3-6-mean-value-theorem"
       ],
       "title": "Corollary about Differentiation",
       "kind": "Corollary",
@@ -8855,6 +9005,7 @@
       "sourceIds": [
         "formal-differentiation-theorem-3-7-inverse-function-theorem-version-2"
       ],
+      "parentResultIds": [],
       "title": "Inverse Function Theorem – Version 2",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8919,6 +9070,7 @@
       "sourceIds": [
         "formal-differentiation-theorem-3-7-inverse-function-theorem-version-2"
       ],
+      "parentResultIds": [],
       "title": "Inverse Function Theorem – Version 2",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8984,6 +9136,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-8-local-inverse-function-theorem"
       ],
+      "parentResultIds": [],
       "title": "Local Inverse Function Theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9048,6 +9201,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-8-local-inverse-function-theorem"
       ],
+      "parentResultIds": [],
       "title": "Local Inverse Function Theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9113,6 +9267,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-9-cauchy-mean-value-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Mean Value Theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9177,6 +9332,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-9-cauchy-mean-value-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Mean Value Theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9242,6 +9398,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-10-l-h-opital-s-rule"
       ],
+      "parentResultIds": [],
       "title": "L’Hˆopital’s Rule",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9306,6 +9463,7 @@
       "sourceIds": [
         "formal-differentiation-proposition-3-10-l-h-opital-s-rule"
       ],
+      "parentResultIds": [],
       "title": "L’Hˆopital’s Rule",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9371,6 +9529,7 @@
       "sourceIds": [
         "formal-differentiation-definition-3-2-n-times-differentiable"
       ],
+      "parentResultIds": [],
       "title": "n-times differentiable",
       "kind": "Definition",
       "cardType": "statement",
@@ -9434,6 +9593,7 @@
       "sourceIds": [
         "formal-differentiation-definition-3-3-continiously-differentiable"
       ],
+      "parentResultIds": [],
       "title": "Continiously Differentiable",
       "kind": "Definition",
       "cardType": "statement",
@@ -9497,6 +9657,7 @@
       "sourceIds": [
         "formal-differentiation-definition-3-4-smooth"
       ],
+      "parentResultIds": [],
       "title": "Smooth",
       "kind": "Definition",
       "cardType": "statement",
@@ -9560,6 +9721,7 @@
       "sourceIds": [
         "formal-differentiation-definition-3-5-taylor-polynomial-and-series"
       ],
+      "parentResultIds": [],
       "title": "Taylor Polynomial and Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -9623,6 +9785,7 @@
       "sourceIds": [
         "formal-differentiation-definition-3-6-taylor-remainder"
       ],
+      "parentResultIds": [],
       "title": "Taylor Remainder",
       "kind": "Definition",
       "cardType": "statement",
@@ -9686,6 +9849,7 @@
       "sourceIds": [
         "formal-differentiation-theorem-3-11-taylor-s-theorem-lagrange-remainder"
       ],
+      "parentResultIds": [],
       "title": "Taylor’s Theorem – Lagrange Remainder",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9750,6 +9914,7 @@
       "sourceIds": [
         "formal-differentiation-theorem-3-11-taylor-s-theorem-lagrange-remainder"
       ],
+      "parentResultIds": [],
       "title": "Taylor’s Theorem – Lagrange Remainder",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9815,6 +9980,7 @@
       "sourceIds": [
         "formal-differentiation-theorem-3-12-taylors-theorem-cauchy-remainder"
       ],
+      "parentResultIds": [],
       "title": "Taylors Theorem – Cauchy Remainder",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9879,6 +10045,7 @@
       "sourceIds": [
         "formal-differentiation-theorem-3-12-taylors-theorem-cauchy-remainder"
       ],
+      "parentResultIds": [],
       "title": "Taylors Theorem – Cauchy Remainder",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9944,6 +10111,7 @@
       "sourceIds": [
         "formal-differentiation-definition-3-7-analytic-function"
       ],
+      "parentResultIds": [],
       "title": "Analytic Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -10007,6 +10175,7 @@
       "sourceIds": [
         "formal-integration-definition-4-1-partition-dissection"
       ],
+      "parentResultIds": [],
       "title": "Partition/Dissection",
       "kind": "Definition",
       "cardType": "statement",
@@ -10070,6 +10239,7 @@
       "sourceIds": [
         "formal-integration-definition-4-2-upper-lower-riemman-sums"
       ],
+      "parentResultIds": [],
       "title": "Upper/Lower Riemman Sums",
       "kind": "Definition",
       "cardType": "statement",
@@ -10133,6 +10303,7 @@
       "sourceIds": [
         "formal-integration-definition-4-3-upper-lower-integral"
       ],
+      "parentResultIds": [],
       "title": "Upper/Lower Integral",
       "kind": "Definition",
       "cardType": "statement",
@@ -10196,6 +10367,7 @@
       "sourceIds": [
         "formal-integration-definition-4-4-riemman-integrable"
       ],
+      "parentResultIds": [],
       "title": "Riemman Integrable",
       "kind": "Definition",
       "cardType": "statement",
@@ -10259,6 +10431,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-1-properties-of-partitions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integration",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10311,6 +10484,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-1-properties-of-partitions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integration",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10364,6 +10538,9 @@
       "sourceIds": [
         "formal-integration-corollary-4-1-1-integrability-criterion"
       ],
+      "parentResultIds": [
+        "formal-integration-lemma-4-1-properties-of-partitions"
+      ],
       "title": "Corollary about Integration",
       "kind": "Corollary",
       "cardType": "statement",
@@ -10415,6 +10592,9 @@
       "sourceId": "formal-integration-corollary-4-1-1-integrability-criterion",
       "sourceIds": [
         "formal-integration-corollary-4-1-1-integrability-criterion"
+      ],
+      "parentResultIds": [
+        "formal-integration-lemma-4-1-properties-of-partitions"
       ],
       "title": "Corollary about Integration",
       "kind": "Corollary",
@@ -10469,6 +10649,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-2-riemman-integrability-critereon"
       ],
+      "parentResultIds": [],
       "title": "Riemman Integrability Critereon",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10533,6 +10714,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-2-riemman-integrability-critereon"
       ],
+      "parentResultIds": [],
       "title": "Riemman Integrability Critereon",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10598,6 +10780,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-3-integrability-criterion"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Integration",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10650,6 +10833,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-3-integrability-criterion"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Integration",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10703,6 +10887,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-4-monotone-integrable"
       ],
+      "parentResultIds": [],
       "title": "Monotone =⇒Integrable",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10767,6 +10952,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-4-monotone-integrable"
       ],
+      "parentResultIds": [],
       "title": "Monotone =⇒Integrable",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10832,6 +11018,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-5-continious-integrable"
       ],
+      "parentResultIds": [],
       "title": "Continious =⇒Integrable",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10896,6 +11083,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-5-continious-integrable"
       ],
+      "parentResultIds": [],
       "title": "Continious =⇒Integrable",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10961,6 +11149,7 @@
       "sourceIds": [
         "formal-integration-definition-4-5-piecewise-continuous"
       ],
+      "parentResultIds": [],
       "title": "Piecewise Continuous",
       "kind": "Definition",
       "cardType": "statement",
@@ -11024,6 +11213,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-6-piecewise-continuous-functions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integration",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11076,6 +11266,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-6-piecewise-continuous-functions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integration",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11129,6 +11320,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-7-additivity-of-the-integral"
       ],
+      "parentResultIds": [],
       "title": "Additivity of the Integral",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11193,6 +11385,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-7-additivity-of-the-integral"
       ],
+      "parentResultIds": [],
       "title": "Additivity of the Integral",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11258,6 +11451,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-8-piecewise-continiuous-integrable"
       ],
+      "parentResultIds": [],
       "title": "Piecewise Continiuous =⇒Integrable",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11322,6 +11516,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-8-piecewise-continiuous-integrable"
       ],
+      "parentResultIds": [],
       "title": "Piecewise Continiuous =⇒Integrable",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11387,6 +11582,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-9-countable-discontinuities-integrable"
       ],
+      "parentResultIds": [],
       "title": "Countable Discontinuities =⇒Integrable",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11451,6 +11647,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-9-countable-discontinuities-integrable"
       ],
+      "parentResultIds": [],
       "title": "Countable Discontinuities =⇒Integrable",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11516,6 +11713,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-11-properties-of-upper-and-lower-sums"
       ],
+      "parentResultIds": [],
       "title": "Properties of Upper and Lower Sums",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11580,6 +11778,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-11-properties-of-upper-and-lower-sums"
       ],
+      "parentResultIds": [],
       "title": "Properties of Upper and Lower Sums",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11645,6 +11844,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-12-properties-of-integrals"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integration",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11697,6 +11897,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-12-properties-of-integrals"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integration",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11750,6 +11951,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-13-integration-is-a-continuous-operation"
       ],
+      "parentResultIds": [],
       "title": "Integration is a Continuous Operation",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11814,6 +12016,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-13-integration-is-a-continuous-operation"
       ],
+      "parentResultIds": [],
       "title": "Integration is a Continuous Operation",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11879,6 +12082,7 @@
       "sourceIds": [
         "formal-integration-theorem-4-14-first-fundemental-theorem-of-calculus"
       ],
+      "parentResultIds": [],
       "title": "First Fundemental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11943,6 +12147,7 @@
       "sourceIds": [
         "formal-integration-theorem-4-14-first-fundemental-theorem-of-calculus"
       ],
+      "parentResultIds": [],
       "title": "First Fundemental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12008,6 +12213,9 @@
       "sourceIds": [
         "formal-integration-corollary-4-14-1-fundamental-theorem-of-calculus"
       ],
+      "parentResultIds": [
+        "formal-integration-theorem-4-14-first-fundemental-theorem-of-calculus"
+      ],
       "title": "Corollary about Integration",
       "kind": "Corollary",
       "cardType": "statement",
@@ -12059,6 +12267,9 @@
       "sourceId": "formal-integration-corollary-4-14-1-fundamental-theorem-of-calculus",
       "sourceIds": [
         "formal-integration-corollary-4-14-1-fundamental-theorem-of-calculus"
+      ],
+      "parentResultIds": [
+        "formal-integration-theorem-4-14-first-fundemental-theorem-of-calculus"
       ],
       "title": "Corollary about Integration",
       "kind": "Corollary",
@@ -12113,6 +12324,7 @@
       "sourceIds": [
         "formal-integration-theorem-4-15-second-fundemental-theorem-of-calculus"
       ],
+      "parentResultIds": [],
       "title": "Second Fundemental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12177,6 +12389,7 @@
       "sourceIds": [
         "formal-integration-theorem-4-15-second-fundemental-theorem-of-calculus"
       ],
+      "parentResultIds": [],
       "title": "Second Fundemental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12242,6 +12455,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-16-integration-by-parts"
       ],
+      "parentResultIds": [],
       "title": "Integration by Parts",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12306,6 +12520,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-16-integration-by-parts"
       ],
+      "parentResultIds": [],
       "title": "Integration by Parts",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12371,6 +12586,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-17-integration-by-substitution"
       ],
+      "parentResultIds": [],
       "title": "Integration by Substitution",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12435,6 +12651,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-17-integration-by-substitution"
       ],
+      "parentResultIds": [],
       "title": "Integration by Substitution",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12500,6 +12717,7 @@
       "sourceIds": [
         "formal-integration-theorem-4-18-taylor-s-theorem-integral-remainder"
       ],
+      "parentResultIds": [],
       "title": "Taylor’s Theorem: Integral Remainder",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12564,6 +12782,7 @@
       "sourceIds": [
         "formal-integration-theorem-4-18-taylor-s-theorem-integral-remainder"
       ],
+      "parentResultIds": [],
       "title": "Taylor’s Theorem: Integral Remainder",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12629,6 +12848,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-19-cauchy-mean-value-theorem-for-integrals"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Mean Value Theorem for Integrals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12693,6 +12913,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-19-cauchy-mean-value-theorem-for-integrals"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Mean Value Theorem for Integrals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12758,6 +12979,7 @@
       "sourceIds": [
         "formal-integration-definition-4-6-improper-integral-unbounded-domain"
       ],
+      "parentResultIds": [],
       "title": "Improper Integral – Unbounded Domain",
       "kind": "Definition",
       "cardType": "statement",
@@ -12821,6 +13043,7 @@
       "sourceIds": [
         "formal-integration-definition-4-7-improper-integral-over-r"
       ],
+      "parentResultIds": [],
       "title": "Improper Integral – Over R",
       "kind": "Definition",
       "cardType": "statement",
@@ -12884,6 +13107,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-20-comparision-test-for-integrals"
       ],
+      "parentResultIds": [],
       "title": "Comparision Test for Integrals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12948,6 +13172,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-20-comparision-test-for-integrals"
       ],
+      "parentResultIds": [],
       "title": "Comparision Test for Integrals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13013,6 +13238,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-21-limit-comparison-test-for-integrals"
       ],
+      "parentResultIds": [],
       "title": "Limit Comparison Test for Integrals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13077,6 +13303,7 @@
       "sourceIds": [
         "formal-integration-proposition-4-21-limit-comparison-test-for-integrals"
       ],
+      "parentResultIds": [],
       "title": "Limit Comparison Test for Integrals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13142,6 +13369,7 @@
       "sourceIds": [
         "formal-integration-definition-4-8-improper-integral-isolated-singularity-at-endpoint"
       ],
+      "parentResultIds": [],
       "title": "Improper Integral – Isolated Singularity at endpoint",
       "kind": "Definition",
       "cardType": "statement",
@@ -13205,6 +13433,7 @@
       "sourceIds": [
         "formal-integration-definition-4-9-improper-integral-isolated-singularity-within-bounds"
       ],
+      "parentResultIds": [],
       "title": "Improper Integral – Isolated Singularity within bounds",
       "kind": "Definition",
       "cardType": "statement",
@@ -13268,6 +13497,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-22-unbounded-images"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integration",
       "kind": "Lemma",
       "cardType": "statement",
@@ -13320,6 +13550,7 @@
       "sourceIds": [
         "formal-integration-lemma-4-22-unbounded-images"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integration",
       "kind": "Lemma",
       "cardType": "proof",
@@ -13373,6 +13604,7 @@
       "sourceIds": [
         "formal-power-series-definition-5-1-sequence-of-functions"
       ],
+      "parentResultIds": [],
       "title": "Sequence of Functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -13436,6 +13668,7 @@
       "sourceIds": [
         "formal-power-series-definition-5-2-series-of-functions"
       ],
+      "parentResultIds": [],
       "title": "Series of Functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -13499,6 +13732,7 @@
       "sourceIds": [
         "formal-power-series-definition-5-3-power-series"
       ],
+      "parentResultIds": [],
       "title": "Power Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -13562,6 +13796,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-1-radius-of-convergence"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "statement",
@@ -13626,6 +13861,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-1-radius-of-convergence"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "proof",
@@ -13691,6 +13927,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-2-radius-of-convergence"
       ],
+      "parentResultIds": [],
       "title": "Radius of Convergence",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13755,6 +13992,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-2-radius-of-convergence"
       ],
+      "parentResultIds": [],
       "title": "Radius of Convergence",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13820,6 +14058,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-3-root-test-for-power-series"
       ],
+      "parentResultIds": [],
       "title": "Root Test for Power Series",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13884,6 +14123,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-3-root-test-for-power-series"
       ],
+      "parentResultIds": [],
       "title": "Root Test for Power Series",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13949,6 +14189,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-4-ratio-test-for-power-series"
       ],
+      "parentResultIds": [],
       "title": "Ratio Test for Power Series",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14013,6 +14254,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-4-ratio-test-for-power-series"
       ],
+      "parentResultIds": [],
       "title": "Ratio Test for Power Series",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14078,6 +14320,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-5-continuity-of-power-series"
       ],
+      "parentResultIds": [],
       "title": "Continuity of Power Series",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14142,6 +14385,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-5-continuity-of-power-series"
       ],
+      "parentResultIds": [],
       "title": "Continuity of Power Series",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14207,6 +14451,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-6-integration-of-power-series"
       ],
+      "parentResultIds": [],
       "title": "Integration of Power Series",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14271,6 +14516,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-6-integration-of-power-series"
       ],
+      "parentResultIds": [],
       "title": "Integration of Power Series",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14336,6 +14582,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-7-differentiation-of-power-series"
       ],
+      "parentResultIds": [],
       "title": "Differentiation of Power Series",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14400,6 +14647,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-7-differentiation-of-power-series"
       ],
+      "parentResultIds": [],
       "title": "Differentiation of Power Series",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14465,6 +14713,7 @@
       "sourceIds": [
         "formal-power-series-definition-5-4-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Definition about Power Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -14528,6 +14777,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-8-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14592,6 +14842,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-8-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14657,6 +14908,7 @@
       "sourceIds": [
         "formal-power-series-definition-5-5-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Definition about Power Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -14720,6 +14972,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-10-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14784,6 +15037,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-10-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14849,6 +15103,7 @@
       "sourceIds": [
         "formal-power-series-definition-5-6-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Definition about Power Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -14912,6 +15167,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-11-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14976,6 +15232,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-11-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "proof",
@@ -15041,6 +15298,9 @@
       "sourceIds": [
         "formal-power-series-corollary-5-11-1-term-by-term-operations"
       ],
+      "parentResultIds": [
+        "formal-power-series-lemma-5-11-term-by-term-operations"
+      ],
       "title": "Corollary about Power Series",
       "kind": "Corollary",
       "cardType": "statement",
@@ -15104,6 +15364,9 @@
       "sourceId": "formal-power-series-corollary-5-11-1-term-by-term-operations",
       "sourceIds": [
         "formal-power-series-corollary-5-11-1-term-by-term-operations"
+      ],
+      "parentResultIds": [
+        "formal-power-series-lemma-5-11-term-by-term-operations"
       ],
       "title": "Corollary about Power Series",
       "kind": "Corollary",
@@ -15170,6 +15433,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-12-definition"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Power Series",
       "kind": "Proposition",
       "cardType": "statement",
@@ -15234,6 +15498,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-12-definition"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Power Series",
       "kind": "Proposition",
       "cardType": "proof",
@@ -15299,6 +15564,7 @@
       "sourceIds": [
         "formal-power-series-definition-168-definition"
       ],
+      "parentResultIds": [],
       "title": "Definition about Power Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -15362,6 +15628,7 @@
       "sourceIds": [
         "formal-power-series-definition-5-7-trigonometric-functions"
       ],
+      "parentResultIds": [],
       "title": "Trigonometric Functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -15425,6 +15692,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-13-basic-trigonometic-identities"
       ],
+      "parentResultIds": [],
       "title": "Basic Trigonometic Identities",
       "kind": "Lemma",
       "cardType": "statement",
@@ -15489,6 +15757,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-13-basic-trigonometic-identities"
       ],
+      "parentResultIds": [],
       "title": "Basic Trigonometic Identities",
       "kind": "Lemma",
       "cardType": "proof",
@@ -15554,6 +15823,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-14-periodicty-of-trigonometric-function"
       ],
+      "parentResultIds": [],
       "title": "Periodicty of Trigonometric Function",
       "kind": "Proposition",
       "cardType": "statement",
@@ -15618,6 +15888,7 @@
       "sourceIds": [
         "formal-power-series-proposition-5-14-periodicty-of-trigonometric-function"
       ],
+      "parentResultIds": [],
       "title": "Periodicty of Trigonometric Function",
       "kind": "Proposition",
       "cardType": "proof",
@@ -15683,6 +15954,9 @@
       "sourceIds": [
         "formal-power-series-corollary-5-14-1-periodicity-identities"
       ],
+      "parentResultIds": [
+        "formal-power-series-proposition-5-14-periodicty-of-trigonometric-function"
+      ],
       "title": "Periodicity Identities",
       "kind": "Corollary",
       "cardType": "statement",
@@ -15746,6 +16020,9 @@
       "sourceId": "formal-power-series-corollary-5-14-1-periodicity-identities",
       "sourceIds": [
         "formal-power-series-corollary-5-14-1-periodicity-identities"
+      ],
+      "parentResultIds": [
+        "formal-power-series-proposition-5-14-periodicty-of-trigonometric-function"
       ],
       "title": "Periodicity Identities",
       "kind": "Corollary",
@@ -15812,6 +16089,9 @@
       "sourceIds": [
         "formal-power-series-corollary-5-14-2-periodicity"
       ],
+      "parentResultIds": [
+        "formal-power-series-corollary-5-14-1-periodicity-identities"
+      ],
       "title": "Corollary about Power Series",
       "kind": "Corollary",
       "cardType": "statement",
@@ -15875,6 +16155,9 @@
       "sourceId": "formal-power-series-corollary-5-14-2-periodicity",
       "sourceIds": [
         "formal-power-series-corollary-5-14-2-periodicity"
+      ],
+      "parentResultIds": [
+        "formal-power-series-corollary-5-14-1-periodicity-identities"
       ],
       "title": "Corollary about Power Series",
       "kind": "Corollary",
@@ -15941,6 +16224,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-15-periodicity"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "statement",
@@ -16005,6 +16289,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-15-periodicity"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Power Series",
       "kind": "Lemma",
       "cardType": "proof",
@@ -16070,6 +16355,7 @@
       "sourceIds": [
         "formal-power-series-definition-5-8-hyperbolic-sine-and-cosine"
       ],
+      "parentResultIds": [],
       "title": "Hyperbolic Sine and Cosine",
       "kind": "Definition",
       "cardType": "statement",
@@ -16133,6 +16419,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-16-identities-for-hyperbolic-functions"
       ],
+      "parentResultIds": [],
       "title": "Identities for Hyperbolic Functions",
       "kind": "Lemma",
       "cardType": "statement",
@@ -16197,6 +16484,7 @@
       "sourceIds": [
         "formal-power-series-lemma-5-16-identities-for-hyperbolic-functions"
       ],
+      "parentResultIds": [],
       "title": "Identities for Hyperbolic Functions",
       "kind": "Lemma",
       "cardType": "proof",
@@ -16262,6 +16550,7 @@
       "sourceIds": [
         "example-analysis-i-3"
       ],
+      "parentResultIds": [],
       "title": "Limit Laws and Properties",
       "kind": "Example",
       "cardType": "statement",
@@ -16324,6 +16613,7 @@
       "sourceIds": [
         "example-analysis-i-3"
       ],
+      "parentResultIds": [],
       "title": "Limit Laws and Properties",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16386,6 +16676,7 @@
       "sourceIds": [
         "example-analysis-i-4"
       ],
+      "parentResultIds": [],
       "title": "Monotone Sequences",
       "kind": "Example",
       "cardType": "statement",
@@ -16448,6 +16739,7 @@
       "sourceIds": [
         "example-analysis-i-4"
       ],
+      "parentResultIds": [],
       "title": "Monotone Sequences",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16510,6 +16802,7 @@
       "sourceIds": [
         "example-analysis-i-6"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Sequences",
       "kind": "Example",
       "cardType": "statement",
@@ -16572,6 +16865,7 @@
       "sourceIds": [
         "example-analysis-i-6"
       ],
+      "parentResultIds": [],
       "title": "Cauchy Sequences",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16634,6 +16928,7 @@
       "sourceIds": [
         "example-analysis-i-11"
       ],
+      "parentResultIds": [],
       "title": "Limits of Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -16698,6 +16993,7 @@
       "sourceIds": [
         "example-analysis-i-12"
       ],
+      "parentResultIds": [],
       "title": "Accumulation Points",
       "kind": "Example",
       "cardType": "statement",
@@ -16762,6 +17058,7 @@
       "sourceIds": [
         "example-analysis-i-14"
       ],
+      "parentResultIds": [],
       "title": "Limit Properties",
       "kind": "Example",
       "cardType": "statement",
@@ -16826,6 +17123,7 @@
       "sourceIds": [
         "example-analysis-i-17"
       ],
+      "parentResultIds": [],
       "title": "Sequential Continuity",
       "kind": "Example",
       "cardType": "statement",
@@ -16878,6 +17176,7 @@
       "sourceIds": [
         "example-analysis-i-18"
       ],
+      "parentResultIds": [],
       "title": "Continuity Properties",
       "kind": "Example",
       "cardType": "statement",
@@ -16942,6 +17241,7 @@
       "sourceIds": [
         "example-analysis-i-26"
       ],
+      "parentResultIds": [],
       "title": "Basics",
       "kind": "Example",
       "cardType": "statement",
@@ -16987,6 +17287,7 @@
       "sourceIds": [
         "example-analysis-i-27"
       ],
+      "parentResultIds": [],
       "title": "Defining the Integral",
       "kind": "Example",
       "cardType": "statement",
@@ -17051,6 +17352,7 @@
       "sourceIds": [
         "example-analysis-i-28"
       ],
+      "parentResultIds": [],
       "title": "Properties of Partitions",
       "kind": "Example",
       "cardType": "statement",
@@ -17115,6 +17417,7 @@
       "sourceIds": [
         "example-analysis-i-29"
       ],
+      "parentResultIds": [],
       "title": "Integrability of General Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -17179,6 +17482,7 @@
       "sourceIds": [
         "example-analysis-i-30"
       ],
+      "parentResultIds": [],
       "title": "Integrability Criterion",
       "kind": "Example",
       "cardType": "statement",
@@ -17237,6 +17541,7 @@
       "sourceIds": [
         "example-analysis-i-31"
       ],
+      "parentResultIds": [],
       "title": "Monotone Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -17301,6 +17606,7 @@
       "sourceIds": [
         "example-analysis-i-34"
       ],
+      "parentResultIds": [],
       "title": "Thomae Function and Discontinuities",
       "kind": "Example",
       "cardType": "statement",
@@ -17365,6 +17671,7 @@
       "sourceIds": [
         "example-analysis-i-37"
       ],
+      "parentResultIds": [],
       "title": "Properties of Upper and Lower Sums",
       "kind": "Example",
       "cardType": "statement",
@@ -17429,6 +17736,7 @@
       "sourceIds": [
         "example-analysis-i-38"
       ],
+      "parentResultIds": [],
       "title": "Properties of Integrals",
       "kind": "Example",
       "cardType": "statement",
@@ -17493,6 +17801,7 @@
       "sourceIds": [
         "example-analysis-i-39"
       ],
+      "parentResultIds": [],
       "title": "Integration and Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -17545,6 +17854,7 @@
       "sourceIds": [
         "example-analysis-i-43"
       ],
+      "parentResultIds": [],
       "title": "Improper Integrals",
       "kind": "Example",
       "cardType": "statement",
@@ -17609,6 +17919,7 @@
       "sourceIds": [
         "example-analysis-i-44"
       ],
+      "parentResultIds": [],
       "title": "Unbounded Domains",
       "kind": "Example",
       "cardType": "statement",
@@ -17673,6 +17984,7 @@
       "sourceIds": [
         "example-analysis-i-48"
       ],
+      "parentResultIds": [],
       "title": "Basics of Power Series",
       "kind": "Example",
       "cardType": "statement",
@@ -17737,6 +18049,7 @@
       "sourceIds": [
         "example-analysis-i-50"
       ],
+      "parentResultIds": [],
       "title": "Radius of Convergence",
       "kind": "Example",
       "cardType": "statement",
@@ -17801,6 +18114,7 @@
       "sourceIds": [
         "example-analysis-i-52"
       ],
+      "parentResultIds": [],
       "title": "Exponential Function",
       "kind": "Example",
       "cardType": "statement",
@@ -17865,6 +18179,7 @@
       "sourceIds": [
         "example-analysis-i-55"
       ],
+      "parentResultIds": [],
       "title": "Periodicity",
       "kind": "Example",
       "cardType": "statement",
@@ -17910,6 +18225,7 @@
       "sourceIds": [
         "example-analysis-i-55"
       ],
+      "parentResultIds": [],
       "title": "Periodicity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -17955,6 +18271,7 @@
       "sourceIds": [
         "example-analysis-i-56"
       ],
+      "parentResultIds": [],
       "title": "Hyperbolic Trigonometric Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -18019,6 +18336,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-1-limit-laws-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Example about Limit Laws and Properties",
       "kind": "Example",
       "cardType": "statement",
@@ -18081,6 +18399,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-1-limit-laws-and-properties"
       ],
+      "parentResultIds": [],
       "title": "Example about Limit Laws and Properties",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18143,6 +18462,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-3-examples-of-series"
       ],
+      "parentResultIds": [],
       "title": "Examples of Series",
       "kind": "Example",
       "cardType": "statement",
@@ -18205,6 +18525,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-3-examples-of-series"
       ],
+      "parentResultIds": [],
       "title": "Examples of Series",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18267,6 +18588,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-4-convergence-tests"
       ],
+      "parentResultIds": [],
       "title": "Example about Convergence Tests",
       "kind": "Example",
       "cardType": "statement",
@@ -18329,6 +18651,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-5-convergence-tests"
       ],
+      "parentResultIds": [],
       "title": "Example about Convergence Tests",
       "kind": "Example",
       "cardType": "statement",
@@ -18391,6 +18714,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-6-convergence-tests"
       ],
+      "parentResultIds": [],
       "title": "Example about Convergence Tests",
       "kind": "Example",
       "cardType": "statement",
@@ -18453,6 +18777,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-6-convergence-tests"
       ],
+      "parentResultIds": [],
       "title": "Example about Convergence Tests",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18515,6 +18840,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-7-convergence-tests"
       ],
+      "parentResultIds": [],
       "title": "Example about Convergence Tests",
       "kind": "Example",
       "cardType": "statement",
@@ -18577,6 +18903,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-8-absolute-convergence"
       ],
+      "parentResultIds": [],
       "title": "Example about Absolute Convergence",
       "kind": "Example",
       "cardType": "statement",
@@ -18639,6 +18966,7 @@
       "sourceIds": [
         "formal-numerical-sequences-and-series-example-1-9-rearranging-a-conditionally-convergent-series"
       ],
+      "parentResultIds": [],
       "title": "Rearranging a conditionally convergent series",
       "kind": "Example",
       "cardType": "statement",
@@ -18701,6 +19029,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-example-2-1-accumulation-points"
       ],
+      "parentResultIds": [],
       "title": "Example about Accumulation Points",
       "kind": "Example",
       "cardType": "statement",
@@ -18765,6 +19094,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-example-2-3-limit-properties"
       ],
+      "parentResultIds": [],
       "title": "Example about Limit Properties",
       "kind": "Example",
       "cardType": "statement",
@@ -18829,6 +19159,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-example-2-4-continuity-definition"
       ],
+      "parentResultIds": [],
       "title": "Example about Continuity Definition",
       "kind": "Example",
       "cardType": "statement",
@@ -18893,6 +19224,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-example-2-5-using-sequential-continuity"
       ],
+      "parentResultIds": [],
       "title": "Using Sequential Continuity",
       "kind": "Example",
       "cardType": "statement",
@@ -18957,6 +19289,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-example-2-6-continuity-properties"
       ],
+      "parentResultIds": [],
       "title": "Example about Continuity Properties",
       "kind": "Example",
       "cardType": "statement",
@@ -19021,6 +19354,7 @@
       "sourceIds": [
         "formal-continuity-of-functions-example-2-8-n-th-roots"
       ],
+      "parentResultIds": [],
       "title": "n-th Roots",
       "kind": "Example",
       "cardType": "statement",
@@ -19085,6 +19419,7 @@
       "sourceIds": [
         "formal-differentiation-example-3-1-definition-of-differentiability"
       ],
+      "parentResultIds": [],
       "title": "Example about Definition of Differentiability",
       "kind": "Example",
       "cardType": "statement",
@@ -19149,6 +19484,7 @@
       "sourceIds": [
         "formal-differentiation-example-3-1-definition-of-differentiability"
       ],
+      "parentResultIds": [],
       "title": "Example about Definition of Differentiability",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19213,6 +19549,7 @@
       "sourceIds": [
         "formal-differentiation-example-3-2-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Rules for Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -19277,6 +19614,7 @@
       "sourceIds": [
         "formal-differentiation-example-3-3-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Rules for Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -19341,6 +19679,7 @@
       "sourceIds": [
         "formal-differentiation-example-3-3-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Rules for Differentiation",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19405,6 +19744,7 @@
       "sourceIds": [
         "formal-differentiation-example-3-4-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Rules for Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -19469,6 +19809,7 @@
       "sourceIds": [
         "formal-differentiation-example-3-5-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Rules for Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -19533,6 +19874,7 @@
       "sourceIds": [
         "formal-differentiation-example-3-6-lagrange-vs-cauchy-remainder"
       ],
+      "parentResultIds": [],
       "title": "Lagrange vs Cauchy Remainder",
       "kind": "Example",
       "cardType": "statement",
@@ -19597,6 +19939,7 @@
       "sourceIds": [
         "formal-differentiation-example-3-6-lagrange-vs-cauchy-remainder"
       ],
+      "parentResultIds": [],
       "title": "Lagrange vs Cauchy Remainder",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19661,6 +20004,7 @@
       "sourceIds": [
         "formal-integration-example-4-1-defining-the-integral"
       ],
+      "parentResultIds": [],
       "title": "Example about Defining the Integral",
       "kind": "Example",
       "cardType": "statement",
@@ -19725,6 +20069,7 @@
       "sourceIds": [
         "formal-integration-example-4-2-properties-of-partitions"
       ],
+      "parentResultIds": [],
       "title": "Example about Properties of Partitions",
       "kind": "Example",
       "cardType": "statement",
@@ -19789,6 +20134,7 @@
       "sourceIds": [
         "formal-integration-example-4-3-examples-of-integrable-functions"
       ],
+      "parentResultIds": [],
       "title": "Examples of Integrable Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -19853,6 +20199,7 @@
       "sourceIds": [
         "formal-integration-example-4-4-thomae-function-popcorn-function"
       ],
+      "parentResultIds": [],
       "title": "Thomae Function/Popcorn Function",
       "kind": "Example",
       "cardType": "statement",
@@ -19917,6 +20264,7 @@
       "sourceIds": [
         "formal-integration-example-4-5-fundamental-theorem-of-calculus"
       ],
+      "parentResultIds": [],
       "title": "Example about Fundamental Theorem of Calculus",
       "kind": "Example",
       "cardType": "statement",
@@ -19981,6 +20329,7 @@
       "sourceIds": [
         "formal-integration-example-4-6-convergence-tests-for-improper-integrals"
       ],
+      "parentResultIds": [],
       "title": "Example about Convergence Tests for Improper Integrals",
       "kind": "Example",
       "cardType": "statement",
@@ -20045,6 +20394,7 @@
       "sourceIds": [
         "formal-integration-example-4-7-convergence-tests-for-improper-integrals"
       ],
+      "parentResultIds": [],
       "title": "Example about Convergence Tests for Improper Integrals",
       "kind": "Example",
       "cardType": "statement",
@@ -20109,6 +20459,7 @@
       "sourceIds": [
         "formal-integration-example-4-8-unbounded-images"
       ],
+      "parentResultIds": [],
       "title": "Example about Unbounded Images",
       "kind": "Example",
       "cardType": "statement",
@@ -20173,6 +20524,7 @@
       "sourceIds": [
         "formal-integration-example-4-9-unbounded-images"
       ],
+      "parentResultIds": [],
       "title": "Example about Unbounded Images",
       "kind": "Example",
       "cardType": "statement",
@@ -20237,6 +20589,7 @@
       "sourceIds": [
         "formal-power-series-example-5-1-series-and-sequences-of-functions"
       ],
+      "parentResultIds": [],
       "title": "Example about Series and Sequences of Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -20301,6 +20654,7 @@
       "sourceIds": [
         "formal-power-series-example-5-2-taylor-series"
       ],
+      "parentResultIds": [],
       "title": "Taylor Series",
       "kind": "Example",
       "cardType": "statement",
@@ -20365,6 +20719,7 @@
       "sourceIds": [
         "formal-power-series-example-5-3-radius-of-convergence"
       ],
+      "parentResultIds": [],
       "title": "Example about Radius of Convergence",
       "kind": "Example",
       "cardType": "statement",
@@ -20429,6 +20784,7 @@
       "sourceIds": [
         "formal-power-series-example-5-3-radius-of-convergence"
       ],
+      "parentResultIds": [],
       "title": "Example about Radius of Convergence",
       "kind": "Example",
       "cardType": "counterexample",
@@ -20493,6 +20849,7 @@
       "sourceIds": [
         "formal-power-series-example-5-4-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Example about Term by Term Operations",
       "kind": "Example",
       "cardType": "statement",
@@ -20557,6 +20914,7 @@
       "sourceIds": [
         "formal-power-series-example-5-4-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Example about Term by Term Operations",
       "kind": "Example",
       "cardType": "counterexample",
@@ -20621,6 +20979,7 @@
       "sourceIds": [
         "formal-power-series-example-5-5-term-by-term-operations"
       ],
+      "parentResultIds": [],
       "title": "Example about Term by Term Operations",
       "kind": "Example",
       "cardType": "statement",
@@ -20685,6 +21044,7 @@
       "sourceIds": [
         "method-analysis-i-9"
       ],
+      "parentResultIds": [],
       "title": "Convergence Tests",
       "kind": "Method",
       "cardType": "statement",
@@ -20747,6 +21107,7 @@
       "sourceIds": [
         "method-analysis-i-10"
       ],
+      "parentResultIds": [],
       "title": "Absolute Convergence",
       "kind": "Method",
       "cardType": "statement",
@@ -20809,6 +21170,7 @@
       "sourceIds": [
         "method-analysis-i-23"
       ],
+      "parentResultIds": [],
       "title": "Rules for Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -20854,6 +21216,7 @@
       "sourceIds": [
         "method-analysis-i-46"
       ],
+      "parentResultIds": [],
       "title": "Unbounded Images",
       "kind": "Method",
       "cardType": "statement",
@@ -20918,6 +21281,7 @@
       "sourceIds": [
         "method-analysis-i-51"
       ],
+      "parentResultIds": [],
       "title": "Term by Term Operations",
       "kind": "Method",
       "cardType": "statement",

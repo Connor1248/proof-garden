@@ -9,6 +9,7 @@
       "sourceIds": [
         "note-background-material-definition-1-trigonometric-and-hyperbolic-functions"
       ],
+      "parentResultIds": [],
       "title": "Definition about Trigonometric and hyperbolic functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -70,6 +71,7 @@
       "sourceIds": [
         "note-background-material-definition-2-calculus-of-real-functions-in-more-than-one-variables"
       ],
+      "parentResultIds": [],
       "title": "Definition about Calculus of real functions in more than one variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -131,6 +133,7 @@
       "sourceIds": [
         "note-background-material-definition-3-calculus-of-real-functions-in-more-than-one-variables"
       ],
+      "parentResultIds": [],
       "title": "Definition about Calculus of real functions in more than one variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -192,6 +195,7 @@
       "sourceIds": [
         "note-background-material-definition-4-calculus-of-real-functions-in-more-than-one-variables"
       ],
+      "parentResultIds": [],
       "title": "Definition about Calculus of real functions in more than one variables",
       "kind": "Definition",
       "cardType": "statement",
@@ -253,6 +257,7 @@
       "sourceIds": [
         "note-analytic-functions-definition-6-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Definition about Complex differentiation and analytic functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -316,6 +321,7 @@
       "sourceIds": [
         "note-analytic-functions-remark-7-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Remark about Complex differentiation and analytic functions",
       "kind": "Remark",
       "cardType": "statement",
@@ -380,6 +386,7 @@
       "sourceIds": [
         "note-analytic-functions-definition-8-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Definition about Complex differentiation and analytic functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -443,6 +450,7 @@
       "sourceIds": [
         "note-analytic-functions-definition-9-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Definition about Complex differentiation and analytic functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -506,6 +514,7 @@
       "sourceIds": [
         "note-analytic-functions-remark-10-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Remark about Complex differentiation and analytic functions",
       "kind": "Remark",
       "cardType": "statement",
@@ -570,6 +579,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-11-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Complex differentiation and analytic functions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -634,6 +644,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-11-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Complex differentiation and analytic functions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -699,6 +710,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-12-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Complex differentiation and analytic functions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -763,6 +775,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-12-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Complex differentiation and analytic functions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -828,6 +841,7 @@
       "sourceIds": [
         "note-analytic-functions-theorem-13-product-rule"
       ],
+      "parentResultIds": [],
       "title": "Product rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -892,6 +906,7 @@
       "sourceIds": [
         "note-analytic-functions-theorem-13-product-rule"
       ],
+      "parentResultIds": [],
       "title": "Product rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -957,6 +972,7 @@
       "sourceIds": [
         "note-analytic-functions-theorem-14-chain-rule"
       ],
+      "parentResultIds": [],
       "title": "Chain rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1021,6 +1037,7 @@
       "sourceIds": [
         "note-analytic-functions-theorem-14-chain-rule"
       ],
+      "parentResultIds": [],
       "title": "Chain rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1086,6 +1103,7 @@
       "sourceIds": [
         "note-analytic-functions-definition-18-single-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Definition about Single branch cuts",
       "kind": "Definition",
       "cardType": "statement",
@@ -1149,6 +1167,7 @@
       "sourceIds": [
         "note-analytic-functions-definition-19-single-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Definition about Single branch cuts",
       "kind": "Definition",
       "cardType": "statement",
@@ -1212,6 +1231,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-21-single-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Single branch cuts",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1276,6 +1296,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-21-single-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Single branch cuts",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1341,6 +1362,7 @@
       "sourceIds": [
         "note-analytic-functions-definition-23-single-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Definition about Single branch cuts",
       "kind": "Definition",
       "cardType": "statement",
@@ -1404,6 +1426,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-27-m-bius-maps"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Möbius maps",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1468,6 +1491,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-27-m-bius-maps"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Möbius maps",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1533,6 +1557,7 @@
       "sourceIds": [
         "note-analytic-functions-remark-28-m-bius-maps"
       ],
+      "parentResultIds": [],
       "title": "Remark about Möbius maps",
       "kind": "Remark",
       "cardType": "statement",
@@ -1597,6 +1622,7 @@
       "sourceIds": [
         "note-analytic-functions-definition-29-m-bius-maps"
       ],
+      "parentResultIds": [],
       "title": "Definition about Möbius maps",
       "kind": "Definition",
       "cardType": "statement",
@@ -1660,6 +1686,7 @@
       "sourceIds": [
         "note-analytic-functions-remark-30-m-bius-maps"
       ],
+      "parentResultIds": [],
       "title": "Remark about Möbius maps",
       "kind": "Remark",
       "cardType": "statement",
@@ -1724,6 +1751,7 @@
       "sourceIds": [
         "note-analytic-functions-definition-31-simple-operations-in-complex-plane"
       ],
+      "parentResultIds": [],
       "title": "Definition about Simple operations in complex plane",
       "kind": "Definition",
       "cardType": "statement",
@@ -1787,6 +1815,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-32-simple-operations-in-complex-plane"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Simple operations in complex plane",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1851,6 +1880,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-32-simple-operations-in-complex-plane"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Simple operations in complex plane",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1916,6 +1946,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-33-simple-operations-in-complex-plane"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Simple operations in complex plane",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1980,6 +2011,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-33-simple-operations-in-complex-plane"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Simple operations in complex plane",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2045,6 +2077,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-34-simple-operations-in-complex-plane"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Simple operations in complex plane",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2109,6 +2142,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-34-simple-operations-in-complex-plane"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Simple operations in complex plane",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2174,6 +2208,7 @@
       "sourceIds": [
         "note-analytic-functions-definition-36-conformal-maps"
       ],
+      "parentResultIds": [],
       "title": "Definition about Conformal maps",
       "kind": "Definition",
       "cardType": "statement",
@@ -2237,6 +2272,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-37-conformal-maps"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Conformal maps",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2301,6 +2337,7 @@
       "sourceIds": [
         "note-analytic-functions-proposition-37-conformal-maps"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Conformal maps",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2366,6 +2403,7 @@
       "sourceIds": [
         "note-analytic-functions-remark-38-conformal-maps"
       ],
+      "parentResultIds": [],
       "title": "Remark about Conformal maps",
       "kind": "Remark",
       "cardType": "statement",
@@ -2430,6 +2468,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-definition-42-contours-and-integrals"
       ],
+      "parentResultIds": [],
       "title": "Definition about Contours and integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -2493,6 +2532,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-remark-43-contours-and-integrals"
       ],
+      "parentResultIds": [],
       "title": "Remark about Contours and integrals",
       "kind": "Remark",
       "cardType": "statement",
@@ -2557,6 +2597,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-definition-44-contours-and-integrals"
       ],
+      "parentResultIds": [],
       "title": "Definition about Contours and integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -2620,6 +2661,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-definition-45-contours-and-integrals"
       ],
+      "parentResultIds": [],
       "title": "Definition about Contours and integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -2683,6 +2725,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-definition-46-contours-and-integrals"
       ],
+      "parentResultIds": [],
       "title": "Definition about Contours and integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -2746,6 +2789,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-definition-47-contours-and-integrals"
       ],
+      "parentResultIds": [],
       "title": "Definition about Contours and integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -2809,6 +2853,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-proposition-49-rules-of-integration-without-proof"
       ],
+      "parentResultIds": [],
       "title": "Rules of integration (without proof",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2873,6 +2918,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-proposition-49-rules-of-integration-without-proof"
       ],
+      "parentResultIds": [],
       "title": "Rules of integration (without proof",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2938,6 +2984,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-definition-50-contours-and-integrals"
       ],
+      "parentResultIds": [],
       "title": "Definition about Contours and integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -3001,6 +3048,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-theorem-51-cauchy-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cauchy’s theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3065,6 +3113,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-theorem-51-cauchy-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cauchy’s theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3130,6 +3179,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-proposition-52-deforming-contours"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Deforming contours",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3182,6 +3232,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-proposition-52-deforming-contours"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Deforming contours",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3235,6 +3286,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-remark-53-deforming-contours"
       ],
+      "parentResultIds": [],
       "title": "Remark about Deforming contours",
       "kind": "Remark",
       "cardType": "statement",
@@ -3299,6 +3351,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-theorem-54-cauchy-s-integral-formula"
       ],
+      "parentResultIds": [],
       "title": "Cauchy’s integral formula",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3363,6 +3416,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-theorem-54-cauchy-s-integral-formula"
       ],
+      "parentResultIds": [],
       "title": "Cauchy’s integral formula",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3428,6 +3482,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-remark-55-cauchy-s-integral-formula"
       ],
+      "parentResultIds": [],
       "title": "Remark about Cauchy's integral formula",
       "kind": "Remark",
       "cardType": "statement",
@@ -3492,6 +3547,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-theorem-56-liouville-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Liouville’s theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3556,6 +3612,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-theorem-56-liouville-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Liouville’s theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3621,6 +3678,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-proposition-57-taylor-series-and-laurent-series"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Taylor series and Laurent series",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3685,6 +3743,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-proposition-57-taylor-series-and-laurent-series"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Taylor series and Laurent series",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3750,6 +3809,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-remark-58-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Remark about Zeros and singularities",
       "kind": "Remark",
       "cardType": "statement",
@@ -3814,6 +3874,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-theorem-60-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Zeros and singularities",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3878,6 +3939,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-theorem-60-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Zeros and singularities",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3943,6 +4005,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-definition-61-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Definition about Zeros and singularities",
       "kind": "Definition",
       "cardType": "statement",
@@ -4006,6 +4069,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-definition-63-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Definition about Zeros and singularities",
       "kind": "Definition",
       "cardType": "statement",
@@ -4069,6 +4133,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-proposition-66-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Zeros and singularities",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4133,6 +4198,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-proposition-66-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Zeros and singularities",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4198,6 +4264,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-definition-67-residues"
       ],
+      "parentResultIds": [],
       "title": "Definition about Residues",
       "kind": "Definition",
       "cardType": "statement",
@@ -4261,6 +4328,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-proposition-68-residues"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Residues",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4325,6 +4393,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-proposition-68-residues"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Residues",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4390,6 +4459,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-theorem-70-residues"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Residues",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4454,6 +4524,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-theorem-70-residues"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Residues",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4519,6 +4590,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-theorem-71-integrals-along-the-real-axis"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Integrals along the real axis",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4583,6 +4655,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-theorem-71-integrals-along-the-real-axis"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Integrals along the real axis",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4648,6 +4721,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-theorem-77-rectangular-contours"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Rectangular contours",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4712,6 +4786,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-theorem-77-rectangular-contours"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Rectangular contours",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4777,6 +4852,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-lemma-79-jordan-s-lemma"
       ],
+      "parentResultIds": [],
       "title": "Jordan’s Lemma",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4841,6 +4917,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-lemma-79-jordan-s-lemma"
       ],
+      "parentResultIds": [],
       "title": "Jordan’s Lemma",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4906,6 +4983,7 @@
       "sourceIds": [
         "note-transform-theory-definition-81-fourier-transforms"
       ],
+      "parentResultIds": [],
       "title": "Definition about Fourier transforms",
       "kind": "Definition",
       "cardType": "statement",
@@ -4969,6 +5047,7 @@
       "sourceIds": [
         "note-transform-theory-remark-82-fourier-transforms"
       ],
+      "parentResultIds": [],
       "title": "Remark about Fourier transforms",
       "kind": "Remark",
       "cardType": "statement",
@@ -5033,6 +5112,7 @@
       "sourceIds": [
         "note-transform-theory-definition-83-fourier-transforms"
       ],
+      "parentResultIds": [],
       "title": "Definition about Fourier transforms",
       "kind": "Definition",
       "cardType": "statement",
@@ -5096,6 +5176,7 @@
       "sourceIds": [
         "note-transform-theory-definition-85-definition-of-the-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Definition about Definition of the Laplace transform",
       "kind": "Definition",
       "cardType": "statement",
@@ -5159,6 +5240,7 @@
       "sourceIds": [
         "note-transform-theory-definition-86-definition-of-the-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Definition about Definition of the Laplace transform",
       "kind": "Definition",
       "cardType": "statement",
@@ -5222,6 +5304,7 @@
       "sourceIds": [
         "note-transform-theory-remark-87-definition-of-the-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Remark about Definition of the Laplace transform",
       "kind": "Remark",
       "cardType": "statement",
@@ -5286,6 +5369,7 @@
       "sourceIds": [
         "note-transform-theory-proposition-91-the-inverse-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The inverse Laplace transform",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5350,6 +5434,7 @@
       "sourceIds": [
         "note-transform-theory-proposition-91-the-inverse-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The inverse Laplace transform",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5415,6 +5500,7 @@
       "sourceIds": [
         "note-transform-theory-proposition-92-the-inverse-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The inverse Laplace transform",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5479,6 +5565,7 @@
       "sourceIds": [
         "note-transform-theory-proposition-92-the-inverse-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The inverse Laplace transform",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5544,6 +5631,7 @@
       "sourceIds": [
         "note-transform-theory-definition-95-the-convolution-theorem-for-laplace-transforms"
       ],
+      "parentResultIds": [],
       "title": "Definition about The convolution theorem for Laplace transforms",
       "kind": "Definition",
       "cardType": "statement",
@@ -5607,6 +5695,7 @@
       "sourceIds": [
         "note-transform-theory-theorem-96-the-convolution-theorem-for-laplace-transforms"
       ],
+      "parentResultIds": [],
       "title": "Theorem about The convolution theorem for Laplace transforms",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5671,6 +5760,7 @@
       "sourceIds": [
         "note-transform-theory-theorem-96-the-convolution-theorem-for-laplace-transforms"
       ],
+      "parentResultIds": [],
       "title": "Theorem about The convolution theorem for Laplace transforms",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5736,6 +5826,7 @@
       "sourceIds": [
         "note-background-material-example-5-calculus-of-real-functions-in-more-than-one-variables"
       ],
+      "parentResultIds": [],
       "title": "Example about Calculus of real functions in more than one variables",
       "kind": "Example",
       "cardType": "statement",
@@ -5798,6 +5889,7 @@
       "sourceIds": [
         "note-analytic-functions-example-15-complex-differentiation-and-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "Example about Complex differentiation and analytic functions",
       "kind": "Example",
       "cardType": "statement",
@@ -5862,6 +5954,7 @@
       "sourceIds": [
         "note-analytic-functions-example-16-of-non-analytic-functions"
       ],
+      "parentResultIds": [],
       "title": "of non-analytic functions",
       "kind": "Example",
       "cardType": "statement",
@@ -5926,6 +6019,7 @@
       "sourceIds": [
         "note-analytic-functions-example-17-continued"
       ],
+      "parentResultIds": [],
       "title": "continued",
       "kind": "Example",
       "cardType": "statement",
@@ -5990,6 +6084,7 @@
       "sourceIds": [
         "note-analytic-functions-example-20-single-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Example about Single branch cuts",
       "kind": "Example",
       "cardType": "statement",
@@ -6054,6 +6149,7 @@
       "sourceIds": [
         "note-analytic-functions-example-22-single-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Example about Single branch cuts",
       "kind": "Example",
       "cardType": "statement",
@@ -6118,6 +6214,7 @@
       "sourceIds": [
         "note-analytic-functions-example-24-single-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Example about Single branch cuts",
       "kind": "Example",
       "cardType": "statement",
@@ -6182,6 +6279,7 @@
       "sourceIds": [
         "note-analytic-functions-example-24-single-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Example about Single branch cuts",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6246,6 +6344,7 @@
       "sourceIds": [
         "note-analytic-functions-example-25-multiple-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Example about Multiple branch cuts",
       "kind": "Example",
       "cardType": "statement",
@@ -6310,6 +6409,7 @@
       "sourceIds": [
         "note-analytic-functions-example-25-multiple-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Example about Multiple branch cuts",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6374,6 +6474,7 @@
       "sourceIds": [
         "note-analytic-functions-example-26-multiple-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Example about Multiple branch cuts",
       "kind": "Example",
       "cardType": "statement",
@@ -6438,6 +6539,7 @@
       "sourceIds": [
         "note-analytic-functions-example-26-multiple-branch-cuts"
       ],
+      "parentResultIds": [],
       "title": "Example about Multiple branch cuts",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6502,6 +6604,7 @@
       "sourceIds": [
         "note-analytic-functions-example-35-simple-operations-in-complex-plane"
       ],
+      "parentResultIds": [],
       "title": "Example about Simple operations in complex plane",
       "kind": "Example",
       "cardType": "statement",
@@ -6566,6 +6669,7 @@
       "sourceIds": [
         "note-analytic-functions-example-39-conformal-maps"
       ],
+      "parentResultIds": [],
       "title": "Example about Conformal maps",
       "kind": "Example",
       "cardType": "statement",
@@ -6630,6 +6734,7 @@
       "sourceIds": [
         "note-analytic-functions-example-40-continued"
       ],
+      "parentResultIds": [],
       "title": "continued",
       "kind": "Example",
       "cardType": "statement",
@@ -6694,6 +6799,7 @@
       "sourceIds": [
         "note-analytic-functions-example-41-laplace-s-equation-and-conformal-maps"
       ],
+      "parentResultIds": [],
       "title": "Example about Laplace's equation and conformal maps",
       "kind": "Example",
       "cardType": "statement",
@@ -6758,6 +6864,7 @@
       "sourceIds": [
         "note-contour-integration-and-cauchy-s-theorem-example-48-contours-and-integrals"
       ],
+      "parentResultIds": [],
       "title": "Example about Contours and integrals",
       "kind": "Example",
       "cardType": "statement",
@@ -6822,6 +6929,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-example-59-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Example about Zeros and singularities",
       "kind": "Example",
       "cardType": "statement",
@@ -6886,6 +6994,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-example-62-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Example about Zeros and singularities",
       "kind": "Example",
       "cardType": "statement",
@@ -6950,6 +7059,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-example-64-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Example about Zeros and singularities",
       "kind": "Example",
       "cardType": "statement",
@@ -7014,6 +7124,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-example-65-zeros-and-singularities"
       ],
+      "parentResultIds": [],
       "title": "Example about Zeros and singularities",
       "kind": "Example",
       "cardType": "statement",
@@ -7078,6 +7189,7 @@
       "sourceIds": [
         "note-laurent-series-and-singularities-example-69-residues"
       ],
+      "parentResultIds": [],
       "title": "Example about Residues",
       "kind": "Example",
       "cardType": "statement",
@@ -7142,6 +7254,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-example-72-integrals-along-the-real-axis"
       ],
+      "parentResultIds": [],
       "title": "Example about Integrals along the real axis",
       "kind": "Example",
       "cardType": "statement",
@@ -7206,6 +7319,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-example-73-integrals-of-trigonometric-functions"
       ],
+      "parentResultIds": [],
       "title": "Example about Integrals of trigonometric functions",
       "kind": "Example",
       "cardType": "statement",
@@ -7270,6 +7384,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-example-74-branch-cuts-and-keyholes-contours"
       ],
+      "parentResultIds": [],
       "title": "Example about Branch cuts and keyholes contours",
       "kind": "Example",
       "cardType": "statement",
@@ -7334,6 +7449,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-example-75-rectangular-contours"
       ],
+      "parentResultIds": [],
       "title": "Example about Rectangular contours",
       "kind": "Example",
       "cardType": "statement",
@@ -7398,6 +7514,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-example-76-rectangular-contours"
       ],
+      "parentResultIds": [],
       "title": "Example about Rectangular contours",
       "kind": "Example",
       "cardType": "statement",
@@ -7462,6 +7579,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-example-78-jordan-s-lemma"
       ],
+      "parentResultIds": [],
       "title": "Example about Jordan's lemma",
       "kind": "Example",
       "cardType": "statement",
@@ -7526,6 +7644,7 @@
       "sourceIds": [
         "note-the-calculus-of-residues-example-80-jordan-s-lemma"
       ],
+      "parentResultIds": [],
       "title": "Example about Jordan's lemma",
       "kind": "Example",
       "cardType": "statement",
@@ -7590,6 +7709,7 @@
       "sourceIds": [
         "note-transform-theory-example-84-fourier-transforms"
       ],
+      "parentResultIds": [],
       "title": "Example about Fourier transforms",
       "kind": "Example",
       "cardType": "statement",
@@ -7654,6 +7774,7 @@
       "sourceIds": [
         "note-transform-theory-example-88-definition-of-the-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Example about Definition of the Laplace transform",
       "kind": "Example",
       "cardType": "statement",
@@ -7718,6 +7839,7 @@
       "sourceIds": [
         "note-transform-theory-example-89-continued"
       ],
+      "parentResultIds": [],
       "title": "Continued",
       "kind": "Example",
       "cardType": "statement",
@@ -7782,6 +7904,7 @@
       "sourceIds": [
         "note-transform-theory-example-90-the-inverse-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Example about The inverse Laplace transform",
       "kind": "Example",
       "cardType": "statement",
@@ -7846,6 +7969,7 @@
       "sourceIds": [
         "note-transform-theory-example-93-the-inverse-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Example about The inverse Laplace transform",
       "kind": "Example",
       "cardType": "statement",
@@ -7910,6 +8034,7 @@
       "sourceIds": [
         "note-transform-theory-example-94-solving-differential-equations-with-laplace-transform"
       ],
+      "parentResultIds": [],
       "title": "Example about Solving differential equations with Laplace transform",
       "kind": "Example",
       "cardType": "statement",
@@ -7974,6 +8099,7 @@
       "sourceIds": [
         "note-transform-theory-example-97-the-convolution-theorem-for-laplace-transforms"
       ],
+      "parentResultIds": [],
       "title": "Example about The convolution theorem for Laplace transforms",
       "kind": "Example",
       "cardType": "statement",
@@ -8038,6 +8164,7 @@
       "sourceIds": [
         "section-background-material-background-material-1"
       ],
+      "parentResultIds": [],
       "title": "Background material",
       "kind": "Example",
       "cardType": "statement",
@@ -8100,6 +8227,7 @@
       "sourceIds": [
         "section-background-material-background-material-1"
       ],
+      "parentResultIds": [],
       "title": "Background material",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8162,6 +8290,7 @@
       "sourceIds": [
         "section-background-material-complex-numbers-2"
       ],
+      "parentResultIds": [],
       "title": "Complex numbers",
       "kind": "Example",
       "cardType": "statement",
@@ -8224,6 +8353,7 @@
       "sourceIds": [
         "section-background-material-complex-numbers-2"
       ],
+      "parentResultIds": [],
       "title": "Complex numbers",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8286,6 +8416,7 @@
       "sourceIds": [
         "section-analytic-functions-the-extended-complex-plane-and-the-riemann-sphere-6"
       ],
+      "parentResultIds": [],
       "title": "The extended complex plane and the Riemann sphere",
       "kind": "Example",
       "cardType": "statement",
@@ -8350,6 +8481,7 @@
       "sourceIds": [
         "section-analytic-functions-harmonic-functions-8"
       ],
+      "parentResultIds": [],
       "title": "Harmonic functions",
       "kind": "Example",
       "cardType": "statement",
@@ -8414,6 +8546,7 @@
       "sourceIds": [
         "section-analytic-functions-harmonic-functions-8"
       ],
+      "parentResultIds": [],
       "title": "Harmonic functions",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8478,6 +8611,7 @@
       "sourceIds": [
         "section-analytic-functions-multi-valued-funtions-and-branch-cuts-9"
       ],
+      "parentResultIds": [],
       "title": "Multi-valued funtions and branch cuts",
       "kind": "Example",
       "cardType": "statement",
@@ -8542,6 +8676,7 @@
       "sourceIds": [
         "section-analytic-functions-multi-valued-funtions-and-branch-cuts-9"
       ],
+      "parentResultIds": [],
       "title": "Multi-valued funtions and branch cuts",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8606,6 +8741,7 @@
       "sourceIds": [
         "section-analytic-functions-conformal-maps-13"
       ],
+      "parentResultIds": [],
       "title": "Conformal maps",
       "kind": "Example",
       "cardType": "statement",
@@ -8670,6 +8806,7 @@
       "sourceIds": [
         "section-contour-integration-and-cauchy-s-theorem-contour-integration-and-cauchy-s-theorem-17"
       ],
+      "parentResultIds": [],
       "title": "Contour integration and Cauchy's theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -8734,6 +8871,7 @@
       "sourceIds": [
         "section-contour-integration-and-cauchy-s-theorem-contour-integration-and-cauchy-s-theorem-17"
       ],
+      "parentResultIds": [],
       "title": "Contour integration and Cauchy's theorem",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8798,6 +8936,7 @@
       "sourceIds": [
         "section-laurent-series-and-singularities-laurent-series-and-singularities-22"
       ],
+      "parentResultIds": [],
       "title": "Laurent series and singularities",
       "kind": "Example",
       "cardType": "statement",
@@ -8862,6 +9001,7 @@
       "sourceIds": [
         "section-the-calculus-of-residues-the-calculus-of-residues-26"
       ],
+      "parentResultIds": [],
       "title": "The calculus of residues",
       "kind": "Example",
       "cardType": "statement",
@@ -8926,6 +9066,7 @@
       "sourceIds": [
         "section-the-calculus-of-residues-the-calculus-of-residues-26"
       ],
+      "parentResultIds": [],
       "title": "The calculus of residues",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8990,6 +9131,7 @@
       "sourceIds": [
         "section-the-calculus-of-residues-the-residue-theorem-27"
       ],
+      "parentResultIds": [],
       "title": "The residue theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -9054,6 +9196,7 @@
       "sourceIds": [
         "section-the-calculus-of-residues-the-residue-theorem-27"
       ],
+      "parentResultIds": [],
       "title": "The residue theorem",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9118,6 +9261,7 @@
       "sourceIds": [
         "section-transform-theory-transform-theory-33"
       ],
+      "parentResultIds": [],
       "title": "Transform theory",
       "kind": "Example",
       "cardType": "statement",
@@ -9182,6 +9326,7 @@
       "sourceIds": [
         "section-transform-theory-transform-theory-33"
       ],
+      "parentResultIds": [],
       "title": "Transform theory",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9246,6 +9391,7 @@
       "sourceIds": [
         "section-transform-theory-laplace-transforms-35"
       ],
+      "parentResultIds": [],
       "title": "Laplace transforms",
       "kind": "Example",
       "cardType": "statement",
@@ -9310,6 +9456,7 @@
       "sourceIds": [
         "section-transform-theory-properties-of-the-laplace-transform-37"
       ],
+      "parentResultIds": [],
       "title": "Properties of the Laplace transform",
       "kind": "Example",
       "cardType": "statement",

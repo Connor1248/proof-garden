@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-numbers-sets-1"
       ],
+      "parentResultIds": [],
       "title": "Foundations of Proof",
       "kind": "Definition",
       "cardType": "statement",
@@ -70,6 +71,7 @@
       "sourceIds": [
         "definition-numbers-sets-2"
       ],
+      "parentResultIds": [],
       "title": "Example Proofs and Non-proofs",
       "kind": "Definition",
       "cardType": "statement",
@@ -131,6 +133,7 @@
       "sourceIds": [
         "definition-numbers-sets-8"
       ],
+      "parentResultIds": [],
       "title": "Sets and Set Operations",
       "kind": "Definition",
       "cardType": "statement",
@@ -194,6 +197,7 @@
       "sourceIds": [
         "definition-numbers-sets-11"
       ],
+      "parentResultIds": [],
       "title": "Function Definition",
       "kind": "Definition",
       "cardType": "statement",
@@ -257,6 +261,7 @@
       "sourceIds": [
         "definition-numbers-sets-12"
       ],
+      "parentResultIds": [],
       "title": "Function Properties",
       "kind": "Definition",
       "cardType": "statement",
@@ -320,6 +325,7 @@
       "sourceIds": [
         "theorem-numbers-sets-18"
       ],
+      "parentResultIds": [],
       "title": "Quotients",
       "kind": "Theorem",
       "cardType": "statement",
@@ -384,6 +390,7 @@
       "sourceIds": [
         "theorem-numbers-sets-18"
       ],
+      "parentResultIds": [],
       "title": "Quotients",
       "kind": "Theorem",
       "cardType": "proof",
@@ -449,6 +456,7 @@
       "sourceIds": [
         "definition-numbers-sets-19"
       ],
+      "parentResultIds": [],
       "title": "Natural Numbers",
       "kind": "Definition",
       "cardType": "statement",
@@ -512,6 +520,7 @@
       "sourceIds": [
         "theorem-numbers-sets-21"
       ],
+      "parentResultIds": [],
       "title": "Counting Sets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -576,6 +585,7 @@
       "sourceIds": [
         "theorem-numbers-sets-21"
       ],
+      "parentResultIds": [],
       "title": "Counting Sets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -641,6 +651,7 @@
       "sourceIds": [
         "theorem-numbers-sets-22"
       ],
+      "parentResultIds": [],
       "title": "Power Sets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -705,6 +716,7 @@
       "sourceIds": [
         "theorem-numbers-sets-22"
       ],
+      "parentResultIds": [],
       "title": "Power Sets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -770,6 +782,7 @@
       "sourceIds": [
         "definition-numbers-sets-23"
       ],
+      "parentResultIds": [],
       "title": "Binomial Coefficients",
       "kind": "Definition",
       "cardType": "statement",
@@ -833,6 +846,7 @@
       "sourceIds": [
         "definition-numbers-sets-25"
       ],
+      "parentResultIds": [],
       "title": "Primes",
       "kind": "Definition",
       "cardType": "statement",
@@ -896,6 +910,7 @@
       "sourceIds": [
         "theorem-numbers-sets-27"
       ],
+      "parentResultIds": [],
       "title": "Fundamental Theorem of Arithmetic",
       "kind": "Theorem",
       "cardType": "statement",
@@ -960,6 +975,7 @@
       "sourceIds": [
         "theorem-numbers-sets-27"
       ],
+      "parentResultIds": [],
       "title": "Fundamental Theorem of Arithmetic",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1025,6 +1041,7 @@
       "sourceIds": [
         "definition-numbers-sets-29"
       ],
+      "parentResultIds": [],
       "title": "Definition about Modular Arithmetic",
       "kind": "Definition",
       "cardType": "statement",
@@ -1088,6 +1105,7 @@
       "sourceIds": [
         "definition-numbers-sets-30"
       ],
+      "parentResultIds": [],
       "title": "Arithmetic",
       "kind": "Definition",
       "cardType": "statement",
@@ -1151,6 +1169,7 @@
       "sourceIds": [
         "theorem-numbers-sets-33"
       ],
+      "parentResultIds": [],
       "title": "Exponentiation and Factorials",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1215,6 +1234,7 @@
       "sourceIds": [
         "theorem-numbers-sets-33"
       ],
+      "parentResultIds": [],
       "title": "Exponentiation and Factorials",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1280,6 +1300,7 @@
       "sourceIds": [
         "theorem-numbers-sets-34"
       ],
+      "parentResultIds": [],
       "title": "FLT and Fermat-Euler",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1344,6 +1365,7 @@
       "sourceIds": [
         "theorem-numbers-sets-34"
       ],
+      "parentResultIds": [],
       "title": "FLT and Fermat-Euler",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1409,6 +1431,7 @@
       "sourceIds": [
         "theorem-numbers-sets-35"
       ],
+      "parentResultIds": [],
       "title": "Wilson's Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1473,6 +1496,7 @@
       "sourceIds": [
         "theorem-numbers-sets-35"
       ],
+      "parentResultIds": [],
       "title": "Wilson's Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1538,6 +1562,7 @@
       "sourceIds": [
         "theorem-numbers-sets-36"
       ],
+      "parentResultIds": [],
       "title": "Public Key Cryptography",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1602,6 +1627,7 @@
       "sourceIds": [
         "theorem-numbers-sets-36"
       ],
+      "parentResultIds": [],
       "title": "Public Key Cryptography",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1667,6 +1693,7 @@
       "sourceIds": [
         "theorem-numbers-sets-37"
       ],
+      "parentResultIds": [],
       "title": "RSA Scheme",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1731,6 +1758,7 @@
       "sourceIds": [
         "theorem-numbers-sets-37"
       ],
+      "parentResultIds": [],
       "title": "RSA Scheme",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1796,6 +1824,7 @@
       "sourceIds": [
         "theorem-numbers-sets-38"
       ],
+      "parentResultIds": [],
       "title": "Fermat's Criterion",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1860,6 +1889,7 @@
       "sourceIds": [
         "theorem-numbers-sets-38"
       ],
+      "parentResultIds": [],
       "title": "Fermat's Criterion",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1925,6 +1955,7 @@
       "sourceIds": [
         "definition-numbers-sets-39"
       ],
+      "parentResultIds": [],
       "title": "Constructions using the naturals",
       "kind": "Definition",
       "cardType": "statement",
@@ -1969,6 +2000,7 @@
       "sourceIds": [
         "definition-numbers-sets-40"
       ],
+      "parentResultIds": [],
       "title": "Integers",
       "kind": "Definition",
       "cardType": "statement",
@@ -2032,6 +2064,7 @@
       "sourceIds": [
         "definition-numbers-sets-41"
       ],
+      "parentResultIds": [],
       "title": "Rationals",
       "kind": "Definition",
       "cardType": "statement",
@@ -2083,6 +2116,7 @@
       "sourceIds": [
         "proposition-numbers-sets-42"
       ],
+      "parentResultIds": [],
       "title": "Gaps in the Rationals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2135,6 +2169,7 @@
       "sourceIds": [
         "proposition-numbers-sets-42"
       ],
+      "parentResultIds": [],
       "title": "Gaps in the Rationals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2188,6 +2223,7 @@
       "sourceIds": [
         "definition-numbers-sets-44"
       ],
+      "parentResultIds": [],
       "title": "Sequences",
       "kind": "Definition",
       "cardType": "statement",
@@ -2251,6 +2287,7 @@
       "sourceIds": [
         "definition-numbers-sets-45"
       ],
+      "parentResultIds": [],
       "title": "Convergence and Divergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -2295,6 +2332,7 @@
       "sourceIds": [
         "lemma-numbers-sets-52"
       ],
+      "parentResultIds": [],
       "title": "Complex Numbers",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2359,6 +2397,7 @@
       "sourceIds": [
         "lemma-numbers-sets-52"
       ],
+      "parentResultIds": [],
       "title": "Complex Numbers",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2424,6 +2463,7 @@
       "sourceIds": [
         "definition-numbers-sets-57"
       ],
+      "parentResultIds": [],
       "title": "Functions and Sizes of Sets",
       "kind": "Definition",
       "cardType": "statement",
@@ -2487,6 +2527,7 @@
       "sourceIds": [
         "formal-introduction-definition-1-1-mathematical-statement"
       ],
+      "parentResultIds": [],
       "title": "Mathematical Statement",
       "kind": "Definition",
       "cardType": "statement",
@@ -2548,6 +2589,7 @@
       "sourceIds": [
         "formal-introduction-definition-1-2-proof"
       ],
+      "parentResultIds": [],
       "title": "Proof",
       "kind": "Definition",
       "cardType": "statement",
@@ -2609,6 +2651,7 @@
       "sourceIds": [
         "formal-introduction-proposition-1-1-example-proofs-and-non-proofs"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2652,6 +2695,7 @@
       "sourceIds": [
         "formal-introduction-proposition-1-1-example-proofs-and-non-proofs"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2696,6 +2740,7 @@
       "sourceIds": [
         "formal-introduction-proposition-1-3-example-proofs-and-non-proofs"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2739,6 +2784,7 @@
       "sourceIds": [
         "formal-introduction-proposition-1-3-example-proofs-and-non-proofs"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2783,6 +2829,7 @@
       "sourceIds": [
         "formal-introduction-proposition-1-5-combining-claims"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2826,6 +2873,7 @@
       "sourceIds": [
         "formal-introduction-proposition-1-5-combining-claims"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2870,6 +2918,7 @@
       "sourceIds": [
         "formal-introduction-definition-1-3-natural-numbers"
       ],
+      "parentResultIds": [],
       "title": "Natural Numbers",
       "kind": "Definition",
       "cardType": "statement",
@@ -2931,6 +2980,7 @@
       "sourceIds": [
         "formal-introduction-definition-1-4-integers"
       ],
+      "parentResultIds": [],
       "title": "Integers",
       "kind": "Definition",
       "cardType": "statement",
@@ -2992,6 +3042,7 @@
       "sourceIds": [
         "formal-introduction-definition-1-5-rational-numbers"
       ],
+      "parentResultIds": [],
       "title": "Rational Numbers",
       "kind": "Definition",
       "cardType": "statement",
@@ -3053,6 +3104,7 @@
       "sourceIds": [
         "formal-introduction-definition-1-6-algebraic-numbers"
       ],
+      "parentResultIds": [],
       "title": "Algebraic Numbers",
       "kind": "Definition",
       "cardType": "statement",
@@ -3114,6 +3166,7 @@
       "sourceIds": [
         "formal-introduction-definition-1-7-transcendental-numbers"
       ],
+      "parentResultIds": [],
       "title": "Transcendental Numbers",
       "kind": "Definition",
       "cardType": "statement",
@@ -3175,6 +3228,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-1-set"
       ],
+      "parentResultIds": [],
       "title": "Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -3219,6 +3273,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-2-empty-set"
       ],
+      "parentResultIds": [],
       "title": "Empty Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -3282,6 +3337,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-3-subset"
       ],
+      "parentResultIds": [],
       "title": "Subset",
       "kind": "Definition",
       "cardType": "statement",
@@ -3345,6 +3401,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-4-union"
       ],
+      "parentResultIds": [],
       "title": "Union",
       "kind": "Definition",
       "cardType": "statement",
@@ -3408,6 +3465,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-5-intersection"
       ],
+      "parentResultIds": [],
       "title": "Intersection",
       "kind": "Definition",
       "cardType": "statement",
@@ -3459,6 +3517,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-6-disjoint"
       ],
+      "parentResultIds": [],
       "title": "Disjoint",
       "kind": "Definition",
       "cardType": "statement",
@@ -3522,6 +3581,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-7-set-difference"
       ],
+      "parentResultIds": [],
       "title": "Set Difference",
       "kind": "Definition",
       "cardType": "statement",
@@ -3566,6 +3626,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-8-cartesian-product"
       ],
+      "parentResultIds": [],
       "title": "Cartesian Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -3629,6 +3690,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-9-power-set"
       ],
+      "parentResultIds": [],
       "title": "Power Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -3692,6 +3754,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-10-size-of-a-set"
       ],
+      "parentResultIds": [],
       "title": "Size of a Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -3755,6 +3818,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-11-finite-infinite-sets"
       ],
+      "parentResultIds": [],
       "title": "Finite/Infinite Sets",
       "kind": "Definition",
       "cardType": "statement",
@@ -3818,6 +3882,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-12-function"
       ],
+      "parentResultIds": [],
       "title": "Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -3881,6 +3946,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-13-domain-and-codomain"
       ],
+      "parentResultIds": [],
       "title": "Domain and Codomain",
       "kind": "Definition",
       "cardType": "statement",
@@ -3925,6 +3991,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-14-image-and-preimage"
       ],
+      "parentResultIds": [],
       "title": "Image and Preimage",
       "kind": "Definition",
       "cardType": "statement",
@@ -3976,6 +4043,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-15-injective"
       ],
+      "parentResultIds": [],
       "title": "Injective",
       "kind": "Definition",
       "cardType": "statement",
@@ -4039,6 +4107,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-16-surjective"
       ],
+      "parentResultIds": [],
       "title": "Surjective",
       "kind": "Definition",
       "cardType": "statement",
@@ -4102,6 +4171,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-17-bijective"
       ],
+      "parentResultIds": [],
       "title": "Bijective",
       "kind": "Definition",
       "cardType": "statement",
@@ -4165,6 +4235,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-18-permutation"
       ],
+      "parentResultIds": [],
       "title": "Permutation",
       "kind": "Definition",
       "cardType": "statement",
@@ -4228,6 +4299,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-proposition-2-1-function-composition"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Sets, Functions and Relations",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4292,6 +4364,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-proposition-2-1-function-composition"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Sets, Functions and Relations",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4357,6 +4430,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-19-function-composition"
       ],
+      "parentResultIds": [],
       "title": "Function Composition",
       "kind": "Definition",
       "cardType": "statement",
@@ -4420,6 +4494,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-proposition-2-2-associativity-of-function-composition"
       ],
+      "parentResultIds": [],
       "title": "Associativity of Function Composition",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4484,6 +4559,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-proposition-2-2-associativity-of-function-composition"
       ],
+      "parentResultIds": [],
       "title": "Associativity of Function Composition",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4549,6 +4625,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-20-invertible"
       ],
+      "parentResultIds": [],
       "title": "Invertible",
       "kind": "Definition",
       "cardType": "statement",
@@ -4593,6 +4670,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-proposition-2-3-function-inverses"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Sets, Functions and Relations",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4657,6 +4735,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-proposition-2-3-function-inverses"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Sets, Functions and Relations",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4722,6 +4801,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-proposition-2-4-function-inverses"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Sets, Functions and Relations",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4786,6 +4866,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-proposition-2-4-function-inverses"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Sets, Functions and Relations",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4851,6 +4932,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-lemma-2-6-function-inverses"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Sets, Functions and Relations",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4915,6 +4997,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-lemma-2-6-function-inverses"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Sets, Functions and Relations",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4980,6 +5063,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-21-binary-operation"
       ],
+      "parentResultIds": [],
       "title": "Binary Operation",
       "kind": "Definition",
       "cardType": "statement",
@@ -5037,6 +5121,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-22-commutative"
       ],
+      "parentResultIds": [],
       "title": "Commutative",
       "kind": "Definition",
       "cardType": "statement",
@@ -5081,6 +5166,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-23-associative"
       ],
+      "parentResultIds": [],
       "title": "Associative",
       "kind": "Definition",
       "cardType": "statement",
@@ -5125,6 +5211,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-24-distributive"
       ],
+      "parentResultIds": [],
       "title": "Distributive",
       "kind": "Definition",
       "cardType": "statement",
@@ -5169,6 +5256,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-25-relation"
       ],
+      "parentResultIds": [],
       "title": "Relation",
       "kind": "Definition",
       "cardType": "statement",
@@ -5232,6 +5320,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-26-reflexive"
       ],
+      "parentResultIds": [],
       "title": "Reflexive",
       "kind": "Definition",
       "cardType": "statement",
@@ -5276,6 +5365,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-27-symmetric"
       ],
+      "parentResultIds": [],
       "title": "Symmetric",
       "kind": "Definition",
       "cardType": "statement",
@@ -5339,6 +5429,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-28-transitive"
       ],
+      "parentResultIds": [],
       "title": "Transitive",
       "kind": "Definition",
       "cardType": "statement",
@@ -5396,6 +5487,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-29-equivalence-relation"
       ],
+      "parentResultIds": [],
       "title": "Equivalence Relation",
       "kind": "Definition",
       "cardType": "statement",
@@ -5459,6 +5551,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-30-equivalence-class"
       ],
+      "parentResultIds": [],
       "title": "Equivalence Class",
       "kind": "Definition",
       "cardType": "statement",
@@ -5522,6 +5615,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-31-partition"
       ],
+      "parentResultIds": [],
       "title": "Partition",
       "kind": "Definition",
       "cardType": "statement",
@@ -5585,6 +5679,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-32-pairwise-disjoint"
       ],
+      "parentResultIds": [],
       "title": "Pairwise Disjoint",
       "kind": "Definition",
       "cardType": "statement",
@@ -5648,6 +5743,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-theorem-2-7-equivalence-classes-partition"
       ],
+      "parentResultIds": [],
       "title": "Equivalence Classes Partition",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5712,6 +5808,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-theorem-2-7-equivalence-classes-partition"
       ],
+      "parentResultIds": [],
       "title": "Equivalence Classes Partition",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5777,6 +5874,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-33-quotient"
       ],
+      "parentResultIds": [],
       "title": "Quotient",
       "kind": "Definition",
       "cardType": "statement",
@@ -5821,6 +5919,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-definition-2-34-quotient-map"
       ],
+      "parentResultIds": [],
       "title": "Quotient Map",
       "kind": "Definition",
       "cardType": "statement",
@@ -5865,6 +5964,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-proposition-3-1-properties-of-natural-numbers"
       ],
+      "parentResultIds": [],
       "title": "Properties of Natural Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5929,6 +6029,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-proposition-3-1-properties-of-natural-numbers"
       ],
+      "parentResultIds": [],
       "title": "Properties of Natural Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5994,6 +6095,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-definition-3-2-weak-principle-of-induction-wpi"
       ],
+      "parentResultIds": [],
       "title": "Weak Principle of Induction - WPI",
       "kind": "Definition",
       "cardType": "statement",
@@ -6057,6 +6159,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-definition-3-3-strong-principle-of-induction-spi"
       ],
+      "parentResultIds": [],
       "title": "Strong Principle of Induction - SPI",
       "kind": "Definition",
       "cardType": "statement",
@@ -6120,6 +6223,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-definition-3-4-well-ordering-principle-wop"
       ],
+      "parentResultIds": [],
       "title": "Well Ordering Principle - WOP",
       "kind": "Definition",
       "cardType": "statement",
@@ -6183,6 +6287,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-theorem-3-2-induction"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Natural Numbers and Counting",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6247,6 +6352,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-theorem-3-2-induction"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Natural Numbers and Counting",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6312,6 +6418,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-proposition-3-3-power-sets"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Natural Numbers and Counting",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6376,6 +6483,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-proposition-3-3-power-sets"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Natural Numbers and Counting",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6441,6 +6549,9 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-corollary-3-3-1-power-sets"
       ],
+      "parentResultIds": [
+        "formal-natural-numbers-and-counting-proposition-3-3-power-sets"
+      ],
       "title": "Corollary about Natural Numbers and Counting",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6504,6 +6615,9 @@
       "sourceId": "formal-natural-numbers-and-counting-corollary-3-3-1-power-sets",
       "sourceIds": [
         "formal-natural-numbers-and-counting-corollary-3-3-1-power-sets"
+      ],
+      "parentResultIds": [
+        "formal-natural-numbers-and-counting-proposition-3-3-power-sets"
       ],
       "title": "Corollary about Natural Numbers and Counting",
       "kind": "Corollary",
@@ -6570,6 +6684,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-definition-3-5-binomial-coefficient"
       ],
+      "parentResultIds": [],
       "title": "Binomial Coefficient",
       "kind": "Definition",
       "cardType": "statement",
@@ -6633,6 +6748,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-proposition-3-4-binomial-coefficients"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Natural Numbers and Counting",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6697,6 +6813,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-proposition-3-4-binomial-coefficients"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Natural Numbers and Counting",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6762,6 +6879,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-theorem-3-5-binomial-theorem"
       ],
+      "parentResultIds": [],
       "title": "Binomial Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6826,6 +6944,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-theorem-3-5-binomial-theorem"
       ],
+      "parentResultIds": [],
       "title": "Binomial Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6891,6 +7010,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-theorem-3-6-inclusion-exclusion-principle"
       ],
+      "parentResultIds": [],
       "title": "Inclusion-exclusion Principle",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6955,6 +7075,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-theorem-3-6-inclusion-exclusion-principle"
       ],
+      "parentResultIds": [],
       "title": "Inclusion-exclusion Principle",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7020,6 +7141,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-definition-4-1-divisibility"
       ],
+      "parentResultIds": [],
       "title": "Divisibility",
       "kind": "Definition",
       "cardType": "statement",
@@ -7071,6 +7193,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-definition-4-2-prime-number"
       ],
+      "parentResultIds": [],
       "title": "Prime Number",
       "kind": "Definition",
       "cardType": "statement",
@@ -7134,6 +7257,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-proposition-4-1-primes"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Elementary Number Theory",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7198,6 +7322,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-proposition-4-1-primes"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Elementary Number Theory",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7263,6 +7388,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-theorem-4-2-infinity-of-primes"
       ],
+      "parentResultIds": [],
       "title": "Infinity of Primes",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7327,6 +7453,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-theorem-4-2-infinity-of-primes"
       ],
+      "parentResultIds": [],
       "title": "Infinity of Primes",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7392,6 +7519,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-definition-4-3-highest-common-factor"
       ],
+      "parentResultIds": [],
       "title": "Highest Common Factor",
       "kind": "Definition",
       "cardType": "statement",
@@ -7455,6 +7583,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-proposition-4-3-division-algorithm"
       ],
+      "parentResultIds": [],
       "title": "Division Algorithm",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7519,6 +7648,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-proposition-4-3-division-algorithm"
       ],
+      "parentResultIds": [],
       "title": "Division Algorithm",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7584,6 +7714,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-lemma-4-4-euclid-s-algorithm"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Elementary Number Theory",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7648,6 +7779,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-lemma-4-4-euclid-s-algorithm"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Elementary Number Theory",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7713,6 +7845,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-theorem-4-5-euclid-s-algorithm"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Elementary Number Theory",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7777,6 +7910,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-theorem-4-5-euclid-s-algorithm"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Elementary Number Theory",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7842,6 +7976,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-definition-4-4-coprime"
       ],
+      "parentResultIds": [],
       "title": "Coprime",
       "kind": "Definition",
       "cardType": "statement",
@@ -7905,6 +8040,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-theorem-4-6-b-ezout-s-identity"
       ],
+      "parentResultIds": [],
       "title": "B´ezout’s Identity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7969,6 +8105,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-theorem-4-6-b-ezout-s-identity"
       ],
+      "parentResultIds": [],
       "title": "B´ezout’s Identity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8034,6 +8171,9 @@
       "sourceIds": [
         "formal-elementary-number-theory-corollary-4-6-1-b-ezout-s-identity-continued"
       ],
+      "parentResultIds": [
+        "formal-elementary-number-theory-theorem-4-6-b-ezout-s-identity"
+      ],
       "title": "B´ezout’s Identity Continued",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8097,6 +8237,9 @@
       "sourceId": "formal-elementary-number-theory-corollary-4-6-1-b-ezout-s-identity-continued",
       "sourceIds": [
         "formal-elementary-number-theory-corollary-4-6-1-b-ezout-s-identity-continued"
+      ],
+      "parentResultIds": [
+        "formal-elementary-number-theory-theorem-4-6-b-ezout-s-identity"
       ],
       "title": "B´ezout’s Identity Continued",
       "kind": "Corollary",
@@ -8163,6 +8306,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-proposition-4-7-euclid-s-lemma"
       ],
+      "parentResultIds": [],
       "title": "Euclid’s Lemma",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8227,6 +8371,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-proposition-4-7-euclid-s-lemma"
       ],
+      "parentResultIds": [],
       "title": "Euclid’s Lemma",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8292,6 +8437,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-theorem-4-8-fundemental-theorem-of-arithmetic"
       ],
+      "parentResultIds": [],
       "title": "Fundemental Theorem of Arithmetic",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8356,6 +8502,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-theorem-4-8-fundemental-theorem-of-arithmetic"
       ],
+      "parentResultIds": [],
       "title": "Fundemental Theorem of Arithmetic",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8421,6 +8568,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-definition-106-arithmetic"
       ],
+      "parentResultIds": [],
       "title": "Definition about Modular Arithmetic",
       "kind": "Definition",
       "cardType": "statement",
@@ -8484,6 +8632,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-definition-5-1-integers-modulo-n"
       ],
+      "parentResultIds": [],
       "title": "Integers Modulo n",
       "kind": "Definition",
       "cardType": "statement",
@@ -8547,6 +8696,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-definition-5-2-congruent"
       ],
+      "parentResultIds": [],
       "title": "Congruent",
       "kind": "Definition",
       "cardType": "statement",
@@ -8610,6 +8760,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-1-arithmetic-of-mod-n"
       ],
+      "parentResultIds": [],
       "title": "Arithmetic of mod n",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8674,6 +8825,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-1-arithmetic-of-mod-n"
       ],
+      "parentResultIds": [],
       "title": "Arithmetic of mod n",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8739,6 +8891,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-definition-5-3-unit-modulo-n"
       ],
+      "parentResultIds": [],
       "title": "Unit Modulo n",
       "kind": "Definition",
       "cardType": "statement",
@@ -8802,6 +8955,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-2-solving-congruences"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Modular Arithmetic",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8866,6 +9020,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-2-solving-congruences"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Modular Arithmetic",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8931,6 +9086,9 @@
       "sourceIds": [
         "formal-modular-arithmetic-corollary-5-4-1-solving-congruences"
       ],
+      "parentResultIds": [
+        "formal-modular-arithmetic-proposition-5-2-solving-congruences"
+      ],
       "title": "Corollary about Modular Arithmetic",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8994,6 +9152,9 @@
       "sourceId": "formal-modular-arithmetic-corollary-5-4-1-solving-congruences",
       "sourceIds": [
         "formal-modular-arithmetic-corollary-5-4-1-solving-congruences"
+      ],
+      "parentResultIds": [
+        "formal-modular-arithmetic-proposition-5-2-solving-congruences"
       ],
       "title": "Corollary about Modular Arithmetic",
       "kind": "Corollary",
@@ -9060,6 +9221,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-5-solving-congruences"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Modular Arithmetic",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9124,6 +9286,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-5-solving-congruences"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Modular Arithmetic",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9189,6 +9352,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-theorem-5-6-chinese-remainder-theorem"
       ],
+      "parentResultIds": [],
       "title": "Chinese Remainder Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9253,6 +9417,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-theorem-5-6-chinese-remainder-theorem"
       ],
+      "parentResultIds": [],
       "title": "Chinese Remainder Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9318,6 +9483,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-definition-5-4-euler-totient-function"
       ],
+      "parentResultIds": [],
       "title": "Euler Totient Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -9381,6 +9547,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-theorem-5-7-fermat-s-little-theorem"
       ],
+      "parentResultIds": [],
       "title": "Fermat’s Little Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9445,6 +9612,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-theorem-5-7-fermat-s-little-theorem"
       ],
+      "parentResultIds": [],
       "title": "Fermat’s Little Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9510,6 +9678,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-theorem-5-8-fermat-euler-theorem"
       ],
+      "parentResultIds": [],
       "title": "Fermat-Euler Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9574,6 +9743,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-theorem-5-8-fermat-euler-theorem"
       ],
+      "parentResultIds": [],
       "title": "Fermat-Euler Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9639,6 +9809,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-lemma-5-9-wilson-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Modular Arithmetic",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9703,6 +9874,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-lemma-5-9-wilson-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Modular Arithmetic",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9768,6 +9940,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-theorem-5-10-wilson-al-haytham-theorem"
       ],
+      "parentResultIds": [],
       "title": "Wilson/Al-Haytham Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9832,6 +10005,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-theorem-5-10-wilson-al-haytham-theorem"
       ],
+      "parentResultIds": [],
       "title": "Wilson/Al-Haytham Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9897,6 +10071,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-11-wilson-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Modular Arithmetic",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9961,6 +10136,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-11-wilson-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Modular Arithmetic",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10026,6 +10202,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-12-fermat-s-critereon"
       ],
+      "parentResultIds": [],
       "title": "Fermat’s Critereon",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10090,6 +10267,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-proposition-5-12-fermat-s-critereon"
       ],
+      "parentResultIds": [],
       "title": "Fermat’s Critereon",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10155,6 +10333,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-1-rationals"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10219,6 +10398,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-1-rationals"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10284,6 +10464,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-1-bounded-above"
       ],
+      "parentResultIds": [],
       "title": "Bounded Above",
       "kind": "Definition",
       "cardType": "statement",
@@ -10347,6 +10528,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-2-least-upper-bound"
       ],
+      "parentResultIds": [],
       "title": "Least Upper Bound",
       "kind": "Definition",
       "cardType": "statement",
@@ -10410,6 +10592,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-3-real-numbers"
       ],
+      "parentResultIds": [],
       "title": "Real Numbers",
       "kind": "Definition",
       "cardType": "statement",
@@ -10473,6 +10656,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-2-axiom-of-archimedes"
       ],
+      "parentResultIds": [],
       "title": "Axiom of Archimedes",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10518,6 +10702,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-2-axiom-of-archimedes"
       ],
+      "parentResultIds": [],
       "title": "Axiom of Archimedes",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10563,6 +10748,9 @@
       "sourceId": "formal-real-numbers-corollary-6-2-1-rationals",
       "sourceIds": [
         "formal-real-numbers-corollary-6-2-1-rationals"
+      ],
+      "parentResultIds": [
+        "formal-real-numbers-proposition-6-2-axiom-of-archimedes"
       ],
       "title": "Corollary about Real Numbers",
       "kind": "Corollary",
@@ -10627,6 +10815,9 @@
       "sourceId": "formal-real-numbers-corollary-6-2-1-rationals",
       "sourceIds": [
         "formal-real-numbers-corollary-6-2-1-rationals"
+      ],
+      "parentResultIds": [
+        "formal-real-numbers-proposition-6-2-axiom-of-archimedes"
       ],
       "title": "Corollary about Real Numbers",
       "kind": "Corollary",
@@ -10693,6 +10884,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-4-bounded-below"
       ],
+      "parentResultIds": [],
       "title": "Bounded Below",
       "kind": "Definition",
       "cardType": "statement",
@@ -10756,6 +10948,7 @@
       "sourceIds": [
         "formal-real-numbers-theorem-6-3-rationals"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Real Numbers",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10820,6 +11013,7 @@
       "sourceIds": [
         "formal-real-numbers-theorem-6-3-rationals"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Real Numbers",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10885,6 +11079,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-5-irrational"
       ],
+      "parentResultIds": [],
       "title": "Irrational",
       "kind": "Definition",
       "cardType": "statement",
@@ -10948,6 +11143,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-4-rationals"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11012,6 +11208,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-4-rationals"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11077,6 +11274,9 @@
       "sourceIds": [
         "formal-real-numbers-corollary-6-4-1-convergence-and-divergence"
       ],
+      "parentResultIds": [
+        "formal-real-numbers-proposition-6-4-rationals"
+      ],
       "title": "Corollary about Real Numbers",
       "kind": "Corollary",
       "cardType": "statement",
@@ -11140,6 +11340,9 @@
       "sourceId": "formal-real-numbers-corollary-6-4-1-convergence-and-divergence",
       "sourceIds": [
         "formal-real-numbers-corollary-6-4-1-convergence-and-divergence"
+      ],
+      "parentResultIds": [
+        "formal-real-numbers-proposition-6-4-rationals"
       ],
       "title": "Corollary about Real Numbers",
       "kind": "Corollary",
@@ -11206,6 +11409,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-6-sequence"
       ],
+      "parentResultIds": [],
       "title": "Sequence",
       "kind": "Definition",
       "cardType": "statement",
@@ -11269,6 +11473,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-7-convergence"
       ],
+      "parentResultIds": [],
       "title": "Convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -11313,6 +11518,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-5-boundedness"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11377,6 +11583,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-5-boundedness"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11442,6 +11649,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-8-bounded-sequence"
       ],
+      "parentResultIds": [],
       "title": "Bounded Sequence",
       "kind": "Definition",
       "cardType": "statement",
@@ -11505,6 +11713,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-9-monotonic"
       ],
+      "parentResultIds": [],
       "title": "Monotonic",
       "kind": "Definition",
       "cardType": "statement",
@@ -11549,6 +11758,7 @@
       "sourceIds": [
         "formal-real-numbers-theorem-6-6-monotone-convergence-theorem"
       ],
+      "parentResultIds": [],
       "title": "Monotone Convergence Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11613,6 +11823,7 @@
       "sourceIds": [
         "formal-real-numbers-theorem-6-6-monotone-convergence-theorem"
       ],
+      "parentResultIds": [],
       "title": "Monotone Convergence Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -11678,6 +11889,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-7-boundedness"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11742,6 +11954,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-7-boundedness"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11807,6 +12020,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-8-partial-sums"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11871,6 +12085,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-8-partial-sums"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11936,6 +12151,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-10-partial-sum"
       ],
+      "parentResultIds": [],
       "title": "Partial Sum",
       "kind": "Definition",
       "cardType": "statement",
@@ -11980,6 +12196,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-11-series"
       ],
+      "parentResultIds": [],
       "title": "Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -12043,6 +12260,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-9-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12107,6 +12325,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-9-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12172,6 +12391,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-12-periodic"
       ],
+      "parentResultIds": [],
       "title": "Periodic",
       "kind": "Definition",
       "cardType": "statement",
@@ -12235,6 +12455,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-11-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12299,6 +12520,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-11-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Real Numbers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12364,6 +12586,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-13-euler-s-number"
       ],
+      "parentResultIds": [],
       "title": "Euler’s Number",
       "kind": "Definition",
       "cardType": "statement",
@@ -12427,6 +12650,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-12-irrationality-of-e"
       ],
+      "parentResultIds": [],
       "title": "Irrationality of e",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12472,6 +12696,7 @@
       "sourceIds": [
         "formal-real-numbers-proposition-6-12-irrationality-of-e"
       ],
+      "parentResultIds": [],
       "title": "Irrationality of e",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12518,6 +12743,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-14-algebraic-number"
       ],
+      "parentResultIds": [],
       "title": "Algebraic Number",
       "kind": "Definition",
       "cardType": "statement",
@@ -12581,6 +12807,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-15-transcendental"
       ],
+      "parentResultIds": [],
       "title": "Transcendental",
       "kind": "Definition",
       "cardType": "statement",
@@ -12644,6 +12871,7 @@
       "sourceIds": [
         "formal-real-numbers-theorem-6-13-liouville-1844"
       ],
+      "parentResultIds": [],
       "title": "Liouville – 1844",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12708,6 +12936,7 @@
       "sourceIds": [
         "formal-real-numbers-theorem-6-13-liouville-1844"
       ],
+      "parentResultIds": [],
       "title": "Liouville – 1844",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12773,6 +13002,7 @@
       "sourceIds": [
         "formal-real-numbers-lemma-6-14-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Real Numbers",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12837,6 +13067,7 @@
       "sourceIds": [
         "formal-real-numbers-lemma-6-14-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Real Numbers",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12902,6 +13133,7 @@
       "sourceIds": [
         "formal-real-numbers-lemma-6-15-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Real Numbers",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12966,6 +13198,7 @@
       "sourceIds": [
         "formal-real-numbers-lemma-6-15-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Real Numbers",
       "kind": "Lemma",
       "cardType": "proof",
@@ -13031,6 +13264,7 @@
       "sourceIds": [
         "formal-real-numbers-definition-6-16-complex-numbers-c"
       ],
+      "parentResultIds": [],
       "title": "Complex Numbers – C",
       "kind": "Definition",
       "cardType": "statement",
@@ -13094,6 +13328,7 @@
       "sourceIds": [
         "formal-countability-definition-7-1-countable-set"
       ],
+      "parentResultIds": [],
       "title": "Countable Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -13157,6 +13392,7 @@
       "sourceIds": [
         "formal-countability-lemma-7-1-introduction-to-countability"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Countability",
       "kind": "Lemma",
       "cardType": "statement",
@@ -13221,6 +13457,7 @@
       "sourceIds": [
         "formal-countability-lemma-7-1-introduction-to-countability"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Countability",
       "kind": "Lemma",
       "cardType": "proof",
@@ -13286,6 +13523,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-2-introduction-to-countability"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13350,6 +13588,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-2-introduction-to-countability"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13415,6 +13654,9 @@
       "sourceIds": [
         "formal-countability-corollary-7-2-1-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [
+        "formal-countability-theorem-7-2-introduction-to-countability"
+      ],
       "title": "Corollary about Countability",
       "kind": "Corollary",
       "cardType": "statement",
@@ -13478,6 +13720,9 @@
       "sourceId": "formal-countability-corollary-7-2-1-unions-and-products-of-countable-sets",
       "sourceIds": [
         "formal-countability-corollary-7-2-1-unions-and-products-of-countable-sets"
+      ],
+      "parentResultIds": [
+        "formal-countability-theorem-7-2-introduction-to-countability"
       ],
       "title": "Corollary about Countability",
       "kind": "Corollary",
@@ -13544,6 +13789,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-3-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13608,6 +13854,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-3-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13673,6 +13920,9 @@
       "sourceIds": [
         "formal-countability-corollary-7-3-1-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [
+        "formal-countability-theorem-7-3-unions-and-products-of-countable-sets"
+      ],
       "title": "Corollary about Countability",
       "kind": "Corollary",
       "cardType": "statement",
@@ -13736,6 +13986,9 @@
       "sourceId": "formal-countability-corollary-7-3-1-unions-and-products-of-countable-sets",
       "sourceIds": [
         "formal-countability-corollary-7-3-1-unions-and-products-of-countable-sets"
+      ],
+      "parentResultIds": [
+        "formal-countability-theorem-7-3-unions-and-products-of-countable-sets"
       ],
       "title": "Corollary about Countability",
       "kind": "Corollary",
@@ -13802,6 +14055,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-4-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13866,6 +14120,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-4-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13931,6 +14186,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-5-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13995,6 +14251,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-5-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14060,6 +14317,7 @@
       "sourceIds": [
         "formal-countability-definition-7-2-uncountable"
       ],
+      "parentResultIds": [],
       "title": "Uncountable",
       "kind": "Definition",
       "cardType": "statement",
@@ -14122,6 +14380,9 @@
       "sourceId": "formal-countability-corollary-7-6-1-unions-and-products-of-countable-sets",
       "sourceIds": [
         "formal-countability-corollary-7-6-1-unions-and-products-of-countable-sets"
+      ],
+      "parentResultIds": [
+        "formal-countability-definition-7-2-uncountable"
       ],
       "title": "Corollary about Countability",
       "kind": "Corollary",
@@ -14186,6 +14447,9 @@
       "sourceId": "formal-countability-corollary-7-6-1-unions-and-products-of-countable-sets",
       "sourceIds": [
         "formal-countability-corollary-7-6-1-unions-and-products-of-countable-sets"
+      ],
+      "parentResultIds": [
+        "formal-countability-definition-7-2-uncountable"
       ],
       "title": "Corollary about Countability",
       "kind": "Corollary",
@@ -14252,6 +14516,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-7-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14316,6 +14581,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-7-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14381,6 +14647,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-8-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14445,6 +14712,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-8-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Countability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14510,6 +14778,7 @@
       "sourceIds": [
         "formal-countability-proposition-7-9-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Countability",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14574,6 +14843,7 @@
       "sourceIds": [
         "formal-countability-proposition-7-9-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Countability",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14639,6 +14909,7 @@
       "sourceIds": [
         "formal-countability-lemma-7-10-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Countability",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14703,6 +14974,7 @@
       "sourceIds": [
         "formal-countability-lemma-7-10-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Countability",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14768,6 +15040,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-11-schr-oder-bernstein-theorem"
       ],
+      "parentResultIds": [],
       "title": "Schr¨oder Bernstein Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14832,6 +15105,7 @@
       "sourceIds": [
         "formal-countability-theorem-7-11-schr-oder-bernstein-theorem"
       ],
+      "parentResultIds": [],
       "title": "Schr¨oder Bernstein Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14897,6 +15171,7 @@
       "sourceIds": [
         "example-numbers-sets-3"
       ],
+      "parentResultIds": [],
       "title": "Proof by contradiction",
       "kind": "Example",
       "cardType": "statement",
@@ -14959,6 +15234,7 @@
       "sourceIds": [
         "example-numbers-sets-3"
       ],
+      "parentResultIds": [],
       "title": "Proof by contradiction",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15021,6 +15297,7 @@
       "sourceIds": [
         "example-numbers-sets-4"
       ],
+      "parentResultIds": [],
       "title": "Disproof by counter example",
       "kind": "Example",
       "cardType": "statement",
@@ -15083,6 +15360,7 @@
       "sourceIds": [
         "example-numbers-sets-4"
       ],
+      "parentResultIds": [],
       "title": "Disproof by counter example",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15145,6 +15423,7 @@
       "sourceIds": [
         "example-numbers-sets-5"
       ],
+      "parentResultIds": [],
       "title": "Combining Claims",
       "kind": "Example",
       "cardType": "statement",
@@ -15188,6 +15467,7 @@
       "sourceIds": [
         "example-numbers-sets-5"
       ],
+      "parentResultIds": [],
       "title": "Combining Claims",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15231,6 +15511,7 @@
       "sourceIds": [
         "example-numbers-sets-6"
       ],
+      "parentResultIds": [],
       "title": "Quantifiers",
       "kind": "Example",
       "cardType": "statement",
@@ -15274,6 +15555,7 @@
       "sourceIds": [
         "example-numbers-sets-6"
       ],
+      "parentResultIds": [],
       "title": "Quantifiers",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15317,6 +15599,7 @@
       "sourceIds": [
         "example-numbers-sets-7"
       ],
+      "parentResultIds": [],
       "title": "Overview of Number Systems",
       "kind": "Example",
       "cardType": "statement",
@@ -15379,6 +15662,7 @@
       "sourceIds": [
         "example-numbers-sets-7"
       ],
+      "parentResultIds": [],
       "title": "Overview of Number Systems",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15441,6 +15725,7 @@
       "sourceIds": [
         "example-numbers-sets-9"
       ],
+      "parentResultIds": [],
       "title": "Finite Sets",
       "kind": "Example",
       "cardType": "statement",
@@ -15505,6 +15790,7 @@
       "sourceIds": [
         "example-numbers-sets-9"
       ],
+      "parentResultIds": [],
       "title": "Finite Sets",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15569,6 +15855,7 @@
       "sourceIds": [
         "example-numbers-sets-10"
       ],
+      "parentResultIds": [],
       "title": "Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -15633,6 +15920,7 @@
       "sourceIds": [
         "example-numbers-sets-10"
       ],
+      "parentResultIds": [],
       "title": "Functions",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15697,6 +15985,7 @@
       "sourceIds": [
         "example-numbers-sets-13"
       ],
+      "parentResultIds": [],
       "title": "Function Composition",
       "kind": "Example",
       "cardType": "statement",
@@ -15761,6 +16050,7 @@
       "sourceIds": [
         "example-numbers-sets-13"
       ],
+      "parentResultIds": [],
       "title": "Function Composition",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15825,6 +16115,7 @@
       "sourceIds": [
         "example-numbers-sets-14"
       ],
+      "parentResultIds": [],
       "title": "Function Inverses",
       "kind": "Example",
       "cardType": "statement",
@@ -15889,6 +16180,7 @@
       "sourceIds": [
         "example-numbers-sets-15"
       ],
+      "parentResultIds": [],
       "title": "Binary Operations",
       "kind": "Example",
       "cardType": "statement",
@@ -15953,6 +16245,7 @@
       "sourceIds": [
         "example-numbers-sets-16"
       ],
+      "parentResultIds": [],
       "title": "Relations",
       "kind": "Example",
       "cardType": "statement",
@@ -16017,6 +16310,7 @@
       "sourceIds": [
         "example-numbers-sets-17"
       ],
+      "parentResultIds": [],
       "title": "Equivalence Relations",
       "kind": "Example",
       "cardType": "statement",
@@ -16081,6 +16375,7 @@
       "sourceIds": [
         "example-numbers-sets-20"
       ],
+      "parentResultIds": [],
       "title": "Induction",
       "kind": "Example",
       "cardType": "statement",
@@ -16145,6 +16440,7 @@
       "sourceIds": [
         "example-numbers-sets-20"
       ],
+      "parentResultIds": [],
       "title": "Induction",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16209,6 +16505,7 @@
       "sourceIds": [
         "example-numbers-sets-24"
       ],
+      "parentResultIds": [],
       "title": "Inclusion Exclusion Principle",
       "kind": "Example",
       "cardType": "statement",
@@ -16273,6 +16570,7 @@
       "sourceIds": [
         "example-numbers-sets-28"
       ],
+      "parentResultIds": [],
       "title": "Applications",
       "kind": "Example",
       "cardType": "statement",
@@ -16325,6 +16623,7 @@
       "sourceIds": [
         "example-numbers-sets-31"
       ],
+      "parentResultIds": [],
       "title": "Solving Congruences",
       "kind": "Example",
       "cardType": "statement",
@@ -16389,6 +16688,7 @@
       "sourceIds": [
         "example-numbers-sets-32"
       ],
+      "parentResultIds": [],
       "title": "Simultaneous Congruences",
       "kind": "Example",
       "cardType": "statement",
@@ -16453,6 +16753,7 @@
       "sourceIds": [
         "example-numbers-sets-43"
       ],
+      "parentResultIds": [],
       "title": "Defining Real Numbers",
       "kind": "Example",
       "cardType": "statement",
@@ -16517,6 +16818,7 @@
       "sourceIds": [
         "example-numbers-sets-46"
       ],
+      "parentResultIds": [],
       "title": "Boundedness",
       "kind": "Example",
       "cardType": "statement",
@@ -16562,6 +16864,7 @@
       "sourceIds": [
         "example-numbers-sets-46"
       ],
+      "parentResultIds": [],
       "title": "Boundedness",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16607,6 +16910,7 @@
       "sourceIds": [
         "example-numbers-sets-47"
       ],
+      "parentResultIds": [],
       "title": "Series",
       "kind": "Example",
       "cardType": "statement",
@@ -16671,6 +16975,7 @@
       "sourceIds": [
         "example-numbers-sets-48"
       ],
+      "parentResultIds": [],
       "title": "Partial Sums",
       "kind": "Example",
       "cardType": "statement",
@@ -16716,6 +17021,7 @@
       "sourceIds": [
         "example-numbers-sets-49"
       ],
+      "parentResultIds": [],
       "title": "Decimal Expansions",
       "kind": "Example",
       "cardType": "statement",
@@ -16780,6 +17086,7 @@
       "sourceIds": [
         "example-numbers-sets-50"
       ],
+      "parentResultIds": [],
       "title": "Euler's Number",
       "kind": "Example",
       "cardType": "statement",
@@ -16844,6 +17151,7 @@
       "sourceIds": [
         "example-numbers-sets-51"
       ],
+      "parentResultIds": [],
       "title": "Algebraic and Transcendental Numbers",
       "kind": "Example",
       "cardType": "statement",
@@ -16908,6 +17216,7 @@
       "sourceIds": [
         "example-numbers-sets-53"
       ],
+      "parentResultIds": [],
       "title": "Countable Sets",
       "kind": "Example",
       "cardType": "statement",
@@ -16972,6 +17281,7 @@
       "sourceIds": [
         "example-numbers-sets-54"
       ],
+      "parentResultIds": [],
       "title": "Introduction to Countability",
       "kind": "Example",
       "cardType": "statement",
@@ -17036,6 +17346,7 @@
       "sourceIds": [
         "example-numbers-sets-55"
       ],
+      "parentResultIds": [],
       "title": "Unions and Products of Countable Sets",
       "kind": "Example",
       "cardType": "statement",
@@ -17100,6 +17411,7 @@
       "sourceIds": [
         "example-numbers-sets-55"
       ],
+      "parentResultIds": [],
       "title": "Unions and Products of Countable Sets",
       "kind": "Example",
       "cardType": "counterexample",
@@ -17164,6 +17476,7 @@
       "sourceIds": [
         "example-numbers-sets-56"
       ],
+      "parentResultIds": [],
       "title": "Uncountable Sets",
       "kind": "Example",
       "cardType": "statement",
@@ -17228,6 +17541,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-1-sets-and-set-operations"
       ],
+      "parentResultIds": [],
       "title": "Example about Sets and Set Operations",
       "kind": "Example",
       "cardType": "statement",
@@ -17292,6 +17606,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-3-sets-and-set-operations"
       ],
+      "parentResultIds": [],
       "title": "Example about Sets and Set Operations",
       "kind": "Example",
       "cardType": "statement",
@@ -17356,6 +17671,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-4-function-definition"
       ],
+      "parentResultIds": [],
       "title": "Example about Function Definition",
       "kind": "Example",
       "cardType": "statement",
@@ -17420,6 +17736,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-6-function-definition"
       ],
+      "parentResultIds": [],
       "title": "Example about Function Definition",
       "kind": "Example",
       "cardType": "statement",
@@ -17484,6 +17801,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-9-function-properties"
       ],
+      "parentResultIds": [],
       "title": "Example about Function Properties",
       "kind": "Example",
       "cardType": "statement",
@@ -17548,6 +17866,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-10-function-composition"
       ],
+      "parentResultIds": [],
       "title": "Example about Function Composition",
       "kind": "Example",
       "cardType": "statement",
@@ -17612,6 +17931,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-12-function-inverses"
       ],
+      "parentResultIds": [],
       "title": "Example about Function Inverses",
       "kind": "Example",
       "cardType": "statement",
@@ -17676,6 +17996,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-13-binary-operations"
       ],
+      "parentResultIds": [],
       "title": "Example about Binary Operations",
       "kind": "Example",
       "cardType": "statement",
@@ -17740,6 +18061,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-14-examples-on-n"
       ],
+      "parentResultIds": [],
       "title": "Examples on N",
       "kind": "Example",
       "cardType": "statement",
@@ -17804,6 +18126,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-61-equivalence-relations"
       ],
+      "parentResultIds": [],
       "title": "Example about Equivalence Relations",
       "kind": "Example",
       "cardType": "statement",
@@ -17868,6 +18191,7 @@
       "sourceIds": [
         "formal-sets-functions-and-relations-example-2-16-quotients"
       ],
+      "parentResultIds": [],
       "title": "Example about Quotients",
       "kind": "Example",
       "cardType": "statement",
@@ -17932,6 +18256,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-example-3-1-natural-numbers"
       ],
+      "parentResultIds": [],
       "title": "Example about Natural Numbers",
       "kind": "Example",
       "cardType": "statement",
@@ -17996,6 +18321,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-example-3-2-induction"
       ],
+      "parentResultIds": [],
       "title": "Example about Induction",
       "kind": "Example",
       "cardType": "statement",
@@ -18060,6 +18386,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-example-3-4-binomial-coefficients"
       ],
+      "parentResultIds": [],
       "title": "Example about Binomial Coefficients",
       "kind": "Example",
       "cardType": "statement",
@@ -18124,6 +18451,7 @@
       "sourceIds": [
         "formal-natural-numbers-and-counting-example-3-5-making-approximations"
       ],
+      "parentResultIds": [],
       "title": "Making Approximations",
       "kind": "Example",
       "cardType": "statement",
@@ -18188,6 +18516,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-example-4-1-euclid-s-algorithm"
       ],
+      "parentResultIds": [],
       "title": "Example about Euclid's Algorithm",
       "kind": "Example",
       "cardType": "statement",
@@ -18252,6 +18581,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-example-97-534-372"
       ],
+      "parentResultIds": [],
       "title": "534, 372",
       "kind": "Example",
       "cardType": "statement",
@@ -18316,6 +18646,7 @@
       "sourceIds": [
         "formal-elementary-number-theory-example-4-2-euclid-s-algorithm"
       ],
+      "parentResultIds": [],
       "title": "Example about Euclid's Algorithm",
       "kind": "Example",
       "cardType": "statement",
@@ -18380,6 +18711,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-example-5-1-arithmetic"
       ],
+      "parentResultIds": [],
       "title": "Example about Arithmetic",
       "kind": "Example",
       "cardType": "statement",
@@ -18444,6 +18776,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-example-5-2-solving-congruences"
       ],
+      "parentResultIds": [],
       "title": "Example about Solving Congruences",
       "kind": "Example",
       "cardType": "statement",
@@ -18508,6 +18841,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-example-5-5-solving-congruences"
       ],
+      "parentResultIds": [],
       "title": "Example about Solving Congruences",
       "kind": "Example",
       "cardType": "statement",
@@ -18572,6 +18906,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-example-5-7-flt-and-fermat-euler"
       ],
+      "parentResultIds": [],
       "title": "Example about FLT and Fermat-Euler",
       "kind": "Example",
       "cardType": "statement",
@@ -18636,6 +18971,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-example-5-9-wilson-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Example about Wilson's Theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -18700,6 +19036,7 @@
       "sourceIds": [
         "formal-modular-arithmetic-example-5-10-wilson-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Example about Wilson's Theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -18764,6 +19101,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-1-rationals"
       ],
+      "parentResultIds": [],
       "title": "Example about Rationals",
       "kind": "Example",
       "cardType": "statement",
@@ -18828,6 +19166,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-2-rationals"
       ],
+      "parentResultIds": [],
       "title": "Example about Rationals",
       "kind": "Example",
       "cardType": "statement",
@@ -18892,6 +19231,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-2-rationals"
       ],
+      "parentResultIds": [],
       "title": "Example about Rationals",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18956,6 +19296,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-3-rationals"
       ],
+      "parentResultIds": [],
       "title": "Example about Rationals",
       "kind": "Example",
       "cardType": "statement",
@@ -19020,6 +19361,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-4-rationals"
       ],
+      "parentResultIds": [],
       "title": "Example about Rationals",
       "kind": "Example",
       "cardType": "statement",
@@ -19084,6 +19426,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-5-convergence-and-divergence"
       ],
+      "parentResultIds": [],
       "title": "Example about Convergence and Divergence",
       "kind": "Example",
       "cardType": "statement",
@@ -19148,6 +19491,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-5-convergence-and-divergence"
       ],
+      "parentResultIds": [],
       "title": "Example about Convergence and Divergence",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19212,6 +19556,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-6-partial-sums"
       ],
+      "parentResultIds": [],
       "title": "Example about Partial Sums",
       "kind": "Example",
       "cardType": "statement",
@@ -19276,6 +19621,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-7-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Example about Decimal Expansions",
       "kind": "Example",
       "cardType": "statement",
@@ -19340,6 +19686,7 @@
       "sourceIds": [
         "formal-real-numbers-example-6-8-decimal-expansions"
       ],
+      "parentResultIds": [],
       "title": "Example about Decimal Expansions",
       "kind": "Example",
       "cardType": "statement",
@@ -19404,6 +19751,7 @@
       "sourceIds": [
         "formal-countability-example-7-1-introduction-to-countability"
       ],
+      "parentResultIds": [],
       "title": "Example about Introduction to Countability",
       "kind": "Example",
       "cardType": "statement",
@@ -19468,6 +19816,7 @@
       "sourceIds": [
         "formal-countability-example-7-2-countability-of-q"
       ],
+      "parentResultIds": [],
       "title": "Countability of Q",
       "kind": "Example",
       "cardType": "statement",
@@ -19532,6 +19881,7 @@
       "sourceIds": [
         "formal-countability-example-7-3-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Example about Unions and Products of Countable Sets",
       "kind": "Example",
       "cardType": "statement",
@@ -19596,6 +19946,7 @@
       "sourceIds": [
         "formal-countability-example-7-3-unions-and-products-of-countable-sets"
       ],
+      "parentResultIds": [],
       "title": "Example about Unions and Products of Countable Sets",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19660,6 +20011,7 @@
       "sourceIds": [
         "method-numbers-sets-26"
       ],
+      "parentResultIds": [],
       "title": "Euclid's Algorithm",
       "kind": "Method",
       "cardType": "statement",

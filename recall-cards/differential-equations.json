@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-differential-equations-7"
       ],
+      "parentResultIds": [],
       "title": "Integrals as Riemann Sums",
       "kind": "Definition",
       "cardType": "statement",
@@ -72,6 +73,7 @@
       "sourceIds": [
         "theorem-differential-equations-8"
       ],
+      "parentResultIds": [],
       "title": "Fundamental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "statement",
@@ -117,6 +119,7 @@
       "sourceIds": [
         "theorem-differential-equations-8"
       ],
+      "parentResultIds": [],
       "title": "Fundamental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "proof",
@@ -163,6 +166,7 @@
       "sourceIds": [
         "theorem-differential-equations-9"
       ],
+      "parentResultIds": [],
       "title": "Integration Techniques",
       "kind": "Theorem",
       "cardType": "statement",
@@ -208,6 +212,7 @@
       "sourceIds": [
         "theorem-differential-equations-9"
       ],
+      "parentResultIds": [],
       "title": "Integration Techniques",
       "kind": "Theorem",
       "cardType": "proof",
@@ -254,6 +259,7 @@
       "sourceIds": [
         "theorem-differential-equations-10"
       ],
+      "parentResultIds": [],
       "title": "Substitution",
       "kind": "Theorem",
       "cardType": "statement",
@@ -318,6 +324,7 @@
       "sourceIds": [
         "theorem-differential-equations-10"
       ],
+      "parentResultIds": [],
       "title": "Substitution",
       "kind": "Theorem",
       "cardType": "proof",
@@ -383,6 +390,7 @@
       "sourceIds": [
         "theorem-differential-equations-15"
       ],
+      "parentResultIds": [],
       "title": "Applications of the Multivariate Chain Rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -441,6 +449,7 @@
       "sourceIds": [
         "theorem-differential-equations-15"
       ],
+      "parentResultIds": [],
       "title": "Applications of the Multivariate Chain Rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -500,6 +509,7 @@
       "sourceIds": [
         "theorem-differential-equations-16"
       ],
+      "parentResultIds": [],
       "title": "Change in Variables",
       "kind": "Theorem",
       "cardType": "statement",
@@ -564,6 +574,7 @@
       "sourceIds": [
         "theorem-differential-equations-16"
       ],
+      "parentResultIds": [],
       "title": "Change in Variables",
       "kind": "Theorem",
       "cardType": "proof",
@@ -629,6 +640,7 @@
       "sourceIds": [
         "theorem-differential-equations-17"
       ],
+      "parentResultIds": [],
       "title": "Implicit Differentiation",
       "kind": "Theorem",
       "cardType": "statement",
@@ -687,6 +699,7 @@
       "sourceIds": [
         "theorem-differential-equations-17"
       ],
+      "parentResultIds": [],
       "title": "Implicit Differentiation",
       "kind": "Theorem",
       "cardType": "proof",
@@ -746,6 +759,7 @@
       "sourceIds": [
         "theorem-differential-equations-44"
       ],
+      "parentResultIds": [],
       "title": "Abel's Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -791,6 +805,7 @@
       "sourceIds": [
         "theorem-differential-equations-44"
       ],
+      "parentResultIds": [],
       "title": "Abel's Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -837,6 +852,7 @@
       "sourceIds": [
         "definition-differential-equations-46"
       ],
+      "parentResultIds": [],
       "title": "Linear Equidimensional ODEs",
       "kind": "Definition",
       "cardType": "statement",
@@ -900,6 +916,7 @@
       "sourceIds": [
         "definition-differential-equations-47"
       ],
+      "parentResultIds": [],
       "title": "Scaling Property",
       "kind": "Definition",
       "cardType": "statement",
@@ -957,6 +974,7 @@
       "sourceIds": [
         "definition-differential-equations-48"
       ],
+      "parentResultIds": [],
       "title": "Solving By Eigenfunctions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1020,6 +1038,7 @@
       "sourceIds": [
         "definition-differential-equations-67"
       ],
+      "parentResultIds": [],
       "title": "Properties of the Gradient Vector",
       "kind": "Definition",
       "cardType": "statement",
@@ -1083,6 +1102,7 @@
       "sourceIds": [
         "definition-differential-equations-68"
       ],
+      "parentResultIds": [],
       "title": "Stationary Points",
       "kind": "Definition",
       "cardType": "statement",
@@ -1146,6 +1166,7 @@
       "sourceIds": [
         "definition-differential-equations-69"
       ],
+      "parentResultIds": [],
       "title": "Types of Stationary Points",
       "kind": "Definition",
       "cardType": "statement",
@@ -1209,6 +1230,7 @@
       "sourceIds": [
         "formal-basic-calculus-definition-1-1-derivative"
       ],
+      "parentResultIds": [],
       "title": "Derivative",
       "kind": "Definition",
       "cardType": "statement",
@@ -1264,6 +1286,7 @@
       "sourceIds": [
         "formal-basic-calculus-definition-1-2-informal-definition-of-a-limit"
       ],
+      "parentResultIds": [],
       "title": "Informal Definition of a Limit",
       "kind": "Definition",
       "cardType": "statement",
@@ -1325,6 +1348,7 @@
       "sourceIds": [
         "formal-basic-calculus-definition-1-3-big-o-notation"
       ],
+      "parentResultIds": [],
       "title": "Big-O Notation",
       "kind": "Definition",
       "cardType": "statement",
@@ -1374,6 +1398,7 @@
       "sourceIds": [
         "formal-basic-calculus-definition-1-4-little-o-notation"
       ],
+      "parentResultIds": [],
       "title": "Little-o Notation",
       "kind": "Definition",
       "cardType": "statement",
@@ -1423,6 +1448,7 @@
       "sourceIds": [
         "formal-basic-calculus-proposition-1-1-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Basic Calculus",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1466,6 +1492,7 @@
       "sourceIds": [
         "formal-basic-calculus-proposition-1-1-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Basic Calculus",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1510,6 +1537,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-2-chain-rule"
       ],
+      "parentResultIds": [],
       "title": "Chain Rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1566,6 +1594,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-2-chain-rule"
       ],
+      "parentResultIds": [],
       "title": "Chain Rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1623,6 +1652,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-3-product-rule"
       ],
+      "parentResultIds": [],
       "title": "Product Rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1685,6 +1715,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-3-product-rule"
       ],
+      "parentResultIds": [],
       "title": "Product Rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1748,6 +1779,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-4-leibniz-s-rule"
       ],
+      "parentResultIds": [],
       "title": "Leibniz’s Rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1804,6 +1836,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-4-leibniz-s-rule"
       ],
+      "parentResultIds": [],
       "title": "Leibniz’s Rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1861,6 +1894,7 @@
       "sourceIds": [
         "formal-basic-calculus-definition-1-5-taylor-series"
       ],
+      "parentResultIds": [],
       "title": "Taylor Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -1922,6 +1956,7 @@
       "sourceIds": [
         "formal-basic-calculus-definition-1-6-taylor-polynomial"
       ],
+      "parentResultIds": [],
       "title": "Taylor Polynomial",
       "kind": "Definition",
       "cardType": "statement",
@@ -1983,6 +2018,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-5-taylor-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Taylor’s Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2039,6 +2075,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-5-taylor-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Taylor’s Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2096,6 +2133,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-6-mean-value-lagrange-form-of-the-remainder"
       ],
+      "parentResultIds": [],
       "title": "Mean-value/Lagrange form of the remainder",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2158,6 +2196,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-6-mean-value-lagrange-form-of-the-remainder"
       ],
+      "parentResultIds": [],
       "title": "Mean-value/Lagrange form of the remainder",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2221,6 +2260,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-7-l-h-opital-s-rule"
       ],
+      "parentResultIds": [],
       "title": "L’Hˆopital’s Rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2277,6 +2317,7 @@
       "sourceIds": [
         "formal-basic-calculus-theorem-1-7-l-h-opital-s-rule"
       ],
+      "parentResultIds": [],
       "title": "L’Hˆopital’s Rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2334,6 +2375,7 @@
       "sourceIds": [
         "formal-integration-definition-2-1-integral"
       ],
+      "parentResultIds": [],
       "title": "Integral",
       "kind": "Definition",
       "cardType": "statement",
@@ -2397,6 +2439,7 @@
       "sourceIds": [
         "formal-integration-definition-2-2-riemann-integrable"
       ],
+      "parentResultIds": [],
       "title": "Riemann Integrable",
       "kind": "Definition",
       "cardType": "statement",
@@ -2448,6 +2491,7 @@
       "sourceIds": [
         "formal-integration-theorem-2-1-mean-value-theorem"
       ],
+      "parentResultIds": [],
       "title": "Mean Value Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2512,6 +2556,7 @@
       "sourceIds": [
         "formal-integration-theorem-2-1-mean-value-theorem"
       ],
+      "parentResultIds": [],
       "title": "Mean Value Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2577,6 +2622,7 @@
       "sourceIds": [
         "formal-integration-theorem-2-2-fundemental-theorem-of-calculus"
       ],
+      "parentResultIds": [],
       "title": "Fundemental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2622,6 +2668,7 @@
       "sourceIds": [
         "formal-integration-theorem-2-2-fundemental-theorem-of-calculus"
       ],
+      "parentResultIds": [],
       "title": "Fundemental Theorem of Calculus",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2668,6 +2715,9 @@
       "sourceIds": [
         "formal-integration-corollary-2-2-1-substitution"
       ],
+      "parentResultIds": [
+        "formal-integration-theorem-2-2-fundemental-theorem-of-calculus"
+      ],
       "title": "Corollary about Integration",
       "kind": "Corollary",
       "cardType": "statement",
@@ -2712,6 +2762,9 @@
       "sourceId": "formal-integration-corollary-2-2-1-substitution",
       "sourceIds": [
         "formal-integration-corollary-2-2-1-substitution"
+      ],
+      "parentResultIds": [
+        "formal-integration-theorem-2-2-fundemental-theorem-of-calculus"
       ],
       "title": "Corollary about Integration",
       "kind": "Corollary",
@@ -2759,6 +2812,7 @@
       "sourceIds": [
         "formal-partial-differentiation-definition-3-1-partial-derivative"
       ],
+      "parentResultIds": [],
       "title": "Partial Derivative",
       "kind": "Definition",
       "cardType": "statement",
@@ -2822,6 +2876,7 @@
       "sourceIds": [
         "formal-partial-differentiation-theorem-3-1-schwarz-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Schwarz’s Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2867,6 +2922,7 @@
       "sourceIds": [
         "formal-partial-differentiation-theorem-3-1-schwarz-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Schwarz’s Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2913,6 +2969,7 @@
       "sourceIds": [
         "formal-partial-differentiation-theorem-3-2-differential-form-of-the-chain-rule-for-partial-derivatives"
       ],
+      "parentResultIds": [],
       "title": "Differential Form of the Chain Rule for Partial Derivatives",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2977,6 +3034,7 @@
       "sourceIds": [
         "formal-partial-differentiation-theorem-3-2-differential-form-of-the-chain-rule-for-partial-derivatives"
       ],
+      "parentResultIds": [],
       "title": "Differential Form of the Chain Rule for Partial Derivatives",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3042,6 +3100,7 @@
       "sourceIds": [
         "formal-partial-differentiation-theorem-3-3-integral-form-of-the-multivariate-chain-rule"
       ],
+      "parentResultIds": [],
       "title": "Integral Form of the Multivariate Chain Rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3106,6 +3165,7 @@
       "sourceIds": [
         "formal-partial-differentiation-theorem-3-3-integral-form-of-the-multivariate-chain-rule"
       ],
+      "parentResultIds": [],
       "title": "Integral Form of the Multivariate Chain Rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3171,6 +3231,7 @@
       "sourceIds": [
         "formal-partial-differentiation-proposition-3-4-reciprocal-rule"
       ],
+      "parentResultIds": [],
       "title": "Reciprocal Rule",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3229,6 +3290,7 @@
       "sourceIds": [
         "formal-partial-differentiation-proposition-3-4-reciprocal-rule"
       ],
+      "parentResultIds": [],
       "title": "Reciprocal Rule",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3288,6 +3350,7 @@
       "sourceIds": [
         "formal-partial-differentiation-theorem-3-5-differentiation-under-the-integral-sign-d-u-t-i-s"
       ],
+      "parentResultIds": [],
       "title": "Differentiation Under The Integral Sign - D.U.T.I.S",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3352,6 +3415,7 @@
       "sourceIds": [
         "formal-partial-differentiation-theorem-3-5-differentiation-under-the-integral-sign-d-u-t-i-s"
       ],
+      "parentResultIds": [],
       "title": "Differentiation Under The Integral Sign - D.U.T.I.S",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3417,6 +3481,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-1-exponential-function"
       ],
+      "parentResultIds": [],
       "title": "Exponential Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -3480,6 +3545,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-2-eigenfunction"
       ],
+      "parentResultIds": [],
       "title": "Eigenfunction",
       "kind": "Definition",
       "cardType": "statement",
@@ -3531,6 +3597,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-3-homogeneous"
       ],
+      "parentResultIds": [],
       "title": "Homogeneous",
       "kind": "Definition",
       "cardType": "statement",
@@ -3594,6 +3661,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-4-constant-coefficients"
       ],
+      "parentResultIds": [],
       "title": "Constant Coefficients",
       "kind": "Definition",
       "cardType": "statement",
@@ -3657,6 +3725,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-5-forced"
       ],
+      "parentResultIds": [],
       "title": "Forced",
       "kind": "Definition",
       "cardType": "statement",
@@ -3720,6 +3789,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-6-exact"
       ],
+      "parentResultIds": [],
       "title": "Exact",
       "kind": "Definition",
       "cardType": "statement",
@@ -3777,6 +3847,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-theorem-4-1-exact-equations"
       ],
+      "parentResultIds": [],
       "title": "Theorem about First-Order Differential Equations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3841,6 +3912,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-theorem-4-1-exact-equations"
       ],
+      "parentResultIds": [],
       "title": "Theorem about First-Order Differential Equations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3906,6 +3978,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-7-simply-connected"
       ],
+      "parentResultIds": [],
       "title": "Simply Connected",
       "kind": "Definition",
       "cardType": "statement",
@@ -3957,6 +4030,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-8-path-connected"
       ],
+      "parentResultIds": [],
       "title": "Path Connected",
       "kind": "Definition",
       "cardType": "statement",
@@ -4008,6 +4082,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-9-fixed-point"
       ],
+      "parentResultIds": [],
       "title": "Fixed Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -4071,6 +4146,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-10-stable-fixed-point"
       ],
+      "parentResultIds": [],
       "title": "Stable Fixed Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -4134,6 +4210,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-11-unstable-fixed-point"
       ],
+      "parentResultIds": [],
       "title": "Unstable Fixed Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -4197,6 +4274,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-12-autonomous-system"
       ],
+      "parentResultIds": [],
       "title": "Autonomous System",
       "kind": "Definition",
       "cardType": "statement",
@@ -4260,6 +4338,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-13-first-order-discrete-equation"
       ],
+      "parentResultIds": [],
       "title": "First Order Discrete Equation",
       "kind": "Definition",
       "cardType": "statement",
@@ -4323,6 +4402,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-definition-4-14-perturbation-analysis-and-stability"
       ],
+      "parentResultIds": [],
       "title": "Definition about First-Order Differential Equations",
       "kind": "Definition",
       "cardType": "statement",
@@ -4386,6 +4466,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-definition-5-1-linear-operator"
       ],
+      "parentResultIds": [],
       "title": "Linear Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -4449,6 +4530,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-definition-5-2-linear-dependence"
       ],
+      "parentResultIds": [],
       "title": "Linear Dependence",
       "kind": "Definition",
       "cardType": "statement",
@@ -4512,6 +4594,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-definition-5-3-wronskian"
       ],
+      "parentResultIds": [],
       "title": "Wronskian",
       "kind": "Definition",
       "cardType": "statement",
@@ -4575,6 +4658,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-theorem-5-1-phase-space"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Higher Order Linear ODEs",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4639,6 +4723,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-theorem-5-1-phase-space"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Higher Order Linear ODEs",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4704,6 +4789,9 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-corollary-5-1-1-finding-second-solutions"
       ],
+      "parentResultIds": [
+        "formal-higher-order-linear-odes-theorem-5-1-phase-space"
+      ],
       "title": "Corollary about Higher Order Linear ODEs",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4767,6 +4855,9 @@
       "sourceId": "formal-higher-order-linear-odes-corollary-5-1-1-finding-second-solutions",
       "sourceIds": [
         "formal-higher-order-linear-odes-corollary-5-1-1-finding-second-solutions"
+      ],
+      "parentResultIds": [
+        "formal-higher-order-linear-odes-theorem-5-1-phase-space"
       ],
       "title": "Corollary about Higher Order Linear ODEs",
       "kind": "Corollary",
@@ -4833,6 +4924,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-definition-5-4-solving-by-eigenfunctions"
       ],
+      "parentResultIds": [],
       "title": "Definition about Higher Order Linear ODEs",
       "kind": "Definition",
       "cardType": "statement",
@@ -4896,6 +4988,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-proposition-5-2-solving-by-eigenfunctions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Higher Order Linear ODEs",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4960,6 +5053,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-proposition-5-2-solving-by-eigenfunctions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Higher Order Linear ODEs",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5025,6 +5119,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-definition-5-5-dirac-delta-function"
       ],
+      "parentResultIds": [],
       "title": "Dirac Delta Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -5088,6 +5183,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-definition-5-6-heaviside-step-function"
       ],
+      "parentResultIds": [],
       "title": "Heaviside Step Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -5151,6 +5247,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-definition-5-7-ordinary-and-singular-points"
       ],
+      "parentResultIds": [],
       "title": "Ordinary and Singular Points",
       "kind": "Definition",
       "cardType": "statement",
@@ -5214,6 +5311,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-definition-5-8-regular-and-irregular-singular-point"
       ],
+      "parentResultIds": [],
       "title": "Regular and Irregular Singular Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -5277,6 +5375,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-theorem-5-3-fuch-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Fuch’s Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5322,6 +5421,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-theorem-5-3-fuch-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Fuch’s Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5368,6 +5468,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-definition-6-1-gradient-of-f"
       ],
+      "parentResultIds": [],
       "title": "Gradient of f",
       "kind": "Definition",
       "cardType": "statement",
@@ -5419,6 +5520,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-definition-6-2-directional-derivative"
       ],
+      "parentResultIds": [],
       "title": "Directional Derivative",
       "kind": "Definition",
       "cardType": "statement",
@@ -5476,6 +5578,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-definition-6-3-stationary-point"
       ],
+      "parentResultIds": [],
       "title": "Stationary Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -5539,6 +5642,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-definition-6-4-hessian-matrix"
       ],
+      "parentResultIds": [],
       "title": "Hessian Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -5602,6 +5706,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-definition-6-5-positive-and-negative-definite"
       ],
+      "parentResultIds": [],
       "title": "Positive and Negative Definite",
       "kind": "Definition",
       "cardType": "statement",
@@ -5665,6 +5770,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-definition-6-6-signature"
       ],
+      "parentResultIds": [],
       "title": "Signature",
       "kind": "Definition",
       "cardType": "statement",
@@ -5716,6 +5822,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-theorem-6-1-slyvesters-critereon"
       ],
+      "parentResultIds": [],
       "title": "Slyvesters Critereon",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5761,6 +5868,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-theorem-6-1-slyvesters-critereon"
       ],
+      "parentResultIds": [],
       "title": "Slyvesters Critereon",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5807,6 +5915,7 @@
       "sourceIds": [
         "example-differential-equations-1"
       ],
+      "parentResultIds": [],
       "title": "Introduction",
       "kind": "Example",
       "cardType": "statement",
@@ -5850,6 +5959,7 @@
       "sourceIds": [
         "example-differential-equations-2"
       ],
+      "parentResultIds": [],
       "title": "Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -5893,6 +6003,7 @@
       "sourceIds": [
         "example-differential-equations-3"
       ],
+      "parentResultIds": [],
       "title": "Order Parameters",
       "kind": "Example",
       "cardType": "statement",
@@ -5955,6 +6066,7 @@
       "sourceIds": [
         "example-differential-equations-5"
       ],
+      "parentResultIds": [],
       "title": "Taylor Series",
       "kind": "Example",
       "cardType": "statement",
@@ -6017,6 +6129,7 @@
       "sourceIds": [
         "example-differential-equations-6"
       ],
+      "parentResultIds": [],
       "title": "L' Hôpital's Rule",
       "kind": "Example",
       "cardType": "statement",
@@ -6073,6 +6186,7 @@
       "sourceIds": [
         "example-differential-equations-11"
       ],
+      "parentResultIds": [],
       "title": "Integration By Parts",
       "kind": "Example",
       "cardType": "statement",
@@ -6137,6 +6251,7 @@
       "sourceIds": [
         "example-differential-equations-12"
       ],
+      "parentResultIds": [],
       "title": "Functions of Several Variables",
       "kind": "Example",
       "cardType": "statement",
@@ -6201,6 +6316,7 @@
       "sourceIds": [
         "example-differential-equations-13"
       ],
+      "parentResultIds": [],
       "title": "Partial Derivatives",
       "kind": "Example",
       "cardType": "statement",
@@ -6265,6 +6381,7 @@
       "sourceIds": [
         "example-differential-equations-14"
       ],
+      "parentResultIds": [],
       "title": "Multivariate Chain Rule",
       "kind": "Example",
       "cardType": "statement",
@@ -6323,6 +6440,7 @@
       "sourceIds": [
         "example-differential-equations-18"
       ],
+      "parentResultIds": [],
       "title": "Differentiation Under the Integral Sign",
       "kind": "Example",
       "cardType": "statement",
@@ -6387,6 +6505,7 @@
       "sourceIds": [
         "example-differential-equations-19"
       ],
+      "parentResultIds": [],
       "title": "Exponential Function",
       "kind": "Example",
       "cardType": "statement",
@@ -6451,6 +6570,7 @@
       "sourceIds": [
         "example-differential-equations-20"
       ],
+      "parentResultIds": [],
       "title": "First Order Linear ODEs",
       "kind": "Example",
       "cardType": "statement",
@@ -6515,6 +6635,7 @@
       "sourceIds": [
         "example-differential-equations-20"
       ],
+      "parentResultIds": [],
       "title": "First Order Linear ODEs",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6579,6 +6700,7 @@
       "sourceIds": [
         "example-differential-equations-21"
       ],
+      "parentResultIds": [],
       "title": "Homogeneous Linear ODEs with Constant Coefficients",
       "kind": "Example",
       "cardType": "statement",
@@ -6643,6 +6765,7 @@
       "sourceIds": [
         "example-differential-equations-21"
       ],
+      "parentResultIds": [],
       "title": "Homogeneous Linear ODEs with Constant Coefficients",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6707,6 +6830,7 @@
       "sourceIds": [
         "example-differential-equations-22"
       ],
+      "parentResultIds": [],
       "title": "Discrete Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -6771,6 +6895,7 @@
       "sourceIds": [
         "example-differential-equations-23"
       ],
+      "parentResultIds": [],
       "title": "Series Solutions",
       "kind": "Example",
       "cardType": "statement",
@@ -6835,6 +6960,7 @@
       "sourceIds": [
         "example-differential-equations-24"
       ],
+      "parentResultIds": [],
       "title": "Forced ODEs",
       "kind": "Example",
       "cardType": "statement",
@@ -6893,6 +7019,7 @@
       "sourceIds": [
         "example-differential-equations-27"
       ],
+      "parentResultIds": [],
       "title": "Non-Constant Coefficients",
       "kind": "Example",
       "cardType": "statement",
@@ -6957,6 +7084,7 @@
       "sourceIds": [
         "example-differential-equations-28"
       ],
+      "parentResultIds": [],
       "title": "Non-Linear First-Order ODEs",
       "kind": "Example",
       "cardType": "statement",
@@ -7021,6 +7149,7 @@
       "sourceIds": [
         "example-differential-equations-29"
       ],
+      "parentResultIds": [],
       "title": "Separable Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -7085,6 +7214,7 @@
       "sourceIds": [
         "example-differential-equations-30"
       ],
+      "parentResultIds": [],
       "title": "Exact Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -7149,6 +7279,7 @@
       "sourceIds": [
         "example-differential-equations-31"
       ],
+      "parentResultIds": [],
       "title": "Solution Curves and Isoclines",
       "kind": "Example",
       "cardType": "statement",
@@ -7213,6 +7344,7 @@
       "sourceIds": [
         "example-differential-equations-32"
       ],
+      "parentResultIds": [],
       "title": "Solution Curves",
       "kind": "Example",
       "cardType": "statement",
@@ -7277,6 +7409,7 @@
       "sourceIds": [
         "example-differential-equations-33"
       ],
+      "parentResultIds": [],
       "title": "Slope Field and Isoclines",
       "kind": "Example",
       "cardType": "statement",
@@ -7329,6 +7462,7 @@
       "sourceIds": [
         "example-differential-equations-34"
       ],
+      "parentResultIds": [],
       "title": "Fixed Points",
       "kind": "Example",
       "cardType": "statement",
@@ -7393,6 +7527,7 @@
       "sourceIds": [
         "example-differential-equations-35"
       ],
+      "parentResultIds": [],
       "title": "Perturbation Analysis and Stability",
       "kind": "Example",
       "cardType": "statement",
@@ -7457,6 +7592,7 @@
       "sourceIds": [
         "example-differential-equations-35"
       ],
+      "parentResultIds": [],
       "title": "Perturbation Analysis and Stability",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7521,6 +7657,7 @@
       "sourceIds": [
         "example-differential-equations-36"
       ],
+      "parentResultIds": [],
       "title": "Autonomous Systems and Phase Portraits",
       "kind": "Example",
       "cardType": "statement",
@@ -7585,6 +7722,7 @@
       "sourceIds": [
         "example-differential-equations-36"
       ],
+      "parentResultIds": [],
       "title": "Autonomous Systems and Phase Portraits",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7649,6 +7787,7 @@
       "sourceIds": [
         "example-differential-equations-37"
       ],
+      "parentResultIds": [],
       "title": "Fixed Points in Discrete Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -7713,6 +7852,7 @@
       "sourceIds": [
         "example-differential-equations-37"
       ],
+      "parentResultIds": [],
       "title": "Fixed Points in Discrete Equations",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7777,6 +7917,7 @@
       "sourceIds": [
         "example-differential-equations-39"
       ],
+      "parentResultIds": [],
       "title": "Complimentary Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -7841,6 +7982,7 @@
       "sourceIds": [
         "example-differential-equations-40"
       ],
+      "parentResultIds": [],
       "title": "Homogeneous Second Order ODEs with Non-constant Coefficients",
       "kind": "Example",
       "cardType": "statement",
@@ -7905,6 +8047,7 @@
       "sourceIds": [
         "example-differential-equations-41"
       ],
+      "parentResultIds": [],
       "title": "Second Complimentary Function – Reduction of order",
       "kind": "Example",
       "cardType": "statement",
@@ -7969,6 +8112,7 @@
       "sourceIds": [
         "example-differential-equations-42"
       ],
+      "parentResultIds": [],
       "title": "Phase Space",
       "kind": "Example",
       "cardType": "statement",
@@ -8033,6 +8177,7 @@
       "sourceIds": [
         "example-differential-equations-43"
       ],
+      "parentResultIds": [],
       "title": "Wronskian and Linear Dependence",
       "kind": "Example",
       "cardType": "statement",
@@ -8097,6 +8242,7 @@
       "sourceIds": [
         "example-differential-equations-45"
       ],
+      "parentResultIds": [],
       "title": "Finding Second Solutions",
       "kind": "Example",
       "cardType": "statement",
@@ -8161,6 +8307,7 @@
       "sourceIds": [
         "example-differential-equations-49"
       ],
+      "parentResultIds": [],
       "title": "Solving By Substitution",
       "kind": "Example",
       "cardType": "statement",
@@ -8225,6 +8372,7 @@
       "sourceIds": [
         "example-differential-equations-50"
       ],
+      "parentResultIds": [],
       "title": "Inhomogeneous (Forced) 2nd Order ODEs",
       "kind": "Example",
       "cardType": "statement",
@@ -8289,6 +8437,7 @@
       "sourceIds": [
         "example-differential-equations-51"
       ],
+      "parentResultIds": [],
       "title": "Constant Coefficients",
       "kind": "Example",
       "cardType": "statement",
@@ -8353,6 +8502,7 @@
       "sourceIds": [
         "example-differential-equations-52"
       ],
+      "parentResultIds": [],
       "title": "Variation of Parameters",
       "kind": "Example",
       "cardType": "statement",
@@ -8411,6 +8561,7 @@
       "sourceIds": [
         "example-differential-equations-53"
       ],
+      "parentResultIds": [],
       "title": "Forced ODEs – Transients and Damping",
       "kind": "Example",
       "cardType": "statement",
@@ -8475,6 +8626,7 @@
       "sourceIds": [
         "example-differential-equations-54"
       ],
+      "parentResultIds": [],
       "title": "Free Response",
       "kind": "Example",
       "cardType": "statement",
@@ -8527,6 +8679,7 @@
       "sourceIds": [
         "example-differential-equations-55"
       ],
+      "parentResultIds": [],
       "title": "Forced Response",
       "kind": "Example",
       "cardType": "statement",
@@ -8585,6 +8738,7 @@
       "sourceIds": [
         "example-differential-equations-56"
       ],
+      "parentResultIds": [],
       "title": "Impulses and Point Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -8649,6 +8803,7 @@
       "sourceIds": [
         "example-differential-equations-56"
       ],
+      "parentResultIds": [],
       "title": "Impulses and Point Forces",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8713,6 +8868,7 @@
       "sourceIds": [
         "example-differential-equations-57"
       ],
+      "parentResultIds": [],
       "title": "Dirac Delta Function",
       "kind": "Example",
       "cardType": "statement",
@@ -8777,6 +8933,7 @@
       "sourceIds": [
         "example-differential-equations-57"
       ],
+      "parentResultIds": [],
       "title": "Dirac Delta Function",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8841,6 +8998,7 @@
       "sourceIds": [
         "example-differential-equations-58"
       ],
+      "parentResultIds": [],
       "title": "Delta Function Forcing",
       "kind": "Example",
       "cardType": "statement",
@@ -8905,6 +9063,7 @@
       "sourceIds": [
         "example-differential-equations-59"
       ],
+      "parentResultIds": [],
       "title": "Heaviside Step Function",
       "kind": "Example",
       "cardType": "statement",
@@ -8969,6 +9128,7 @@
       "sourceIds": [
         "example-differential-equations-61"
       ],
+      "parentResultIds": [],
       "title": "Higher Order Discrete Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -9033,6 +9193,7 @@
       "sourceIds": [
         "example-differential-equations-62"
       ],
+      "parentResultIds": [],
       "title": "Series Solutions",
       "kind": "Example",
       "cardType": "statement",
@@ -9097,6 +9258,7 @@
       "sourceIds": [
         "example-differential-equations-62"
       ],
+      "parentResultIds": [],
       "title": "Series Solutions",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9161,6 +9323,7 @@
       "sourceIds": [
         "example-differential-equations-63"
       ],
+      "parentResultIds": [],
       "title": "Classification of Singular Points",
       "kind": "Example",
       "cardType": "statement",
@@ -9225,6 +9388,7 @@
       "sourceIds": [
         "example-differential-equations-63"
       ],
+      "parentResultIds": [],
       "title": "Classification of Singular Points",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9289,6 +9453,7 @@
       "sourceIds": [
         "example-differential-equations-65"
       ],
+      "parentResultIds": [],
       "title": "Second Solutions",
       "kind": "Example",
       "cardType": "statement",
@@ -9353,6 +9518,7 @@
       "sourceIds": [
         "example-differential-equations-65"
       ],
+      "parentResultIds": [],
       "title": "Second Solutions",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9417,6 +9583,7 @@
       "sourceIds": [
         "example-differential-equations-66"
       ],
+      "parentResultIds": [],
       "title": "Directional Derivatives and Gradient",
       "kind": "Example",
       "cardType": "statement",
@@ -9481,6 +9648,7 @@
       "sourceIds": [
         "example-differential-equations-70"
       ],
+      "parentResultIds": [],
       "title": "Classification of Stationary Points",
       "kind": "Example",
       "cardType": "statement",
@@ -9545,6 +9713,7 @@
       "sourceIds": [
         "example-differential-equations-71"
       ],
+      "parentResultIds": [],
       "title": "Taylor Series for Multivariate Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -9609,6 +9778,7 @@
       "sourceIds": [
         "example-differential-equations-72"
       ],
+      "parentResultIds": [],
       "title": "Classification of Stationary Points",
       "kind": "Example",
       "cardType": "statement",
@@ -9673,6 +9843,7 @@
       "sourceIds": [
         "example-differential-equations-73"
       ],
+      "parentResultIds": [],
       "title": "Definiteness and Eigenvalues",
       "kind": "Example",
       "cardType": "statement",
@@ -9737,6 +9908,7 @@
       "sourceIds": [
         "example-differential-equations-74"
       ],
+      "parentResultIds": [],
       "title": "Definiteness and Signature",
       "kind": "Example",
       "cardType": "statement",
@@ -9782,6 +9954,7 @@
       "sourceIds": [
         "example-differential-equations-74"
       ],
+      "parentResultIds": [],
       "title": "Definiteness and Signature",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9827,6 +10000,7 @@
       "sourceIds": [
         "example-differential-equations-75"
       ],
+      "parentResultIds": [],
       "title": "Contours Near Stationary Points",
       "kind": "Example",
       "cardType": "statement",
@@ -9891,6 +10065,7 @@
       "sourceIds": [
         "example-differential-equations-75"
       ],
+      "parentResultIds": [],
       "title": "Contours Near Stationary Points",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9955,6 +10130,7 @@
       "sourceIds": [
         "example-differential-equations-76"
       ],
+      "parentResultIds": [],
       "title": "Example of Classifying Stationary Points",
       "kind": "Example",
       "cardType": "statement",
@@ -10019,6 +10195,7 @@
       "sourceIds": [
         "example-differential-equations-77"
       ],
+      "parentResultIds": [],
       "title": "Systems of Linear ODEs",
       "kind": "Example",
       "cardType": "statement",
@@ -10083,6 +10260,7 @@
       "sourceIds": [
         "example-differential-equations-79"
       ],
+      "parentResultIds": [],
       "title": "Non-Degenerate Phase Portraits",
       "kind": "Example",
       "cardType": "statement",
@@ -10147,6 +10325,7 @@
       "sourceIds": [
         "example-differential-equations-79"
       ],
+      "parentResultIds": [],
       "title": "Non-Degenerate Phase Portraits",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10211,6 +10390,7 @@
       "sourceIds": [
         "example-differential-equations-80"
       ],
+      "parentResultIds": [],
       "title": "Non-Linear Dynamical Systems",
       "kind": "Example",
       "cardType": "statement",
@@ -10275,6 +10455,7 @@
       "sourceIds": [
         "example-differential-equations-81"
       ],
+      "parentResultIds": [],
       "title": "Partial Differential Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -10339,6 +10520,7 @@
       "sourceIds": [
         "example-differential-equations-81"
       ],
+      "parentResultIds": [],
       "title": "Partial Differential Equations",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10403,6 +10585,7 @@
       "sourceIds": [
         "example-differential-equations-82"
       ],
+      "parentResultIds": [],
       "title": "First Order Wave Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -10467,6 +10650,7 @@
       "sourceIds": [
         "example-differential-equations-82"
       ],
+      "parentResultIds": [],
       "title": "First Order Wave Equation",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10531,6 +10715,7 @@
       "sourceIds": [
         "example-differential-equations-83"
       ],
+      "parentResultIds": [],
       "title": "Second Order Wave Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -10595,6 +10780,7 @@
       "sourceIds": [
         "example-differential-equations-84"
       ],
+      "parentResultIds": [],
       "title": "Diffusion Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -10659,6 +10845,7 @@
       "sourceIds": [
         "formal-basic-calculus-example-1-1-newton-s-second-law"
       ],
+      "parentResultIds": [],
       "title": "Newton’s Second Law",
       "kind": "Example",
       "cardType": "statement",
@@ -10721,6 +10908,7 @@
       "sourceIds": [
         "formal-basic-calculus-example-1-2-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -10771,6 +10959,7 @@
       "sourceIds": [
         "formal-basic-calculus-example-1-3-order-parameters"
       ],
+      "parentResultIds": [],
       "title": "Example about Order Parameters",
       "kind": "Example",
       "cardType": "statement",
@@ -10833,6 +11022,7 @@
       "sourceIds": [
         "formal-basic-calculus-example-1-6-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Rules for Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -10883,6 +11073,7 @@
       "sourceIds": [
         "formal-basic-calculus-example-1-8-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Rules for Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -10933,6 +11124,7 @@
       "sourceIds": [
         "formal-basic-calculus-example-1-9-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Rules for Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -10983,6 +11175,7 @@
       "sourceIds": [
         "formal-basic-calculus-example-1-10-rules-for-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Rules for Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -11033,6 +11226,7 @@
       "sourceIds": [
         "formal-integration-example-2-1-substitution"
       ],
+      "parentResultIds": [],
       "title": "Example about Substitution",
       "kind": "Example",
       "cardType": "statement",
@@ -11097,6 +11291,7 @@
       "sourceIds": [
         "formal-integration-example-2-2-integration-by-parts"
       ],
+      "parentResultIds": [],
       "title": "Example about Integration By Parts",
       "kind": "Example",
       "cardType": "statement",
@@ -11161,6 +11356,7 @@
       "sourceIds": [
         "formal-partial-differentiation-example-3-1-multivariate-functions"
       ],
+      "parentResultIds": [],
       "title": "Multivariate Functions",
       "kind": "Example",
       "cardType": "statement",
@@ -11225,6 +11421,7 @@
       "sourceIds": [
         "formal-partial-differentiation-example-3-2-multivariate-chain-rule"
       ],
+      "parentResultIds": [],
       "title": "Example about Multivariate Chain Rule",
       "kind": "Example",
       "cardType": "statement",
@@ -11289,6 +11486,7 @@
       "sourceIds": [
         "formal-partial-differentiation-example-3-3-implicit-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Implicit Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -11353,6 +11551,7 @@
       "sourceIds": [
         "formal-partial-differentiation-example-3-3-implicit-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Implicit Differentiation",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11417,6 +11616,7 @@
       "sourceIds": [
         "formal-partial-differentiation-example-3-4-implicit-differentiation"
       ],
+      "parentResultIds": [],
       "title": "Example about Implicit Differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -11481,6 +11681,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-1-homogeneous-linear-odes-with-constant-coefficients"
       ],
+      "parentResultIds": [],
       "title": "Example about Homogeneous Linear ODEs with Constant Coefficients",
       "kind": "Example",
       "cardType": "statement",
@@ -11545,6 +11746,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-2-discrete-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Discrete Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -11609,6 +11811,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-3-series-solutions"
       ],
+      "parentResultIds": [],
       "title": "Example about Series Solutions",
       "kind": "Example",
       "cardType": "statement",
@@ -11673,6 +11876,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-4-eigenfunction-forcing"
       ],
+      "parentResultIds": [],
       "title": "Example about Eigenfunction Forcing",
       "kind": "Example",
       "cardType": "statement",
@@ -11737,6 +11941,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-5-radioactive-decay"
       ],
+      "parentResultIds": [],
       "title": "Radioactive Decay",
       "kind": "Example",
       "cardType": "statement",
@@ -11795,6 +12000,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-6-eigenfunction-forcing"
       ],
+      "parentResultIds": [],
       "title": "Example about Eigenfunction Forcing",
       "kind": "Example",
       "cardType": "statement",
@@ -11859,6 +12065,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-7-radioactive-decay-revisited"
       ],
+      "parentResultIds": [],
       "title": "Radioactive Decay Revisited",
       "kind": "Example",
       "cardType": "statement",
@@ -11917,6 +12124,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-8-exact-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Exact Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -11981,6 +12189,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-9-exact-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Exact Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -12045,6 +12254,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-11-solution-curves"
       ],
+      "parentResultIds": [],
       "title": "Example about Solution Curves",
       "kind": "Example",
       "cardType": "statement",
@@ -12109,6 +12319,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-12-slope-field-and-isoclines"
       ],
+      "parentResultIds": [],
       "title": "Example about Slope Field and Isoclines",
       "kind": "Example",
       "cardType": "statement",
@@ -12167,6 +12378,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-13-slope-field-and-isoclines"
       ],
+      "parentResultIds": [],
       "title": "Example about Slope Field and Isoclines",
       "kind": "Example",
       "cardType": "statement",
@@ -12225,6 +12437,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-15-perturbation-analysis-and-stability"
       ],
+      "parentResultIds": [],
       "title": "Example about Perturbation Analysis and Stability",
       "kind": "Example",
       "cardType": "statement",
@@ -12289,6 +12502,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-16-chemical-kinetics"
       ],
+      "parentResultIds": [],
       "title": "Chemical Kinetics",
       "kind": "Example",
       "cardType": "statement",
@@ -12341,6 +12555,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-17-population-dynamics-logistic-equation"
       ],
+      "parentResultIds": [],
       "title": "Population Dynamics – Logistic Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -12405,6 +12620,7 @@
       "sourceIds": [
         "formal-first-order-differential-equations-example-4-18-perturbation-analysis-and-stability"
       ],
+      "parentResultIds": [],
       "title": "Example about Perturbation Analysis and Stability",
       "kind": "Example",
       "cardType": "statement",
@@ -12469,6 +12685,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-1-real-non-degenerate-roots"
       ],
+      "parentResultIds": [],
       "title": "Real, non-degenerate roots",
       "kind": "Example",
       "cardType": "statement",
@@ -12533,6 +12750,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-2-complex-non-degenerate-roots"
       ],
+      "parentResultIds": [],
       "title": "Complex, non-degenerate roots",
       "kind": "Example",
       "cardType": "statement",
@@ -12597,6 +12815,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-3-degenerate-roots-and-detuning"
       ],
+      "parentResultIds": [],
       "title": "Degenerate roots and “detuning”",
       "kind": "Example",
       "cardType": "statement",
@@ -12661,6 +12880,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-4-second-complimentary-function-reduction-of-order"
       ],
+      "parentResultIds": [],
       "title": "Example about Second Complimentary Function – Reduction of order",
       "kind": "Example",
       "cardType": "statement",
@@ -12725,6 +12945,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-5-phase-space"
       ],
+      "parentResultIds": [],
       "title": "Example about Phase Space",
       "kind": "Example",
       "cardType": "statement",
@@ -12789,6 +13010,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-6-phase-space"
       ],
+      "parentResultIds": [],
       "title": "Example about Phase Space",
       "kind": "Example",
       "cardType": "statement",
@@ -12853,6 +13075,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-7-bessel-s-equation"
       ],
+      "parentResultIds": [],
       "title": "Bessel’s Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -12917,6 +13140,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-8-constant-coefficients"
       ],
+      "parentResultIds": [],
       "title": "Example about Constant Coefficients",
       "kind": "Example",
       "cardType": "statement",
@@ -12981,6 +13205,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-9-constant-coefficients"
       ],
+      "parentResultIds": [],
       "title": "Example about Constant Coefficients",
       "kind": "Example",
       "cardType": "statement",
@@ -13045,6 +13270,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-9-constant-coefficients"
       ],
+      "parentResultIds": [],
       "title": "Example about Constant Coefficients",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13109,6 +13335,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-10-variation-of-parameters"
       ],
+      "parentResultIds": [],
       "title": "Example about Variation of Parameters",
       "kind": "Example",
       "cardType": "statement",
@@ -13173,6 +13400,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-11-forced-response"
       ],
+      "parentResultIds": [],
       "title": "Example about Forced Response",
       "kind": "Example",
       "cardType": "statement",
@@ -13237,6 +13465,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-11-forced-response"
       ],
+      "parentResultIds": [],
       "title": "Example about Forced Response",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13301,6 +13530,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-12-forced-response"
       ],
+      "parentResultIds": [],
       "title": "Example about Forced Response",
       "kind": "Example",
       "cardType": "statement",
@@ -13365,6 +13595,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-12-forced-response"
       ],
+      "parentResultIds": [],
       "title": "Example about Forced Response",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13429,6 +13660,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-13-delta-function-forcing"
       ],
+      "parentResultIds": [],
       "title": "Example about Delta Function Forcing",
       "kind": "Example",
       "cardType": "statement",
@@ -13493,6 +13725,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-14-fibonacci-sequence"
       ],
+      "parentResultIds": [],
       "title": "Fibonacci Sequence",
       "kind": "Example",
       "cardType": "statement",
@@ -13557,6 +13790,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-14-fibonacci-sequence"
       ],
+      "parentResultIds": [],
       "title": "Fibonacci Sequence",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13621,6 +13855,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-15-classification-of-singular-points"
       ],
+      "parentResultIds": [],
       "title": "Example about Classification of Singular Points",
       "kind": "Example",
       "cardType": "statement",
@@ -13685,6 +13920,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-17-method-of-frobenius"
       ],
+      "parentResultIds": [],
       "title": "Example about Method of Frobenius",
       "kind": "Example",
       "cardType": "statement",
@@ -13749,6 +13985,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-17-method-of-frobenius"
       ],
+      "parentResultIds": [],
       "title": "Example about Method of Frobenius",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13813,6 +14050,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-18-ordinary-point"
       ],
+      "parentResultIds": [],
       "title": "Ordinary Point",
       "kind": "Example",
       "cardType": "statement",
@@ -13877,6 +14115,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-19-regular-singular-point"
       ],
+      "parentResultIds": [],
       "title": "Regular Singular Point",
       "kind": "Example",
       "cardType": "statement",
@@ -13941,6 +14180,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-19-regular-singular-point"
       ],
+      "parentResultIds": [],
       "title": "Regular Singular Point",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14005,6 +14245,7 @@
       "sourceIds": [
         "formal-higher-order-linear-odes-example-5-20-case-2"
       ],
+      "parentResultIds": [],
       "title": "Case 2",
       "kind": "Example",
       "cardType": "statement",
@@ -14069,6 +14310,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-1-definiteness-and-eigenvalues"
       ],
+      "parentResultIds": [],
       "title": "Example about Definiteness and Eigenvalues",
       "kind": "Example",
       "cardType": "statement",
@@ -14133,6 +14375,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-1-definiteness-and-eigenvalues"
       ],
+      "parentResultIds": [],
       "title": "Example about Definiteness and Eigenvalues",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14197,6 +14440,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-2-example-of-classifying-stationary-points"
       ],
+      "parentResultIds": [],
       "title": "Example about Example of Classifying Stationary Points",
       "kind": "Example",
       "cardType": "statement",
@@ -14261,6 +14505,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-3-matrix-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Matrix Methods",
       "kind": "Example",
       "cardType": "statement",
@@ -14325,6 +14570,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-3-matrix-methods"
       ],
+      "parentResultIds": [],
       "title": "Example about Matrix Methods",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14389,6 +14635,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-4-predator-prey-model"
       ],
+      "parentResultIds": [],
       "title": "Predator-prey Model",
       "kind": "Example",
       "cardType": "statement",
@@ -14447,6 +14694,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-4-predator-prey-model"
       ],
+      "parentResultIds": [],
       "title": "Predator-prey Model",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14505,6 +14753,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-5-unforced-wave-equation"
       ],
+      "parentResultIds": [],
       "title": "Unforced Wave Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -14569,6 +14818,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-6-forced-wave-equation"
       ],
+      "parentResultIds": [],
       "title": "Forced Wave Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -14633,6 +14883,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-7-second-order-wave-equation"
       ],
+      "parentResultIds": [],
       "title": "Example about Second Order Wave Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -14697,6 +14948,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-8-diffusion-equation"
       ],
+      "parentResultIds": [],
       "title": "Example about Diffusion Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -14761,6 +15013,7 @@
       "sourceIds": [
         "formal-multivariate-functions-applications-example-6-8-diffusion-equation"
       ],
+      "parentResultIds": [],
       "title": "Example about Diffusion Equation",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14825,6 +15078,7 @@
       "sourceIds": [
         "method-differential-equations-4"
       ],
+      "parentResultIds": [],
       "title": "Rules for Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -14868,6 +15122,7 @@
       "sourceIds": [
         "method-differential-equations-25"
       ],
+      "parentResultIds": [],
       "title": "Constant Forcing",
       "kind": "Method",
       "cardType": "statement",
@@ -14932,6 +15187,7 @@
       "sourceIds": [
         "method-differential-equations-26"
       ],
+      "parentResultIds": [],
       "title": "Eigenfunction Forcing",
       "kind": "Method",
       "cardType": "statement",
@@ -14996,6 +15252,7 @@
       "sourceIds": [
         "method-differential-equations-38"
       ],
+      "parentResultIds": [],
       "title": "Constant Coefficients",
       "kind": "Method",
       "cardType": "statement",
@@ -15060,6 +15317,7 @@
       "sourceIds": [
         "method-differential-equations-60"
       ],
+      "parentResultIds": [],
       "title": "General Method for Heaviside and Delta Forcing",
       "kind": "Method",
       "cardType": "statement",
@@ -15124,6 +15382,7 @@
       "sourceIds": [
         "method-differential-equations-64"
       ],
+      "parentResultIds": [],
       "title": "Method of Frobenius",
       "kind": "Method",
       "cardType": "statement",
@@ -15188,6 +15447,7 @@
       "sourceIds": [
         "method-differential-equations-78"
       ],
+      "parentResultIds": [],
       "title": "Matrix Methods",
       "kind": "Method",
       "cardType": "statement",
@@ -15252,6 +15512,7 @@
       "sourceIds": [
         "method-differential-equations-differentiation-2"
       ],
+      "parentResultIds": [],
       "title": "How to use Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -15295,6 +15556,7 @@
       "sourceIds": [
         "method-differential-equations-taylor-series-4"
       ],
+      "parentResultIds": [],
       "title": "How to use Taylor Series",
       "kind": "Method",
       "cardType": "statement",
@@ -15357,6 +15619,7 @@
       "sourceIds": [
         "method-differential-equations-l-h-pital-s-rule-5"
       ],
+      "parentResultIds": [],
       "title": "How to use L' Hôpital's Rule",
       "kind": "Method",
       "cardType": "statement",
@@ -15413,6 +15676,7 @@
       "sourceIds": [
         "method-differential-equations-integration-by-parts-6"
       ],
+      "parentResultIds": [],
       "title": "How to use Integration By Parts",
       "kind": "Method",
       "cardType": "statement",
@@ -15477,6 +15741,7 @@
       "sourceIds": [
         "method-differential-equations-multivariate-chain-rule-9"
       ],
+      "parentResultIds": [],
       "title": "How to use Multivariate Chain Rule",
       "kind": "Method",
       "cardType": "statement",
@@ -15535,6 +15800,7 @@
       "sourceIds": [
         "method-differential-equations-differentiation-under-the-integral-sign-10"
       ],
+      "parentResultIds": [],
       "title": "How to use Differentiation Under the Integral Sign",
       "kind": "Method",
       "cardType": "statement",
@@ -15599,6 +15865,7 @@
       "sourceIds": [
         "method-differential-equations-discrete-equations-14"
       ],
+      "parentResultIds": [],
       "title": "How to use Discrete Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -15663,6 +15930,7 @@
       "sourceIds": [
         "method-differential-equations-series-solutions-15"
       ],
+      "parentResultIds": [],
       "title": "How to use Series Solutions",
       "kind": "Method",
       "cardType": "statement",
@@ -15727,6 +15995,7 @@
       "sourceIds": [
         "method-differential-equations-forced-odes-16"
       ],
+      "parentResultIds": [],
       "title": "How to use Forced ODEs",
       "kind": "Method",
       "cardType": "statement",
@@ -15785,6 +16054,7 @@
       "sourceIds": [
         "method-differential-equations-separable-equations-19"
       ],
+      "parentResultIds": [],
       "title": "How to use Separable Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -15849,6 +16119,7 @@
       "sourceIds": [
         "method-differential-equations-exact-equations-20"
       ],
+      "parentResultIds": [],
       "title": "How to use Exact Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -15913,6 +16184,7 @@
       "sourceIds": [
         "method-differential-equations-solution-curves-and-isoclines-21"
       ],
+      "parentResultIds": [],
       "title": "How to use Solution Curves and Isoclines",
       "kind": "Method",
       "cardType": "statement",
@@ -15977,6 +16249,7 @@
       "sourceIds": [
         "method-differential-equations-solution-curves-22"
       ],
+      "parentResultIds": [],
       "title": "How to use Solution Curves",
       "kind": "Method",
       "cardType": "statement",
@@ -16041,6 +16314,7 @@
       "sourceIds": [
         "method-differential-equations-slope-field-and-isoclines-23"
       ],
+      "parentResultIds": [],
       "title": "How to use Slope Field and Isoclines",
       "kind": "Method",
       "cardType": "statement",
@@ -16093,6 +16367,7 @@
       "sourceIds": [
         "method-differential-equations-fixed-points-in-discrete-equations-27"
       ],
+      "parentResultIds": [],
       "title": "How to use Fixed Points in Discrete Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -16157,6 +16432,7 @@
       "sourceIds": [
         "method-differential-equations-finding-second-solutions-33"
       ],
+      "parentResultIds": [],
       "title": "How to use Finding Second Solutions",
       "kind": "Method",
       "cardType": "statement",
@@ -16221,6 +16497,7 @@
       "sourceIds": [
         "method-differential-equations-inhomogeneous-forced-2nd-order-odes-35"
       ],
+      "parentResultIds": [],
       "title": "How to use Inhomogeneous (Forced) 2nd Order ODEs",
       "kind": "Method",
       "cardType": "statement",
@@ -16285,6 +16562,7 @@
       "sourceIds": [
         "method-differential-equations-forced-odes-transients-and-damping-38"
       ],
+      "parentResultIds": [],
       "title": "How to use Forced ODEs – Transients and Damping",
       "kind": "Method",
       "cardType": "statement",
@@ -16349,6 +16627,7 @@
       "sourceIds": [
         "method-differential-equations-forced-response-40"
       ],
+      "parentResultIds": [],
       "title": "How to use Forced Response",
       "kind": "Method",
       "cardType": "statement",
@@ -16407,6 +16686,7 @@
       "sourceIds": [
         "method-differential-equations-impulses-and-point-forces-41"
       ],
+      "parentResultIds": [],
       "title": "How to use Impulses and Point Forces",
       "kind": "Method",
       "cardType": "statement",
@@ -16471,6 +16751,7 @@
       "sourceIds": [
         "method-differential-equations-higher-order-discrete-equations-45"
       ],
+      "parentResultIds": [],
       "title": "How to use Higher Order Discrete Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -16535,6 +16816,7 @@
       "sourceIds": [
         "method-differential-equations-series-solutions-46"
       ],
+      "parentResultIds": [],
       "title": "How to use Series Solutions",
       "kind": "Method",
       "cardType": "statement",
@@ -16599,6 +16881,7 @@
       "sourceIds": [
         "method-differential-equations-second-solutions-48"
       ],
+      "parentResultIds": [],
       "title": "How to use Second Solutions",
       "kind": "Method",
       "cardType": "statement",
@@ -16663,6 +16946,7 @@
       "sourceIds": [
         "method-differential-equations-taylor-series-for-multivariate-functions-51"
       ],
+      "parentResultIds": [],
       "title": "How to use Taylor Series for Multivariate Functions",
       "kind": "Method",
       "cardType": "statement",
@@ -16727,6 +17011,7 @@
       "sourceIds": [
         "method-differential-equations-partial-differential-equations-60"
       ],
+      "parentResultIds": [],
       "title": "How to use Partial Differential Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -16791,6 +17076,7 @@
       "sourceIds": [
         "method-differential-equations-first-order-wave-equation-61"
       ],
+      "parentResultIds": [],
       "title": "How to use First Order Wave Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -16855,6 +17141,7 @@
       "sourceIds": [
         "method-differential-equations-second-order-wave-equation-62"
       ],
+      "parentResultIds": [],
       "title": "How to use Second Order Wave Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -16919,6 +17206,7 @@
       "sourceIds": [
         "method-differential-equations-diffusion-equation-63"
       ],
+      "parentResultIds": [],
       "title": "How to use Diffusion Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -16983,6 +17271,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-differentiation-65"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -17033,6 +17322,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-rules-for-differentiation-67"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Rules for Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -17083,6 +17373,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-rules-for-differentiation-68"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Rules for Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -17133,6 +17424,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-rules-for-differentiation-69"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Rules for Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -17183,6 +17475,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-rules-for-differentiation-70"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Rules for Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -17233,6 +17526,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-integration-by-parts-72"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Integration By Parts",
       "kind": "Method",
       "cardType": "statement",
@@ -17297,6 +17591,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-multivariate-chain-rule-74"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Multivariate Chain Rule",
       "kind": "Method",
       "cardType": "statement",
@@ -17361,6 +17656,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-implicit-differentiation-75"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Implicit Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -17425,6 +17721,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-implicit-differentiation-76"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Implicit Differentiation",
       "kind": "Method",
       "cardType": "statement",
@@ -17489,6 +17786,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-discrete-equations-78"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Discrete Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -17553,6 +17851,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-series-solutions-79"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Series Solutions",
       "kind": "Method",
       "cardType": "statement",
@@ -17617,6 +17916,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-exact-equations-84"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Exact Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -17681,6 +17981,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-exact-equations-85"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Exact Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -17745,6 +18046,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-solution-curves-86"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Solution Curves",
       "kind": "Method",
       "cardType": "statement",
@@ -17809,6 +18111,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-slope-field-and-isoclines-87"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Slope Field and Isoclines",
       "kind": "Method",
       "cardType": "statement",
@@ -17867,6 +18170,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-slope-field-and-isoclines-88"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Slope Field and Isoclines",
       "kind": "Method",
       "cardType": "statement",
@@ -17925,6 +18229,7 @@
       "sourceIds": [
         "method-differential-equations-population-dynamics-logistic-equation-91"
       ],
+      "parentResultIds": [],
       "title": "How to use Population Dynamics – Logistic Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -17989,6 +18294,7 @@
       "sourceIds": [
         "method-differential-equations-bessel-s-equation-99"
       ],
+      "parentResultIds": [],
       "title": "How to use Bessel’s Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -18053,6 +18359,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-forced-response-103"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Forced Response",
       "kind": "Method",
       "cardType": "statement",
@@ -18117,6 +18424,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-forced-response-104"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Forced Response",
       "kind": "Method",
       "cardType": "statement",
@@ -18181,6 +18489,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-method-of-frobenius-108"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Method of Frobenius",
       "kind": "Method",
       "cardType": "statement",
@@ -18245,6 +18554,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-matrix-methods-114"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Matrix Methods",
       "kind": "Method",
       "cardType": "statement",
@@ -18309,6 +18619,7 @@
       "sourceIds": [
         "method-differential-equations-unforced-wave-equation-116"
       ],
+      "parentResultIds": [],
       "title": "How to use Unforced Wave Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -18373,6 +18684,7 @@
       "sourceIds": [
         "method-differential-equations-forced-wave-equation-117"
       ],
+      "parentResultIds": [],
       "title": "How to use Forced Wave Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -18437,6 +18749,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-second-order-wave-equation-118"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Second Order Wave Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -18501,6 +18814,7 @@
       "sourceIds": [
         "method-differential-equations-example-about-diffusion-equation-119"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Diffusion Equation",
       "kind": "Method",
       "cardType": "statement",

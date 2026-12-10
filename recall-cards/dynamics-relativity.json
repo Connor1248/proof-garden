@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-dynamics-relativity-75"
       ],
+      "parentResultIds": [],
       "title": "Relativistic Forces",
       "kind": "Definition",
       "cardType": "statement",
@@ -72,6 +73,7 @@
       "sourceIds": [
         "formal-structure-of-the-newtonian-universe-definition-1-1-point-particle"
       ],
+      "parentResultIds": [],
       "title": "Point Particle",
       "kind": "Definition",
       "cardType": "statement",
@@ -133,6 +135,7 @@
       "sourceIds": [
         "formal-structure-of-the-newtonian-universe-definition-1-2-velocity"
       ],
+      "parentResultIds": [],
       "title": "Velocity",
       "kind": "Definition",
       "cardType": "statement",
@@ -194,6 +197,7 @@
       "sourceIds": [
         "formal-structure-of-the-newtonian-universe-definition-1-3-acceleration"
       ],
+      "parentResultIds": [],
       "title": "Acceleration",
       "kind": "Definition",
       "cardType": "statement",
@@ -255,6 +259,7 @@
       "sourceIds": [
         "formal-structure-of-the-newtonian-universe-definition-1-4-inertial-reference-frame"
       ],
+      "parentResultIds": [],
       "title": "Inertial Reference Frame",
       "kind": "Definition",
       "cardType": "statement",
@@ -316,6 +321,7 @@
       "sourceIds": [
         "formal-structure-of-the-newtonian-universe-definition-1-5-galilean-transformation"
       ],
+      "parentResultIds": [],
       "title": "Galilean Transformation",
       "kind": "Definition",
       "cardType": "statement",
@@ -377,6 +383,7 @@
       "sourceIds": [
         "formal-structure-of-the-newtonian-universe-definition-1-6-galilean-group"
       ],
+      "parentResultIds": [],
       "title": "Galilean Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -426,6 +433,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-definition-2-1-momentum"
       ],
+      "parentResultIds": [],
       "title": "Momentum",
       "kind": "Definition",
       "cardType": "statement",
@@ -489,6 +497,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-definition-2-2-conservative-force"
       ],
+      "parentResultIds": [],
       "title": "Conservative Force",
       "kind": "Definition",
       "cardType": "statement",
@@ -552,6 +561,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-proposition-2-1-conserved-energy-for-conservative-forces"
       ],
+      "parentResultIds": [],
       "title": "Conserved Energy for Conservative Forces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -616,6 +626,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-proposition-2-1-conserved-energy-for-conservative-forces"
       ],
+      "parentResultIds": [],
       "title": "Conserved Energy for Conservative Forces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -681,6 +692,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-definition-2-3-work-done"
       ],
+      "parentResultIds": [],
       "title": "Work Done",
       "kind": "Definition",
       "cardType": "statement",
@@ -738,6 +750,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-proposition-2-2-path-independence-of-work-done-for-conservative-forces"
       ],
+      "parentResultIds": [],
       "title": "Path independence of work done for conservative forces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -802,6 +815,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-proposition-2-2-path-independence-of-work-done-for-conservative-forces"
       ],
+      "parentResultIds": [],
       "title": "Path independence of work done for conservative forces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -867,6 +881,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-definition-2-4-power"
       ],
+      "parentResultIds": [],
       "title": "Power",
       "kind": "Definition",
       "cardType": "statement",
@@ -924,6 +939,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-definition-2-5-lorentz-force"
       ],
+      "parentResultIds": [],
       "title": "Lorentz Force",
       "kind": "Definition",
       "cardType": "statement",
@@ -987,6 +1003,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-proposition-2-3-conserved-energy-in-electromagnetic-field"
       ],
+      "parentResultIds": [],
       "title": "Conserved Energy in Electromagnetic Field",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1051,6 +1068,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-proposition-2-3-conserved-energy-in-electromagnetic-field"
       ],
+      "parentResultIds": [],
       "title": "Conserved Energy in Electromagnetic Field",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1116,6 +1134,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-definition-2-6-basic-dimensions"
       ],
+      "parentResultIds": [],
       "title": "Basic Dimensions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1179,6 +1198,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-definition-2-7-linear-drag"
       ],
+      "parentResultIds": [],
       "title": "Linear Drag",
       "kind": "Definition",
       "cardType": "statement",
@@ -1242,6 +1262,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-definition-2-8-quadratic-drag"
       ],
+      "parentResultIds": [],
       "title": "Quadratic Drag",
       "kind": "Definition",
       "cardType": "statement",
@@ -1305,6 +1326,7 @@
       "sourceIds": [
         "formal-central-forces-definition-3-1-angular-momentum"
       ],
+      "parentResultIds": [],
       "title": "Angular Momentum",
       "kind": "Definition",
       "cardType": "statement",
@@ -1368,6 +1390,7 @@
       "sourceIds": [
         "formal-central-forces-definition-3-2-plane-polar-coordinates"
       ],
+      "parentResultIds": [],
       "title": "Plane Polar Coordinates",
       "kind": "Definition",
       "cardType": "statement",
@@ -1431,6 +1454,7 @@
       "sourceIds": [
         "formal-central-forces-definition-3-3-impact-paramter"
       ],
+      "parentResultIds": [],
       "title": "Impact Paramter",
       "kind": "Definition",
       "cardType": "statement",
@@ -1494,6 +1518,7 @@
       "sourceIds": [
         "formal-systems-of-particles-definition-4-1-total-mass-and-momentum"
       ],
+      "parentResultIds": [],
       "title": "Total Mass and Momentum",
       "kind": "Definition",
       "cardType": "statement",
@@ -1557,6 +1582,7 @@
       "sourceIds": [
         "formal-systems-of-particles-definition-4-2-centre-of-mass"
       ],
+      "parentResultIds": [],
       "title": "Centre of Mass",
       "kind": "Definition",
       "cardType": "statement",
@@ -1620,6 +1646,7 @@
       "sourceIds": [
         "formal-systems-of-particles-definition-4-3-total-external-force"
       ],
+      "parentResultIds": [],
       "title": "Total External Force",
       "kind": "Definition",
       "cardType": "statement",
@@ -1683,6 +1710,7 @@
       "sourceIds": [
         "formal-systems-of-particles-definition-4-4-total-angular-momentum"
       ],
+      "parentResultIds": [],
       "title": "Total Angular Momentum",
       "kind": "Definition",
       "cardType": "statement",
@@ -1746,6 +1774,7 @@
       "sourceIds": [
         "formal-systems-of-particles-definition-4-5-total-torque"
       ],
+      "parentResultIds": [],
       "title": "Total Torque",
       "kind": "Definition",
       "cardType": "statement",
@@ -1809,6 +1838,7 @@
       "sourceIds": [
         "formal-systems-of-particles-definition-4-6-total-energy"
       ],
+      "parentResultIds": [],
       "title": "Total Energy",
       "kind": "Definition",
       "cardType": "statement",
@@ -1872,6 +1902,7 @@
       "sourceIds": [
         "formal-rigid-bodies-definition-5-1-angular-velocity"
       ],
+      "parentResultIds": [],
       "title": "Angular Velocity",
       "kind": "Definition",
       "cardType": "statement",
@@ -1935,6 +1966,7 @@
       "sourceIds": [
         "formal-rigid-bodies-definition-5-2-moment-of-inertia"
       ],
+      "parentResultIds": [],
       "title": "Moment of Inertia",
       "kind": "Definition",
       "cardType": "statement",
@@ -1998,6 +2030,7 @@
       "sourceIds": [
         "formal-rigid-bodies-lemma-5-1-perpendicular-axis-theorem"
       ],
+      "parentResultIds": [],
       "title": "Perpendicular Axis Theorem",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2062,6 +2095,7 @@
       "sourceIds": [
         "formal-rigid-bodies-lemma-5-1-perpendicular-axis-theorem"
       ],
+      "parentResultIds": [],
       "title": "Perpendicular Axis Theorem",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2127,6 +2161,7 @@
       "sourceIds": [
         "formal-rigid-bodies-lemma-5-2-parallel-axis-theorem"
       ],
+      "parentResultIds": [],
       "title": "Parallel Axis Theorem",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2191,6 +2226,7 @@
       "sourceIds": [
         "formal-rigid-bodies-lemma-5-2-parallel-axis-theorem"
       ],
+      "parentResultIds": [],
       "title": "Parallel Axis Theorem",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2256,6 +2292,7 @@
       "sourceIds": [
         "formal-rigid-bodies-definition-5-3-elastic-collision"
       ],
+      "parentResultIds": [],
       "title": "Elastic Collision",
       "kind": "Definition",
       "cardType": "statement",
@@ -2319,6 +2356,7 @@
       "sourceIds": [
         "formal-special-relativity-lemma-7-1-derivation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Special Relativity",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2383,6 +2421,7 @@
       "sourceIds": [
         "formal-special-relativity-lemma-7-1-derivation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Special Relativity",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2448,6 +2487,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-1-lorentz-transformations"
       ],
+      "parentResultIds": [],
       "title": "Lorentz Transformations",
       "kind": "Definition",
       "cardType": "statement",
@@ -2511,6 +2551,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-2-invariant-interval"
       ],
+      "parentResultIds": [],
       "title": "Invariant Interval",
       "kind": "Definition",
       "cardType": "statement",
@@ -2574,6 +2615,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-3-seperation-of-events"
       ],
+      "parentResultIds": [],
       "title": "Seperation of Events",
       "kind": "Definition",
       "cardType": "statement",
@@ -2631,6 +2673,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-4-rapidity"
       ],
+      "parentResultIds": [],
       "title": "Rapidity",
       "kind": "Definition",
       "cardType": "statement",
@@ -2682,6 +2725,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-5-lorentz-group"
       ],
+      "parentResultIds": [],
       "title": "Lorentz Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -2745,6 +2789,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-6-proper-lorentz-group"
       ],
+      "parentResultIds": [],
       "title": "Proper Lorentz Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -2808,6 +2853,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-7-proper-orthochronous"
       ],
+      "parentResultIds": [],
       "title": "Proper Orthochronous",
       "kind": "Definition",
       "cardType": "statement",
@@ -2871,6 +2917,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-8-proper-time"
       ],
+      "parentResultIds": [],
       "title": "Proper Time",
       "kind": "Definition",
       "cardType": "statement",
@@ -2934,6 +2981,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-9-3-velocity"
       ],
+      "parentResultIds": [],
       "title": "3-Velocity",
       "kind": "Definition",
       "cardType": "statement",
@@ -2997,6 +3045,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-10-4-velocity"
       ],
+      "parentResultIds": [],
       "title": "4-Velocity",
       "kind": "Definition",
       "cardType": "statement",
@@ -3060,6 +3109,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-11-4-momentum"
       ],
+      "parentResultIds": [],
       "title": "4-Momentum",
       "kind": "Definition",
       "cardType": "statement",
@@ -3123,6 +3173,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-12-relativistic-energy"
       ],
+      "parentResultIds": [],
       "title": "Relativistic Energy",
       "kind": "Definition",
       "cardType": "statement",
@@ -3186,6 +3237,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-13-relativistic-3-momentum"
       ],
+      "parentResultIds": [],
       "title": "Relativistic 3-Momentum",
       "kind": "Definition",
       "cardType": "statement",
@@ -3249,6 +3301,7 @@
       "sourceIds": [
         "formal-special-relativity-lemma-7-2-particle-creation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Special Relativity",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3313,6 +3366,7 @@
       "sourceIds": [
         "formal-special-relativity-lemma-7-2-particle-creation"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Special Relativity",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3378,6 +3432,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-14-acceleration-4-vector"
       ],
+      "parentResultIds": [],
       "title": "Acceleration 4-vector",
       "kind": "Definition",
       "cardType": "statement",
@@ -3441,6 +3496,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-15-constant-acceleration"
       ],
+      "parentResultIds": [],
       "title": "Constant Acceleration",
       "kind": "Definition",
       "cardType": "statement",
@@ -3504,6 +3560,7 @@
       "sourceIds": [
         "formal-special-relativity-definition-7-16-force-4-vector"
       ],
+      "parentResultIds": [],
       "title": "Force 4-Vector",
       "kind": "Definition",
       "cardType": "statement",
@@ -3567,6 +3624,7 @@
       "sourceIds": [
         "example-dynamics-relativity-1"
       ],
+      "parentResultIds": [],
       "title": "Reference Frames",
       "kind": "Example",
       "cardType": "statement",
@@ -3629,6 +3687,7 @@
       "sourceIds": [
         "example-dynamics-relativity-2"
       ],
+      "parentResultIds": [],
       "title": "Law of Inertia",
       "kind": "Example",
       "cardType": "statement",
@@ -3691,6 +3750,7 @@
       "sourceIds": [
         "example-dynamics-relativity-2"
       ],
+      "parentResultIds": [],
       "title": "Law of Inertia",
       "kind": "Example",
       "cardType": "counterexample",
@@ -3753,6 +3813,7 @@
       "sourceIds": [
         "example-dynamics-relativity-3"
       ],
+      "parentResultIds": [],
       "title": "Galilean Relativity Principle",
       "kind": "Example",
       "cardType": "statement",
@@ -3815,6 +3876,7 @@
       "sourceIds": [
         "example-dynamics-relativity-3"
       ],
+      "parentResultIds": [],
       "title": "Galilean Relativity Principle",
       "kind": "Example",
       "cardType": "counterexample",
@@ -3877,6 +3939,7 @@
       "sourceIds": [
         "example-dynamics-relativity-4"
       ],
+      "parentResultIds": [],
       "title": "Newton's Second Law",
       "kind": "Example",
       "cardType": "statement",
@@ -3941,6 +4004,7 @@
       "sourceIds": [
         "example-dynamics-relativity-5"
       ],
+      "parentResultIds": [],
       "title": "Conservative Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -4005,6 +4069,7 @@
       "sourceIds": [
         "example-dynamics-relativity-6"
       ],
+      "parentResultIds": [],
       "title": "Gravitational Potential Energy",
       "kind": "Example",
       "cardType": "statement",
@@ -4069,6 +4134,7 @@
       "sourceIds": [
         "example-dynamics-relativity-6"
       ],
+      "parentResultIds": [],
       "title": "Gravitational Potential Energy",
       "kind": "Example",
       "cardType": "counterexample",
@@ -4133,6 +4199,7 @@
       "sourceIds": [
         "example-dynamics-relativity-7"
       ],
+      "parentResultIds": [],
       "title": "Energy",
       "kind": "Example",
       "cardType": "statement",
@@ -4197,6 +4264,7 @@
       "sourceIds": [
         "example-dynamics-relativity-8"
       ],
+      "parentResultIds": [],
       "title": "Electromagnetic Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -4261,6 +4329,7 @@
       "sourceIds": [
         "example-dynamics-relativity-9"
       ],
+      "parentResultIds": [],
       "title": "Lorentz Force",
       "kind": "Example",
       "cardType": "statement",
@@ -4325,6 +4394,7 @@
       "sourceIds": [
         "example-dynamics-relativity-10"
       ],
+      "parentResultIds": [],
       "title": "Electric Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -4389,6 +4459,7 @@
       "sourceIds": [
         "example-dynamics-relativity-11"
       ],
+      "parentResultIds": [],
       "title": "Magnetic Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -4453,6 +4524,7 @@
       "sourceIds": [
         "example-dynamics-relativity-12"
       ],
+      "parentResultIds": [],
       "title": "Motion in One Dimension",
       "kind": "Example",
       "cardType": "statement",
@@ -4517,6 +4589,7 @@
       "sourceIds": [
         "example-dynamics-relativity-13"
       ],
+      "parentResultIds": [],
       "title": "Explicit Solution",
       "kind": "Example",
       "cardType": "statement",
@@ -4581,6 +4654,7 @@
       "sourceIds": [
         "example-dynamics-relativity-14"
       ],
+      "parentResultIds": [],
       "title": "Analysing Potential",
       "kind": "Example",
       "cardType": "statement",
@@ -4645,6 +4719,7 @@
       "sourceIds": [
         "example-dynamics-relativity-15"
       ],
+      "parentResultIds": [],
       "title": "Dimensional Analysis",
       "kind": "Example",
       "cardType": "statement",
@@ -4709,6 +4784,7 @@
       "sourceIds": [
         "example-dynamics-relativity-16"
       ],
+      "parentResultIds": [],
       "title": "Friction",
       "kind": "Example",
       "cardType": "statement",
@@ -4773,6 +4849,7 @@
       "sourceIds": [
         "example-dynamics-relativity-16"
       ],
+      "parentResultIds": [],
       "title": "Friction",
       "kind": "Example",
       "cardType": "counterexample",
@@ -4837,6 +4914,7 @@
       "sourceIds": [
         "example-dynamics-relativity-17"
       ],
+      "parentResultIds": [],
       "title": "Fluid Drag",
       "kind": "Example",
       "cardType": "statement",
@@ -4901,6 +4979,7 @@
       "sourceIds": [
         "example-dynamics-relativity-17"
       ],
+      "parentResultIds": [],
       "title": "Fluid Drag",
       "kind": "Example",
       "cardType": "counterexample",
@@ -4965,6 +5044,7 @@
       "sourceIds": [
         "example-dynamics-relativity-18"
       ],
+      "parentResultIds": [],
       "title": "Terminal Velocity",
       "kind": "Example",
       "cardType": "statement",
@@ -5029,6 +5109,7 @@
       "sourceIds": [
         "example-dynamics-relativity-18"
       ],
+      "parentResultIds": [],
       "title": "Terminal Velocity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -5093,6 +5174,7 @@
       "sourceIds": [
         "example-dynamics-relativity-19"
       ],
+      "parentResultIds": [],
       "title": "Damping",
       "kind": "Example",
       "cardType": "statement",
@@ -5145,6 +5227,7 @@
       "sourceIds": [
         "example-dynamics-relativity-20"
       ],
+      "parentResultIds": [],
       "title": "Conservation of Angular Momentum",
       "kind": "Example",
       "cardType": "statement",
@@ -5209,6 +5292,7 @@
       "sourceIds": [
         "example-dynamics-relativity-21"
       ],
+      "parentResultIds": [],
       "title": "Polar Coordinates in the Plane",
       "kind": "Example",
       "cardType": "statement",
@@ -5273,6 +5357,7 @@
       "sourceIds": [
         "example-dynamics-relativity-22"
       ],
+      "parentResultIds": [],
       "title": "Effective Potential",
       "kind": "Example",
       "cardType": "statement",
@@ -5337,6 +5422,7 @@
       "sourceIds": [
         "example-dynamics-relativity-23"
       ],
+      "parentResultIds": [],
       "title": "The Orbit Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -5401,6 +5487,7 @@
       "sourceIds": [
         "example-dynamics-relativity-24"
       ],
+      "parentResultIds": [],
       "title": "General Orbit Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -5465,6 +5552,7 @@
       "sourceIds": [
         "example-dynamics-relativity-25"
       ],
+      "parentResultIds": [],
       "title": "Kepler Problem",
       "kind": "Example",
       "cardType": "statement",
@@ -5529,6 +5617,7 @@
       "sourceIds": [
         "example-dynamics-relativity-26"
       ],
+      "parentResultIds": [],
       "title": "Orbit Trajectories",
       "kind": "Example",
       "cardType": "statement",
@@ -5593,6 +5682,7 @@
       "sourceIds": [
         "example-dynamics-relativity-27"
       ],
+      "parentResultIds": [],
       "title": "Energy of Solutions",
       "kind": "Example",
       "cardType": "statement",
@@ -5657,6 +5747,7 @@
       "sourceIds": [
         "example-dynamics-relativity-28"
       ],
+      "parentResultIds": [],
       "title": "Kepler's Laws",
       "kind": "Example",
       "cardType": "statement",
@@ -5721,6 +5812,7 @@
       "sourceIds": [
         "example-dynamics-relativity-29"
       ],
+      "parentResultIds": [],
       "title": "Repulsive Potentials and Scattering",
       "kind": "Example",
       "cardType": "statement",
@@ -5785,6 +5877,7 @@
       "sourceIds": [
         "example-dynamics-relativity-30"
       ],
+      "parentResultIds": [],
       "title": "Impact Parameter",
       "kind": "Example",
       "cardType": "statement",
@@ -5849,6 +5942,7 @@
       "sourceIds": [
         "example-dynamics-relativity-31"
       ],
+      "parentResultIds": [],
       "title": "Rutherford Scattering",
       "kind": "Example",
       "cardType": "statement",
@@ -5907,6 +6001,7 @@
       "sourceIds": [
         "example-dynamics-relativity-32"
       ],
+      "parentResultIds": [],
       "title": "General Systems of Particles",
       "kind": "Example",
       "cardType": "statement",
@@ -5971,6 +6066,7 @@
       "sourceIds": [
         "example-dynamics-relativity-33"
       ],
+      "parentResultIds": [],
       "title": "Centre of Mass",
       "kind": "Example",
       "cardType": "statement",
@@ -6035,6 +6131,7 @@
       "sourceIds": [
         "example-dynamics-relativity-34"
       ],
+      "parentResultIds": [],
       "title": "Total Angular Momentum",
       "kind": "Example",
       "cardType": "statement",
@@ -6099,6 +6196,7 @@
       "sourceIds": [
         "example-dynamics-relativity-34"
       ],
+      "parentResultIds": [],
       "title": "Total Angular Momentum",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6163,6 +6261,7 @@
       "sourceIds": [
         "example-dynamics-relativity-35"
       ],
+      "parentResultIds": [],
       "title": "Total Energy",
       "kind": "Example",
       "cardType": "statement",
@@ -6227,6 +6326,7 @@
       "sourceIds": [
         "example-dynamics-relativity-35"
       ],
+      "parentResultIds": [],
       "title": "Total Energy",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6291,6 +6391,7 @@
       "sourceIds": [
         "example-dynamics-relativity-36"
       ],
+      "parentResultIds": [],
       "title": "The Two Body Problem",
       "kind": "Example",
       "cardType": "statement",
@@ -6355,6 +6456,7 @@
       "sourceIds": [
         "example-dynamics-relativity-38"
       ],
+      "parentResultIds": [],
       "title": "Rotations",
       "kind": "Example",
       "cardType": "statement",
@@ -6413,6 +6515,7 @@
       "sourceIds": [
         "example-dynamics-relativity-39"
       ],
+      "parentResultIds": [],
       "title": "Angular Velocity",
       "kind": "Example",
       "cardType": "statement",
@@ -6477,6 +6580,7 @@
       "sourceIds": [
         "example-dynamics-relativity-40"
       ],
+      "parentResultIds": [],
       "title": "Moment of Inertia",
       "kind": "Example",
       "cardType": "statement",
@@ -6541,6 +6645,7 @@
       "sourceIds": [
         "example-dynamics-relativity-40"
       ],
+      "parentResultIds": [],
       "title": "Moment of Inertia",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6605,6 +6710,7 @@
       "sourceIds": [
         "example-dynamics-relativity-41"
       ],
+      "parentResultIds": [],
       "title": "Computing Moment of Inertia",
       "kind": "Example",
       "cardType": "statement",
@@ -6669,6 +6775,7 @@
       "sourceIds": [
         "example-dynamics-relativity-42"
       ],
+      "parentResultIds": [],
       "title": "Motion of Rigid Bodies",
       "kind": "Example",
       "cardType": "statement",
@@ -6733,6 +6840,7 @@
       "sourceIds": [
         "example-dynamics-relativity-42"
       ],
+      "parentResultIds": [],
       "title": "Motion of Rigid Bodies",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6797,6 +6905,7 @@
       "sourceIds": [
         "example-dynamics-relativity-43"
       ],
+      "parentResultIds": [],
       "title": "Translational Motion",
       "kind": "Example",
       "cardType": "statement",
@@ -6861,6 +6970,7 @@
       "sourceIds": [
         "example-dynamics-relativity-43"
       ],
+      "parentResultIds": [],
       "title": "Translational Motion",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6925,6 +7035,7 @@
       "sourceIds": [
         "example-dynamics-relativity-44"
       ],
+      "parentResultIds": [],
       "title": "Motion of a Pendulum",
       "kind": "Example",
       "cardType": "statement",
@@ -6989,6 +7100,7 @@
       "sourceIds": [
         "example-dynamics-relativity-44"
       ],
+      "parentResultIds": [],
       "title": "Motion of a Pendulum",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7053,6 +7165,7 @@
       "sourceIds": [
         "example-dynamics-relativity-45"
       ],
+      "parentResultIds": [],
       "title": "Slipping and Rolling",
       "kind": "Example",
       "cardType": "statement",
@@ -7117,6 +7230,7 @@
       "sourceIds": [
         "example-dynamics-relativity-46"
       ],
+      "parentResultIds": [],
       "title": "Normal Forces and Dry Friction",
       "kind": "Example",
       "cardType": "statement",
@@ -7181,6 +7295,7 @@
       "sourceIds": [
         "example-dynamics-relativity-46"
       ],
+      "parentResultIds": [],
       "title": "Normal Forces and Dry Friction",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7245,6 +7360,7 @@
       "sourceIds": [
         "example-dynamics-relativity-47"
       ],
+      "parentResultIds": [],
       "title": "Normal Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -7309,6 +7425,7 @@
       "sourceIds": [
         "example-dynamics-relativity-47"
       ],
+      "parentResultIds": [],
       "title": "Normal Forces",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7373,6 +7490,7 @@
       "sourceIds": [
         "example-dynamics-relativity-48"
       ],
+      "parentResultIds": [],
       "title": "Elastic Bounces",
       "kind": "Example",
       "cardType": "statement",
@@ -7437,6 +7555,7 @@
       "sourceIds": [
         "example-dynamics-relativity-48"
       ],
+      "parentResultIds": [],
       "title": "Elastic Bounces",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7501,6 +7620,7 @@
       "sourceIds": [
         "example-dynamics-relativity-49"
       ],
+      "parentResultIds": [],
       "title": "Newton's Equations in a Rotating Frame",
       "kind": "Example",
       "cardType": "statement",
@@ -7565,6 +7685,7 @@
       "sourceIds": [
         "example-dynamics-relativity-50"
       ],
+      "parentResultIds": [],
       "title": "Centrifugal Force",
       "kind": "Example",
       "cardType": "statement",
@@ -7629,6 +7750,7 @@
       "sourceIds": [
         "example-dynamics-relativity-50"
       ],
+      "parentResultIds": [],
       "title": "Centrifugal Force",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7693,6 +7815,7 @@
       "sourceIds": [
         "example-dynamics-relativity-51"
       ],
+      "parentResultIds": [],
       "title": "Coriolis Force",
       "kind": "Example",
       "cardType": "statement",
@@ -7757,6 +7880,7 @@
       "sourceIds": [
         "example-dynamics-relativity-52"
       ],
+      "parentResultIds": [],
       "title": "Examples of the Coriolis Force",
       "kind": "Example",
       "cardType": "statement",
@@ -7821,6 +7945,7 @@
       "sourceIds": [
         "example-dynamics-relativity-53"
       ],
+      "parentResultIds": [],
       "title": "Foucault's Pendulum",
       "kind": "Example",
       "cardType": "statement",
@@ -7879,6 +8004,7 @@
       "sourceIds": [
         "example-dynamics-relativity-53"
       ],
+      "parentResultIds": [],
       "title": "Foucault's Pendulum",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7937,6 +8063,7 @@
       "sourceIds": [
         "example-dynamics-relativity-54"
       ],
+      "parentResultIds": [],
       "title": "Basic Postulates of Relativity",
       "kind": "Example",
       "cardType": "statement",
@@ -8001,6 +8128,7 @@
       "sourceIds": [
         "example-dynamics-relativity-54"
       ],
+      "parentResultIds": [],
       "title": "Basic Postulates of Relativity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8065,6 +8193,7 @@
       "sourceIds": [
         "example-dynamics-relativity-55"
       ],
+      "parentResultIds": [],
       "title": "1D Lorentz Transformations",
       "kind": "Example",
       "cardType": "statement",
@@ -8129,6 +8258,7 @@
       "sourceIds": [
         "example-dynamics-relativity-55"
       ],
+      "parentResultIds": [],
       "title": "1D Lorentz Transformations",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8193,6 +8323,7 @@
       "sourceIds": [
         "example-dynamics-relativity-56"
       ],
+      "parentResultIds": [],
       "title": "Derivation",
       "kind": "Example",
       "cardType": "statement",
@@ -8251,6 +8382,7 @@
       "sourceIds": [
         "example-dynamics-relativity-56"
       ],
+      "parentResultIds": [],
       "title": "Derivation",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8309,6 +8441,7 @@
       "sourceIds": [
         "example-dynamics-relativity-57"
       ],
+      "parentResultIds": [],
       "title": "Addition of Velocities",
       "kind": "Example",
       "cardType": "statement",
@@ -8373,6 +8506,7 @@
       "sourceIds": [
         "example-dynamics-relativity-57"
       ],
+      "parentResultIds": [],
       "title": "Addition of Velocities",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8437,6 +8571,7 @@
       "sourceIds": [
         "example-dynamics-relativity-58"
       ],
+      "parentResultIds": [],
       "title": "Space-time Diagrams and Simultaneity",
       "kind": "Example",
       "cardType": "statement",
@@ -8501,6 +8636,7 @@
       "sourceIds": [
         "example-dynamics-relativity-58"
       ],
+      "parentResultIds": [],
       "title": "Space-time Diagrams and Simultaneity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8565,6 +8701,7 @@
       "sourceIds": [
         "example-dynamics-relativity-59"
       ],
+      "parentResultIds": [],
       "title": "Time Dilation",
       "kind": "Example",
       "cardType": "statement",
@@ -8629,6 +8766,7 @@
       "sourceIds": [
         "example-dynamics-relativity-59"
       ],
+      "parentResultIds": [],
       "title": "Time Dilation",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8693,6 +8831,7 @@
       "sourceIds": [
         "example-dynamics-relativity-60"
       ],
+      "parentResultIds": [],
       "title": "Length Contraction",
       "kind": "Example",
       "cardType": "statement",
@@ -8757,6 +8896,7 @@
       "sourceIds": [
         "example-dynamics-relativity-61"
       ],
+      "parentResultIds": [],
       "title": "The Invariant Interval",
       "kind": "Example",
       "cardType": "statement",
@@ -8821,6 +8961,7 @@
       "sourceIds": [
         "example-dynamics-relativity-62"
       ],
+      "parentResultIds": [],
       "title": "Rapidity",
       "kind": "Example",
       "cardType": "statement",
@@ -8879,6 +9020,7 @@
       "sourceIds": [
         "example-dynamics-relativity-63"
       ],
+      "parentResultIds": [],
       "title": "Lorentz Transformations in 4 Dimensions",
       "kind": "Example",
       "cardType": "statement",
@@ -8943,6 +9085,7 @@
       "sourceIds": [
         "example-dynamics-relativity-64"
       ],
+      "parentResultIds": [],
       "title": "Lorentz Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -9007,6 +9150,7 @@
       "sourceIds": [
         "example-dynamics-relativity-65"
       ],
+      "parentResultIds": [],
       "title": "Proper Time",
       "kind": "Example",
       "cardType": "statement",
@@ -9071,6 +9215,7 @@
       "sourceIds": [
         "example-dynamics-relativity-66"
       ],
+      "parentResultIds": [],
       "title": "4-Velocity",
       "kind": "Example",
       "cardType": "statement",
@@ -9135,6 +9280,7 @@
       "sourceIds": [
         "example-dynamics-relativity-67"
       ],
+      "parentResultIds": [],
       "title": "4-Momentum",
       "kind": "Example",
       "cardType": "statement",
@@ -9199,6 +9345,7 @@
       "sourceIds": [
         "example-dynamics-relativity-68"
       ],
+      "parentResultIds": [],
       "title": "Massless Particles",
       "kind": "Example",
       "cardType": "statement",
@@ -9263,6 +9410,7 @@
       "sourceIds": [
         "example-dynamics-relativity-68"
       ],
+      "parentResultIds": [],
       "title": "Massless Particles",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9327,6 +9475,7 @@
       "sourceIds": [
         "example-dynamics-relativity-69"
       ],
+      "parentResultIds": [],
       "title": "Particle Physics",
       "kind": "Example",
       "cardType": "statement",
@@ -9391,6 +9540,7 @@
       "sourceIds": [
         "example-dynamics-relativity-69"
       ],
+      "parentResultIds": [],
       "title": "Particle Physics",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9455,6 +9605,7 @@
       "sourceIds": [
         "example-dynamics-relativity-70"
       ],
+      "parentResultIds": [],
       "title": "Particle Decay",
       "kind": "Example",
       "cardType": "statement",
@@ -9519,6 +9670,7 @@
       "sourceIds": [
         "example-dynamics-relativity-71"
       ],
+      "parentResultIds": [],
       "title": "Particle Collisions",
       "kind": "Example",
       "cardType": "statement",
@@ -9583,6 +9735,7 @@
       "sourceIds": [
         "example-dynamics-relativity-72"
       ],
+      "parentResultIds": [],
       "title": "Particle Creation",
       "kind": "Example",
       "cardType": "statement",
@@ -9647,6 +9800,7 @@
       "sourceIds": [
         "example-dynamics-relativity-73"
       ],
+      "parentResultIds": [],
       "title": "Relativistic Acceleration",
       "kind": "Example",
       "cardType": "statement",
@@ -9711,6 +9865,7 @@
       "sourceIds": [
         "example-dynamics-relativity-73"
       ],
+      "parentResultIds": [],
       "title": "Relativistic Acceleration",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9775,6 +9930,7 @@
       "sourceIds": [
         "example-dynamics-relativity-74"
       ],
+      "parentResultIds": [],
       "title": "Constant Accleration",
       "kind": "Example",
       "cardType": "statement",
@@ -9839,6 +9995,7 @@
       "sourceIds": [
         "example-dynamics-relativity-74"
       ],
+      "parentResultIds": [],
       "title": "Constant Accleration",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9903,6 +10060,7 @@
       "sourceIds": [
         "example-dynamics-relativity-76"
       ],
+      "parentResultIds": [],
       "title": "Lorentz Force",
       "kind": "Example",
       "cardType": "statement",
@@ -9967,6 +10125,7 @@
       "sourceIds": [
         "formal-structure-of-the-newtonian-universe-example-1-1-moving-boat"
       ],
+      "parentResultIds": [],
       "title": "Moving Boat",
       "kind": "Example",
       "cardType": "statement",
@@ -10029,6 +10188,7 @@
       "sourceIds": [
         "formal-structure-of-the-newtonian-universe-example-1-1-moving-boat"
       ],
+      "parentResultIds": [],
       "title": "Moving Boat",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10091,6 +10251,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-example-2-1-escape-velocity"
       ],
+      "parentResultIds": [],
       "title": "Escape Velocity",
       "kind": "Example",
       "cardType": "statement",
@@ -10155,6 +10316,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-example-2-2-period-of-a-pendulum"
       ],
+      "parentResultIds": [],
       "title": "Period of a Pendulum",
       "kind": "Example",
       "cardType": "statement",
@@ -10219,6 +10381,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-example-2-2-period-of-a-pendulum"
       ],
+      "parentResultIds": [],
       "title": "Period of a Pendulum",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10283,6 +10446,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-example-2-3-analysing-potential"
       ],
+      "parentResultIds": [],
       "title": "Example about Analysing Potential",
       "kind": "Example",
       "cardType": "statement",
@@ -10347,6 +10511,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-example-2-3-analysing-potential"
       ],
+      "parentResultIds": [],
       "title": "Example about Analysing Potential",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10411,6 +10576,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-example-2-4-pendulum-revisited"
       ],
+      "parentResultIds": [],
       "title": "Pendulum Revisited",
       "kind": "Example",
       "cardType": "statement",
@@ -10463,6 +10629,7 @@
       "sourceIds": [
         "formal-fundamentals-of-forces-example-2-4-pendulum-revisited"
       ],
+      "parentResultIds": [],
       "title": "Pendulum Revisited",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10515,6 +10682,7 @@
       "sourceIds": [
         "formal-central-forces-example-3-1-circular-motion"
       ],
+      "parentResultIds": [],
       "title": "Circular Motion",
       "kind": "Example",
       "cardType": "statement",
@@ -10579,6 +10747,7 @@
       "sourceIds": [
         "formal-central-forces-example-3-1-circular-motion"
       ],
+      "parentResultIds": [],
       "title": "Circular Motion",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10643,6 +10812,7 @@
       "sourceIds": [
         "formal-rigid-bodies-example-5-1-moments-of-inertia-for-basic-shapes"
       ],
+      "parentResultIds": [],
       "title": "Moments of Inertia for Basic Shapes",
       "kind": "Example",
       "cardType": "statement",
@@ -10707,6 +10877,7 @@
       "sourceIds": [
         "formal-rigid-bodies-example-5-2-computing-moment-of-inertia"
       ],
+      "parentResultIds": [],
       "title": "Example about Computing Moment of Inertia",
       "kind": "Example",
       "cardType": "statement",
@@ -10771,6 +10942,7 @@
       "sourceIds": [
         "formal-rigid-bodies-example-5-2-computing-moment-of-inertia"
       ],
+      "parentResultIds": [],
       "title": "Example about Computing Moment of Inertia",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10835,6 +11007,7 @@
       "sourceIds": [
         "formal-rigid-bodies-example-5-3-ball-rolling-on-a-slope"
       ],
+      "parentResultIds": [],
       "title": "Ball Rolling on a Slope",
       "kind": "Example",
       "cardType": "statement",
@@ -10899,6 +11072,7 @@
       "sourceIds": [
         "formal-rigid-bodies-example-5-3-ball-rolling-on-a-slope"
       ],
+      "parentResultIds": [],
       "title": "Ball Rolling on a Slope",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10963,6 +11137,7 @@
       "sourceIds": [
         "formal-rotating-reference-frames-example-6-1-centrifugal-force"
       ],
+      "parentResultIds": [],
       "title": "Example about Centrifugal Force",
       "kind": "Example",
       "cardType": "statement",
@@ -11027,6 +11202,7 @@
       "sourceIds": [
         "formal-rotating-reference-frames-example-6-1-centrifugal-force"
       ],
+      "parentResultIds": [],
       "title": "Example about Centrifugal Force",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11091,6 +11267,7 @@
       "sourceIds": [
         "formal-rotating-reference-frames-example-6-2-formation-of-hurricanes"
       ],
+      "parentResultIds": [],
       "title": "Formation of Hurricanes",
       "kind": "Example",
       "cardType": "statement",
@@ -11136,6 +11313,7 @@
       "sourceIds": [
         "formal-rotating-reference-frames-example-6-3-examples-of-the-coriolis-force"
       ],
+      "parentResultIds": [],
       "title": "Example about Examples of the Coriolis Force",
       "kind": "Example",
       "cardType": "statement",
@@ -11200,6 +11378,7 @@
       "sourceIds": [
         "formal-rotating-reference-frames-example-6-3-examples-of-the-coriolis-force"
       ],
+      "parentResultIds": [],
       "title": "Example about Examples of the Coriolis Force",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11264,6 +11443,7 @@
       "sourceIds": [
         "formal-special-relativity-example-7-1-einstein-s-relativity-train"
       ],
+      "parentResultIds": [],
       "title": "Einstein’s Relativity Train",
       "kind": "Example",
       "cardType": "statement",
@@ -11328,6 +11508,7 @@
       "sourceIds": [
         "formal-special-relativity-example-7-1-einstein-s-relativity-train"
       ],
+      "parentResultIds": [],
       "title": "Einstein’s Relativity Train",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11392,6 +11573,7 @@
       "sourceIds": [
         "formal-special-relativity-example-7-2-twin-paradox"
       ],
+      "parentResultIds": [],
       "title": "Twin Paradox",
       "kind": "Example",
       "cardType": "statement",
@@ -11444,6 +11626,7 @@
       "sourceIds": [
         "formal-special-relativity-example-7-3-ladder-and-barn"
       ],
+      "parentResultIds": [],
       "title": "Ladder and Barn",
       "kind": "Example",
       "cardType": "statement",
@@ -11489,6 +11672,7 @@
       "sourceIds": [
         "formal-special-relativity-example-7-4-lorentz-groups"
       ],
+      "parentResultIds": [],
       "title": "Example about Lorentz Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -11553,6 +11737,7 @@
       "sourceIds": [
         "method-dynamics-relativity-37"
       ],
+      "parentResultIds": [],
       "title": "Rocket Equation and Variable Mass",
       "kind": "Method",
       "cardType": "statement",
@@ -11617,6 +11802,7 @@
       "sourceIds": [
         "method-dynamics-relativity-conservative-forces-5"
       ],
+      "parentResultIds": [],
       "title": "How to use Conservative Forces",
       "kind": "Method",
       "cardType": "statement",
@@ -11681,6 +11867,7 @@
       "sourceIds": [
         "method-dynamics-relativity-electromagnetic-forces-8"
       ],
+      "parentResultIds": [],
       "title": "How to use Electromagnetic Forces",
       "kind": "Method",
       "cardType": "statement",
@@ -11745,6 +11932,7 @@
       "sourceIds": [
         "method-dynamics-relativity-lorentz-force-9"
       ],
+      "parentResultIds": [],
       "title": "How to use Lorentz Force",
       "kind": "Method",
       "cardType": "statement",
@@ -11809,6 +11997,7 @@
       "sourceIds": [
         "method-dynamics-relativity-electric-forces-10"
       ],
+      "parentResultIds": [],
       "title": "How to use Electric Forces",
       "kind": "Method",
       "cardType": "statement",
@@ -11873,6 +12062,7 @@
       "sourceIds": [
         "method-dynamics-relativity-magnetic-forces-11"
       ],
+      "parentResultIds": [],
       "title": "How to use Magnetic Forces",
       "kind": "Method",
       "cardType": "statement",
@@ -11937,6 +12127,7 @@
       "sourceIds": [
         "method-dynamics-relativity-motion-in-one-dimension-12"
       ],
+      "parentResultIds": [],
       "title": "How to use Motion in One Dimension",
       "kind": "Method",
       "cardType": "statement",
@@ -12001,6 +12192,7 @@
       "sourceIds": [
         "method-dynamics-relativity-explicit-solution-13"
       ],
+      "parentResultIds": [],
       "title": "How to use Explicit Solution",
       "kind": "Method",
       "cardType": "statement",
@@ -12065,6 +12257,7 @@
       "sourceIds": [
         "method-dynamics-relativity-polar-coordinates-in-the-plane-21"
       ],
+      "parentResultIds": [],
       "title": "How to use Polar Coordinates in the Plane",
       "kind": "Method",
       "cardType": "statement",
@@ -12129,6 +12322,7 @@
       "sourceIds": [
         "method-dynamics-relativity-the-orbit-equation-23"
       ],
+      "parentResultIds": [],
       "title": "How to use The Orbit Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -12193,6 +12387,7 @@
       "sourceIds": [
         "method-dynamics-relativity-general-orbit-equation-24"
       ],
+      "parentResultIds": [],
       "title": "How to use General Orbit Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -12257,6 +12452,7 @@
       "sourceIds": [
         "method-dynamics-relativity-energy-of-solutions-27"
       ],
+      "parentResultIds": [],
       "title": "How to use Energy of Solutions",
       "kind": "Method",
       "cardType": "statement",
@@ -12321,6 +12517,7 @@
       "sourceIds": [
         "method-dynamics-relativity-motion-of-rigid-bodies-41"
       ],
+      "parentResultIds": [],
       "title": "How to use Motion of Rigid Bodies",
       "kind": "Method",
       "cardType": "statement",
@@ -12385,6 +12582,7 @@
       "sourceIds": [
         "method-dynamics-relativity-translational-motion-42"
       ],
+      "parentResultIds": [],
       "title": "How to use Translational Motion",
       "kind": "Method",
       "cardType": "statement",
@@ -12449,6 +12647,7 @@
       "sourceIds": [
         "method-dynamics-relativity-motion-of-a-pendulum-43"
       ],
+      "parentResultIds": [],
       "title": "How to use Motion of a Pendulum",
       "kind": "Method",
       "cardType": "statement",
@@ -12513,6 +12712,7 @@
       "sourceIds": [
         "method-dynamics-relativity-normal-forces-and-dry-friction-45"
       ],
+      "parentResultIds": [],
       "title": "How to use Normal Forces and Dry Friction",
       "kind": "Method",
       "cardType": "statement",
@@ -12577,6 +12777,7 @@
       "sourceIds": [
         "method-dynamics-relativity-normal-forces-46"
       ],
+      "parentResultIds": [],
       "title": "How to use Normal Forces",
       "kind": "Method",
       "cardType": "statement",
@@ -12641,6 +12842,7 @@
       "sourceIds": [
         "method-dynamics-relativity-newton-s-equations-in-a-rotating-frame-48"
       ],
+      "parentResultIds": [],
       "title": "How to use Newton's Equations in a Rotating Frame",
       "kind": "Method",
       "cardType": "statement",
@@ -12705,6 +12907,7 @@
       "sourceIds": [
         "method-dynamics-relativity-centrifugal-force-49"
       ],
+      "parentResultIds": [],
       "title": "How to use Centrifugal Force",
       "kind": "Method",
       "cardType": "statement",
@@ -12769,6 +12972,7 @@
       "sourceIds": [
         "method-dynamics-relativity-coriolis-force-50"
       ],
+      "parentResultIds": [],
       "title": "How to use Coriolis Force",
       "kind": "Method",
       "cardType": "statement",
@@ -12833,6 +13037,7 @@
       "sourceIds": [
         "method-dynamics-relativity-examples-of-the-coriolis-force-51"
       ],
+      "parentResultIds": [],
       "title": "How to use Examples of the Coriolis Force",
       "kind": "Method",
       "cardType": "statement",
@@ -12897,6 +13102,7 @@
       "sourceIds": [
         "method-dynamics-relativity-1d-lorentz-transformations-54"
       ],
+      "parentResultIds": [],
       "title": "How to use 1D Lorentz Transformations",
       "kind": "Method",
       "cardType": "statement",
@@ -12961,6 +13167,7 @@
       "sourceIds": [
         "method-dynamics-relativity-lorentz-transformations-in-4-dimensions-62"
       ],
+      "parentResultIds": [],
       "title": "How to use Lorentz Transformations in 4 Dimensions",
       "kind": "Method",
       "cardType": "statement",
@@ -13025,6 +13232,7 @@
       "sourceIds": [
         "method-dynamics-relativity-lorentz-force-74"
       ],
+      "parentResultIds": [],
       "title": "How to use Lorentz Force",
       "kind": "Method",
       "cardType": "statement",
@@ -13089,6 +13297,7 @@
       "sourceIds": [
         "method-dynamics-relativity-circular-motion-80"
       ],
+      "parentResultIds": [],
       "title": "How to use Circular Motion",
       "kind": "Method",
       "cardType": "statement",
@@ -13153,6 +13362,7 @@
       "sourceIds": [
         "method-dynamics-relativity-example-about-centrifugal-force-84"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Centrifugal Force",
       "kind": "Method",
       "cardType": "statement",
@@ -13217,6 +13427,7 @@
       "sourceIds": [
         "method-dynamics-relativity-example-about-examples-of-the-coriolis-force-86"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Examples of the Coriolis Force",
       "kind": "Method",
       "cardType": "statement",

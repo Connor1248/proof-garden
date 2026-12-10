@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-1-1"
       ],
+      "parentResultIds": [],
       "title": "Markov Chain",
       "kind": "Definition",
       "cardType": "statement",
@@ -146,6 +147,7 @@
       "sourceIds": [
         "definition-1-2"
       ],
+      "parentResultIds": [],
       "title": "Time-Homogenous Markov Chain",
       "kind": "Definition",
       "cardType": "statement",
@@ -217,6 +219,7 @@
       "sourceIds": [
         "definition-1-3"
       ],
+      "parentResultIds": [],
       "title": "Transition Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -284,6 +287,7 @@
       "sourceIds": [
         "definition-1-4"
       ],
+      "parentResultIds": [],
       "title": "Stochastic Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -395,6 +399,7 @@
       "sourceIds": [
         "definition-1-5"
       ],
+      "parentResultIds": [],
       "title": "Initial Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -491,6 +496,7 @@
       "sourceIds": [
         "theorem-1-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -643,6 +649,7 @@
       "sourceIds": [
         "theorem-1-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -924,6 +931,9 @@
       "sourceIds": [
         "corollary-1-1-1"
       ],
+      "parentResultIds": [
+        "theorem-1-1"
+      ],
       "title": "Corollary 1.1.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -995,6 +1005,9 @@
       "sourceId": "corollary-1-1-1",
       "sourceIds": [
         "corollary-1-1-1"
+      ],
+      "parentResultIds": [
+        "theorem-1-1"
       ],
       "title": "Corollary 1.1.1",
       "kind": "Corollary",
@@ -1155,6 +1168,7 @@
       "sourceIds": [
         "definition-1-6"
       ],
+      "parentResultIds": [],
       "title": "δi-mass",
       "kind": "Definition",
       "cardType": "statement",
@@ -1227,6 +1241,7 @@
       "sourceIds": [
         "lemma-1-2"
       ],
+      "parentResultIds": [],
       "title": "Independence within a sequence",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1299,6 +1314,7 @@
       "sourceIds": [
         "lemma-1-2"
       ],
+      "parentResultIds": [],
       "title": "Independence within a sequence",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1362,6 +1378,7 @@
       "sourceIds": [
         "definition-1-7"
       ],
+      "parentResultIds": [],
       "title": "Independence of sequences",
       "kind": "Definition",
       "cardType": "statement",
@@ -1417,6 +1434,7 @@
       "sourceIds": [
         "theorem-1-3"
       ],
+      "parentResultIds": [],
       "title": "Simple Markov Property",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1539,6 +1557,7 @@
       "sourceIds": [
         "theorem-1-3"
       ],
+      "parentResultIds": [],
       "title": "Simple Markov Property",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2088,6 +2107,7 @@
       "sourceIds": [
         "proposition-1-4"
       ],
+      "parentResultIds": [],
       "title": "Proposition 1.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2156,6 +2176,7 @@
       "sourceIds": [
         "proposition-1-4"
       ],
+      "parentResultIds": [],
       "title": "Proposition 1.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2279,6 +2300,7 @@
       "sourceIds": [
         "lemma-1-5"
       ],
+      "parentResultIds": [],
       "title": "Lemma 1.5",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2361,6 +2383,7 @@
       "sourceIds": [
         "lemma-1-5"
       ],
+      "parentResultIds": [],
       "title": "Lemma 1.5",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2424,6 +2447,7 @@
       "sourceIds": [
         "definition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Leads to",
       "kind": "Definition",
       "cardType": "statement",
@@ -2503,6 +2527,7 @@
       "sourceIds": [
         "definition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Communicates with",
       "kind": "Definition",
       "cardType": "statement",
@@ -2587,6 +2612,7 @@
       "sourceIds": [
         "theorem-2-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2722,6 +2748,7 @@
       "sourceIds": [
         "theorem-2-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2956,6 +2983,9 @@
       "sourceIds": [
         "corollary-2-1-1"
       ],
+      "parentResultIds": [
+        "theorem-2-1"
+      ],
       "title": "Corollary 2.1.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3019,6 +3049,9 @@
       "sourceId": "corollary-2-1-1",
       "sourceIds": [
         "corollary-2-1-1"
+      ],
+      "parentResultIds": [
+        "theorem-2-1"
       ],
       "title": "Corollary 2.1.1",
       "kind": "Corollary",
@@ -3175,6 +3208,7 @@
       "sourceIds": [
         "definition-2-3"
       ],
+      "parentResultIds": [],
       "title": "Communicating Classes",
       "kind": "Definition",
       "cardType": "statement",
@@ -3248,6 +3282,7 @@
       "sourceIds": [
         "definition-2-4"
       ],
+      "parentResultIds": [],
       "title": "Closed Class",
       "kind": "Definition",
       "cardType": "statement",
@@ -3347,6 +3382,7 @@
       "sourceIds": [
         "definition-2-5"
       ],
+      "parentResultIds": [],
       "title": "Irreducible",
       "kind": "Definition",
       "cardType": "statement",
@@ -3410,6 +3446,7 @@
       "sourceIds": [
         "definition-2-6"
       ],
+      "parentResultIds": [],
       "title": "Absorbing",
       "kind": "Definition",
       "cardType": "statement",
@@ -3477,6 +3514,7 @@
       "sourceIds": [
         "definition-2-7"
       ],
+      "parentResultIds": [],
       "title": "Hitting Time and Probability",
       "kind": "Definition",
       "cardType": "statement",
@@ -3540,6 +3578,7 @@
       "sourceIds": [
         "theorem-2-2"
       ],
+      "parentResultIds": [],
       "title": "Calculating hitting probabilitities",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3649,6 +3688,7 @@
       "sourceIds": [
         "theorem-2-2"
       ],
+      "parentResultIds": [],
       "title": "Calculating hitting probabilitities",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4340,6 +4380,7 @@
       "sourceIds": [
         "theorem-2-3"
       ],
+      "parentResultIds": [],
       "title": "Calculating mean hitting times",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4479,6 +4520,7 @@
       "sourceIds": [
         "theorem-2-3"
       ],
+      "parentResultIds": [],
       "title": "Calculating mean hitting times",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4950,6 +4992,7 @@
       "sourceIds": [
         "definition-2-8"
       ],
+      "parentResultIds": [],
       "title": "Stopping time",
       "kind": "Definition",
       "cardType": "statement",
@@ -5043,6 +5086,7 @@
       "sourceIds": [
         "theorem-2-4"
       ],
+      "parentResultIds": [],
       "title": "Strong Markov Property",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5152,6 +5196,7 @@
       "sourceIds": [
         "theorem-2-4"
       ],
+      "parentResultIds": [],
       "title": "Strong Markov Property",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5765,6 +5810,7 @@
       "sourceIds": [
         "definition-2-9"
       ],
+      "parentResultIds": [],
       "title": "Reurrence and Transcience",
       "kind": "Definition",
       "cardType": "statement",
@@ -5809,6 +5855,7 @@
       "sourceIds": [
         "lemma-2-5"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.5",
       "kind": "Lemma",
       "cardType": "statement",
@@ -5903,6 +5950,7 @@
       "sourceIds": [
         "lemma-2-5"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.5",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6126,6 +6174,7 @@
       "sourceIds": [
         "theorem-2-6"
       ],
+      "parentResultIds": [],
       "title": "Dichotomy of recurrence and transience",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6260,6 +6309,7 @@
       "sourceIds": [
         "theorem-2-6"
       ],
+      "parentResultIds": [],
       "title": "Dichotomy of recurrence and transience",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6523,6 +6573,7 @@
       "sourceIds": [
         "theorem-2-7"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.7",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6597,6 +6648,7 @@
       "sourceIds": [
         "theorem-2-7"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.7",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6771,6 +6823,9 @@
       "sourceIds": [
         "corollary-2-7-1"
       ],
+      "parentResultIds": [
+        "theorem-2-7"
+      ],
       "title": "Corollary 2.7.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6845,6 +6900,9 @@
       "sourceIds": [
         "corollary-2-7-1"
       ],
+      "parentResultIds": [
+        "theorem-2-7"
+      ],
       "title": "Corollary 2.7.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -6910,6 +6968,7 @@
       "sourceIds": [
         "theorem-2-8"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.8",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6984,6 +7043,7 @@
       "sourceIds": [
         "theorem-2-8"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.8",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7114,6 +7174,7 @@
       "sourceIds": [
         "theorem-2-9"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.9",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7188,6 +7249,7 @@
       "sourceIds": [
         "theorem-2-9"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.9",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7405,6 +7467,7 @@
       "sourceIds": [
         "theorem-2-10"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.10",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7510,6 +7573,7 @@
       "sourceIds": [
         "theorem-2-10"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.10",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7785,6 +7849,7 @@
       "sourceIds": [
         "definition-2-10"
       ],
+      "parentResultIds": [],
       "title": "Simple Symmetric Random Walk",
       "kind": "Definition",
       "cardType": "statement",
@@ -7863,6 +7928,7 @@
       "sourceIds": [
         "theorem-2-11"
       ],
+      "parentResultIds": [],
       "title": "Reccurence of SSRWs",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7934,6 +8000,7 @@
       "sourceIds": [
         "theorem-2-11"
       ],
+      "parentResultIds": [],
       "title": "Reccurence of SSRWs",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8072,6 +8139,7 @@
       "sourceIds": [
         "definition-2-11"
       ],
+      "parentResultIds": [],
       "title": "Measure",
       "kind": "Definition",
       "cardType": "statement",
@@ -8145,6 +8213,7 @@
       "sourceIds": [
         "definition-2-12"
       ],
+      "parentResultIds": [],
       "title": "Invariant Measure",
       "kind": "Definition",
       "cardType": "statement",
@@ -8229,6 +8298,7 @@
       "sourceIds": [
         "theorem-2-12"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.12",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8293,6 +8363,7 @@
       "sourceIds": [
         "theorem-2-12"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.12",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8389,6 +8460,7 @@
       "sourceIds": [
         "theorem-2-13"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.13",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8483,6 +8555,7 @@
       "sourceIds": [
         "theorem-2-13"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.13",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8681,6 +8754,7 @@
       "sourceIds": [
         "definition-2-13"
       ],
+      "parentResultIds": [],
       "title": "Expected visits during an excursion",
       "kind": "Definition",
       "cardType": "statement",
@@ -8805,6 +8879,7 @@
       "sourceIds": [
         "theorem-2-14"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.14",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8894,6 +8969,7 @@
       "sourceIds": [
         "theorem-2-14"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.14",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8985,6 +9061,7 @@
       "sourceIds": [
         "theorem-2-15"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.15",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9049,6 +9126,7 @@
       "sourceIds": [
         "theorem-2-15"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.15",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9389,6 +9467,7 @@
       "sourceIds": [
         "definition-2-14"
       ],
+      "parentResultIds": [],
       "title": "Positive and null reccurent states",
       "kind": "Definition",
       "cardType": "statement",
@@ -9462,6 +9541,7 @@
       "sourceIds": [
         "theorem-2-16"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.16",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9541,6 +9621,7 @@
       "sourceIds": [
         "theorem-2-16"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.16",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9909,6 +9990,9 @@
       "sourceIds": [
         "corollary-2-16-1"
       ],
+      "parentResultIds": [
+        "theorem-2-16"
+      ],
       "title": "Corollary 2.16.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -9997,6 +10081,9 @@
       "sourceId": "corollary-2-16-1",
       "sourceIds": [
         "corollary-2-16-1"
+      ],
+      "parentResultIds": [
+        "theorem-2-16"
       ],
       "title": "Corollary 2.16.1",
       "kind": "Corollary",
@@ -10103,6 +10190,7 @@
       "sourceIds": [
         "definition-2-15"
       ],
+      "parentResultIds": [],
       "title": "Reversible chain",
       "kind": "Definition",
       "cardType": "statement",
@@ -10181,6 +10269,7 @@
       "sourceIds": [
         "theorem-2-17"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.17",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10275,6 +10364,7 @@
       "sourceIds": [
         "theorem-2-17"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.17",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10562,6 +10652,7 @@
       "sourceIds": [
         "lemma-2-18"
       ],
+      "parentResultIds": [],
       "title": "Detailed balance conditions",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10656,6 +10747,7 @@
       "sourceIds": [
         "lemma-2-18"
       ],
+      "parentResultIds": [],
       "title": "Detailed balance conditions",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10762,6 +10854,7 @@
       "sourceIds": [
         "definition-2-16"
       ],
+      "parentResultIds": [],
       "title": "Period",
       "kind": "Definition",
       "cardType": "statement",
@@ -10860,6 +10953,7 @@
       "sourceIds": [
         "lemma-2-19"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.19",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10934,6 +11028,7 @@
       "sourceIds": [
         "lemma-2-19"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.19",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11069,6 +11164,7 @@
       "sourceIds": [
         "lemma-2-20"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.20",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11143,6 +11239,7 @@
       "sourceIds": [
         "lemma-2-20"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.20",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11248,6 +11345,7 @@
       "sourceIds": [
         "theorem-2-21"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.21",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11378,6 +11476,7 @@
       "sourceIds": [
         "theorem-2-21"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.21",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12088,6 +12187,7 @@
       "sourceIds": [
         "theorem-2-22"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.22",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12168,6 +12268,7 @@
       "sourceIds": [
         "theorem-2-22"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.22",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12738,6 +12839,7 @@
       "sourceIds": [
         "theorem-2-23"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.23",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12838,6 +12940,7 @@
       "sourceIds": [
         "theorem-2-23"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.23",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13063,6 +13166,7 @@
       "sourceIds": [
         "example-1-1"
       ],
+      "parentResultIds": [],
       "title": "Binary Markov Chain",
       "kind": "Example",
       "cardType": "statement",
@@ -13139,6 +13243,7 @@
       "sourceIds": [
         "example-1-2"
       ],
+      "parentResultIds": [],
       "title": "Example 1.2",
       "kind": "Example",
       "cardType": "statement",
@@ -13210,6 +13315,7 @@
       "sourceIds": [
         "example-1-3"
       ],
+      "parentResultIds": [],
       "title": "Example 1.3",
       "kind": "Example",
       "cardType": "statement",
@@ -13304,6 +13410,7 @@
       "sourceIds": [
         "example-1-4"
       ],
+      "parentResultIds": [],
       "title": "Example 1.4",
       "kind": "Example",
       "cardType": "statement",
@@ -13430,6 +13537,7 @@
       "sourceIds": [
         "example-2-1"
       ],
+      "parentResultIds": [],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -13493,6 +13601,7 @@
       "sourceIds": [
         "example-2-2"
       ],
+      "parentResultIds": [],
       "title": "Example 2.2",
       "kind": "Example",
       "cardType": "statement",
@@ -13556,6 +13665,7 @@
       "sourceIds": [
         "example-2-3"
       ],
+      "parentResultIds": [],
       "title": "Example 2.3",
       "kind": "Example",
       "cardType": "statement",
@@ -13619,6 +13729,7 @@
       "sourceIds": [
         "example-2-4"
       ],
+      "parentResultIds": [],
       "title": "Example 2.4",
       "kind": "Example",
       "cardType": "statement",
@@ -13752,6 +13863,7 @@
       "sourceIds": [
         "example-2-5"
       ],
+      "parentResultIds": [],
       "title": "Random Walk",
       "kind": "Example",
       "cardType": "statement",
@@ -14269,6 +14381,7 @@
       "sourceIds": [
         "example-2-6"
       ],
+      "parentResultIds": [],
       "title": "Birth and Death Chain",
       "kind": "Example",
       "cardType": "statement",
@@ -14517,6 +14630,7 @@
       "sourceIds": [
         "example-2-7"
       ],
+      "parentResultIds": [],
       "title": "Calculating hitting times intuitively",
       "kind": "Example",
       "cardType": "statement",
@@ -14600,6 +14714,7 @@
       "sourceIds": [
         "example-2-8"
       ],
+      "parentResultIds": [],
       "title": "Examples and non-examples of stopping times",
       "kind": "Example",
       "cardType": "statement",
@@ -14769,6 +14884,7 @@
       "sourceIds": [
         "example-2-9"
       ],
+      "parentResultIds": [],
       "title": "Simple symmetric random walk",
       "kind": "Example",
       "cardType": "statement",
@@ -14908,6 +15024,7 @@
       "sourceIds": [
         "example-2-10"
       ],
+      "parentResultIds": [],
       "title": "Asymmetric random walk on Z",
       "kind": "Example",
       "cardType": "statement",
@@ -15062,6 +15179,7 @@
       "sourceIds": [
         "example-2-11"
       ],
+      "parentResultIds": [],
       "title": "Example 2.11",
       "kind": "Example",
       "cardType": "statement",
@@ -15261,6 +15379,7 @@
       "sourceIds": [
         "example-2-12"
       ],
+      "parentResultIds": [],
       "title": "Example 2.12",
       "kind": "Example",
       "cardType": "statement",
@@ -15464,6 +15583,7 @@
       "sourceIds": [
         "example-2-12"
       ],
+      "parentResultIds": [],
       "title": "Example 2.12",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15667,6 +15787,7 @@
       "sourceIds": [
         "example-2-13"
       ],
+      "parentResultIds": [],
       "title": "Example 2.13",
       "kind": "Example",
       "cardType": "statement",
@@ -15979,6 +16100,7 @@
       "sourceIds": [
         "method-1"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Introduction",
       "kind": "Method",
       "cardType": "statement",
@@ -16114,6 +16236,7 @@
       "sourceIds": [
         "method-2"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Communicating Classes",
       "kind": "Method",
       "cardType": "statement",
@@ -16273,6 +16396,7 @@
       "sourceIds": [
         "method-3"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Hitting Probabilities and Times",
       "kind": "Method",
       "cardType": "statement",
@@ -16386,6 +16510,7 @@
       "sourceIds": [
         "method-4"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Strong Markov Property and Stopping Times",
       "kind": "Method",
       "cardType": "statement",
@@ -16569,6 +16694,7 @@
       "sourceIds": [
         "method-5"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Recurrence, Transience and Random Walks",
       "kind": "Method",
       "cardType": "statement",
@@ -16682,6 +16808,7 @@
       "sourceIds": [
         "method-6"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Invariant Distributions and Reversibility",
       "kind": "Method",
       "cardType": "statement",
@@ -16775,6 +16902,7 @@
       "sourceIds": [
         "method-7"
       ],
+      "parentResultIds": [],
       "title": "Core ideas and techniques in Convergence to Equilibrium and Ergodic Theorem",
       "kind": "Method",
       "cardType": "statement",
@@ -16848,6 +16976,7 @@
       "sourceIds": [
         "curated-method-1"
       ],
+      "parentResultIds": [],
       "title": "Build a transition matrix and compute n-step laws",
       "kind": "Method",
       "cardType": "statement",
@@ -16909,6 +17038,7 @@
       "sourceIds": [
         "curated-method-2"
       ],
+      "parentResultIds": [],
       "title": "Find communicating classes",
       "kind": "Method",
       "cardType": "statement",
@@ -16982,6 +17112,7 @@
       "sourceIds": [
         "curated-method-3"
       ],
+      "parentResultIds": [],
       "title": "Calculate hitting probabilities and expected hitting times",
       "kind": "Method",
       "cardType": "statement",
@@ -17045,6 +17176,7 @@
       "sourceIds": [
         "curated-method-4"
       ],
+      "parentResultIds": [],
       "title": "Apply the strong Markov property at a stopping time",
       "kind": "Method",
       "cardType": "statement",
@@ -17108,6 +17240,7 @@
       "sourceIds": [
         "curated-method-5"
       ],
+      "parentResultIds": [],
       "title": "Classify recurrence and transience",
       "kind": "Method",
       "cardType": "statement",
@@ -17171,6 +17304,7 @@
       "sourceIds": [
         "curated-method-6"
       ],
+      "parentResultIds": [],
       "title": "Solve for an invariant distribution",
       "kind": "Method",
       "cardType": "statement",
@@ -17234,6 +17368,7 @@
       "sourceIds": [
         "curated-method-7"
       ],
+      "parentResultIds": [],
       "title": "Check time reversibility",
       "kind": "Method",
       "cardType": "statement",
@@ -17297,6 +17432,7 @@
       "sourceIds": [
         "curated-method-8"
       ],
+      "parentResultIds": [],
       "title": "Use convergence and the ergodic theorem",
       "kind": "Method",
       "cardType": "statement",

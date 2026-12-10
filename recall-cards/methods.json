@@ -9,6 +9,7 @@
       "sourceIds": [
         "formal-definition-1-1"
       ],
+      "parentResultIds": [],
       "title": "Complex Fourier Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -70,6 +71,7 @@
       "sourceIds": [
         "formal-definition-1-2"
       ],
+      "parentResultIds": [],
       "title": "Fourier Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -231,6 +233,7 @@
       "sourceIds": [
         "formal-definition-1-3"
       ],
+      "parentResultIds": [],
       "title": "Partial Fourier Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -292,6 +295,7 @@
       "sourceIds": [
         "formal-theorem-1-1"
       ],
+      "parentResultIds": [],
       "title": "Convergence of Fourier Series",
       "kind": "Theorem",
       "cardType": "statement",
@@ -415,6 +419,7 @@
       "sourceIds": [
         "formal-theorem-1-1"
       ],
+      "parentResultIds": [],
       "title": "Convergence of Fourier Series",
       "kind": "Theorem",
       "cardType": "proof",
@@ -806,6 +811,7 @@
       "sourceIds": [
         "formal-definition-1-4"
       ],
+      "parentResultIds": [],
       "title": "Cosine and Sine Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -917,6 +923,7 @@
       "sourceIds": [
         "formal-theorem-1-2"
       ],
+      "parentResultIds": [],
       "title": "Riemann Lebesgue Lemma",
       "kind": "Theorem",
       "cardType": "statement",
@@ -985,6 +992,7 @@
       "sourceIds": [
         "formal-theorem-1-2"
       ],
+      "parentResultIds": [],
       "title": "Riemann Lebesgue Lemma",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1029,6 +1037,7 @@
       "sourceIds": [
         "formal-definition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Self-Adjoint Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -1104,6 +1113,7 @@
       "sourceIds": [
         "formal-definition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Eigenvalue and Eigenfunction",
       "kind": "Definition",
       "cardType": "statement",
@@ -1167,6 +1177,7 @@
       "sourceIds": [
         "formal-proposition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1278,6 +1289,7 @@
       "sourceIds": [
         "formal-proposition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1376,6 +1388,7 @@
       "sourceIds": [
         "formal-definition-2-3"
       ],
+      "parentResultIds": [],
       "title": "Sturm-Liouville operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -1485,6 +1498,7 @@
       "sourceIds": [
         "formal-definition-2-4"
       ],
+      "parentResultIds": [],
       "title": "Singular and non-singular endpoints",
       "kind": "Definition",
       "cardType": "statement",
@@ -1612,6 +1626,7 @@
       "sourceIds": [
         "formal-proposition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1676,6 +1691,7 @@
       "sourceIds": [
         "formal-proposition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2066,6 +2082,7 @@
       "sourceIds": [
         "formal-proposition-2-3"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2145,6 +2162,7 @@
       "sourceIds": [
         "formal-proposition-2-3"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2252,6 +2270,7 @@
       "sourceIds": [
         "formal-definition-3-1"
       ],
+      "parentResultIds": [],
       "title": "Laplace’s Equation",
       "kind": "Definition",
       "cardType": "statement",
@@ -2340,6 +2359,7 @@
       "sourceIds": [
         "formal-definition-3-2"
       ],
+      "parentResultIds": [],
       "title": "Harmonic function",
       "kind": "Definition",
       "cardType": "statement",
@@ -2403,6 +2423,7 @@
       "sourceIds": [
         "formal-proposition-3-1"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of solutions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2467,6 +2488,7 @@
       "sourceIds": [
         "formal-proposition-3-1"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of solutions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2578,6 +2600,7 @@
       "sourceIds": [
         "formal-proposition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Dirichlet Green’s function for L",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2642,6 +2665,7 @@
       "sourceIds": [
         "formal-proposition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Dirichlet Green’s function for L",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2764,6 +2788,7 @@
       "sourceIds": [
         "formal-proposition-4-2"
       ],
+      "parentResultIds": [],
       "title": "Dirichlet Green’s function for SL operators",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2888,6 +2913,7 @@
       "sourceIds": [
         "formal-proposition-4-2"
       ],
+      "parentResultIds": [],
       "title": "Dirichlet Green’s function for SL operators",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3068,6 +3094,7 @@
       "sourceIds": [
         "formal-proposition-4-3"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3187,6 +3214,7 @@
       "sourceIds": [
         "formal-proposition-4-3"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3358,6 +3386,7 @@
       "sourceIds": [
         "formal-proposition-4-4"
       ],
+      "parentResultIds": [],
       "title": "Dirichlet Green’s functions for IVPs",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3443,6 +3472,7 @@
       "sourceIds": [
         "formal-proposition-4-4"
       ],
+      "parentResultIds": [],
       "title": "Dirichlet Green’s functions for IVPs",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3508,6 +3538,7 @@
       "sourceIds": [
         "formal-definition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Fourier Transform",
       "kind": "Definition",
       "cardType": "statement",
@@ -3633,6 +3664,7 @@
       "sourceIds": [
         "formal-proposition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Properties of F",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3758,6 +3790,7 @@
       "sourceIds": [
         "formal-proposition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Properties of F",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3865,6 +3898,7 @@
       "sourceIds": [
         "formal-proposition-5-2"
       ],
+      "parentResultIds": [],
       "title": "Inverting Fourier transforms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3951,6 +3985,7 @@
       "sourceIds": [
         "formal-proposition-5-2"
       ],
+      "parentResultIds": [],
       "title": "Inverting Fourier transforms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4210,6 +4245,7 @@
       "sourceIds": [
         "formal-proposition-5-3"
       ],
+      "parentResultIds": [],
       "title": "Parseval’s theorem for Fourier transform",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4305,6 +4341,7 @@
       "sourceIds": [
         "formal-proposition-5-3"
       ],
+      "parentResultIds": [],
       "title": "Parseval’s theorem for Fourier transform",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4424,6 +4461,7 @@
       "sourceIds": [
         "formal-definition-5-2"
       ],
+      "parentResultIds": [],
       "title": "Convolution",
       "kind": "Definition",
       "cardType": "statement",
@@ -4509,6 +4547,7 @@
       "sourceIds": [
         "formal-lemma-5-4"
       ],
+      "parentResultIds": [],
       "title": "Lemma 5.4",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4570,6 +4609,7 @@
       "sourceIds": [
         "formal-lemma-5-4"
       ],
+      "parentResultIds": [],
       "title": "Lemma 5.4",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4684,6 +4724,7 @@
       "sourceIds": [
         "formal-proposition-5-5"
       ],
+      "parentResultIds": [],
       "title": "Convolution Theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4758,6 +4799,7 @@
       "sourceIds": [
         "formal-proposition-5-5"
       ],
+      "parentResultIds": [],
       "title": "Convolution Theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4904,6 +4946,7 @@
       "sourceIds": [
         "formal-proposition-5-6"
       ],
+      "parentResultIds": [],
       "title": "Poisson summation formula",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4990,6 +5033,7 @@
       "sourceIds": [
         "formal-proposition-5-6"
       ],
+      "parentResultIds": [],
       "title": "Poisson summation formula",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5149,6 +5193,7 @@
       "sourceIds": [
         "formal-proposition-5-7"
       ],
+      "parentResultIds": [],
       "title": "Proposition 5.7",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5231,6 +5276,7 @@
       "sourceIds": [
         "formal-proposition-5-7"
       ],
+      "parentResultIds": [],
       "title": "Proposition 5.7",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5449,6 +5495,7 @@
       "sourceIds": [
         "formal-definition-5-3"
       ],
+      "parentResultIds": [],
       "title": "Discrete Fourier transform",
       "kind": "Definition",
       "cardType": "statement",
@@ -5512,6 +5559,7 @@
       "sourceIds": [
         "formal-proposition-5-8"
       ],
+      "parentResultIds": [],
       "title": "Inverting the discrete Fourier transform",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5603,6 +5651,7 @@
       "sourceIds": [
         "formal-proposition-5-8"
       ],
+      "parentResultIds": [],
       "title": "Inverting the discrete Fourier transform",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5846,6 +5895,7 @@
       "sourceIds": [
         "formal-proposition-5-9"
       ],
+      "parentResultIds": [],
       "title": "Parseval’s theorem for discrete Fourier transforms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5964,6 +6014,7 @@
       "sourceIds": [
         "formal-proposition-5-9"
       ],
+      "parentResultIds": [],
       "title": "Parseval’s theorem for discrete Fourier transforms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6107,6 +6158,7 @@
       "sourceIds": [
         "formal-definition-5-4"
       ],
+      "parentResultIds": [],
       "title": "Convolution of sequences",
       "kind": "Definition",
       "cardType": "statement",
@@ -6191,6 +6243,7 @@
       "sourceIds": [
         "formal-proposition-5-10"
       ],
+      "parentResultIds": [],
       "title": "Convolution theorem for the discrete Fourier transform",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6255,6 +6308,7 @@
       "sourceIds": [
         "formal-proposition-5-10"
       ],
+      "parentResultIds": [],
       "title": "Convolution theorem for the discrete Fourier transform",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6410,6 +6464,7 @@
       "sourceIds": [
         "formal-proposition-6-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6505,6 +6560,7 @@
       "sourceIds": [
         "formal-proposition-6-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6595,6 +6651,7 @@
       "sourceIds": [
         "formal-definition-6-1"
       ],
+      "parentResultIds": [],
       "title": "Fourier transform in Rn",
       "kind": "Definition",
       "cardType": "statement",
@@ -6664,6 +6721,7 @@
       "sourceIds": [
         "formal-proposition-6-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6759,6 +6817,7 @@
       "sourceIds": [
         "formal-proposition-6-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6884,6 +6943,7 @@
       "sourceIds": [
         "formal-definition-6-2"
       ],
+      "parentResultIds": [],
       "title": "Heat Kernel",
       "kind": "Definition",
       "cardType": "statement",
@@ -6976,6 +7036,7 @@
       "sourceIds": [
         "formal-proposition-6-3"
       ],
+      "parentResultIds": [],
       "title": "Fourier transform of the heat-kernel",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7065,6 +7126,7 @@
       "sourceIds": [
         "formal-proposition-6-3"
       ],
+      "parentResultIds": [],
       "title": "Fourier transform of the heat-kernel",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7230,6 +7292,7 @@
       "sourceIds": [
         "formal-proposition-6-4"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7294,6 +7357,7 @@
       "sourceIds": [
         "formal-proposition-6-4"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7437,6 +7501,7 @@
       "sourceIds": [
         "formal-proposition-6-5"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.5",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7516,6 +7581,7 @@
       "sourceIds": [
         "formal-proposition-6-5"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.5",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7701,6 +7767,7 @@
       "sourceIds": [
         "formal-proposition-6-6"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.6",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7780,6 +7847,7 @@
       "sourceIds": [
         "formal-proposition-6-6"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.6",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8031,6 +8099,7 @@
       "sourceIds": [
         "formal-proposition-6-7"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.7",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8136,6 +8205,7 @@
       "sourceIds": [
         "formal-proposition-6-7"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.7",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8406,6 +8476,7 @@
       "sourceIds": [
         "formal-proposition-6-8"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.8",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8485,6 +8556,7 @@
       "sourceIds": [
         "formal-proposition-6-8"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.8",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8673,6 +8745,7 @@
       "sourceIds": [
         "formal-proposition-6-9"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.9",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8762,6 +8835,7 @@
       "sourceIds": [
         "formal-proposition-6-9"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.9",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8939,6 +9013,7 @@
       "sourceIds": [
         "formal-proposition-6-10"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.10",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9019,6 +9094,7 @@
       "sourceIds": [
         "formal-proposition-6-10"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.10",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9397,6 +9473,7 @@
       "sourceIds": [
         "formal-proposition-6-11"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.11",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9461,6 +9538,7 @@
       "sourceIds": [
         "formal-proposition-6-11"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.11",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9643,6 +9721,7 @@
       "sourceIds": [
         "formal-proposition-6-12"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.12",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9722,6 +9801,7 @@
       "sourceIds": [
         "formal-proposition-6-12"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.12",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9937,6 +10017,7 @@
       "sourceIds": [
         "formal-proposition-6-13"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.13",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10044,6 +10125,7 @@
       "sourceIds": [
         "formal-proposition-6-13"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.13",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10435,6 +10517,7 @@
       "sourceIds": [
         "formal-lemma-6-14"
       ],
+      "parentResultIds": [],
       "title": "Lemma 6.14",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10546,6 +10629,7 @@
       "sourceIds": [
         "formal-lemma-6-14"
       ],
+      "parentResultIds": [],
       "title": "Lemma 6.14",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10641,6 +10725,9 @@
       "sourceIds": [
         "formal-corollary-6-14-1"
       ],
+      "parentResultIds": [
+        "formal-lemma-6-14"
+      ],
       "title": "Parity of Fourier transforms",
       "kind": "Corollary",
       "cardType": "statement",
@@ -10714,6 +10801,9 @@
       "sourceId": "formal-corollary-6-14-1",
       "sourceIds": [
         "formal-corollary-6-14-1"
+      ],
+      "parentResultIds": [
+        "formal-lemma-6-14"
       ],
       "title": "Parity of Fourier transforms",
       "kind": "Corollary",
@@ -10816,6 +10906,7 @@
       "sourceIds": [
         "formal-proposition-6-15"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.15",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10886,6 +10977,7 @@
       "sourceIds": [
         "formal-proposition-6-15"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.15",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11133,6 +11225,7 @@
       "sourceIds": [
         "formal-proposition-6-16"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.16",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11254,6 +11347,7 @@
       "sourceIds": [
         "formal-proposition-6-16"
       ],
+      "parentResultIds": [],
       "title": "Proposition 6.16",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11497,6 +11591,7 @@
       "sourceIds": [
         "example-1-1"
       ],
+      "parentResultIds": [],
       "title": "Example 1.1",
       "kind": "Example",
       "cardType": "statement",
@@ -11699,6 +11794,7 @@
       "sourceIds": [
         "example-1-2"
       ],
+      "parentResultIds": [],
       "title": "Example 1.2",
       "kind": "Example",
       "cardType": "statement",
@@ -11892,6 +11988,7 @@
       "sourceIds": [
         "example-1-3"
       ],
+      "parentResultIds": [],
       "title": "Example 1.3",
       "kind": "Example",
       "cardType": "statement",
@@ -12049,6 +12146,7 @@
       "sourceIds": [
         "example-1-4"
       ],
+      "parentResultIds": [],
       "title": "Example 1.4",
       "kind": "Example",
       "cardType": "statement",
@@ -12264,6 +12362,7 @@
       "sourceIds": [
         "example-2-1"
       ],
+      "parentResultIds": [],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -12358,6 +12457,7 @@
       "sourceIds": [
         "example-2-2"
       ],
+      "parentResultIds": [],
       "title": "Example 2.2",
       "kind": "Example",
       "cardType": "statement",
@@ -12599,6 +12699,7 @@
       "sourceIds": [
         "example-2-3"
       ],
+      "parentResultIds": [],
       "title": "Example 2.3",
       "kind": "Example",
       "cardType": "statement",
@@ -12925,6 +13026,7 @@
       "sourceIds": [
         "example-3-1"
       ],
+      "parentResultIds": [],
       "title": "Example 3.1",
       "kind": "Example",
       "cardType": "statement",
@@ -13084,6 +13186,7 @@
       "sourceIds": [
         "example-3-2"
       ],
+      "parentResultIds": [],
       "title": "Imcompressible and irrotational flow",
       "kind": "Example",
       "cardType": "statement",
@@ -13193,6 +13296,7 @@
       "sourceIds": [
         "example-3-3"
       ],
+      "parentResultIds": [],
       "title": "Example 3.3",
       "kind": "Example",
       "cardType": "statement",
@@ -13447,6 +13551,7 @@
       "sourceIds": [
         "example-3-4"
       ],
+      "parentResultIds": [],
       "title": "Example 3.4",
       "kind": "Example",
       "cardType": "statement",
@@ -13605,6 +13710,7 @@
       "sourceIds": [
         "example-4-1"
       ],
+      "parentResultIds": [],
       "title": "Example 4.1",
       "kind": "Example",
       "cardType": "statement",
@@ -13804,6 +13910,7 @@
       "sourceIds": [
         "example-4-2"
       ],
+      "parentResultIds": [],
       "title": "Example 4.2",
       "kind": "Example",
       "cardType": "statement",
@@ -13960,6 +14067,7 @@
       "sourceIds": [
         "example-4-3"
       ],
+      "parentResultIds": [],
       "title": "Example 4.3",
       "kind": "Example",
       "cardType": "statement",
@@ -14076,6 +14184,7 @@
       "sourceIds": [
         "example-4-4"
       ],
+      "parentResultIds": [],
       "title": "Example 4.4",
       "kind": "Example",
       "cardType": "statement",
@@ -14236,6 +14345,7 @@
       "sourceIds": [
         "example-5-1"
       ],
+      "parentResultIds": [],
       "title": "Example 5.1",
       "kind": "Example",
       "cardType": "statement",
@@ -14500,6 +14610,7 @@
       "sourceIds": [
         "example-5-2"
       ],
+      "parentResultIds": [],
       "title": "Example 5.2",
       "kind": "Example",
       "cardType": "statement",
@@ -14620,6 +14731,7 @@
       "sourceIds": [
         "example-5-3"
       ],
+      "parentResultIds": [],
       "title": "Example 5.3",
       "kind": "Example",
       "cardType": "statement",
@@ -14712,6 +14824,7 @@
       "sourceIds": [
         "example-5-4"
       ],
+      "parentResultIds": [],
       "title": "Example 5.4",
       "kind": "Example",
       "cardType": "statement",
@@ -14958,6 +15071,7 @@
       "sourceIds": [
         "example-6-1"
       ],
+      "parentResultIds": [],
       "title": "IVP",
       "kind": "Example",
       "cardType": "statement",
@@ -15120,6 +15234,7 @@
       "sourceIds": [
         "example-6-2"
       ],
+      "parentResultIds": [],
       "title": "IBVP – Backward heat equation",
       "kind": "Example",
       "cardType": "statement",
@@ -15296,6 +15411,7 @@
       "sourceIds": [
         "example-6-3"
       ],
+      "parentResultIds": [],
       "title": "Example 6.3",
       "kind": "Example",
       "cardType": "statement",
@@ -15526,6 +15642,7 @@
       "sourceIds": [
         "example-6-4"
       ],
+      "parentResultIds": [],
       "title": "Classification Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -15570,6 +15687,7 @@
       "sourceIds": [
         "example-6-5"
       ],
+      "parentResultIds": [],
       "title": "Wave equation",
       "kind": "Example",
       "cardType": "statement",
@@ -15835,6 +15953,7 @@
       "sourceIds": [
         "example-6-6"
       ],
+      "parentResultIds": [],
       "title": "Example 6.6",
       "kind": "Example",
       "cardType": "statement",
@@ -16049,6 +16168,7 @@
       "sourceIds": [
         "example-6-7"
       ],
+      "parentResultIds": [],
       "title": "Fourier transform of the Laplacian",
       "kind": "Example",
       "cardType": "statement",
@@ -16179,6 +16299,7 @@
       "sourceIds": [
         "example-6-8"
       ],
+      "parentResultIds": [],
       "title": "Example 6.8",
       "kind": "Example",
       "cardType": "statement",
@@ -16441,6 +16562,7 @@
       "sourceIds": [
         "method-1"
       ],
+      "parentResultIds": [],
       "title": "Fourier coefficients from orthogonality",
       "kind": "Method",
       "cardType": "statement",
@@ -16502,6 +16624,7 @@
       "sourceIds": [
         "method-2"
       ],
+      "parentResultIds": [],
       "title": "Build a half-range sine or cosine series",
       "kind": "Method",
       "cardType": "statement",
@@ -16563,6 +16686,7 @@
       "sourceIds": [
         "method-3"
       ],
+      "parentResultIds": [],
       "title": "Check pointwise convergence of a Fourier series",
       "kind": "Method",
       "cardType": "statement",
@@ -16624,6 +16748,7 @@
       "sourceIds": [
         "method-4"
       ],
+      "parentResultIds": [],
       "title": "Set up a Sturm–Liouville eigenvalue problem",
       "kind": "Method",
       "cardType": "statement",
@@ -16687,6 +16812,7 @@
       "sourceIds": [
         "method-5"
       ],
+      "parentResultIds": [],
       "title": "Convert a second-order ODE to Sturm–Liouville form",
       "kind": "Method",
       "cardType": "statement",
@@ -16750,6 +16876,7 @@
       "sourceIds": [
         "method-6"
       ],
+      "parentResultIds": [],
       "title": "Solve a regular Sturm–Liouville eigenvalue problem",
       "kind": "Method",
       "cardType": "statement",
@@ -16813,6 +16940,7 @@
       "sourceIds": [
         "method-7"
       ],
+      "parentResultIds": [],
       "title": "Use separation of variables for a rectangular boundary problem",
       "kind": "Method",
       "cardType": "statement",
@@ -16876,6 +17004,7 @@
       "sourceIds": [
         "method-8"
       ],
+      "parentResultIds": [],
       "title": "Separate Laplace’s equation in polar or spherical coordinates",
       "kind": "Method",
       "cardType": "statement",
@@ -16949,6 +17078,7 @@
       "sourceIds": [
         "method-9"
       ],
+      "parentResultIds": [],
       "title": "Solve wave and heat equations on bounded domains",
       "kind": "Method",
       "cardType": "statement",
@@ -17012,6 +17142,7 @@
       "sourceIds": [
         "method-10"
       ],
+      "parentResultIds": [],
       "title": "Construct a Green’s function for a second-order boundary problem",
       "kind": "Method",
       "cardType": "statement",
@@ -17075,6 +17206,7 @@
       "sourceIds": [
         "method-11"
       ],
+      "parentResultIds": [],
       "title": "Solve a forced problem with an eigenfunction expansion",
       "kind": "Method",
       "cardType": "statement",
@@ -17138,6 +17270,7 @@
       "sourceIds": [
         "method-12"
       ],
+      "parentResultIds": [],
       "title": "Build the causal Green’s function for an initial-value problem",
       "kind": "Method",
       "cardType": "statement",
@@ -17201,6 +17334,7 @@
       "sourceIds": [
         "method-13"
       ],
+      "parentResultIds": [],
       "title": "Solve a constant-coefficient IVP with the Fourier transform",
       "kind": "Method",
       "cardType": "statement",
@@ -17264,6 +17398,7 @@
       "sourceIds": [
         "method-14"
       ],
+      "parentResultIds": [],
       "title": "Use the convolution theorem efficiently",
       "kind": "Method",
       "cardType": "statement",
@@ -17327,6 +17462,7 @@
       "sourceIds": [
         "method-15"
       ],
+      "parentResultIds": [],
       "title": "Apply Poisson summation",
       "kind": "Method",
       "cardType": "statement",
@@ -17390,6 +17526,7 @@
       "sourceIds": [
         "method-16"
       ],
+      "parentResultIds": [],
       "title": "Compute a discrete Fourier transform",
       "kind": "Method",
       "cardType": "statement",
@@ -17453,6 +17590,7 @@
       "sourceIds": [
         "method-17"
       ],
+      "parentResultIds": [],
       "title": "Reduce the DFT cost with the fast Fourier transform",
       "kind": "Method",
       "cardType": "statement",
@@ -17526,6 +17664,7 @@
       "sourceIds": [
         "method-18"
       ],
+      "parentResultIds": [],
       "title": "Solve a first-order PDE by characteristics",
       "kind": "Method",
       "cardType": "statement",
@@ -17619,6 +17758,7 @@
       "sourceIds": [
         "method-19"
       ],
+      "parentResultIds": [],
       "title": "Classify a second-order linear PDE",
       "kind": "Method",
       "cardType": "statement",
@@ -17682,6 +17822,7 @@
       "sourceIds": [
         "method-20"
       ],
+      "parentResultIds": [],
       "title": "Solve the heat equation with the heat kernel",
       "kind": "Method",
       "cardType": "statement",
@@ -17795,6 +17936,7 @@
       "sourceIds": [
         "method-21"
       ],
+      "parentResultIds": [],
       "title": "Find the free-space Green’s function for the Laplacian",
       "kind": "Method",
       "cardType": "statement",
@@ -17878,6 +18020,7 @@
       "sourceIds": [
         "method-22"
       ],
+      "parentResultIds": [],
       "title": "Use the wave equation fundamental solution",
       "kind": "Method",
       "cardType": "statement",
@@ -17941,6 +18084,7 @@
       "sourceIds": [
         "method-23"
       ],
+      "parentResultIds": [],
       "title": "Solve the wave equation on a half-line by odd extension",
       "kind": "Method",
       "cardType": "statement",
@@ -18034,6 +18178,7 @@
       "sourceIds": [
         "derivation-1"
       ],
+      "parentResultIds": [],
       "title": "Derive the Fourier coefficient formula",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18095,6 +18240,7 @@
       "sourceIds": [
         "derivation-2"
       ],
+      "parentResultIds": [],
       "title": "Derive half-range sine and cosine expansions",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18156,6 +18302,7 @@
       "sourceIds": [
         "derivation-3"
       ],
+      "parentResultIds": [],
       "title": "Derive the integrating-factor form of a Sturm–Liouville operator",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18219,6 +18366,7 @@
       "sourceIds": [
         "derivation-4"
       ],
+      "parentResultIds": [],
       "title": "Derive the separation equations on a square",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18282,6 +18430,7 @@
       "sourceIds": [
         "derivation-5"
       ],
+      "parentResultIds": [],
       "title": "Derive the jump condition for a Green’s function",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18345,6 +18494,7 @@
       "sourceIds": [
         "derivation-6"
       ],
+      "parentResultIds": [],
       "title": "Derive the Green-function eigenfunction expansion",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18408,6 +18558,7 @@
       "sourceIds": [
         "derivation-7"
       ],
+      "parentResultIds": [],
       "title": "Derive the Fourier-transform solution of a damped oscillator IVP",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18471,6 +18622,7 @@
       "sourceIds": [
         "derivation-8"
       ],
+      "parentResultIds": [],
       "title": "Derive the heat kernel from the Fourier multiplier",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18574,6 +18726,7 @@
       "sourceIds": [
         "derivation-9"
       ],
+      "parentResultIds": [],
       "title": "Derive the radial fundamental solution for the Laplacian",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18667,6 +18820,7 @@
       "sourceIds": [
         "derivation-10"
       ],
+      "parentResultIds": [],
       "title": "Derive the full-line wave solution from its Fourier transform",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18770,6 +18924,7 @@
       "sourceIds": [
         "derivation-11"
       ],
+      "parentResultIds": [],
       "title": "Derive the odd-reflection solution on a half-line",
       "kind": "Derivation",
       "cardType": "statement",

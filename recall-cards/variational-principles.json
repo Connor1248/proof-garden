@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-1-1"
       ],
+      "parentResultIds": [],
       "title": "Convex Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -90,6 +91,7 @@
       "sourceIds": [
         "definition-1-2"
       ],
+      "parentResultIds": [],
       "title": "Graph",
       "kind": "Definition",
       "cardType": "statement",
@@ -142,6 +144,7 @@
       "sourceIds": [
         "definition-1-3"
       ],
+      "parentResultIds": [],
       "title": "Chord",
       "kind": "Definition",
       "cardType": "statement",
@@ -184,6 +187,7 @@
       "sourceIds": [
         "definition-1-4"
       ],
+      "parentResultIds": [],
       "title": "Convex Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -270,6 +274,7 @@
       "sourceIds": [
         "definition-1-5"
       ],
+      "parentResultIds": [],
       "title": "Strictly Convex Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -341,6 +346,7 @@
       "sourceIds": [
         "theorem-1-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -418,6 +424,7 @@
       "sourceIds": [
         "theorem-1-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 1.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -628,6 +635,9 @@
       "sourceIds": [
         "corollary-1-1-1"
       ],
+      "parentResultIds": [
+        "theorem-1-1"
+      ],
       "title": "Corollary 1.1.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -689,6 +699,9 @@
       "sourceId": "corollary-1-1-1",
       "sourceIds": [
         "corollary-1-1-1"
+      ],
+      "parentResultIds": [
+        "theorem-1-1"
       ],
       "title": "Corollary 1.1.1",
       "kind": "Corollary",
@@ -768,6 +781,7 @@
       "sourceIds": [
         "proposition-1-2"
       ],
+      "parentResultIds": [],
       "title": "Alternative First Order Conditon",
       "kind": "Proposition",
       "cardType": "statement",
@@ -836,6 +850,7 @@
       "sourceIds": [
         "proposition-1-2"
       ],
+      "parentResultIds": [],
       "title": "Alternative First Order Conditon",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1016,6 +1031,7 @@
       "sourceIds": [
         "theorem-1-3"
       ],
+      "parentResultIds": [],
       "title": "Second Order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1098,6 +1114,7 @@
       "sourceIds": [
         "theorem-1-3"
       ],
+      "parentResultIds": [],
       "title": "Second Order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1332,6 +1349,7 @@
       "sourceIds": [
         "definition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Definition 2.1",
       "kind": "Definition",
       "cardType": "statement",
@@ -1426,6 +1444,7 @@
       "sourceIds": [
         "lemma-2-1"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.1",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1490,6 +1509,7 @@
       "sourceIds": [
         "lemma-2-1"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.1",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1673,6 +1693,7 @@
       "sourceIds": [
         "proposition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1737,6 +1758,7 @@
       "sourceIds": [
         "proposition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1839,6 +1861,9 @@
       "sourceIds": [
         "corollary-2-2-1"
       ],
+      "parentResultIds": [
+        "proposition-2-2"
+      ],
       "title": "Corollary 2.2.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1937,6 +1962,9 @@
       "sourceId": "corollary-2-2-1",
       "sourceIds": [
         "corollary-2-2-1"
+      ],
+      "parentResultIds": [
+        "proposition-2-2"
       ],
       "title": "Corollary 2.2.1",
       "kind": "Corollary",
@@ -2054,6 +2082,7 @@
       "sourceIds": [
         "theorem-2-3"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.3",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2118,6 +2147,7 @@
       "sourceIds": [
         "theorem-2-3"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.3",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2260,6 +2290,7 @@
       "sourceIds": [
         "definition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Entropy",
       "kind": "Definition",
       "cardType": "statement",
@@ -2314,6 +2345,7 @@
       "sourceIds": [
         "definition-2-3"
       ],
+      "parentResultIds": [],
       "title": "Temperature and Pressure",
       "kind": "Definition",
       "cardType": "statement",
@@ -2395,6 +2427,7 @@
       "sourceIds": [
         "definition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Functional",
       "kind": "Definition",
       "cardType": "statement",
@@ -2493,6 +2526,7 @@
       "sourceIds": [
         "proposition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2582,6 +2616,7 @@
       "sourceIds": [
         "proposition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2732,6 +2767,7 @@
       "sourceIds": [
         "definition-4-2"
       ],
+      "parentResultIds": [],
       "title": "Refractive Index",
       "kind": "Definition",
       "cardType": "statement",
@@ -2791,6 +2827,7 @@
       "sourceIds": [
         "definition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Lagrangian",
       "kind": "Definition",
       "cardType": "statement",
@@ -2869,6 +2906,7 @@
       "sourceIds": [
         "definition-5-2"
       ],
+      "parentResultIds": [],
       "title": "Action",
       "kind": "Definition",
       "cardType": "statement",
@@ -2947,6 +2985,7 @@
       "sourceIds": [
         "proposition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 5.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3036,6 +3075,7 @@
       "sourceIds": [
         "proposition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 5.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3257,6 +3297,7 @@
       "sourceIds": [
         "definition-5-3"
       ],
+      "parentResultIds": [],
       "title": "Definition 5.3",
       "kind": "Definition",
       "cardType": "statement",
@@ -3350,6 +3391,7 @@
       "sourceIds": [
         "definition-5-4"
       ],
+      "parentResultIds": [],
       "title": "Symmetry of the Action",
       "kind": "Definition",
       "cardType": "statement",
@@ -3469,6 +3511,7 @@
       "sourceIds": [
         "theorem-5-2"
       ],
+      "parentResultIds": [],
       "title": "Noether’s Theorem – Verson 1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3533,6 +3576,7 @@
       "sourceIds": [
         "theorem-5-2"
       ],
+      "parentResultIds": [],
       "title": "Noether’s Theorem – Verson 1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3744,6 +3788,7 @@
       "sourceIds": [
         "definition-5-5"
       ],
+      "parentResultIds": [],
       "title": "Time Transformation Symmetries of the Action",
       "kind": "Definition",
       "cardType": "statement",
@@ -3853,6 +3898,7 @@
       "sourceIds": [
         "theorem-5-3"
       ],
+      "parentResultIds": [],
       "title": "Noether’s Theorem – Version 2",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3937,6 +3983,7 @@
       "sourceIds": [
         "theorem-5-3"
       ],
+      "parentResultIds": [],
       "title": "Noether’s Theorem – Version 2",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4320,6 +4367,7 @@
       "sourceIds": [
         "theorem-7-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 7.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4444,6 +4492,7 @@
       "sourceIds": [
         "theorem-7-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 7.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4509,6 +4558,7 @@
       "sourceIds": [
         "proposition-7-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 7.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4663,6 +4713,7 @@
       "sourceIds": [
         "proposition-7-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 7.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4728,6 +4779,7 @@
       "sourceIds": [
         "proposition-7-3"
       ],
+      "parentResultIds": [],
       "title": "Lengendre Condition",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4818,6 +4870,7 @@
       "sourceIds": [
         "proposition-7-3"
       ],
+      "parentResultIds": [],
       "title": "Lengendre Condition",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4968,6 +5021,7 @@
       "sourceIds": [
         "proposition-7-4"
       ],
+      "parentResultIds": [],
       "title": "Proposition 7.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5048,6 +5102,7 @@
       "sourceIds": [
         "proposition-7-4"
       ],
+      "parentResultIds": [],
       "title": "Proposition 7.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5143,6 +5198,7 @@
       "sourceIds": [
         "proposition-7-5"
       ],
+      "parentResultIds": [],
       "title": "Proposition 7.5",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5237,6 +5293,7 @@
       "sourceIds": [
         "proposition-7-5"
       ],
+      "parentResultIds": [],
       "title": "Proposition 7.5",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5503,6 +5560,7 @@
       "sourceIds": [
         "theorem-7-6"
       ],
+      "parentResultIds": [],
       "title": "Jacobi Condition",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5577,6 +5635,7 @@
       "sourceIds": [
         "theorem-7-6"
       ],
+      "parentResultIds": [],
       "title": "Jacobi Condition",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5642,6 +5701,7 @@
       "sourceIds": [
         "example-1-1"
       ],
+      "parentResultIds": [],
       "title": "Example 1.1",
       "kind": "Example",
       "cardType": "statement",
@@ -5916,6 +5976,7 @@
       "sourceIds": [
         "example-1-2"
       ],
+      "parentResultIds": [],
       "title": "Example 1.2",
       "kind": "Example",
       "cardType": "statement",
@@ -6021,6 +6082,7 @@
       "sourceIds": [
         "example-1-3"
       ],
+      "parentResultIds": [],
       "title": "Example 1.3",
       "kind": "Example",
       "cardType": "statement",
@@ -6170,6 +6232,7 @@
       "sourceIds": [
         "example-1-3"
       ],
+      "parentResultIds": [],
       "title": "Example 1.3",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6319,6 +6382,7 @@
       "sourceIds": [
         "example-2-1"
       ],
+      "parentResultIds": [],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -6543,6 +6607,7 @@
       "sourceIds": [
         "example-4-1"
       ],
+      "parentResultIds": [],
       "title": "Light Rays",
       "kind": "Example",
       "cardType": "statement",
@@ -6784,6 +6849,7 @@
       "sourceIds": [
         "example-4-2"
       ],
+      "parentResultIds": [],
       "title": "Brachistochrone Curve",
       "kind": "Example",
       "cardType": "statement",
@@ -7056,6 +7122,7 @@
       "sourceIds": [
         "example-4-2"
       ],
+      "parentResultIds": [],
       "title": "Brachistochrone Curve",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7328,6 +7395,7 @@
       "sourceIds": [
         "example-4-3"
       ],
+      "parentResultIds": [],
       "title": "Further Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -7391,6 +7459,7 @@
       "sourceIds": [
         "example-4-4"
       ],
+      "parentResultIds": [],
       "title": "Example 4.4",
       "kind": "Example",
       "cardType": "statement",
@@ -7477,6 +7546,7 @@
       "sourceIds": [
         "example-5-1"
       ],
+      "parentResultIds": [],
       "title": "Example 5.1",
       "kind": "Example",
       "cardType": "statement",
@@ -7598,6 +7668,7 @@
       "sourceIds": [
         "example-5-2"
       ],
+      "parentResultIds": [],
       "title": "Example 5.2",
       "kind": "Example",
       "cardType": "statement",
@@ -7707,6 +7778,7 @@
       "sourceIds": [
         "example-5-3"
       ],
+      "parentResultIds": [],
       "title": "Polar Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -7880,6 +7952,7 @@
       "sourceIds": [
         "example-5-4"
       ],
+      "parentResultIds": [],
       "title": "Cartesian Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -8009,6 +8082,7 @@
       "sourceIds": [
         "example-5-5"
       ],
+      "parentResultIds": [],
       "title": "Polar Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -8108,6 +8182,7 @@
       "sourceIds": [
         "example-5-6"
       ],
+      "parentResultIds": [],
       "title": "Space Translational Symmetry in One Coordinate",
       "kind": "Example",
       "cardType": "statement",
@@ -8193,6 +8268,7 @@
       "sourceIds": [
         "example-5-6"
       ],
+      "parentResultIds": [],
       "title": "Space Translational Symmetry in One Coordinate",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8278,6 +8354,7 @@
       "sourceIds": [
         "example-5-7"
       ],
+      "parentResultIds": [],
       "title": "Translational Symmetry in Euclian Space",
       "kind": "Example",
       "cardType": "statement",
@@ -8448,6 +8525,7 @@
       "sourceIds": [
         "example-5-8"
       ],
+      "parentResultIds": [],
       "title": "Rotational Symmetries of Cartesian Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -8675,6 +8753,7 @@
       "sourceIds": [
         "example-5-9"
       ],
+      "parentResultIds": [],
       "title": "Galilean Boosts",
       "kind": "Example",
       "cardType": "statement",
@@ -8756,6 +8835,7 @@
       "sourceIds": [
         "example-5-10"
       ],
+      "parentResultIds": [],
       "title": "Example 5.10",
       "kind": "Example",
       "cardType": "statement",
@@ -8813,6 +8893,7 @@
       "sourceIds": [
         "example-7-1"
       ],
+      "parentResultIds": [],
       "title": "Geodesics Revisted",
       "kind": "Example",
       "cardType": "statement",
@@ -8912,6 +8993,7 @@
       "sourceIds": [
         "example-7-2"
       ],
+      "parentResultIds": [],
       "title": "Geodesics on a Circle",
       "kind": "Example",
       "cardType": "statement",
@@ -8986,6 +9068,7 @@
       "sourceIds": [
         "example-7-3"
       ],
+      "parentResultIds": [],
       "title": "Example 7.3",
       "kind": "Example",
       "cardType": "statement",
@@ -9132,6 +9215,7 @@
       "sourceIds": [
         "example-7-3"
       ],
+      "parentResultIds": [],
       "title": "Example 7.3",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9278,6 +9362,7 @@
       "sourceIds": [
         "example-7-4"
       ],
+      "parentResultIds": [],
       "title": "Brachistochrone Revisited",
       "kind": "Example",
       "cardType": "statement",
@@ -9516,6 +9601,7 @@
       "sourceIds": [
         "example-7-5"
       ],
+      "parentResultIds": [],
       "title": "Example 7.5",
       "kind": "Example",
       "cardType": "statement",
@@ -9917,6 +10003,7 @@
       "sourceIds": [
         "example-7-5"
       ],
+      "parentResultIds": [],
       "title": "Example 7.5",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10318,6 +10405,7 @@
       "sourceIds": [
         "example-7-6"
       ],
+      "parentResultIds": [],
       "title": "Example 7.6",
       "kind": "Example",
       "cardType": "statement",
@@ -10384,6 +10472,7 @@
       "sourceIds": [
         "example-7-6"
       ],
+      "parentResultIds": [],
       "title": "Example 7.6",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10450,6 +10539,7 @@
       "sourceIds": [
         "method-1"
       ],
+      "parentResultIds": [],
       "title": "Core methods in Introduction",
       "kind": "Method",
       "cardType": "statement",
@@ -10531,6 +10621,7 @@
       "sourceIds": [
         "method-2"
       ],
+      "parentResultIds": [],
       "title": "Core methods in Legendre Transform",
       "kind": "Method",
       "cardType": "statement",
@@ -10624,6 +10715,7 @@
       "sourceIds": [
         "method-3"
       ],
+      "parentResultIds": [],
       "title": "Core methods in Minimising with Constraints",
       "kind": "Method",
       "cardType": "statement",
@@ -10737,6 +10829,7 @@
       "sourceIds": [
         "method-4"
       ],
+      "parentResultIds": [],
       "title": "Core methods in Functionals",
       "kind": "Method",
       "cardType": "statement",
@@ -10840,6 +10933,7 @@
       "sourceIds": [
         "method-5"
       ],
+      "parentResultIds": [],
       "title": "Core methods in Principle of Least Action",
       "kind": "Method",
       "cardType": "statement",
@@ -10923,6 +11017,7 @@
       "sourceIds": [
         "method-6"
       ],
+      "parentResultIds": [],
       "title": "Core methods in Variational PDEs",
       "kind": "Method",
       "cardType": "statement",
@@ -11056,6 +11151,7 @@
       "sourceIds": [
         "method-7"
       ],
+      "parentResultIds": [],
       "title": "Core methods in The Second Variation",
       "kind": "Method",
       "cardType": "statement",
@@ -11139,6 +11235,7 @@
       "sourceIds": [
         "curated-method-1"
       ],
+      "parentResultIds": [],
       "title": "Classify a stationary point with the Hessian",
       "kind": "Method",
       "cardType": "statement",
@@ -11210,6 +11307,7 @@
       "sourceIds": [
         "curated-method-2"
       ],
+      "parentResultIds": [],
       "title": "Test convexity from the Hessian",
       "kind": "Method",
       "cardType": "statement",
@@ -11271,6 +11369,7 @@
       "sourceIds": [
         "curated-method-3"
       ],
+      "parentResultIds": [],
       "title": "Compute a Legendre transform",
       "kind": "Method",
       "cardType": "statement",
@@ -11344,6 +11443,7 @@
       "sourceIds": [
         "curated-method-4"
       ],
+      "parentResultIds": [],
       "title": "Set up Lagrange multipliers for a constraint",
       "kind": "Method",
       "cardType": "statement",
@@ -11407,6 +11507,7 @@
       "sourceIds": [
         "curated-method-5"
       ],
+      "parentResultIds": [],
       "title": "Derive the Euler–Lagrange equation",
       "kind": "Method",
       "cardType": "statement",
@@ -11470,6 +11571,7 @@
       "sourceIds": [
         "curated-method-6"
       ],
+      "parentResultIds": [],
       "title": "Use a first integral when the integrand omits a variable",
       "kind": "Method",
       "cardType": "statement",
@@ -11533,6 +11635,7 @@
       "sourceIds": [
         "curated-method-7"
       ],
+      "parentResultIds": [],
       "title": "Handle a constrained functional",
       "kind": "Method",
       "cardType": "statement",
@@ -11596,6 +11699,7 @@
       "sourceIds": [
         "curated-method-8"
       ],
+      "parentResultIds": [],
       "title": "Pass from the Lagrangian to Hamiltonian equations",
       "kind": "Method",
       "cardType": "statement",
@@ -11669,6 +11773,7 @@
       "sourceIds": [
         "curated-method-9"
       ],
+      "parentResultIds": [],
       "title": "Find a conserved quantity from a continuous symmetry",
       "kind": "Method",
       "cardType": "statement",
@@ -11732,6 +11837,7 @@
       "sourceIds": [
         "curated-method-10"
       ],
+      "parentResultIds": [],
       "title": "Derive the minimal-surface equation",
       "kind": "Method",
       "cardType": "statement",
@@ -11825,6 +11931,7 @@
       "sourceIds": [
         "curated-method-11"
       ],
+      "parentResultIds": [],
       "title": "Use the second variation to test a stationary path",
       "kind": "Method",
       "cardType": "statement",
@@ -11888,6 +11995,7 @@
       "sourceIds": [
         "derivation-6"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the theorem about If f is differentiable then convexity is equivalent to: f(y) ≥f(x) + (y −x) · ∇f(x) ∀x, y ∈D(f) That is, the graph of f lies on or…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12096,6 +12204,7 @@
       "sourceIds": [
         "derivation-7"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the corollary concerning If f is convex and differentiable, then any stationary point is a global minimum.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12172,6 +12281,7 @@
       "sourceIds": [
         "derivation-8"
       ],
+      "parentResultIds": [],
       "title": "Derive: Alternative First Order Conditon",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12350,6 +12460,7 @@
       "sourceIds": [
         "derivation-9"
       ],
+      "parentResultIds": [],
       "title": "Derive: Second Order Condition for Convexity",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12582,6 +12693,7 @@
       "sourceIds": [
         "derivation-11"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the lemma concerning The Legendre transform f∗as defined above is convex.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12763,6 +12875,7 @@
       "sourceIds": [
         "derivation-12"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition concerning If f is convex, then so is Fp(x) = f(x) −p · x. 10",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12863,6 +12976,7 @@
       "sourceIds": [
         "derivation-13"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the corollary about If f is convex and differentiable then any stationary point of p · x −f(x) is a global maximum occurring at the point x(p) which is…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12977,6 +13091,7 @@
       "sourceIds": [
         "derivation-14"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the theorem about If f is convex and twice continuously differentiable then f∗∗= f, i.e. the Legendre transform of the Legendre transform of a convex…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -13117,6 +13232,7 @@
       "sourceIds": [
         "derivation-18"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition concerning If f has no explicit x-dependence, that is ∂f∂x = 0, then: ∂f f −y′ = constant ∂y′ for any solution of the Euler-Lagrange equation.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -13265,6 +13381,7 @@
       "sourceIds": [
         "derivation-22"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition about If L has no explicit t dependence, then for any solution of the Euler-Lagrange equations there exists a first integral: 3N ∂L L − ∑︂…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -13484,6 +13601,7 @@
       "sourceIds": [
         "derivation-25"
       ],
+      "parentResultIds": [],
       "title": "Derive: Noether’s Theorem – Verson 1",
       "kind": "Derivation",
       "cardType": "statement",
@@ -13699,6 +13817,7 @@
       "sourceIds": [
         "derivation-27"
       ],
+      "parentResultIds": [],
       "title": "Derive: Noether’s Theorem – Version 2",
       "kind": "Derivation",
       "cardType": "statement",
@@ -14086,6 +14205,7 @@
       "sourceIds": [
         "derivation-28"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the theorem about If δ2F[y, ξ] ≥0 for all y ∈C and allowable ξ(x), then y = y0 is a global minimum of F within C if y0 ∈C satisfies the Euler-Lagrange…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -14149,6 +14269,7 @@
       "sourceIds": [
         "derivation-29"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition about If y0 ∈C satisfies the Euler-Lagrange equation for F, then: • If δ2F[y0, ξ] > 0 for all allowed ξ(x) that are not identically 0, then…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -14212,6 +14333,7 @@
       "sourceIds": [
         "derivation-30"
       ],
+      "parentResultIds": [],
       "title": "Derive: Lengendre Condition",
       "kind": "Derivation",
       "cardType": "statement",
@@ -14360,6 +14482,7 @@
       "sourceIds": [
         "derivation-31"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition concerning A sufficient condition for a solution of the Euler-Lagrange equation y0 to be local minimum is: ρ > 0 and σ ≥0 ∀x ∈(α, β)",
       "kind": "Derivation",
       "cardType": "statement",
@@ -14453,6 +14576,7 @@
       "sourceIds": [
         "derivation-32"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition concerning 51",
       "kind": "Derivation",
       "cardType": "statement",
@@ -14717,6 +14841,7 @@
       "sourceIds": [
         "derivation-33"
       ],
+      "parentResultIds": [],
       "title": "Derive: Jacobi Condition",
       "kind": "Derivation",
       "cardType": "statement",

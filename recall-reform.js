@@ -31,11 +31,16 @@ function chapterFor(chapters, page) {
   return chapters.find(chapter => page >= chapter.range[0] && page <= chapter.range[1]);
 }
 
+function answerLengthFor(card, source) {
+  const blocks = card.answerBlocks || source?.statementBlocks || source?.blocks || [];
+  if (Array.isArray(blocks) && blocks.length) return JSON.stringify(blocks).length;
+  return String(source?.text || source?.statement || '').length;
+}
 function qualityFor(card, source) {
-  const answerLength = String(source?.text || source?.statement || '').length;
+  const answerLength = answerLengthFor(card, source);
   const flags = [];
   if (!card.prompt || card.prompt.length < 18) flags.push('prompt-too-short');
-  if (answerLength > 4200) flags.push('source-answer-too-long');
+  if (answerLength > 4200) flags.push('model-answer-too-long');
   if (card.cardType === 'proof' && card.proofStatus === 'source-proof-missing') flags.push('proof-needs-editorial-answer');
   if (card.cardType !== 'proof' && card.recallRole !== 'definition' && answerLength > 2800) flags.push('consider-answer-chunking');
   return {score: Math.max(0, 100 - flags.length * 20), flags};

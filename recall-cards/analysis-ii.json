@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-1-1"
       ],
+      "parentResultIds": [],
       "title": "Convergence at a point",
       "kind": "Definition",
       "cardType": "statement",
@@ -120,6 +121,7 @@
       "sourceIds": [
         "definition-1-2"
       ],
+      "parentResultIds": [],
       "title": "Pointwise Convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -236,6 +238,7 @@
       "sourceIds": [
         "definition-1-3"
       ],
+      "parentResultIds": [],
       "title": "Uniform Convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -297,6 +300,7 @@
       "sourceIds": [
         "proposition-1-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 1.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -399,6 +403,7 @@
       "sourceIds": [
         "proposition-1-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 1.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -543,6 +548,7 @@
       "sourceIds": [
         "definition-1-4"
       ],
+      "parentResultIds": [],
       "title": "Uniformly Cauchy",
       "kind": "Definition",
       "cardType": "statement",
@@ -641,6 +647,7 @@
       "sourceIds": [
         "theorem-1-2"
       ],
+      "parentResultIds": [],
       "title": "Cauchy criterion for uniform convergence",
       "kind": "Theorem",
       "cardType": "statement",
@@ -723,6 +730,7 @@
       "sourceIds": [
         "theorem-1-2"
       ],
+      "parentResultIds": [],
       "title": "Cauchy criterion for uniform convergence",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1230,6 +1238,7 @@
       "sourceIds": [
         "theorem-1-3"
       ],
+      "parentResultIds": [],
       "title": "Uniform limits preserve continuity at points",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1372,6 +1381,7 @@
       "sourceIds": [
         "theorem-1-3"
       ],
+      "parentResultIds": [],
       "title": "Uniform limits preserve continuity at points",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1526,6 +1536,9 @@
       "sourceIds": [
         "corollary-1-3-1"
       ],
+      "parentResultIds": [
+        "theorem-1-3"
+      ],
       "title": "Uniform limits of continious functions are continious",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1608,6 +1621,9 @@
       "sourceIds": [
         "corollary-1-3-1"
       ],
+      "parentResultIds": [
+        "theorem-1-3"
+      ],
       "title": "Uniform limits of continious functions are continious",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1670,6 +1686,9 @@
       "sourceId": "corollary-1-3-2",
       "sourceIds": [
         "corollary-1-3-2"
+      ],
+      "parentResultIds": [
+        "corollary-1-3-1"
       ],
       "title": "Corollary 1.3.2",
       "kind": "Corollary",
@@ -1773,6 +1792,9 @@
       "sourceIds": [
         "corollary-1-3-2"
       ],
+      "parentResultIds": [
+        "corollary-1-3-1"
+      ],
       "title": "Corollary 1.3.2",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1856,6 +1878,7 @@
       "sourceIds": [
         "theorem-1-4"
       ],
+      "parentResultIds": [],
       "title": "Convergence of integrals under uniform convergence",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1978,6 +2001,7 @@
       "sourceIds": [
         "theorem-1-4"
       ],
+      "parentResultIds": [],
       "title": "Convergence of integrals under uniform convergence",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2121,6 +2145,7 @@
       "sourceIds": [
         "proposition-1-5"
       ],
+      "parentResultIds": [],
       "title": "Proposition 1.5",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2213,6 +2238,7 @@
       "sourceIds": [
         "proposition-1-5"
       ],
+      "parentResultIds": [],
       "title": "Proposition 1.5",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2735,6 +2761,7 @@
       "sourceIds": [
         "theorem-1-6"
       ],
+      "parentResultIds": [],
       "title": "Uniform convergence and differentiability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2857,6 +2884,7 @@
       "sourceIds": [
         "theorem-1-6"
       ],
+      "parentResultIds": [],
       "title": "Uniform convergence and differentiability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3432,6 +3460,7 @@
       "sourceIds": [
         "proposition-1-7"
       ],
+      "parentResultIds": [],
       "title": "Limit laws for uniform convergence",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3594,6 +3623,7 @@
       "sourceIds": [
         "proposition-1-7"
       ],
+      "parentResultIds": [],
       "title": "Limit laws for uniform convergence",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3657,6 +3687,7 @@
       "sourceIds": [
         "definition-2-1"
       ],
+      "parentResultIds": [],
       "title": "n-th Partial Sum",
       "kind": "Definition",
       "cardType": "statement",
@@ -3777,6 +3808,7 @@
       "sourceIds": [
         "definition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Convergence of a series of functions at a point",
       "kind": "Definition",
       "cardType": "statement",
@@ -3880,6 +3912,7 @@
       "sourceIds": [
         "definition-2-3"
       ],
+      "parentResultIds": [],
       "title": "Uniform convergece for series of functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -3973,6 +4006,7 @@
       "sourceIds": [
         "definition-2-4"
       ],
+      "parentResultIds": [],
       "title": "Absolute convergence for series of functions at a point",
       "kind": "Definition",
       "cardType": "statement",
@@ -4072,6 +4106,7 @@
       "sourceIds": [
         "definition-2-5"
       ],
+      "parentResultIds": [],
       "title": "Absolute uniform convergence for series of functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -4175,6 +4210,7 @@
       "sourceIds": [
         "proposition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4299,6 +4335,7 @@
       "sourceIds": [
         "proposition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4584,6 +4621,7 @@
       "sourceIds": [
         "theorem-2-2"
       ],
+      "parentResultIds": [],
       "title": "WeierstrassM-test",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4729,6 +4767,7 @@
       "sourceIds": [
         "theorem-2-2"
       ],
+      "parentResultIds": [],
       "title": "WeierstrassM-test",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4958,6 +4997,7 @@
       "sourceIds": [
         "theorem-2-3"
       ],
+      "parentResultIds": [],
       "title": "Absolute uniform convergence of power series",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5108,6 +5148,7 @@
       "sourceIds": [
         "theorem-2-3"
       ],
+      "parentResultIds": [],
       "title": "Absolute uniform convergence of power series",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5280,6 +5321,7 @@
       "sourceIds": [
         "definition-2-6"
       ],
+      "parentResultIds": [],
       "title": "Locally Uniform Convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -5403,6 +5445,7 @@
       "sourceIds": [
         "theorem-2-4"
       ],
+      "parentResultIds": [],
       "title": "Differentiability of power series",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5528,6 +5571,7 @@
       "sourceIds": [
         "theorem-2-4"
       ],
+      "parentResultIds": [],
       "title": "Differentiability of power series",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5709,6 +5753,9 @@
       "sourceIds": [
         "corollary-2-4-1"
       ],
+      "parentResultIds": [
+        "theorem-2-4"
+      ],
       "title": "Corollary 2.4.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5831,6 +5878,9 @@
       "sourceIds": [
         "corollary-2-4-1"
       ],
+      "parentResultIds": [
+        "theorem-2-4"
+      ],
       "title": "Corollary 2.4.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5896,6 +5946,7 @@
       "sourceIds": [
         "definition-2-7"
       ],
+      "parentResultIds": [],
       "title": "Definition 2.7",
       "kind": "Definition",
       "cardType": "statement",
@@ -5969,6 +6020,7 @@
       "sourceIds": [
         "definition-3-1"
       ],
+      "parentResultIds": [],
       "title": "Uniform continuity",
       "kind": "Definition",
       "cardType": "statement",
@@ -6078,6 +6130,7 @@
       "sourceIds": [
         "proposition-3-1"
       ],
+      "parentResultIds": [],
       "title": "Sequential uniform continuity",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6172,6 +6225,7 @@
       "sourceIds": [
         "proposition-3-1"
       ],
+      "parentResultIds": [],
       "title": "Sequential uniform continuity",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6377,6 +6431,7 @@
       "sourceIds": [
         "theorem-3-2"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6461,6 +6516,7 @@
       "sourceIds": [
         "theorem-3-2"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6666,6 +6722,7 @@
       "sourceIds": [
         "theorem-3-3"
       ],
+      "parentResultIds": [],
       "title": "Riemann integrability critereon",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6752,6 +6809,7 @@
       "sourceIds": [
         "theorem-3-3"
       ],
+      "parentResultIds": [],
       "title": "Riemann integrability critereon",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6798,6 +6856,7 @@
       "sourceIds": [
         "theorem-3-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6862,6 +6921,7 @@
       "sourceIds": [
         "theorem-3-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 3.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7294,6 +7354,9 @@
       "sourceIds": [
         "corollary-3-4-1"
       ],
+      "parentResultIds": [
+        "theorem-3-4"
+      ],
       "title": "Integrability of continious functions",
       "kind": "Corollary",
       "cardType": "statement",
@@ -7357,6 +7420,9 @@
       "sourceId": "corollary-3-4-1",
       "sourceIds": [
         "corollary-3-4-1"
+      ],
+      "parentResultIds": [
+        "theorem-3-4"
       ],
       "title": "Integrability of continious functions",
       "kind": "Corollary",
@@ -7495,6 +7561,7 @@
       "sourceIds": [
         "theorem-3-5"
       ],
+      "parentResultIds": [],
       "title": "Uniform limits of integrable functions are integrable",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7599,6 +7666,7 @@
       "sourceIds": [
         "theorem-3-5"
       ],
+      "parentResultIds": [],
       "title": "Uniform limits of integrable functions are integrable",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7854,6 +7922,7 @@
       "sourceIds": [
         "definition-3-2"
       ],
+      "parentResultIds": [],
       "title": "Null set",
       "kind": "Definition",
       "cardType": "statement",
@@ -7948,6 +8017,7 @@
       "sourceIds": [
         "proposition-3-6"
       ],
+      "parentResultIds": [],
       "title": "Properties of null sets",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8042,6 +8112,7 @@
       "sourceIds": [
         "proposition-3-6"
       ],
+      "parentResultIds": [],
       "title": "Properties of null sets",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8107,6 +8178,7 @@
       "sourceIds": [
         "lemma-3-7"
       ],
+      "parentResultIds": [],
       "title": "Lemma 3.7",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8199,6 +8271,7 @@
       "sourceIds": [
         "lemma-3-7"
       ],
+      "parentResultIds": [],
       "title": "Lemma 3.7",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8264,6 +8337,7 @@
       "sourceIds": [
         "theorem-3-8"
       ],
+      "parentResultIds": [],
       "title": "Lebesgue’s criterion for integrability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8316,6 +8390,7 @@
       "sourceIds": [
         "theorem-3-8"
       ],
+      "parentResultIds": [],
       "title": "Lebesgue’s criterion for integrability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8368,6 +8443,9 @@
       "sourceId": "corollary-3-8-1",
       "sourceIds": [
         "corollary-3-8-1"
+      ],
+      "parentResultIds": [
+        "theorem-3-8"
       ],
       "title": "Corollary 3.8.1",
       "kind": "Corollary",
@@ -8452,6 +8530,9 @@
       "sourceId": "corollary-3-8-1",
       "sourceIds": [
         "corollary-3-8-1"
+      ],
+      "parentResultIds": [
+        "theorem-3-8"
       ],
       "title": "Corollary 3.8.1",
       "kind": "Corollary",
@@ -8558,6 +8639,7 @@
       "sourceIds": [
         "definition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Metric",
       "kind": "Definition",
       "cardType": "statement",
@@ -8651,6 +8733,7 @@
       "sourceIds": [
         "definition-4-2"
       ],
+      "parentResultIds": [],
       "title": "Norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -8765,6 +8848,7 @@
       "sourceIds": [
         "proposition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8844,6 +8928,7 @@
       "sourceIds": [
         "proposition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8954,6 +9039,7 @@
       "sourceIds": [
         "definition-4-3"
       ],
+      "parentResultIds": [],
       "title": "Metric subpaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -9037,6 +9123,7 @@
       "sourceIds": [
         "definition-4-4"
       ],
+      "parentResultIds": [],
       "title": "Open ball",
       "kind": "Definition",
       "cardType": "statement",
@@ -9116,6 +9203,7 @@
       "sourceIds": [
         "definition-4-5"
       ],
+      "parentResultIds": [],
       "title": "Open subset",
       "kind": "Definition",
       "cardType": "statement",
@@ -9209,6 +9297,7 @@
       "sourceIds": [
         "definition-4-6"
       ],
+      "parentResultIds": [],
       "title": "Closed subset",
       "kind": "Definition",
       "cardType": "statement",
@@ -9282,6 +9371,7 @@
       "sourceIds": [
         "lemma-4-2"
       ],
+      "parentResultIds": [],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9346,6 +9436,7 @@
       "sourceIds": [
         "lemma-4-2"
       ],
+      "parentResultIds": [],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9431,6 +9522,7 @@
       "sourceIds": [
         "proposition-4-3"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9515,6 +9607,7 @@
       "sourceIds": [
         "proposition-4-3"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9635,6 +9728,7 @@
       "sourceIds": [
         "theorem-4-4"
       ],
+      "parentResultIds": [],
       "title": "Unions and intersections of open sets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9699,6 +9793,7 @@
       "sourceIds": [
         "theorem-4-4"
       ],
+      "parentResultIds": [],
       "title": "Unions and intersections of open sets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9834,6 +9929,7 @@
       "sourceIds": [
         "theorem-4-5"
       ],
+      "parentResultIds": [],
       "title": "Unions and intersections of closed sets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9898,6 +9994,7 @@
       "sourceIds": [
         "theorem-4-5"
       ],
+      "parentResultIds": [],
       "title": "Unions and intersections of closed sets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10008,6 +10105,9 @@
       "sourceIds": [
         "corollary-4-5-1"
       ],
+      "parentResultIds": [
+        "theorem-4-5"
+      ],
       "title": "Closure of finite sets",
       "kind": "Corollary",
       "cardType": "statement",
@@ -10071,6 +10171,9 @@
       "sourceId": "corollary-4-5-1",
       "sourceIds": [
         "corollary-4-5-1"
+      ],
+      "parentResultIds": [
+        "theorem-4-5"
       ],
       "title": "Closure of finite sets",
       "kind": "Corollary",
@@ -10147,6 +10250,7 @@
       "sourceIds": [
         "definition-4-7"
       ],
+      "parentResultIds": [],
       "title": "Convergence in a metric space",
       "kind": "Definition",
       "cardType": "statement",
@@ -10230,6 +10334,7 @@
       "sourceIds": [
         "proposition-4-6"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of limits",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10292,6 +10397,7 @@
       "sourceIds": [
         "proposition-4-6"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of limits",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10370,6 +10476,7 @@
       "sourceIds": [
         "proposition-4-7"
       ],
+      "parentResultIds": [],
       "title": "Convergence inR n with respect to the Euclidean metric",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10446,6 +10553,7 @@
       "sourceIds": [
         "proposition-4-7"
       ],
+      "parentResultIds": [],
       "title": "Convergence inR n with respect to the Euclidean metric",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10661,6 +10769,7 @@
       "sourceIds": [
         "definition-4-8"
       ],
+      "parentResultIds": [],
       "title": "Bounded set",
       "kind": "Definition",
       "cardType": "statement",
@@ -10764,6 +10873,9 @@
       "sourceIds": [
         "corollary-4-7-1"
       ],
+      "parentResultIds": [
+        "definition-4-8"
+      ],
       "title": "Subsequences of a convergent sequence onR n",
       "kind": "Corollary",
       "cardType": "statement",
@@ -10847,6 +10959,9 @@
       "sourceId": "corollary-4-7-1",
       "sourceIds": [
         "corollary-4-7-1"
+      ],
+      "parentResultIds": [
+        "definition-4-8"
       ],
       "title": "Subsequences of a convergent sequence onR n",
       "kind": "Corollary",
@@ -10943,6 +11058,7 @@
       "sourceIds": [
         "proposition-4-8"
       ],
+      "parentResultIds": [],
       "title": "Bolzano-Weierstrass inR n",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11007,6 +11123,7 @@
       "sourceIds": [
         "proposition-4-8"
       ],
+      "parentResultIds": [],
       "title": "Bolzano-Weierstrass inR n",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11207,6 +11324,7 @@
       "sourceIds": [
         "definition-4-9"
       ],
+      "parentResultIds": [],
       "title": "Limit point",
       "kind": "Definition",
       "cardType": "statement",
@@ -11290,6 +11408,7 @@
       "sourceIds": [
         "definition-4-10"
       ],
+      "parentResultIds": [],
       "title": "Isolated point",
       "kind": "Definition",
       "cardType": "statement",
@@ -11363,6 +11482,7 @@
       "sourceIds": [
         "definition-4-11"
       ],
+      "parentResultIds": [],
       "title": "Closure",
       "kind": "Definition",
       "cardType": "statement",
@@ -11452,6 +11572,7 @@
       "sourceIds": [
         "definition-4-12"
       ],
+      "parentResultIds": [],
       "title": "Interior",
       "kind": "Definition",
       "cardType": "statement",
@@ -11523,6 +11644,7 @@
       "sourceIds": [
         "proposition-4-9"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.9",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11617,6 +11739,7 @@
       "sourceIds": [
         "proposition-4-9"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.9",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11682,6 +11805,7 @@
       "sourceIds": [
         "proposition-4-10"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.10",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11786,6 +11910,7 @@
       "sourceIds": [
         "proposition-4-10"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.10",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11901,6 +12026,7 @@
       "sourceIds": [
         "definition-4-13"
       ],
+      "parentResultIds": [],
       "title": "Cauchy sequence",
       "kind": "Definition",
       "cardType": "statement",
@@ -11980,6 +12106,7 @@
       "sourceIds": [
         "proposition-4-11"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.11",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12084,6 +12211,7 @@
       "sourceIds": [
         "proposition-4-11"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.11",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12189,6 +12317,7 @@
       "sourceIds": [
         "definition-4-14"
       ],
+      "parentResultIds": [],
       "title": "Completeness",
       "kind": "Definition",
       "cardType": "statement",
@@ -12233,6 +12362,7 @@
       "sourceIds": [
         "theorem-4-12"
       ],
+      "parentResultIds": [],
       "title": "Completeness ofR n",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12278,6 +12408,7 @@
       "sourceIds": [
         "theorem-4-12"
       ],
+      "parentResultIds": [],
       "title": "Completeness ofR n",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12442,6 +12573,7 @@
       "sourceIds": [
         "theorem-4-13"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.13",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12506,6 +12638,7 @@
       "sourceIds": [
         "theorem-4-13"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.13",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12626,6 +12759,7 @@
       "sourceIds": [
         "theorem-4-14"
       ],
+      "parentResultIds": [],
       "title": "Completeness ofℓ 1,ℓ 2, andℓ ∞",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12671,6 +12805,7 @@
       "sourceIds": [
         "theorem-4-14"
       ],
+      "parentResultIds": [],
       "title": "Completeness ofℓ 1,ℓ 2, andℓ ∞",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12717,6 +12852,7 @@
       "sourceIds": [
         "theorem-4-15"
       ],
+      "parentResultIds": [],
       "title": "Completness of closed subsets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12791,6 +12927,7 @@
       "sourceIds": [
         "theorem-4-15"
       ],
+      "parentResultIds": [],
       "title": "Completness of closed subsets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12916,6 +13053,7 @@
       "sourceIds": [
         "definition-4-15"
       ],
+      "parentResultIds": [],
       "title": "Sequential Compactness",
       "kind": "Definition",
       "cardType": "statement",
@@ -12970,6 +13108,7 @@
       "sourceIds": [
         "theorem-4-16"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.16",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13034,6 +13173,7 @@
       "sourceIds": [
         "theorem-4-16"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.16",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13139,6 +13279,7 @@
       "sourceIds": [
         "theorem-4-17"
       ],
+      "parentResultIds": [],
       "title": "Compact subsets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13213,6 +13354,7 @@
       "sourceIds": [
         "theorem-4-17"
       ],
+      "parentResultIds": [],
       "title": "Compact subsets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13298,6 +13440,7 @@
       "sourceIds": [
         "theorem-4-18"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.18",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13372,6 +13515,7 @@
       "sourceIds": [
         "theorem-4-18"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.18",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13487,6 +13631,7 @@
       "sourceIds": [
         "definition-4-16"
       ],
+      "parentResultIds": [],
       "title": "Totally bounded",
       "kind": "Definition",
       "cardType": "statement",
@@ -13590,6 +13735,7 @@
       "sourceIds": [
         "theorem-4-19"
       ],
+      "parentResultIds": [],
       "title": "Compactness and total boundedness",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13648,6 +13794,7 @@
       "sourceIds": [
         "theorem-4-19"
       ],
+      "parentResultIds": [],
       "title": "Compactness and total boundedness",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13707,6 +13854,7 @@
       "sourceIds": [
         "definition-4-17"
       ],
+      "parentResultIds": [],
       "title": "Continuous function",
       "kind": "Definition",
       "cardType": "statement",
@@ -13770,6 +13918,7 @@
       "sourceIds": [
         "theorem-4-20"
       ],
+      "parentResultIds": [],
       "title": "Sequential characterisation of continuity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13874,6 +14023,7 @@
       "sourceIds": [
         "theorem-4-20"
       ],
+      "parentResultIds": [],
       "title": "Sequential characterisation of continuity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14059,6 +14209,7 @@
       "sourceIds": [
         "theorem-4-21"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.21",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14173,6 +14324,7 @@
       "sourceIds": [
         "theorem-4-21"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.21",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14416,6 +14568,7 @@
       "sourceIds": [
         "definition-4-18"
       ],
+      "parentResultIds": [],
       "title": "Definition 4.18",
       "kind": "Definition",
       "cardType": "statement",
@@ -14529,6 +14682,7 @@
       "sourceIds": [
         "definition-4-19"
       ],
+      "parentResultIds": [],
       "title": "Lipschitz",
       "kind": "Definition",
       "cardType": "statement",
@@ -14612,6 +14766,7 @@
       "sourceIds": [
         "definition-4-20"
       ],
+      "parentResultIds": [],
       "title": "Lipschitz constant",
       "kind": "Definition",
       "cardType": "statement",
@@ -14685,6 +14840,7 @@
       "sourceIds": [
         "theorem-4-22"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.22",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14789,6 +14945,7 @@
       "sourceIds": [
         "theorem-4-22"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.22",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14854,6 +15011,7 @@
       "sourceIds": [
         "definition-4-21"
       ],
+      "parentResultIds": [],
       "title": "Lipschitz Equivalent",
       "kind": "Definition",
       "cardType": "statement",
@@ -14933,6 +15091,7 @@
       "sourceIds": [
         "proposition-4-23"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.23",
       "kind": "Proposition",
       "cardType": "statement",
@@ -15057,6 +15216,7 @@
       "sourceIds": [
         "proposition-4-23"
       ],
+      "parentResultIds": [],
       "title": "Proposition 4.23",
       "kind": "Proposition",
       "cardType": "proof",
@@ -15122,6 +15282,7 @@
       "sourceIds": [
         "lemma-4-24"
       ],
+      "parentResultIds": [],
       "title": "Lipschitz equivalence is an equivalance relation",
       "kind": "Lemma",
       "cardType": "statement",
@@ -15186,6 +15347,7 @@
       "sourceIds": [
         "lemma-4-24"
       ],
+      "parentResultIds": [],
       "title": "Lipschitz equivalence is an equivalance relation",
       "kind": "Lemma",
       "cardType": "proof",
@@ -15353,6 +15515,7 @@
       "sourceIds": [
         "theorem-4-25"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.25",
       "kind": "Theorem",
       "cardType": "statement",
@@ -15417,6 +15580,7 @@
       "sourceIds": [
         "theorem-4-25"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.25",
       "kind": "Theorem",
       "cardType": "proof",
@@ -15956,6 +16120,7 @@
       "sourceIds": [
         "definition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Limits in higher dimensions",
       "kind": "Definition",
       "cardType": "statement",
@@ -16049,6 +16214,7 @@
       "sourceIds": [
         "definition-5-2"
       ],
+      "parentResultIds": [],
       "title": "Derivative",
       "kind": "Definition",
       "cardType": "statement",
@@ -16172,6 +16338,7 @@
       "sourceIds": [
         "lemma-5-1"
       ],
+      "parentResultIds": [],
       "title": "Continious⇐⇒Components continious",
       "kind": "Lemma",
       "cardType": "statement",
@@ -16257,6 +16424,7 @@
       "sourceIds": [
         "lemma-5-1"
       ],
+      "parentResultIds": [],
       "title": "Continious⇐⇒Components continious",
       "kind": "Lemma",
       "cardType": "proof",
@@ -16441,6 +16609,7 @@
       "sourceIds": [
         "proposition-5-2"
       ],
+      "parentResultIds": [],
       "title": "Properties of derivatives",
       "kind": "Proposition",
       "cardType": "statement",
@@ -16535,6 +16704,7 @@
       "sourceIds": [
         "proposition-5-2"
       ],
+      "parentResultIds": [],
       "title": "Properties of derivatives",
       "kind": "Proposition",
       "cardType": "proof",
@@ -16771,6 +16941,7 @@
       "sourceIds": [
         "definition-5-3"
       ],
+      "parentResultIds": [],
       "title": "Directional derivative",
       "kind": "Definition",
       "cardType": "statement",
@@ -16895,6 +17066,7 @@
       "sourceIds": [
         "proposition-5-3"
       ],
+      "parentResultIds": [],
       "title": "Proposition 5.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -16984,6 +17156,7 @@
       "sourceIds": [
         "proposition-5-3"
       ],
+      "parentResultIds": [],
       "title": "Proposition 5.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -17171,6 +17344,7 @@
       "sourceIds": [
         "theorem-5-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 5.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -17265,6 +17439,7 @@
       "sourceIds": [
         "theorem-5-4"
       ],
+      "parentResultIds": [],
       "title": "Theorem 5.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -17330,6 +17505,7 @@
       "sourceIds": [
         "theorem-5-5"
       ],
+      "parentResultIds": [],
       "title": "Continuity of partials =⇒differentiabilty",
       "kind": "Theorem",
       "cardType": "statement",
@@ -17464,6 +17640,7 @@
       "sourceIds": [
         "theorem-5-5"
       ],
+      "parentResultIds": [],
       "title": "Continuity of partials =⇒differentiabilty",
       "kind": "Theorem",
       "cardType": "proof",
@@ -17744,6 +17921,7 @@
       "sourceIds": [
         "definition-5-4"
       ],
+      "parentResultIds": [],
       "title": "Operator norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -17830,6 +18008,7 @@
       "sourceIds": [
         "proposition-5-6"
       ],
+      "parentResultIds": [],
       "title": "Properties of the operator norm",
       "kind": "Proposition",
       "cardType": "statement",
@@ -17964,6 +18143,7 @@
       "sourceIds": [
         "proposition-5-6"
       ],
+      "parentResultIds": [],
       "title": "Properties of the operator norm",
       "kind": "Proposition",
       "cardType": "proof",
@@ -18084,6 +18264,7 @@
       "sourceIds": [
         "proposition-5-7"
       ],
+      "parentResultIds": [],
       "title": "Special cases of the operator norm",
       "kind": "Proposition",
       "cardType": "statement",
@@ -18258,6 +18439,7 @@
       "sourceIds": [
         "proposition-5-7"
       ],
+      "parentResultIds": [],
       "title": "Special cases of the operator norm",
       "kind": "Proposition",
       "cardType": "proof",
@@ -18323,6 +18505,7 @@
       "sourceIds": [
         "theorem-5-8"
       ],
+      "parentResultIds": [],
       "title": "Chain rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -18447,6 +18630,7 @@
       "sourceIds": [
         "theorem-5-8"
       ],
+      "parentResultIds": [],
       "title": "Chain rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -18681,6 +18865,7 @@
       "sourceIds": [
         "theorem-5-9"
       ],
+      "parentResultIds": [],
       "title": "Mean value inequality –n= 1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -18745,6 +18930,7 @@
       "sourceIds": [
         "theorem-5-9"
       ],
+      "parentResultIds": [],
       "title": "Mean value inequality –n= 1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -18956,6 +19142,7 @@
       "sourceIds": [
         "theorem-5-10"
       ],
+      "parentResultIds": [],
       "title": "Mean value inequality in balls",
       "kind": "Theorem",
       "cardType": "statement",
@@ -19065,6 +19252,7 @@
       "sourceIds": [
         "theorem-5-10"
       ],
+      "parentResultIds": [],
       "title": "Mean value inequality in balls",
       "kind": "Theorem",
       "cardType": "proof",
@@ -19228,6 +19416,9 @@
       "sourceIds": [
         "corollary-5-10-1"
       ],
+      "parentResultIds": [
+        "theorem-5-10"
+      ],
       "title": "Corollary 5.10.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -19301,6 +19492,9 @@
       "sourceId": "corollary-5-10-1",
       "sourceIds": [
         "corollary-5-10-1"
+      ],
+      "parentResultIds": [
+        "theorem-5-10"
       ],
       "title": "Corollary 5.10.1",
       "kind": "Corollary",
@@ -19402,6 +19596,7 @@
       "sourceIds": [
         "definition-5-5"
       ],
+      "parentResultIds": [],
       "title": "Path connected",
       "kind": "Definition",
       "cardType": "statement",
@@ -19473,6 +19668,7 @@
       "sourceIds": [
         "theorem-5-11"
       ],
+      "parentResultIds": [],
       "title": "Theorem 5.11",
       "kind": "Theorem",
       "cardType": "statement",
@@ -19567,6 +19763,7 @@
       "sourceIds": [
         "theorem-5-11"
       ],
+      "parentResultIds": [],
       "title": "Theorem 5.11",
       "kind": "Theorem",
       "cardType": "proof",
@@ -19692,6 +19889,7 @@
       "sourceIds": [
         "definition-5-6"
       ],
+      "parentResultIds": [],
       "title": "C 1 function",
       "kind": "Definition",
       "cardType": "statement",
@@ -19785,6 +19983,7 @@
       "sourceIds": [
         "definition-5-7"
       ],
+      "parentResultIds": [],
       "title": "C 2 function",
       "kind": "Definition",
       "cardType": "statement",
@@ -19868,6 +20067,7 @@
       "sourceIds": [
         "theorem-5-12"
       ],
+      "parentResultIds": [],
       "title": "Symmetry of second partial derivatives",
       "kind": "Theorem",
       "cardType": "statement",
@@ -19992,6 +20192,7 @@
       "sourceIds": [
         "theorem-5-12"
       ],
+      "parentResultIds": [],
       "title": "Symmetry of second partial derivatives",
       "kind": "Theorem",
       "cardType": "proof",
@@ -20153,6 +20354,7 @@
       "sourceIds": [
         "definition-5-8"
       ],
+      "parentResultIds": [],
       "title": "D 2fas a bilinear map",
       "kind": "Definition",
       "cardType": "statement",
@@ -20296,6 +20498,7 @@
       "sourceIds": [
         "theorem-5-13"
       ],
+      "parentResultIds": [],
       "title": "Theorem 5.13",
       "kind": "Theorem",
       "cardType": "statement",
@@ -20432,6 +20635,7 @@
       "sourceIds": [
         "theorem-5-13"
       ],
+      "parentResultIds": [],
       "title": "Theorem 5.13",
       "kind": "Theorem",
       "cardType": "proof",
@@ -20677,6 +20881,7 @@
       "sourceIds": [
         "definition-5-9"
       ],
+      "parentResultIds": [],
       "title": "Critical points and local extrema",
       "kind": "Definition",
       "cardType": "statement",
@@ -20740,6 +20945,7 @@
       "sourceIds": [
         "theorem-5-14"
       ],
+      "parentResultIds": [],
       "title": "Classifying critical points",
       "kind": "Theorem",
       "cardType": "statement",
@@ -20804,6 +21010,7 @@
       "sourceIds": [
         "theorem-5-14"
       ],
+      "parentResultIds": [],
       "title": "Classifying critical points",
       "kind": "Theorem",
       "cardType": "proof",
@@ -21255,6 +21462,7 @@
       "sourceIds": [
         "definition-6-1"
       ],
+      "parentResultIds": [],
       "title": "Contraction map",
       "kind": "Definition",
       "cardType": "statement",
@@ -21334,6 +21542,7 @@
       "sourceIds": [
         "theorem-6-1"
       ],
+      "parentResultIds": [],
       "title": "Contraction mapping theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -21418,6 +21627,7 @@
       "sourceIds": [
         "theorem-6-1"
       ],
+      "parentResultIds": [],
       "title": "Contraction mapping theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -21711,6 +21921,9 @@
       "sourceIds": [
         "corollary-6-1-1"
       ],
+      "parentResultIds": [
+        "theorem-6-1"
+      ],
       "title": "Contraction mapping theorem for iterates",
       "kind": "Corollary",
       "cardType": "statement",
@@ -21804,6 +22017,9 @@
       "sourceId": "corollary-6-1-1",
       "sourceIds": [
         "corollary-6-1-1"
+      ],
+      "parentResultIds": [
+        "theorem-6-1"
       ],
       "title": "Contraction mapping theorem for iterates",
       "kind": "Corollary",
@@ -21975,6 +22191,7 @@
       "sourceIds": [
         "definition-6-2"
       ],
+      "parentResultIds": [],
       "title": "Diffeomorphism onR n",
       "kind": "Definition",
       "cardType": "statement",
@@ -22039,6 +22256,7 @@
       "sourceIds": [
         "theorem-6-2"
       ],
+      "parentResultIds": [],
       "title": "Inverse function theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -22103,6 +22321,7 @@
       "sourceIds": [
         "theorem-6-2"
       ],
+      "parentResultIds": [],
       "title": "Inverse function theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -23076,6 +23295,7 @@
       "sourceIds": [
         "theorem-6-3"
       ],
+      "parentResultIds": [],
       "title": "Implicit function theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -23210,6 +23430,7 @@
       "sourceIds": [
         "theorem-6-3"
       ],
+      "parentResultIds": [],
       "title": "Implicit function theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -23532,6 +23753,7 @@
       "sourceIds": [
         "theorem-6-4"
       ],
+      "parentResultIds": [],
       "title": "Picard-Lindel¨ of existence theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -23596,6 +23818,7 @@
       "sourceIds": [
         "theorem-6-4"
       ],
+      "parentResultIds": [],
       "title": "Picard-Lindel¨ of existence theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -24245,6 +24468,7 @@
       "sourceIds": [
         "example-1-1"
       ],
+      "parentResultIds": [],
       "title": "Continuity is not preserved",
       "kind": "Example",
       "cardType": "statement",
@@ -24379,6 +24603,7 @@
       "sourceIds": [
         "example-1-1"
       ],
+      "parentResultIds": [],
       "title": "Continuity is not preserved",
       "kind": "Example",
       "cardType": "counterexample",
@@ -24513,6 +24738,7 @@
       "sourceIds": [
         "example-1-2"
       ],
+      "parentResultIds": [],
       "title": "Integrability is not preserved",
       "kind": "Example",
       "cardType": "statement",
@@ -24651,6 +24877,7 @@
       "sourceIds": [
         "example-1-2"
       ],
+      "parentResultIds": [],
       "title": "Integrability is not preserved",
       "kind": "Example",
       "cardType": "counterexample",
@@ -24789,6 +25016,7 @@
       "sourceIds": [
         "example-1-3"
       ],
+      "parentResultIds": [],
       "title": "Values of integrals are not preserved",
       "kind": "Example",
       "cardType": "statement",
@@ -24996,6 +25224,7 @@
       "sourceIds": [
         "example-1-3"
       ],
+      "parentResultIds": [],
       "title": "Values of integrals are not preserved",
       "kind": "Example",
       "cardType": "counterexample",
@@ -25203,6 +25432,7 @@
       "sourceIds": [
         "example-1-4"
       ],
+      "parentResultIds": [],
       "title": "Example 1.4",
       "kind": "Example",
       "cardType": "statement",
@@ -25315,6 +25545,7 @@
       "sourceIds": [
         "example-1-4"
       ],
+      "parentResultIds": [],
       "title": "Example 1.4",
       "kind": "Example",
       "cardType": "counterexample",
@@ -25427,6 +25658,7 @@
       "sourceIds": [
         "example-1-5"
       ],
+      "parentResultIds": [],
       "title": "Example 1.5",
       "kind": "Example",
       "cardType": "statement",
@@ -25626,6 +25858,7 @@
       "sourceIds": [
         "example-3-1"
       ],
+      "parentResultIds": [],
       "title": "Continuous but not uniformly continuous function",
       "kind": "Example",
       "cardType": "statement",
@@ -25745,6 +25978,7 @@
       "sourceIds": [
         "example-3-2"
       ],
+      "parentResultIds": [],
       "title": "Continuous and bounded but not uniformly continuous function",
       "kind": "Example",
       "cardType": "statement",
@@ -25854,6 +26088,7 @@
       "sourceIds": [
         "example-3-2"
       ],
+      "parentResultIds": [],
       "title": "Continuous and bounded but not uniformly continuous function",
       "kind": "Example",
       "cardType": "counterexample",
@@ -25963,6 +26198,7 @@
       "sourceIds": [
         "example-4-1"
       ],
+      "parentResultIds": [],
       "title": "Finite dimensional vector space",
       "kind": "Example",
       "cardType": "statement",
@@ -26231,6 +26467,7 @@
       "sourceIds": [
         "example-4-2"
       ],
+      "parentResultIds": [],
       "title": "Infinite dimensional vector space",
       "kind": "Example",
       "cardType": "statement",
@@ -26652,6 +26889,7 @@
       "sourceIds": [
         "example-4-3"
       ],
+      "parentResultIds": [],
       "title": "On continuous functions",
       "kind": "Example",
       "cardType": "statement",
@@ -26841,6 +27079,7 @@
       "sourceIds": [
         "example-4-4"
       ],
+      "parentResultIds": [],
       "title": "Discrete metric",
       "kind": "Example",
       "cardType": "statement",
@@ -26971,6 +27210,7 @@
       "sourceIds": [
         "example-4-4"
       ],
+      "parentResultIds": [],
       "title": "Discrete metric",
       "kind": "Example",
       "cardType": "counterexample",
@@ -27101,6 +27341,7 @@
       "sourceIds": [
         "example-4-5"
       ],
+      "parentResultIds": [],
       "title": "British/French Railways metric",
       "kind": "Example",
       "cardType": "statement",
@@ -27200,6 +27441,7 @@
       "sourceIds": [
         "example-4-6"
       ],
+      "parentResultIds": [],
       "title": "New metrics from a given metric",
       "kind": "Example",
       "cardType": "statement",
@@ -27295,6 +27537,7 @@
       "sourceIds": [
         "example-4-7"
       ],
+      "parentResultIds": [],
       "title": "Translations of open balls",
       "kind": "Example",
       "cardType": "statement",
@@ -27359,6 +27602,7 @@
       "sourceIds": [
         "example-4-8"
       ],
+      "parentResultIds": [],
       "title": "Open balls under the railway metric",
       "kind": "Example",
       "cardType": "statement",
@@ -27458,6 +27702,7 @@
       "sourceIds": [
         "example-4-9"
       ],
+      "parentResultIds": [],
       "title": "Subspace metric",
       "kind": "Example",
       "cardType": "statement",
@@ -27567,6 +27812,7 @@
       "sourceIds": [
         "example-4-10"
       ],
+      "parentResultIds": [],
       "title": "Example 4.10",
       "kind": "Example",
       "cardType": "statement",
@@ -27711,6 +27957,7 @@
       "sourceIds": [
         "example-4-11"
       ],
+      "parentResultIds": [],
       "title": "Example 4.11",
       "kind": "Example",
       "cardType": "statement",
@@ -27865,6 +28112,7 @@
       "sourceIds": [
         "example-4-11"
       ],
+      "parentResultIds": [],
       "title": "Example 4.11",
       "kind": "Example",
       "cardType": "counterexample",
@@ -28019,6 +28267,7 @@
       "sourceIds": [
         "example-4-12"
       ],
+      "parentResultIds": [],
       "title": "Example 4.12",
       "kind": "Example",
       "cardType": "statement",
@@ -28103,6 +28352,7 @@
       "sourceIds": [
         "example-4-12"
       ],
+      "parentResultIds": [],
       "title": "Example 4.12",
       "kind": "Example",
       "cardType": "counterexample",
@@ -28187,6 +28437,7 @@
       "sourceIds": [
         "example-4-13"
       ],
+      "parentResultIds": [],
       "title": "Incomplete normed space",
       "kind": "Example",
       "cardType": "statement",
@@ -28291,6 +28542,7 @@
       "sourceIds": [
         "example-4-14"
       ],
+      "parentResultIds": [],
       "title": "Functions bounded by a specific value",
       "kind": "Example",
       "cardType": "statement",
@@ -28461,6 +28713,7 @@
       "sourceIds": [
         "example-4-15"
       ],
+      "parentResultIds": [],
       "title": "Incompleteness of the RiemannL 1 norm",
       "kind": "Example",
       "cardType": "statement",
@@ -28535,6 +28788,7 @@
       "sourceIds": [
         "example-4-16"
       ],
+      "parentResultIds": [],
       "title": "Examples of compact and non-compact spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -28619,6 +28873,7 @@
       "sourceIds": [
         "example-4-16"
       ],
+      "parentResultIds": [],
       "title": "Examples of compact and non-compact spaces",
       "kind": "Example",
       "cardType": "counterexample",
@@ -28703,6 +28958,7 @@
       "sourceIds": [
         "example-4-17"
       ],
+      "parentResultIds": [],
       "title": "Example 4.17",
       "kind": "Example",
       "cardType": "statement",
@@ -28842,6 +29098,7 @@
       "sourceIds": [
         "example-4-17"
       ],
+      "parentResultIds": [],
       "title": "Example 4.17",
       "kind": "Example",
       "cardType": "counterexample",
@@ -28981,6 +29238,7 @@
       "sourceIds": [
         "example-4-18"
       ],
+      "parentResultIds": [],
       "title": "Example 4.18",
       "kind": "Example",
       "cardType": "statement",
@@ -29171,6 +29429,7 @@
       "sourceIds": [
         "example-4-19"
       ],
+      "parentResultIds": [],
       "title": "Norms which are not Lipschitz equivalent",
       "kind": "Example",
       "cardType": "statement",
@@ -29280,6 +29539,7 @@
       "sourceIds": [
         "example-5-1"
       ],
+      "parentResultIds": [],
       "title": "All partials exist ata̸=⇒all directional derivatives exist ata",
       "kind": "Example",
       "cardType": "statement",
@@ -29415,6 +29675,7 @@
       "sourceIds": [
         "example-5-1"
       ],
+      "parentResultIds": [],
       "title": "All partials exist ata̸=⇒all directional derivatives exist ata",
       "kind": "Example",
       "cardType": "counterexample",
@@ -29550,6 +29811,7 @@
       "sourceIds": [
         "example-5-2"
       ],
+      "parentResultIds": [],
       "title": "All directional derivatives exist ata̸=⇒fis differentiable ata",
       "kind": "Example",
       "cardType": "statement",
@@ -29706,6 +29968,7 @@
       "sourceIds": [
         "example-5-2"
       ],
+      "parentResultIds": [],
       "title": "All directional derivatives exist ata̸=⇒fis differentiable ata",
       "kind": "Example",
       "cardType": "counterexample",
@@ -29862,6 +30125,7 @@
       "sourceIds": [
         "example-5-3"
       ],
+      "parentResultIds": [],
       "title": "Contradiction using linearity",
       "kind": "Example",
       "cardType": "statement",
@@ -30111,6 +30375,7 @@
       "sourceIds": [
         "example-5-3"
       ],
+      "parentResultIds": [],
       "title": "Contradiction using linearity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -30360,6 +30625,7 @@
       "sourceIds": [
         "method-1"
       ],
+      "parentResultIds": [],
       "title": "Prove uniform convergence",
       "kind": "Method",
       "cardType": "statement",
@@ -30432,6 +30698,7 @@
       "sourceIds": [
         "method-2"
       ],
+      "parentResultIds": [],
       "title": "Use the uniform Cauchy criterion",
       "kind": "Method",
       "cardType": "statement",
@@ -30514,6 +30781,7 @@
       "sourceIds": [
         "method-3"
       ],
+      "parentResultIds": [],
       "title": "Transfer continuity through a uniform limit",
       "kind": "Method",
       "cardType": "statement",
@@ -30616,6 +30884,7 @@
       "sourceIds": [
         "method-4"
       ],
+      "parentResultIds": [],
       "title": "Pass a uniform limit through an integral",
       "kind": "Method",
       "cardType": "statement",
@@ -30698,6 +30967,7 @@
       "sourceIds": [
         "method-5"
       ],
+      "parentResultIds": [],
       "title": "Apply the Weierstrass M-test",
       "kind": "Method",
       "cardType": "statement",
@@ -30802,6 +31072,7 @@
       "sourceIds": [
         "method-6"
       ],
+      "parentResultIds": [],
       "title": "Differentiate a power series term by term",
       "kind": "Method",
       "cardType": "statement",
@@ -30866,6 +31137,7 @@
       "sourceIds": [
         "method-7"
       ],
+      "parentResultIds": [],
       "title": "Prove uniform continuity on a compact interval",
       "kind": "Method",
       "cardType": "statement",
@@ -30950,6 +31222,7 @@
       "sourceIds": [
         "method-8"
       ],
+      "parentResultIds": [],
       "title": "Show Riemann integrability with oscillations",
       "kind": "Method",
       "cardType": "statement",
@@ -30995,6 +31268,7 @@
       "sourceIds": [
         "method-9"
       ],
+      "parentResultIds": [],
       "title": "Prove a metric space is complete",
       "kind": "Method",
       "cardType": "statement",
@@ -31059,6 +31333,7 @@
       "sourceIds": [
         "method-10"
       ],
+      "parentResultIds": [],
       "title": "Prove a set is closed using sequences",
       "kind": "Method",
       "cardType": "statement",
@@ -31123,6 +31398,7 @@
       "sourceIds": [
         "method-11"
       ],
+      "parentResultIds": [],
       "title": "Check differentiability in Rⁿ",
       "kind": "Method",
       "cardType": "statement",
@@ -31178,6 +31454,7 @@
       "sourceIds": [
         "method-12"
       ],
+      "parentResultIds": [],
       "title": "Prove differentiability from continuous partials",
       "kind": "Method",
       "cardType": "statement",
@@ -31252,6 +31529,7 @@
       "sourceIds": [
         "method-13"
       ],
+      "parentResultIds": [],
       "title": "Use the chain rule for maps between Euclidean spaces",
       "kind": "Method",
       "cardType": "statement",
@@ -31336,6 +31614,7 @@
       "sourceIds": [
         "method-14"
       ],
+      "parentResultIds": [],
       "title": "Derive a mean value inequality along a segment",
       "kind": "Method",
       "cardType": "statement",
@@ -31440,6 +31719,7 @@
       "sourceIds": [
         "method-15"
       ],
+      "parentResultIds": [],
       "title": "Classify a critical point with the Hessian",
       "kind": "Method",
       "cardType": "statement",
@@ -31514,6 +31794,7 @@
       "sourceIds": [
         "method-16"
       ],
+      "parentResultIds": [],
       "title": "Prove a contraction has a unique fixed point",
       "kind": "Method",
       "cardType": "statement",
@@ -31578,6 +31859,7 @@
       "sourceIds": [
         "method-17"
       ],
+      "parentResultIds": [],
       "title": "Use contractions in the inverse function theorem",
       "kind": "Method",
       "cardType": "statement",
@@ -31652,6 +31934,7 @@
       "sourceIds": [
         "method-18"
       ],
+      "parentResultIds": [],
       "title": "Reduce the implicit function theorem to the inverse theorem",
       "kind": "Method",
       "cardType": "statement",
@@ -31726,6 +32009,7 @@
       "sourceIds": [
         "method-19"
       ],
+      "parentResultIds": [],
       "title": "Turn an ODE into a fixed-point problem",
       "kind": "Method",
       "cardType": "statement",

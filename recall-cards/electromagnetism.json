@@ -9,6 +9,7 @@
       "sourceIds": [
         "note-electrostatics-theorem-1-spherical-symmetry"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Spherical symmetry",
       "kind": "Theorem",
       "cardType": "statement",
@@ -71,6 +72,7 @@
       "sourceIds": [
         "note-electrostatics-theorem-1-spherical-symmetry"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Spherical symmetry",
       "kind": "Theorem",
       "cardType": "proof",
@@ -134,6 +136,7 @@
       "sourceIds": [
         "note-electrodynamics-exercise-5-faraday-s-law-of-induction"
       ],
+      "parentResultIds": [],
       "title": "Exercise about Faraday's law of induction",
       "kind": "Exercise",
       "cardType": "statement",
@@ -198,6 +201,7 @@
       "sourceIds": [
         "note-electrodynamics-exercise-7-electromagnetic-waves"
       ],
+      "parentResultIds": [],
       "title": "Exercise about Electromagnetic waves",
       "kind": "Exercise",
       "cardType": "statement",
@@ -262,6 +266,7 @@
       "sourceIds": [
         "note-electromagnetism-and-relativity-exercise-9-charge-conservation"
       ],
+      "parentResultIds": [],
       "title": "Exercise about Charge conservation",
       "kind": "Exercise",
       "cardType": "statement",
@@ -326,6 +331,7 @@
       "sourceIds": [
         "note-electrostatics-example-2-conductors"
       ],
+      "parentResultIds": [],
       "title": "Example about Conductors",
       "kind": "Example",
       "cardType": "statement",
@@ -388,6 +394,7 @@
       "sourceIds": [
         "note-electrodynamics-example-3-faraday-s-law-of-induction"
       ],
+      "parentResultIds": [],
       "title": "Example about Faraday's law of induction",
       "kind": "Example",
       "cardType": "statement",
@@ -452,6 +459,7 @@
       "sourceIds": [
         "note-electrodynamics-example-4-faraday-s-law-of-induction"
       ],
+      "parentResultIds": [],
       "title": "Example about Faraday's law of induction",
       "kind": "Example",
       "cardType": "statement",
@@ -516,6 +524,7 @@
       "sourceIds": [
         "note-electrodynamics-example-6-electromagnetic-waves"
       ],
+      "parentResultIds": [],
       "title": "Example about Electromagnetic waves",
       "kind": "Example",
       "cardType": "statement",
@@ -580,6 +589,7 @@
       "sourceIds": [
         "note-electromagnetism-and-relativity-example-8-electromagnetism-and-relativity"
       ],
+      "parentResultIds": [],
       "title": "Example about Electromagnetism and Relativity",
       "kind": "Example",
       "cardType": "statement",
@@ -644,6 +654,7 @@
       "sourceIds": [
         "note-electromagnetism-and-relativity-example-10-boosted-line-charge"
       ],
+      "parentResultIds": [],
       "title": "Boosted line charge",
       "kind": "Example",
       "cardType": "statement",
@@ -708,6 +719,7 @@
       "sourceIds": [
         "section-electrostatics-electrostatics-1"
       ],
+      "parentResultIds": [],
       "title": "Electrostatics",
       "kind": "Example",
       "cardType": "statement",
@@ -770,6 +782,7 @@
       "sourceIds": [
         "section-electrostatics-gauss-s-law-2"
       ],
+      "parentResultIds": [],
       "title": "Gauss's Law",
       "kind": "Example",
       "cardType": "statement",
@@ -832,6 +845,7 @@
       "sourceIds": [
         "section-electrostatics-cylindrical-symmetry-4"
       ],
+      "parentResultIds": [],
       "title": "Cylindrical symmetry",
       "kind": "Example",
       "cardType": "statement",
@@ -894,6 +908,7 @@
       "sourceIds": [
         "section-electrostatics-planar-symmetry-5"
       ],
+      "parentResultIds": [],
       "title": "Planar symmetry",
       "kind": "Example",
       "cardType": "statement",
@@ -956,6 +971,7 @@
       "sourceIds": [
         "section-electrostatics-surface-charge-and-discontinuity-6"
       ],
+      "parentResultIds": [],
       "title": "Surface charge and discontinuity",
       "kind": "Example",
       "cardType": "statement",
@@ -1018,6 +1034,7 @@
       "sourceIds": [
         "section-electrostatics-surface-charge-and-discontinuity-6"
       ],
+      "parentResultIds": [],
       "title": "Surface charge and discontinuity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -1080,6 +1097,7 @@
       "sourceIds": [
         "section-electrostatics-the-electrostatic-potential-7"
       ],
+      "parentResultIds": [],
       "title": "The electrostatic potential",
       "kind": "Example",
       "cardType": "statement",
@@ -1142,6 +1160,7 @@
       "sourceIds": [
         "section-electrostatics-the-electrostatic-potential-7"
       ],
+      "parentResultIds": [],
       "title": "The electrostatic potential",
       "kind": "Example",
       "cardType": "counterexample",
@@ -1204,6 +1223,7 @@
       "sourceIds": [
         "section-electrostatics-point-charge-8"
       ],
+      "parentResultIds": [],
       "title": "Point Charge",
       "kind": "Example",
       "cardType": "statement",
@@ -1266,6 +1286,7 @@
       "sourceIds": [
         "section-electrostatics-point-charge-8"
       ],
+      "parentResultIds": [],
       "title": "Point Charge",
       "kind": "Example",
       "cardType": "counterexample",
@@ -1328,6 +1349,7 @@
       "sourceIds": [
         "section-electrostatics-electric-dipole-9"
       ],
+      "parentResultIds": [],
       "title": "Electric Dipole",
       "kind": "Example",
       "cardType": "statement",
@@ -1390,6 +1412,7 @@
       "sourceIds": [
         "section-electrostatics-electric-dipole-9"
       ],
+      "parentResultIds": [],
       "title": "Electric Dipole",
       "kind": "Example",
       "cardType": "counterexample",
@@ -1452,6 +1475,7 @@
       "sourceIds": [
         "section-electrostatics-field-lines-and-equipotentials-10"
       ],
+      "parentResultIds": [],
       "title": "Field lines and equipotentials",
       "kind": "Example",
       "cardType": "statement",
@@ -1514,6 +1538,7 @@
       "sourceIds": [
         "section-electrostatics-dipole-in-an-external-field-11"
       ],
+      "parentResultIds": [],
       "title": "Dipole in an external field",
       "kind": "Example",
       "cardType": "statement",
@@ -1576,6 +1601,7 @@
       "sourceIds": [
         "section-electrostatics-multipole-expansion-12"
       ],
+      "parentResultIds": [],
       "title": "Multipole Expansion",
       "kind": "Example",
       "cardType": "statement",
@@ -1638,6 +1664,7 @@
       "sourceIds": [
         "section-electrostatics-electrostatic-energy-13"
       ],
+      "parentResultIds": [],
       "title": "Electrostatic Energy",
       "kind": "Example",
       "cardType": "statement",
@@ -1700,6 +1727,7 @@
       "sourceIds": [
         "section-electrostatics-conductors-14"
       ],
+      "parentResultIds": [],
       "title": "Conductors",
       "kind": "Example",
       "cardType": "statement",
@@ -1762,6 +1790,7 @@
       "sourceIds": [
         "section-magnetostatics-magnetostatics-15"
       ],
+      "parentResultIds": [],
       "title": "Magnetostatics",
       "kind": "Example",
       "cardType": "statement",
@@ -1826,6 +1855,7 @@
       "sourceIds": [
         "section-magnetostatics-amp-re-s-law-16"
       ],
+      "parentResultIds": [],
       "title": "Ampère's Law",
       "kind": "Example",
       "cardType": "statement",
@@ -1890,6 +1920,7 @@
       "sourceIds": [
         "section-magnetostatics-solenoid-17"
       ],
+      "parentResultIds": [],
       "title": "Solenoid",
       "kind": "Example",
       "cardType": "statement",
@@ -1954,6 +1985,7 @@
       "sourceIds": [
         "section-magnetostatics-the-magnetic-vector-potential-18"
       ],
+      "parentResultIds": [],
       "title": "The magnetic vector potential",
       "kind": "Example",
       "cardType": "statement",
@@ -2018,6 +2050,7 @@
       "sourceIds": [
         "section-magnetostatics-the-biot-savat-law-19"
       ],
+      "parentResultIds": [],
       "title": "The Biot-Savat Law",
       "kind": "Example",
       "cardType": "statement",
@@ -2082,6 +2115,7 @@
       "sourceIds": [
         "section-magnetostatics-magnetic-dipoles-20"
       ],
+      "parentResultIds": [],
       "title": "Magnetic dipoles",
       "kind": "Example",
       "cardType": "statement",
@@ -2146,6 +2180,7 @@
       "sourceIds": [
         "section-magnetostatics-magnetic-forces-21"
       ],
+      "parentResultIds": [],
       "title": "Magnetic Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -2210,6 +2245,7 @@
       "sourceIds": [
         "section-electrodynamics-electrodynamics-22"
       ],
+      "parentResultIds": [],
       "title": "Electrodynamics",
       "kind": "Example",
       "cardType": "statement",
@@ -2274,6 +2310,7 @@
       "sourceIds": [
         "section-electrodynamics-faraday-s-law-of-induction-23"
       ],
+      "parentResultIds": [],
       "title": "Faraday's law of induction",
       "kind": "Example",
       "cardType": "statement",
@@ -2338,6 +2375,7 @@
       "sourceIds": [
         "section-electrodynamics-ohm-s-law-24"
       ],
+      "parentResultIds": [],
       "title": "Ohm's law",
       "kind": "Example",
       "cardType": "statement",
@@ -2402,6 +2440,7 @@
       "sourceIds": [
         "section-electrodynamics-time-dependent-electric-fields-25"
       ],
+      "parentResultIds": [],
       "title": "Time-dependent electric fields",
       "kind": "Example",
       "cardType": "statement",
@@ -2466,6 +2505,7 @@
       "sourceIds": [
         "section-electrodynamics-electromagnetic-waves-26"
       ],
+      "parentResultIds": [],
       "title": "Electromagnetic waves",
       "kind": "Example",
       "cardType": "statement",
@@ -2530,6 +2570,7 @@
       "sourceIds": [
         "section-electrodynamics-electromagnetic-energy-27"
       ],
+      "parentResultIds": [],
       "title": "Electromagnetic Energy",
       "kind": "Example",
       "cardType": "statement",
@@ -2594,6 +2635,7 @@
       "sourceIds": [
         "section-electromagnetism-and-relativity-electromagnetism-and-relativity-28"
       ],
+      "parentResultIds": [],
       "title": "Electromagnetism and Relativity",
       "kind": "Example",
       "cardType": "statement",
@@ -2658,6 +2700,7 @@
       "sourceIds": [
         "section-electromagnetism-and-relativity-electromagnetic-tensor-30"
       ],
+      "parentResultIds": [],
       "title": "Electromagnetic tensor",
       "kind": "Example",
       "cardType": "statement",
@@ -2722,6 +2765,7 @@
       "sourceIds": [
         "section-electromagnetism-and-relativity-the-4-potential-31"
       ],
+      "parentResultIds": [],
       "title": "The 4-potential",
       "kind": "Example",
       "cardType": "statement",
@@ -2786,6 +2830,7 @@
       "sourceIds": [
         "section-electromagnetism-and-relativity-lorentz-transformation-of-e-and-b-32"
       ],
+      "parentResultIds": [],
       "title": "Lorentz transformation of E and B",
       "kind": "Example",
       "cardType": "statement",
@@ -2850,6 +2895,7 @@
       "sourceIds": [
         "section-electromagnetism-and-relativity-maxwell-s-equations-33"
       ],
+      "parentResultIds": [],
       "title": "Maxwell's equations",
       "kind": "Example",
       "cardType": "statement",

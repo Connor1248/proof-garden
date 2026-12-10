@@ -9,6 +9,7 @@
       "sourceIds": [
         "theorem-vector-calculus-6"
       ],
+      "parentResultIds": [],
       "title": "Taylor's Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -71,6 +72,7 @@
       "sourceIds": [
         "theorem-vector-calculus-6"
       ],
+      "parentResultIds": [],
       "title": "Taylor's Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -134,6 +136,7 @@
       "sourceIds": [
         "definition-vector-calculus-10"
       ],
+      "parentResultIds": [],
       "title": "Del",
       "kind": "Definition",
       "cardType": "statement",
@@ -185,6 +188,7 @@
       "sourceIds": [
         "definition-vector-calculus-11"
       ],
+      "parentResultIds": [],
       "title": "Gradient",
       "kind": "Definition",
       "cardType": "statement",
@@ -242,6 +246,7 @@
       "sourceIds": [
         "definition-vector-calculus-14"
       ],
+      "parentResultIds": [],
       "title": "Directional Derivatives",
       "kind": "Definition",
       "cardType": "statement",
@@ -305,6 +310,7 @@
       "sourceIds": [
         "proposition-vector-calculus-18"
       ],
+      "parentResultIds": [],
       "title": "Identities for Radially Symmetric Fields",
       "kind": "Proposition",
       "cardType": "statement",
@@ -369,6 +375,7 @@
       "sourceIds": [
         "proposition-vector-calculus-18"
       ],
+      "parentResultIds": [],
       "title": "Identities for Radially Symmetric Fields",
       "kind": "Proposition",
       "cardType": "proof",
@@ -434,6 +441,7 @@
       "sourceIds": [
         "proposition-vector-calculus-19"
       ],
+      "parentResultIds": [],
       "title": "Modulus of a Vector Field",
       "kind": "Proposition",
       "cardType": "statement",
@@ -498,6 +506,7 @@
       "sourceIds": [
         "proposition-vector-calculus-19"
       ],
+      "parentResultIds": [],
       "title": "Modulus of a Vector Field",
       "kind": "Proposition",
       "cardType": "proof",
@@ -563,6 +572,7 @@
       "sourceIds": [
         "definition-vector-calculus-20"
       ],
+      "parentResultIds": [],
       "title": "Laplacian",
       "kind": "Definition",
       "cardType": "statement",
@@ -626,6 +636,7 @@
       "sourceIds": [
         "definition-vector-calculus-21"
       ],
+      "parentResultIds": [],
       "title": "Laplacian for Scalar Fields",
       "kind": "Definition",
       "cardType": "statement",
@@ -689,6 +700,7 @@
       "sourceIds": [
         "definition-vector-calculus-26"
       ],
+      "parentResultIds": [],
       "title": "General Curvilinear Coordinate Systems",
       "kind": "Definition",
       "cardType": "statement",
@@ -752,6 +764,7 @@
       "sourceIds": [
         "definition-vector-calculus-35"
       ],
+      "parentResultIds": [],
       "title": "Curves and Arc Length",
       "kind": "Definition",
       "cardType": "statement",
@@ -815,6 +828,7 @@
       "sourceIds": [
         "definition-vector-calculus-38"
       ],
+      "parentResultIds": [],
       "title": "Frenet-Serret Equations",
       "kind": "Definition",
       "cardType": "statement",
@@ -878,6 +892,7 @@
       "sourceIds": [
         "definition-vector-calculus-39"
       ],
+      "parentResultIds": [],
       "title": "Radius of Curvature and the Osculating Plane",
       "kind": "Definition",
       "cardType": "statement",
@@ -941,6 +956,7 @@
       "sourceIds": [
         "definition-vector-calculus-40"
       ],
+      "parentResultIds": [],
       "title": "Using the Frenet-Serret Equations in Different Parameterisations",
       "kind": "Definition",
       "cardType": "statement",
@@ -1004,6 +1020,7 @@
       "sourceIds": [
         "definition-vector-calculus-47"
       ],
+      "parentResultIds": [],
       "title": "Line Integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -1067,6 +1084,7 @@
       "sourceIds": [
         "definition-vector-calculus-48"
       ],
+      "parentResultIds": [],
       "title": "Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1118,6 +1136,7 @@
       "sourceIds": [
         "definition-vector-calculus-51"
       ],
+      "parentResultIds": [],
       "title": "Area Integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -1181,6 +1200,7 @@
       "sourceIds": [
         "definition-vector-calculus-52"
       ],
+      "parentResultIds": [],
       "title": "Definition about Line, Area, Surface, and Volume Integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -1244,6 +1264,7 @@
       "sourceIds": [
         "definition-vector-calculus-56"
       ],
+      "parentResultIds": [],
       "title": "Definition about Line, Area, Surface, and Volume Integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -1307,6 +1328,7 @@
       "sourceIds": [
         "theorem-vector-calculus-63"
       ],
+      "parentResultIds": [],
       "title": "Green's Theorem in the Plane",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1371,6 +1393,7 @@
       "sourceIds": [
         "theorem-vector-calculus-63"
       ],
+      "parentResultIds": [],
       "title": "Green's Theorem in the Plane",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1436,6 +1459,7 @@
       "sourceIds": [
         "theorem-vector-calculus-64"
       ],
+      "parentResultIds": [],
       "title": "Statement and Proof",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1500,6 +1524,7 @@
       "sourceIds": [
         "theorem-vector-calculus-64"
       ],
+      "parentResultIds": [],
       "title": "Statement and Proof",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1565,6 +1590,7 @@
       "sourceIds": [
         "theorem-vector-calculus-65"
       ],
+      "parentResultIds": [],
       "title": "Multiple Boundary Curves",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1629,6 +1655,7 @@
       "sourceIds": [
         "theorem-vector-calculus-65"
       ],
+      "parentResultIds": [],
       "title": "Multiple Boundary Curves",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1694,6 +1721,7 @@
       "sourceIds": [
         "theorem-vector-calculus-66"
       ],
+      "parentResultIds": [],
       "title": "Stokes' Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1758,6 +1786,7 @@
       "sourceIds": [
         "theorem-vector-calculus-66"
       ],
+      "parentResultIds": [],
       "title": "Stokes' Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1823,6 +1852,7 @@
       "sourceIds": [
         "theorem-vector-calculus-67"
       ],
+      "parentResultIds": [],
       "title": "Statement and Proof",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1887,6 +1917,7 @@
       "sourceIds": [
         "theorem-vector-calculus-67"
       ],
+      "parentResultIds": [],
       "title": "Statement and Proof",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1952,6 +1983,7 @@
       "sourceIds": [
         "theorem-vector-calculus-68"
       ],
+      "parentResultIds": [],
       "title": "Closed Surfaces",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2016,6 +2048,7 @@
       "sourceIds": [
         "theorem-vector-calculus-68"
       ],
+      "parentResultIds": [],
       "title": "Closed Surfaces",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2081,6 +2114,7 @@
       "sourceIds": [
         "theorem-vector-calculus-69"
       ],
+      "parentResultIds": [],
       "title": "Multiple Boundary Curves",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2145,6 +2179,7 @@
       "sourceIds": [
         "theorem-vector-calculus-69"
       ],
+      "parentResultIds": [],
       "title": "Multiple Boundary Curves",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2210,6 +2245,7 @@
       "sourceIds": [
         "theorem-vector-calculus-70"
       ],
+      "parentResultIds": [],
       "title": "Extended Example",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2274,6 +2310,7 @@
       "sourceIds": [
         "theorem-vector-calculus-70"
       ],
+      "parentResultIds": [],
       "title": "Extended Example",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2339,6 +2376,7 @@
       "sourceIds": [
         "theorem-vector-calculus-71"
       ],
+      "parentResultIds": [],
       "title": "The Divergence Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2403,6 +2441,7 @@
       "sourceIds": [
         "theorem-vector-calculus-71"
       ],
+      "parentResultIds": [],
       "title": "The Divergence Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2468,6 +2507,7 @@
       "sourceIds": [
         "theorem-vector-calculus-72"
       ],
+      "parentResultIds": [],
       "title": "Statement and Proof",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2532,6 +2572,7 @@
       "sourceIds": [
         "theorem-vector-calculus-72"
       ],
+      "parentResultIds": [],
       "title": "Statement and Proof",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2597,6 +2638,7 @@
       "sourceIds": [
         "theorem-vector-calculus-73"
       ],
+      "parentResultIds": [],
       "title": "Extended Example",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2661,6 +2703,7 @@
       "sourceIds": [
         "theorem-vector-calculus-73"
       ],
+      "parentResultIds": [],
       "title": "Extended Example",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2726,6 +2769,7 @@
       "sourceIds": [
         "theorem-vector-calculus-74"
       ],
+      "parentResultIds": [],
       "title": "Multiple Boundary Surfaces",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2790,6 +2834,7 @@
       "sourceIds": [
         "theorem-vector-calculus-74"
       ],
+      "parentResultIds": [],
       "title": "Multiple Boundary Surfaces",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2855,6 +2900,7 @@
       "sourceIds": [
         "theorem-vector-calculus-75"
       ],
+      "parentResultIds": [],
       "title": "Connection to Other Integral theorems",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2919,6 +2965,7 @@
       "sourceIds": [
         "theorem-vector-calculus-75"
       ],
+      "parentResultIds": [],
       "title": "Connection to Other Integral theorems",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2984,6 +3031,7 @@
       "sourceIds": [
         "theorem-vector-calculus-76"
       ],
+      "parentResultIds": [],
       "title": "Scalar Potentials for Irrotational Vector Fields",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3048,6 +3096,7 @@
       "sourceIds": [
         "theorem-vector-calculus-76"
       ],
+      "parentResultIds": [],
       "title": "Scalar Potentials for Irrotational Vector Fields",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3113,6 +3162,7 @@
       "sourceIds": [
         "definition-vector-calculus-77"
       ],
+      "parentResultIds": [],
       "title": "Coordinate Independent Definitions of Vector Differential Operators",
       "kind": "Definition",
       "cardType": "statement",
@@ -3176,6 +3226,7 @@
       "sourceIds": [
         "theorem-vector-calculus-78"
       ],
+      "parentResultIds": [],
       "title": "Green's Identities and Other Corollaries",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3240,6 +3291,7 @@
       "sourceIds": [
         "theorem-vector-calculus-78"
       ],
+      "parentResultIds": [],
       "title": "Green's Identities and Other Corollaries",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3305,6 +3357,7 @@
       "sourceIds": [
         "theorem-vector-calculus-79"
       ],
+      "parentResultIds": [],
       "title": "Green's Identities",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3369,6 +3422,7 @@
       "sourceIds": [
         "theorem-vector-calculus-79"
       ],
+      "parentResultIds": [],
       "title": "Green's Identities",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3434,6 +3488,7 @@
       "sourceIds": [
         "theorem-vector-calculus-80"
       ],
+      "parentResultIds": [],
       "title": "A Corollary of the Divergence Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3498,6 +3553,7 @@
       "sourceIds": [
         "theorem-vector-calculus-80"
       ],
+      "parentResultIds": [],
       "title": "A Corollary of the Divergence Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3563,6 +3619,7 @@
       "sourceIds": [
         "theorem-vector-calculus-81"
       ],
+      "parentResultIds": [],
       "title": "Maxwell's Equations and Continuity Equations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3627,6 +3684,7 @@
       "sourceIds": [
         "theorem-vector-calculus-81"
       ],
+      "parentResultIds": [],
       "title": "Maxwell's Equations and Continuity Equations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3692,6 +3750,7 @@
       "sourceIds": [
         "theorem-vector-calculus-82"
       ],
+      "parentResultIds": [],
       "title": "Maxwell's Equations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3756,6 +3815,7 @@
       "sourceIds": [
         "theorem-vector-calculus-82"
       ],
+      "parentResultIds": [],
       "title": "Maxwell's Equations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3821,6 +3881,7 @@
       "sourceIds": [
         "theorem-vector-calculus-83"
       ],
+      "parentResultIds": [],
       "title": "Continuity Equations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3885,6 +3946,7 @@
       "sourceIds": [
         "theorem-vector-calculus-83"
       ],
+      "parentResultIds": [],
       "title": "Continuity Equations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3950,6 +4012,7 @@
       "sourceIds": [
         "definition-vector-calculus-85"
       ],
+      "parentResultIds": [],
       "title": "Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -4001,6 +4064,7 @@
       "sourceIds": [
         "theorem-vector-calculus-92"
       ],
+      "parentResultIds": [],
       "title": "Cylindrical Symmetries",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4065,6 +4129,7 @@
       "sourceIds": [
         "theorem-vector-calculus-92"
       ],
+      "parentResultIds": [],
       "title": "Cylindrical Symmetries",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4130,6 +4195,7 @@
       "sourceIds": [
         "theorem-vector-calculus-93"
       ],
+      "parentResultIds": [],
       "title": "Examples",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4194,6 +4260,7 @@
       "sourceIds": [
         "theorem-vector-calculus-93"
       ],
+      "parentResultIds": [],
       "title": "Examples",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4259,6 +4326,7 @@
       "sourceIds": [
         "definition-vector-calculus-105"
       ],
+      "parentResultIds": [],
       "title": "Definition about Cartesian Tensors",
       "kind": "Definition",
       "cardType": "statement",
@@ -4322,6 +4390,7 @@
       "sourceIds": [
         "lemma-vector-calculus-112"
       ],
+      "parentResultIds": [],
       "title": "Inner Products",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4374,6 +4443,7 @@
       "sourceIds": [
         "lemma-vector-calculus-112"
       ],
+      "parentResultIds": [],
       "title": "Inner Products",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4427,6 +4497,7 @@
       "sourceIds": [
         "theorem-vector-calculus-113"
       ],
+      "parentResultIds": [],
       "title": "The Quotient Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4491,6 +4562,7 @@
       "sourceIds": [
         "theorem-vector-calculus-113"
       ],
+      "parentResultIds": [],
       "title": "The Quotient Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4556,6 +4628,7 @@
       "sourceIds": [
         "theorem-vector-calculus-114"
       ],
+      "parentResultIds": [],
       "title": "Quotient Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4620,6 +4693,7 @@
       "sourceIds": [
         "theorem-vector-calculus-114"
       ],
+      "parentResultIds": [],
       "title": "Quotient Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4685,6 +4759,7 @@
       "sourceIds": [
         "definition-vector-calculus-119"
       ],
+      "parentResultIds": [],
       "title": "Worked Example",
       "kind": "Definition",
       "cardType": "statement",
@@ -4736,6 +4811,7 @@
       "sourceIds": [
         "theorem-vector-calculus-123"
       ],
+      "parentResultIds": [],
       "title": "Worked Example",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4800,6 +4876,7 @@
       "sourceIds": [
         "theorem-vector-calculus-123"
       ],
+      "parentResultIds": [],
       "title": "Worked Example",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4865,6 +4942,7 @@
       "sourceIds": [
         "definition-vector-calculus-129"
       ],
+      "parentResultIds": [],
       "title": "The Tensor Divergence Theorem",
       "kind": "Definition",
       "cardType": "statement",
@@ -4928,6 +5006,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-1-operator"
       ],
+      "parentResultIds": [],
       "title": "Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -4985,6 +5064,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-2-gradient"
       ],
+      "parentResultIds": [],
       "title": "Definition about Vector Differential Operators",
       "kind": "Definition",
       "cardType": "statement",
@@ -5048,6 +5128,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-4-divergence"
       ],
+      "parentResultIds": [],
       "title": "Divergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -5111,6 +5192,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-5-curl"
       ],
+      "parentResultIds": [],
       "title": "Curl",
       "kind": "Definition",
       "cardType": "statement",
@@ -5174,6 +5256,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-6-u-dot-del"
       ],
+      "parentResultIds": [],
       "title": "u dot del",
       "kind": "Definition",
       "cardType": "statement",
@@ -5225,6 +5308,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-7-directional-derivative"
       ],
+      "parentResultIds": [],
       "title": "Directional Derivative",
       "kind": "Definition",
       "cardType": "statement",
@@ -5288,6 +5372,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-8-level-set"
       ],
+      "parentResultIds": [],
       "title": "Level Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -5339,6 +5424,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-1-level-surfaces-and-the-gradient"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5403,6 +5489,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-1-level-surfaces-and-the-gradient"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5468,6 +5555,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-2-modulus-of-a-vector-field"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5532,6 +5620,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-2-modulus-of-a-vector-field"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5597,6 +5686,9 @@
       "sourceIds": [
         "formal-vector-differential-operators-corollary-2-2-1-modulus-of-a-vector-field"
       ],
+      "parentResultIds": [
+        "formal-vector-differential-operators-proposition-2-2-modulus-of-a-vector-field"
+      ],
       "title": "Corollary about Vector Differential Operators",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5660,6 +5752,9 @@
       "sourceId": "formal-vector-differential-operators-corollary-2-2-1-modulus-of-a-vector-field",
       "sourceIds": [
         "formal-vector-differential-operators-corollary-2-2-1-modulus-of-a-vector-field"
+      ],
+      "parentResultIds": [
+        "formal-vector-differential-operators-proposition-2-2-modulus-of-a-vector-field"
       ],
       "title": "Corollary about Vector Differential Operators",
       "kind": "Corollary",
@@ -5726,6 +5821,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-10-laplacian-for-vector-fields"
       ],
+      "parentResultIds": [],
       "title": "Laplacian for Vector Fields",
       "kind": "Definition",
       "cardType": "statement",
@@ -5789,6 +5885,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-3-laplacian-for-vector-fields"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5853,6 +5950,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-3-laplacian-for-vector-fields"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5918,6 +6016,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-11-irrotational"
       ],
+      "parentResultIds": [],
       "title": "Irrotational",
       "kind": "Definition",
       "cardType": "statement",
@@ -5981,6 +6080,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-12-conservative"
       ],
+      "parentResultIds": [],
       "title": "Conservative",
       "kind": "Definition",
       "cardType": "statement",
@@ -6044,6 +6144,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-4-laplacian-for-vector-fields"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6108,6 +6209,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-4-laplacian-for-vector-fields"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6173,6 +6275,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-13-path-connected"
       ],
+      "parentResultIds": [],
       "title": "Path Connected",
       "kind": "Definition",
       "cardType": "statement",
@@ -6236,6 +6339,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-14-simply-connected"
       ],
+      "parentResultIds": [],
       "title": "Simply Connected",
       "kind": "Definition",
       "cardType": "statement",
@@ -6293,6 +6397,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-definition-2-15-solenoidal"
       ],
+      "parentResultIds": [],
       "title": "Solenoidal",
       "kind": "Definition",
       "cardType": "statement",
@@ -6344,6 +6449,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-5-laplacian-for-vector-fields"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6408,6 +6514,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-proposition-2-5-laplacian-for-vector-fields"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Vector Differential Operators",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6473,6 +6580,7 @@
       "sourceIds": [
         "formal-orthogonal-curvilinear-coordinate-systems-definition-3-1-general-curvilinear-coordinate-systems"
       ],
+      "parentResultIds": [],
       "title": "Definition about Orthogonal Curvilinear Coordinate Systems",
       "kind": "Definition",
       "cardType": "statement",
@@ -6536,6 +6644,7 @@
       "sourceIds": [
         "formal-orthogonal-curvilinear-coordinate-systems-definition-3-2-scale-factors"
       ],
+      "parentResultIds": [],
       "title": "Scale Factors",
       "kind": "Definition",
       "cardType": "statement",
@@ -6587,6 +6696,7 @@
       "sourceIds": [
         "formal-orthogonal-curvilinear-coordinate-systems-definition-3-3-othogonal-curvilinear-coordinate-system"
       ],
+      "parentResultIds": [],
       "title": "Othogonal Curvilinear Coordinate System",
       "kind": "Definition",
       "cardType": "statement",
@@ -6650,6 +6760,7 @@
       "sourceIds": [
         "formal-orthogonal-curvilinear-coordinate-systems-definition-3-4-cylindrical-polar-coordinates"
       ],
+      "parentResultIds": [],
       "title": "Definition about Orthogonal Curvilinear Coordinate Systems",
       "kind": "Definition",
       "cardType": "statement",
@@ -6713,6 +6824,7 @@
       "sourceIds": [
         "formal-orthogonal-curvilinear-coordinate-systems-definition-3-5-spherical-polar-coordinates"
       ],
+      "parentResultIds": [],
       "title": "Definition about Orthogonal Curvilinear Coordinate Systems",
       "kind": "Definition",
       "cardType": "statement",
@@ -6776,6 +6888,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-1-curve"
       ],
+      "parentResultIds": [],
       "title": "Curve",
       "kind": "Definition",
       "cardType": "statement",
@@ -6839,6 +6952,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-2-closed-curve"
       ],
+      "parentResultIds": [],
       "title": "Closed Curve",
       "kind": "Definition",
       "cardType": "statement",
@@ -6902,6 +7016,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-3-arc-length"
       ],
+      "parentResultIds": [],
       "title": "Arc Length",
       "kind": "Definition",
       "cardType": "statement",
@@ -6965,6 +7080,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-4-composite-curves"
       ],
+      "parentResultIds": [],
       "title": "Composite Curves",
       "kind": "Definition",
       "cardType": "statement",
@@ -7028,6 +7144,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-5-moving-trihedral"
       ],
+      "parentResultIds": [],
       "title": "Moving Trihedral",
       "kind": "Definition",
       "cardType": "statement",
@@ -7079,6 +7196,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-6-curvature-and-torsion"
       ],
+      "parentResultIds": [],
       "title": "Curvature and Torsion",
       "kind": "Definition",
       "cardType": "statement",
@@ -7142,6 +7260,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-proposition-4-1-frenet-serret-equations"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Differential Geometry of Curves, Surfaces, and Volumes",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7206,6 +7325,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-proposition-4-1-frenet-serret-equations"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Differential Geometry of Curves, Surfaces, and Volumes",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7271,6 +7391,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-theorem-4-2-frenet-serret-equations"
       ],
+      "parentResultIds": [],
       "title": "Frenet-Serret Equations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7335,6 +7456,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-theorem-4-2-frenet-serret-equations"
       ],
+      "parentResultIds": [],
       "title": "Frenet-Serret Equations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7400,6 +7522,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-7-radius-of-curvature"
       ],
+      "parentResultIds": [],
       "title": "Radius of Curvature",
       "kind": "Definition",
       "cardType": "statement",
@@ -7463,6 +7586,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-8-osculating-plane"
       ],
+      "parentResultIds": [],
       "title": "Osculating Plane",
       "kind": "Definition",
       "cardType": "statement",
@@ -7526,6 +7650,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-9-surface"
       ],
+      "parentResultIds": [],
       "title": "Surface",
       "kind": "Definition",
       "cardType": "statement",
@@ -7589,6 +7714,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-lemma-4-3-volume-elements"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Differential Geometry of Curves, Surfaces, and Volumes",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7653,6 +7779,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-lemma-4-3-volume-elements"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Differential Geometry of Curves, Surfaces, and Volumes",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7718,6 +7845,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-definition-4-10-volume"
       ],
+      "parentResultIds": [],
       "title": "Volume",
       "kind": "Definition",
       "cardType": "statement",
@@ -7781,6 +7909,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-lemma-4-4-volume-elements"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Differential Geometry of Curves, Surfaces, and Volumes",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7845,6 +7974,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-lemma-4-4-volume-elements"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Differential Geometry of Curves, Surfaces, and Volumes",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7910,6 +8040,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-definition-5-1-definitions"
       ],
+      "parentResultIds": [],
       "title": "Definition about Line, Area, Surface, and Volume Integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -7973,6 +8104,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-definition-5-2-circulation"
       ],
+      "parentResultIds": [],
       "title": "Circulation",
       "kind": "Definition",
       "cardType": "statement",
@@ -8024,6 +8156,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-definition-5-3-exact-differential"
       ],
+      "parentResultIds": [],
       "title": "Exact Differential",
       "kind": "Definition",
       "cardType": "statement",
@@ -8087,6 +8220,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-1-path-independence"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Line, Area, Surface, and Volume Integrals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8151,6 +8285,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-1-path-independence"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Line, Area, Surface, and Volume Integrals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8216,6 +8351,9 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-corollary-5-1-1-path-independence"
       ],
+      "parentResultIds": [
+        "formal-line-area-surface-and-volume-integrals-proposition-5-1-path-independence"
+      ],
       "title": "Corollary about Line, Area, Surface, and Volume Integrals",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8279,6 +8417,9 @@
       "sourceId": "formal-line-area-surface-and-volume-integrals-corollary-5-1-1-path-independence",
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-corollary-5-1-1-path-independence"
+      ],
+      "parentResultIds": [
+        "formal-line-area-surface-and-volume-integrals-proposition-5-1-path-independence"
       ],
       "title": "Corollary about Line, Area, Surface, and Volume Integrals",
       "kind": "Corollary",
@@ -8345,6 +8486,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-2-path-independence"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Line, Area, Surface, and Volume Integrals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8409,6 +8551,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-2-path-independence"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Line, Area, Surface, and Volume Integrals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8474,6 +8617,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-definition-69-definition"
       ],
+      "parentResultIds": [],
       "title": "Definition about Line, Area, Surface, and Volume Integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -8537,6 +8681,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-3-change-of-variables-for-area-integrals"
       ],
+      "parentResultIds": [],
       "title": "Change of variables for area integrals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8601,6 +8746,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-3-change-of-variables-for-area-integrals"
       ],
+      "parentResultIds": [],
       "title": "Change of variables for area integrals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8666,6 +8812,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-4-jacobian-reciprocal-rule"
       ],
+      "parentResultIds": [],
       "title": "Jacobian Reciprocal Rule",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8730,6 +8877,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-4-jacobian-reciprocal-rule"
       ],
+      "parentResultIds": [],
       "title": "Jacobian Reciprocal Rule",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8795,6 +8943,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-definition-75-definition"
       ],
+      "parentResultIds": [],
       "title": "Definition about Line, Area, Surface, and Volume Integrals",
       "kind": "Definition",
       "cardType": "statement",
@@ -8858,6 +9007,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-5-change-of-variables-for-volume-integrals"
       ],
+      "parentResultIds": [],
       "title": "Change of variables for volume integrals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8922,6 +9072,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-proposition-5-5-change-of-variables-for-volume-integrals"
       ],
+      "parentResultIds": [],
       "title": "Change of variables for volume integrals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8987,6 +9138,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-definition-5-4-boundary-curve"
       ],
+      "parentResultIds": [],
       "title": "Boundary Curve",
       "kind": "Definition",
       "cardType": "statement",
@@ -9050,6 +9202,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-definition-5-5-open-and-closed-surfaces"
       ],
+      "parentResultIds": [],
       "title": "Open and Closed Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -9113,6 +9266,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-definition-5-6-orientable-and-non-orientable-surfaces"
       ],
+      "parentResultIds": [],
       "title": "Orientable and Non-Orientable Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -9176,6 +9330,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-definition-5-7-flux"
       ],
+      "parentResultIds": [],
       "title": "Flux",
       "kind": "Definition",
       "cardType": "statement",
@@ -9239,6 +9394,7 @@
       "sourceIds": [
         "formal-integral-theorems-theorem-6-1-green-s-theorem-in-the-plane"
       ],
+      "parentResultIds": [],
       "title": "Green’s Theorem in the Plane",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9303,6 +9459,7 @@
       "sourceIds": [
         "formal-integral-theorems-theorem-6-1-green-s-theorem-in-the-plane"
       ],
+      "parentResultIds": [],
       "title": "Green’s Theorem in the Plane",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9368,6 +9525,7 @@
       "sourceIds": [
         "formal-integral-theorems-theorem-6-2-stokes-theorem"
       ],
+      "parentResultIds": [],
       "title": "Stokes’ Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9432,6 +9590,7 @@
       "sourceIds": [
         "formal-integral-theorems-theorem-6-2-stokes-theorem"
       ],
+      "parentResultIds": [],
       "title": "Stokes’ Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9497,6 +9656,7 @@
       "sourceIds": [
         "formal-integral-theorems-theorem-6-4-green-s-first-identity"
       ],
+      "parentResultIds": [],
       "title": "Green’s First Identity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9561,6 +9721,7 @@
       "sourceIds": [
         "formal-integral-theorems-theorem-6-4-green-s-first-identity"
       ],
+      "parentResultIds": [],
       "title": "Green’s First Identity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9626,6 +9787,7 @@
       "sourceIds": [
         "formal-integral-theorems-theorem-6-5-green-s-second-identity"
       ],
+      "parentResultIds": [],
       "title": "Green’s Second Identity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9690,6 +9852,7 @@
       "sourceIds": [
         "formal-integral-theorems-theorem-6-5-green-s-second-identity"
       ],
+      "parentResultIds": [],
       "title": "Green’s Second Identity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9755,6 +9918,7 @@
       "sourceIds": [
         "formal-integral-theorems-lemma-6-6-a-corollary-of-the-divergence-theorem"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integral Theorems",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9819,6 +9983,7 @@
       "sourceIds": [
         "formal-integral-theorems-lemma-6-6-a-corollary-of-the-divergence-theorem"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Integral Theorems",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9884,6 +10049,7 @@
       "sourceIds": [
         "formal-integral-theorems-proposition-6-7-a-corollary-of-the-divergence-theorem"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Integral Theorems",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9948,6 +10114,7 @@
       "sourceIds": [
         "formal-integral-theorems-proposition-6-7-a-corollary-of-the-divergence-theorem"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Integral Theorems",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10013,6 +10180,7 @@
       "sourceIds": [
         "formal-integral-theorems-definition-6-1-maxwell-s-equations"
       ],
+      "parentResultIds": [],
       "title": "Maxwell’s Equations",
       "kind": "Definition",
       "cardType": "statement",
@@ -10076,6 +10244,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-definition-7-1-poisson-s-equation"
       ],
+      "parentResultIds": [],
       "title": "Poisson’s Equation",
       "kind": "Definition",
       "cardType": "statement",
@@ -10139,6 +10308,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-definition-7-2-laplace-s-equation"
       ],
+      "parentResultIds": [],
       "title": "Laplace’s Equation",
       "kind": "Definition",
       "cardType": "statement",
@@ -10202,6 +10372,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-definition-7-3-dirichlet-boundary-conditions"
       ],
+      "parentResultIds": [],
       "title": "Dirichlet Boundary Conditions",
       "kind": "Definition",
       "cardType": "statement",
@@ -10265,6 +10436,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-definition-7-4-von-neumman-boundary-conditions"
       ],
+      "parentResultIds": [],
       "title": "Von Neumman Boundary Conditions",
       "kind": "Definition",
       "cardType": "statement",
@@ -10328,6 +10500,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-theorem-7-1-uniqueness-with-dirichlet-boundary-conditions"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness with Dirichlet Boundary Conditions",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10392,6 +10565,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-theorem-7-1-uniqueness-with-dirichlet-boundary-conditions"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness with Dirichlet Boundary Conditions",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10457,6 +10631,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-theorem-7-2-uniqueness-with-von-neumann-boundary-conditions"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness with von Neumann Boundary Conditions",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10521,6 +10696,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-theorem-7-2-uniqueness-with-von-neumann-boundary-conditions"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness with von Neumann Boundary Conditions",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10586,6 +10762,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-definition-7-5-harmonic-functions"
       ],
+      "parentResultIds": [],
       "title": "Definition about Laplace's and Poisson's Equations",
       "kind": "Definition",
       "cardType": "statement",
@@ -10649,6 +10826,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-lemma-7-3-harmonic-functions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Laplace's and Poisson's Equations",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10713,6 +10891,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-lemma-7-3-harmonic-functions"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Laplace's and Poisson's Equations",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10778,6 +10957,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-proposition-7-4-the-maximum-principle"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Laplace's and Poisson's Equations",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10842,6 +11022,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-proposition-7-4-the-maximum-principle"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Laplace's and Poisson's Equations",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10907,6 +11088,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-definition-115-definition"
       ],
+      "parentResultIds": [],
       "title": "Definition about Cartesian Tensors",
       "kind": "Definition",
       "cardType": "statement",
@@ -10970,6 +11152,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-definition-8-1-rank-n-tensor"
       ],
+      "parentResultIds": [],
       "title": "Rank n Tensor",
       "kind": "Definition",
       "cardType": "statement",
@@ -11033,6 +11216,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-1-linear-combination-of-tensors"
       ],
+      "parentResultIds": [],
       "title": "Linear Combination of Tensors",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11097,6 +11281,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-1-linear-combination-of-tensors"
       ],
+      "parentResultIds": [],
       "title": "Linear Combination of Tensors",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11162,6 +11347,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-definition-8-2-outer-product"
       ],
+      "parentResultIds": [],
       "title": "Outer Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -11219,6 +11405,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-2-contraction"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11283,6 +11470,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-2-contraction"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11348,6 +11536,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-definition-8-3-contraction"
       ],
+      "parentResultIds": [],
       "title": "Contraction",
       "kind": "Definition",
       "cardType": "statement",
@@ -11405,6 +11594,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-3-inner-products"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11469,6 +11659,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-3-inner-products"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11534,6 +11725,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-definition-8-4-inner-product"
       ],
+      "parentResultIds": [],
       "title": "Inner Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -11591,6 +11783,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-6-symmetric-and-antisymmetric-tensors"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11655,6 +11848,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-6-symmetric-and-antisymmetric-tensors"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11720,6 +11914,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-definition-8-5-symmetric-and-antisymmetric-tensors"
       ],
+      "parentResultIds": [],
       "title": "Definition about Cartesian Tensors",
       "kind": "Definition",
       "cardType": "statement",
@@ -11783,6 +11978,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-definition-8-6-decomposition-of-2nd-rank-tensors"
       ],
+      "parentResultIds": [],
       "title": "Definition about Cartesian Tensors",
       "kind": "Definition",
       "cardType": "statement",
@@ -11846,6 +12042,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-7-decomposition-of-2nd-rank-tensors"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11910,6 +12107,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-7-decomposition-of-2nd-rank-tensors"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11975,6 +12173,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-proposition-8-8-decomposition-into-symmetric-and-antisymmetric-parts"
       ],
+      "parentResultIds": [],
       "title": "Decomposition into symmetric and antisymmetric parts",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12039,6 +12238,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-proposition-8-8-decomposition-into-symmetric-and-antisymmetric-parts"
       ],
+      "parentResultIds": [],
       "title": "Decomposition into symmetric and antisymmetric parts",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12104,6 +12304,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-proposition-8-9-decomposition-of-antisymmetric-second-rank-tensors"
       ],
+      "parentResultIds": [],
       "title": "Decomposition of antisymmetric second rank tensors",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12168,6 +12369,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-proposition-8-9-decomposition-of-antisymmetric-second-rank-tensors"
       ],
+      "parentResultIds": [],
       "title": "Decomposition of antisymmetric second rank tensors",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12233,6 +12435,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-definition-8-7-isotropic-tensor"
       ],
+      "parentResultIds": [],
       "title": "Isotropic Tensor",
       "kind": "Definition",
       "cardType": "statement",
@@ -12296,6 +12499,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-10-general-forms-of-isotropic-tensors"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12360,6 +12564,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-10-general-forms-of-isotropic-tensors"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12425,6 +12630,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-proposition-8-11-proof-of-isotropy-of-iij"
       ],
+      "parentResultIds": [],
       "title": "Proof of Isotropy of Iij",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12489,6 +12695,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-proposition-8-11-proof-of-isotropy-of-iij"
       ],
+      "parentResultIds": [],
       "title": "Proof of Isotropy of Iij",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12554,6 +12761,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-12-vector-differential-operators"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12618,6 +12826,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-12-vector-differential-operators"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12683,6 +12892,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-13-vector-differential-operators"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12747,6 +12957,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-lemma-8-13-vector-differential-operators"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Cartesian Tensors",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12812,6 +13023,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-definition-8-8-tensor-field"
       ],
+      "parentResultIds": [],
       "title": "Tensor Field",
       "kind": "Definition",
       "cardType": "statement",
@@ -12875,6 +13087,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-theorem-8-15-tensor-divergence-theorem-rank-2"
       ],
+      "parentResultIds": [],
       "title": "Tensor Divergence Theorem – Rank 2",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12939,6 +13152,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-theorem-8-15-tensor-divergence-theorem-rank-2"
       ],
+      "parentResultIds": [],
       "title": "Tensor Divergence Theorem – Rank 2",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13004,6 +13218,7 @@
       "sourceIds": [
         "example-vector-calculus-1"
       ],
+      "parentResultIds": [],
       "title": "Vector Notation",
       "kind": "Example",
       "cardType": "statement",
@@ -13066,6 +13281,7 @@
       "sourceIds": [
         "example-vector-calculus-1"
       ],
+      "parentResultIds": [],
       "title": "Vector Notation",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13128,6 +13344,7 @@
       "sourceIds": [
         "example-vector-calculus-2"
       ],
+      "parentResultIds": [],
       "title": "Conventions",
       "kind": "Example",
       "cardType": "statement",
@@ -13178,6 +13395,7 @@
       "sourceIds": [
         "example-vector-calculus-2"
       ],
+      "parentResultIds": [],
       "title": "Conventions",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13228,6 +13446,7 @@
       "sourceIds": [
         "example-vector-calculus-3"
       ],
+      "parentResultIds": [],
       "title": "Calculus on Vectors",
       "kind": "Example",
       "cardType": "statement",
@@ -13290,6 +13509,7 @@
       "sourceIds": [
         "example-vector-calculus-3"
       ],
+      "parentResultIds": [],
       "title": "Calculus on Vectors",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13352,6 +13572,7 @@
       "sourceIds": [
         "example-vector-calculus-4"
       ],
+      "parentResultIds": [],
       "title": "Additional Notation",
       "kind": "Example",
       "cardType": "statement",
@@ -13414,6 +13635,7 @@
       "sourceIds": [
         "example-vector-calculus-4"
       ],
+      "parentResultIds": [],
       "title": "Additional Notation",
       "kind": "Example",
       "cardType": "counterexample",
@@ -13476,6 +13698,7 @@
       "sourceIds": [
         "example-vector-calculus-5"
       ],
+      "parentResultIds": [],
       "title": "The Chain Rule",
       "kind": "Example",
       "cardType": "statement",
@@ -13538,6 +13761,7 @@
       "sourceIds": [
         "example-vector-calculus-7"
       ],
+      "parentResultIds": [],
       "title": "Infinitesimals",
       "kind": "Example",
       "cardType": "statement",
@@ -13581,6 +13805,7 @@
       "sourceIds": [
         "example-vector-calculus-8"
       ],
+      "parentResultIds": [],
       "title": "Infinitesimals in 1D",
       "kind": "Example",
       "cardType": "statement",
@@ -13624,6 +13849,7 @@
       "sourceIds": [
         "example-vector-calculus-9"
       ],
+      "parentResultIds": [],
       "title": "Infinitesimal Vectors",
       "kind": "Example",
       "cardType": "statement",
@@ -13686,6 +13912,7 @@
       "sourceIds": [
         "example-vector-calculus-12"
       ],
+      "parentResultIds": [],
       "title": "Divergence",
       "kind": "Example",
       "cardType": "statement",
@@ -13750,6 +13977,7 @@
       "sourceIds": [
         "example-vector-calculus-13"
       ],
+      "parentResultIds": [],
       "title": "Curl",
       "kind": "Example",
       "cardType": "statement",
@@ -13814,6 +14042,7 @@
       "sourceIds": [
         "example-vector-calculus-15"
       ],
+      "parentResultIds": [],
       "title": "Level Surfaces and the Gradient",
       "kind": "Example",
       "cardType": "statement",
@@ -13878,6 +14107,7 @@
       "sourceIds": [
         "example-vector-calculus-16"
       ],
+      "parentResultIds": [],
       "title": "Vector Differential Identities",
       "kind": "Example",
       "cardType": "statement",
@@ -13942,6 +14172,7 @@
       "sourceIds": [
         "example-vector-calculus-17"
       ],
+      "parentResultIds": [],
       "title": "Identities for Grad, Div, and Curl",
       "kind": "Example",
       "cardType": "statement",
@@ -14006,6 +14237,7 @@
       "sourceIds": [
         "example-vector-calculus-22"
       ],
+      "parentResultIds": [],
       "title": "Laplacian for Vector Fields",
       "kind": "Example",
       "cardType": "statement",
@@ -14070,6 +14302,7 @@
       "sourceIds": [
         "example-vector-calculus-22"
       ],
+      "parentResultIds": [],
       "title": "Laplacian for Vector Fields",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14134,6 +14367,7 @@
       "sourceIds": [
         "example-vector-calculus-23"
       ],
+      "parentResultIds": [],
       "title": "Irrotational and Conservative Vector Fields",
       "kind": "Example",
       "cardType": "statement",
@@ -14198,6 +14432,7 @@
       "sourceIds": [
         "example-vector-calculus-24"
       ],
+      "parentResultIds": [],
       "title": "Solenoidal or Incompressible Vector Fields",
       "kind": "Example",
       "cardType": "statement",
@@ -14262,6 +14497,7 @@
       "sourceIds": [
         "example-vector-calculus-24"
       ],
+      "parentResultIds": [],
       "title": "Solenoidal or Incompressible Vector Fields",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14326,6 +14562,7 @@
       "sourceIds": [
         "example-vector-calculus-25"
       ],
+      "parentResultIds": [],
       "title": "Summary",
       "kind": "Example",
       "cardType": "statement",
@@ -14371,6 +14608,7 @@
       "sourceIds": [
         "example-vector-calculus-25"
       ],
+      "parentResultIds": [],
       "title": "Summary",
       "kind": "Example",
       "cardType": "counterexample",
@@ -14416,6 +14654,7 @@
       "sourceIds": [
         "example-vector-calculus-27"
       ],
+      "parentResultIds": [],
       "title": "Cylindrical Polar Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -14480,6 +14719,7 @@
       "sourceIds": [
         "example-vector-calculus-28"
       ],
+      "parentResultIds": [],
       "title": "Spherical Polar Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -14544,6 +14784,7 @@
       "sourceIds": [
         "example-vector-calculus-29"
       ],
+      "parentResultIds": [],
       "title": "Vector Differential Operators in Curvilinear Systems",
       "kind": "Example",
       "cardType": "statement",
@@ -14608,6 +14849,7 @@
       "sourceIds": [
         "example-vector-calculus-30"
       ],
+      "parentResultIds": [],
       "title": "General Orthogonal Curvilinear Coordinate Systems",
       "kind": "Example",
       "cardType": "statement",
@@ -14672,6 +14914,7 @@
       "sourceIds": [
         "example-vector-calculus-31"
       ],
+      "parentResultIds": [],
       "title": "Cylindrical Polar Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -14736,6 +14979,7 @@
       "sourceIds": [
         "example-vector-calculus-32"
       ],
+      "parentResultIds": [],
       "title": "Spherical Polar Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -14800,6 +15044,7 @@
       "sourceIds": [
         "example-vector-calculus-33"
       ],
+      "parentResultIds": [],
       "title": "Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -14845,6 +15090,7 @@
       "sourceIds": [
         "example-vector-calculus-34"
       ],
+      "parentResultIds": [],
       "title": "Summary of Examinable Content",
       "kind": "Example",
       "cardType": "statement",
@@ -14890,6 +15136,7 @@
       "sourceIds": [
         "example-vector-calculus-36"
       ],
+      "parentResultIds": [],
       "title": "Frenet-Serret Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -14954,6 +15201,7 @@
       "sourceIds": [
         "example-vector-calculus-37"
       ],
+      "parentResultIds": [],
       "title": "Moving Trihedral, Curvature, and Torsion",
       "kind": "Example",
       "cardType": "statement",
@@ -15018,6 +15266,7 @@
       "sourceIds": [
         "example-vector-calculus-41"
       ],
+      "parentResultIds": [],
       "title": "Surfaces, Surface Elements and Normals",
       "kind": "Example",
       "cardType": "statement",
@@ -15082,6 +15331,7 @@
       "sourceIds": [
         "example-vector-calculus-42"
       ],
+      "parentResultIds": [],
       "title": "Surfaces",
       "kind": "Example",
       "cardType": "statement",
@@ -15146,6 +15396,7 @@
       "sourceIds": [
         "example-vector-calculus-43"
       ],
+      "parentResultIds": [],
       "title": "Surface Elements",
       "kind": "Example",
       "cardType": "statement",
@@ -15210,6 +15461,7 @@
       "sourceIds": [
         "example-vector-calculus-44"
       ],
+      "parentResultIds": [],
       "title": "Volumes and Volume Elements",
       "kind": "Example",
       "cardType": "statement",
@@ -15274,6 +15526,7 @@
       "sourceIds": [
         "example-vector-calculus-45"
       ],
+      "parentResultIds": [],
       "title": "Volumes",
       "kind": "Example",
       "cardType": "statement",
@@ -15319,6 +15572,7 @@
       "sourceIds": [
         "example-vector-calculus-46"
       ],
+      "parentResultIds": [],
       "title": "Volume Elements",
       "kind": "Example",
       "cardType": "statement",
@@ -15383,6 +15637,7 @@
       "sourceIds": [
         "example-vector-calculus-49"
       ],
+      "parentResultIds": [],
       "title": "Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -15428,6 +15683,7 @@
       "sourceIds": [
         "example-vector-calculus-49"
       ],
+      "parentResultIds": [],
       "title": "Examples",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15473,6 +15729,7 @@
       "sourceIds": [
         "example-vector-calculus-50"
       ],
+      "parentResultIds": [],
       "title": "Path Independence",
       "kind": "Example",
       "cardType": "statement",
@@ -15537,6 +15794,7 @@
       "sourceIds": [
         "example-vector-calculus-53"
       ],
+      "parentResultIds": [],
       "title": "Change of Variables and the Jacobian",
       "kind": "Example",
       "cardType": "statement",
@@ -15601,6 +15859,7 @@
       "sourceIds": [
         "example-vector-calculus-54"
       ],
+      "parentResultIds": [],
       "title": "Properties of the Jacobian",
       "kind": "Example",
       "cardType": "statement",
@@ -15665,6 +15924,7 @@
       "sourceIds": [
         "example-vector-calculus-55"
       ],
+      "parentResultIds": [],
       "title": "Volume Integrals",
       "kind": "Example",
       "cardType": "statement",
@@ -15729,6 +15989,7 @@
       "sourceIds": [
         "example-vector-calculus-55"
       ],
+      "parentResultIds": [],
       "title": "Volume Integrals",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15793,6 +16054,7 @@
       "sourceIds": [
         "example-vector-calculus-57"
       ],
+      "parentResultIds": [],
       "title": "Change of Variables",
       "kind": "Example",
       "cardType": "statement",
@@ -15857,6 +16119,7 @@
       "sourceIds": [
         "example-vector-calculus-58"
       ],
+      "parentResultIds": [],
       "title": "Classification of Surfaces",
       "kind": "Example",
       "cardType": "statement",
@@ -15921,6 +16184,7 @@
       "sourceIds": [
         "example-vector-calculus-59"
       ],
+      "parentResultIds": [],
       "title": "Surface Integrals and Flux",
       "kind": "Example",
       "cardType": "statement",
@@ -15985,6 +16249,7 @@
       "sourceIds": [
         "example-vector-calculus-59"
       ],
+      "parentResultIds": [],
       "title": "Surface Integrals and Flux",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16049,6 +16314,7 @@
       "sourceIds": [
         "example-vector-calculus-60"
       ],
+      "parentResultIds": [],
       "title": "Definitons",
       "kind": "Example",
       "cardType": "statement",
@@ -16094,6 +16360,7 @@
       "sourceIds": [
         "example-vector-calculus-60"
       ],
+      "parentResultIds": [],
       "title": "Definitons",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16139,6 +16406,7 @@
       "sourceIds": [
         "example-vector-calculus-61"
       ],
+      "parentResultIds": [],
       "title": "Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -16184,6 +16452,7 @@
       "sourceIds": [
         "example-vector-calculus-62"
       ],
+      "parentResultIds": [],
       "title": "Useful Results",
       "kind": "Example",
       "cardType": "statement",
@@ -16248,6 +16517,7 @@
       "sourceIds": [
         "example-vector-calculus-84"
       ],
+      "parentResultIds": [],
       "title": "Poisson's Equation and Boundary Conditions",
       "kind": "Example",
       "cardType": "statement",
@@ -16312,6 +16582,7 @@
       "sourceIds": [
         "example-vector-calculus-86"
       ],
+      "parentResultIds": [],
       "title": "Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -16357,6 +16628,7 @@
       "sourceIds": [
         "example-vector-calculus-87"
       ],
+      "parentResultIds": [],
       "title": "Superposition of Solutions",
       "kind": "Example",
       "cardType": "statement",
@@ -16421,6 +16693,7 @@
       "sourceIds": [
         "example-vector-calculus-87"
       ],
+      "parentResultIds": [],
       "title": "Superposition of Solutions",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16485,6 +16758,7 @@
       "sourceIds": [
         "example-vector-calculus-88"
       ],
+      "parentResultIds": [],
       "title": "Consistency for von Neumann Boundary Conditions",
       "kind": "Example",
       "cardType": "statement",
@@ -16549,6 +16823,7 @@
       "sourceIds": [
         "example-vector-calculus-88"
       ],
+      "parentResultIds": [],
       "title": "Consistency for von Neumann Boundary Conditions",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16613,6 +16888,7 @@
       "sourceIds": [
         "example-vector-calculus-89"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of Solutions",
       "kind": "Example",
       "cardType": "statement",
@@ -16677,6 +16953,7 @@
       "sourceIds": [
         "example-vector-calculus-89"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of Solutions",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16741,6 +17018,7 @@
       "sourceIds": [
         "example-vector-calculus-91"
       ],
+      "parentResultIds": [],
       "title": "Spherical Symmetries",
       "kind": "Example",
       "cardType": "statement",
@@ -16806,6 +17084,7 @@
         "example-vector-calculus-94",
         "example-vector-calculus-95"
       ],
+      "parentResultIds": [],
       "title": "Point Sources",
       "kind": "Example",
       "cardType": "statement",
@@ -16871,6 +17150,7 @@
         "example-vector-calculus-94",
         "example-vector-calculus-95"
       ],
+      "parentResultIds": [],
       "title": "Point Sources",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16935,6 +17215,7 @@
       "sourceIds": [
         "example-vector-calculus-96"
       ],
+      "parentResultIds": [],
       "title": "Point Charges",
       "kind": "Example",
       "cardType": "statement",
@@ -16999,6 +17280,7 @@
       "sourceIds": [
         "example-vector-calculus-97"
       ],
+      "parentResultIds": [],
       "title": "Line Sources",
       "kind": "Example",
       "cardType": "statement",
@@ -17063,6 +17345,7 @@
       "sourceIds": [
         "example-vector-calculus-102"
       ],
+      "parentResultIds": [],
       "title": "The Maximum Principle",
       "kind": "Example",
       "cardType": "statement",
@@ -17127,6 +17410,7 @@
       "sourceIds": [
         "example-vector-calculus-103"
       ],
+      "parentResultIds": [],
       "title": "What is a Vector?",
       "kind": "Example",
       "cardType": "statement",
@@ -17191,6 +17475,7 @@
       "sourceIds": [
         "example-vector-calculus-104"
       ],
+      "parentResultIds": [],
       "title": "What is a Tensor?",
       "kind": "Example",
       "cardType": "statement",
@@ -17255,6 +17540,7 @@
       "sourceIds": [
         "example-vector-calculus-104"
       ],
+      "parentResultIds": [],
       "title": "What is a Tensor?",
       "kind": "Example",
       "cardType": "counterexample",
@@ -17319,6 +17605,7 @@
       "sourceIds": [
         "example-vector-calculus-106"
       ],
+      "parentResultIds": [],
       "title": "Examples of Tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -17383,6 +17670,7 @@
       "sourceIds": [
         "example-vector-calculus-107"
       ],
+      "parentResultIds": [],
       "title": "Non-examples of Tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -17447,6 +17735,7 @@
       "sourceIds": [
         "example-vector-calculus-107"
       ],
+      "parentResultIds": [],
       "title": "Non-examples of Tensors",
       "kind": "Example",
       "cardType": "counterexample",
@@ -17511,6 +17800,7 @@
       "sourceIds": [
         "example-vector-calculus-108"
       ],
+      "parentResultIds": [],
       "title": "Sums and Products of Tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -17575,6 +17865,7 @@
       "sourceIds": [
         "example-vector-calculus-108"
       ],
+      "parentResultIds": [],
       "title": "Sums and Products of Tensors",
       "kind": "Example",
       "cardType": "counterexample",
@@ -17639,6 +17930,7 @@
       "sourceIds": [
         "example-vector-calculus-109"
       ],
+      "parentResultIds": [],
       "title": "Linear Combinations",
       "kind": "Example",
       "cardType": "statement",
@@ -17691,6 +17983,7 @@
       "sourceIds": [
         "example-vector-calculus-109"
       ],
+      "parentResultIds": [],
       "title": "Linear Combinations",
       "kind": "Example",
       "cardType": "counterexample",
@@ -17743,6 +18036,7 @@
       "sourceIds": [
         "example-vector-calculus-110"
       ],
+      "parentResultIds": [],
       "title": "Outer Products",
       "kind": "Example",
       "cardType": "statement",
@@ -17795,6 +18089,7 @@
       "sourceIds": [
         "example-vector-calculus-111"
       ],
+      "parentResultIds": [],
       "title": "Contraction",
       "kind": "Example",
       "cardType": "statement",
@@ -17853,6 +18148,7 @@
       "sourceIds": [
         "example-vector-calculus-115"
       ],
+      "parentResultIds": [],
       "title": "Tensors as Multi-linear Maps",
       "kind": "Example",
       "cardType": "statement",
@@ -17917,6 +18213,7 @@
       "sourceIds": [
         "example-vector-calculus-115"
       ],
+      "parentResultIds": [],
       "title": "Tensors as Multi-linear Maps",
       "kind": "Example",
       "cardType": "counterexample",
@@ -17981,6 +18278,7 @@
       "sourceIds": [
         "example-vector-calculus-116"
       ],
+      "parentResultIds": [],
       "title": "Symmetries of Tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -18045,6 +18343,7 @@
       "sourceIds": [
         "example-vector-calculus-117"
       ],
+      "parentResultIds": [],
       "title": "Symmetric and Antisymmetric Tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -18109,6 +18408,7 @@
       "sourceIds": [
         "example-vector-calculus-118"
       ],
+      "parentResultIds": [],
       "title": "Decomposition of 2nd Rank Tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -18173,6 +18473,7 @@
       "sourceIds": [
         "example-vector-calculus-120"
       ],
+      "parentResultIds": [],
       "title": "Principal Axes",
       "kind": "Example",
       "cardType": "statement",
@@ -18237,6 +18538,7 @@
       "sourceIds": [
         "example-vector-calculus-121"
       ],
+      "parentResultIds": [],
       "title": "Principal Values and Axes",
       "kind": "Example",
       "cardType": "statement",
@@ -18301,6 +18603,7 @@
       "sourceIds": [
         "example-vector-calculus-122"
       ],
+      "parentResultIds": [],
       "title": "Inertia Tensor",
       "kind": "Example",
       "cardType": "statement",
@@ -18365,6 +18668,7 @@
       "sourceIds": [
         "example-vector-calculus-124"
       ],
+      "parentResultIds": [],
       "title": "Isotropic Tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -18429,6 +18733,7 @@
       "sourceIds": [
         "example-vector-calculus-125"
       ],
+      "parentResultIds": [],
       "title": "General Forms of Isotropic Tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -18493,6 +18798,7 @@
       "sourceIds": [
         "example-vector-calculus-126"
       ],
+      "parentResultIds": [],
       "title": "Isotropic Integrals",
       "kind": "Example",
       "cardType": "statement",
@@ -18557,6 +18863,7 @@
       "sourceIds": [
         "example-vector-calculus-126"
       ],
+      "parentResultIds": [],
       "title": "Isotropic Integrals",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18621,6 +18928,7 @@
       "sourceIds": [
         "example-vector-calculus-127"
       ],
+      "parentResultIds": [],
       "title": "Tensor Calculus",
       "kind": "Example",
       "cardType": "statement",
@@ -18685,6 +18993,7 @@
       "sourceIds": [
         "example-vector-calculus-127"
       ],
+      "parentResultIds": [],
       "title": "Tensor Calculus",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18749,6 +19058,7 @@
       "sourceIds": [
         "example-vector-calculus-128"
       ],
+      "parentResultIds": [],
       "title": "Vector Differential Operators",
       "kind": "Example",
       "cardType": "statement",
@@ -18813,6 +19123,7 @@
       "sourceIds": [
         "example-vector-calculus-128"
       ],
+      "parentResultIds": [],
       "title": "Vector Differential Operators",
       "kind": "Example",
       "cardType": "counterexample",
@@ -18877,6 +19188,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-1-using-grad"
       ],
+      "parentResultIds": [],
       "title": "Using Grad",
       "kind": "Example",
       "cardType": "statement",
@@ -18922,6 +19234,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-2-gradient"
       ],
+      "parentResultIds": [],
       "title": "Example about Gradient",
       "kind": "Example",
       "cardType": "statement",
@@ -18974,6 +19287,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-4-divergence"
       ],
+      "parentResultIds": [],
       "title": "Example about Divergence",
       "kind": "Example",
       "cardType": "statement",
@@ -19038,6 +19352,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-5-using-divergence"
       ],
+      "parentResultIds": [],
       "title": "Using Divergence",
       "kind": "Example",
       "cardType": "statement",
@@ -19102,6 +19417,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-6-using-curl"
       ],
+      "parentResultIds": [],
       "title": "Using Curl",
       "kind": "Example",
       "cardType": "statement",
@@ -19166,6 +19482,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-7-directional-derivatives"
       ],
+      "parentResultIds": [],
       "title": "Example about Directional Derivatives",
       "kind": "Example",
       "cardType": "statement",
@@ -19230,6 +19547,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-8-identities-for-grad-div-and-curl"
       ],
+      "parentResultIds": [],
       "title": "Example about Identities for Grad, Div, and Curl",
       "kind": "Example",
       "cardType": "statement",
@@ -19294,6 +19612,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-9-modulus-of-a-vector-field"
       ],
+      "parentResultIds": [],
       "title": "Example about Modulus of a Vector Field",
       "kind": "Example",
       "cardType": "statement",
@@ -19358,6 +19677,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-10-laplacian-for-scalar-fields"
       ],
+      "parentResultIds": [],
       "title": "Example about Laplacian for Scalar Fields",
       "kind": "Example",
       "cardType": "statement",
@@ -19422,6 +19742,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-11-using-spherical-symmetry"
       ],
+      "parentResultIds": [],
       "title": "Using Spherical Symmetry",
       "kind": "Example",
       "cardType": "statement",
@@ -19486,6 +19807,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-11-using-spherical-symmetry"
       ],
+      "parentResultIds": [],
       "title": "Using Spherical Symmetry",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19550,6 +19872,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-12-laplacian-for-vector-fields"
       ],
+      "parentResultIds": [],
       "title": "Example about Laplacian for Vector Fields",
       "kind": "Example",
       "cardType": "statement",
@@ -19614,6 +19937,7 @@
       "sourceIds": [
         "formal-vector-differential-operators-example-2-12-laplacian-for-vector-fields"
       ],
+      "parentResultIds": [],
       "title": "Example about Laplacian for Vector Fields",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19678,6 +20002,7 @@
       "sourceIds": [
         "formal-orthogonal-curvilinear-coordinate-systems-example-3-1-comparison-between-spherical-and-clylindrical-coordinates"
       ],
+      "parentResultIds": [],
       "title": "Comparison between spherical and clylindrical coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -19742,6 +20067,7 @@
       "sourceIds": [
         "formal-orthogonal-curvilinear-coordinate-systems-example-3-2-gravitational-field"
       ],
+      "parentResultIds": [],
       "title": "Gravitational Field",
       "kind": "Example",
       "cardType": "statement",
@@ -19806,6 +20132,7 @@
       "sourceIds": [
         "formal-orthogonal-curvilinear-coordinate-systems-example-3-3-examples"
       ],
+      "parentResultIds": [],
       "title": "Example about Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -19851,6 +20178,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-example-4-1-moving-trihedral-curvature-and-torsion"
       ],
+      "parentResultIds": [],
       "title": "Example about Moving Trihedral, Curvature, and Torsion",
       "kind": "Example",
       "cardType": "statement",
@@ -19915,6 +20243,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-example-4-2-surfaces"
       ],
+      "parentResultIds": [],
       "title": "Example about Surfaces",
       "kind": "Example",
       "cardType": "statement",
@@ -19979,6 +20308,7 @@
       "sourceIds": [
         "formal-differential-geometry-of-curves-surfaces-and-volumes-example-4-4-sphere-parameterisation"
       ],
+      "parentResultIds": [],
       "title": "Sphere Parameterisation",
       "kind": "Example",
       "cardType": "statement",
@@ -20043,6 +20373,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-1-examples-of-line-integrals"
       ],
+      "parentResultIds": [],
       "title": "Examples of Line Integrals",
       "kind": "Example",
       "cardType": "statement",
@@ -20107,6 +20438,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-2-revisiting-example-5-1"
       ],
+      "parentResultIds": [],
       "title": "Revisiting example 5.1",
       "kind": "Example",
       "cardType": "statement",
@@ -20152,6 +20484,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-2-revisiting-example-5-1"
       ],
+      "parentResultIds": [],
       "title": "Revisiting example 5.1",
       "kind": "Example",
       "cardType": "counterexample",
@@ -20197,6 +20530,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-3-change-of-variables-and-the-jacobian"
       ],
+      "parentResultIds": [],
       "title": "Example about Change of Variables and the Jacobian",
       "kind": "Example",
       "cardType": "statement",
@@ -20261,6 +20595,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-4-change-of-variables-and-the-jacobian"
       ],
+      "parentResultIds": [],
       "title": "Example about Change of Variables and the Jacobian",
       "kind": "Example",
       "cardType": "statement",
@@ -20325,6 +20660,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-5-example-of-area-change-of-variables"
       ],
+      "parentResultIds": [],
       "title": "Example of Area Change of Variables",
       "kind": "Example",
       "cardType": "statement",
@@ -20389,6 +20725,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-6-example-volume-integral"
       ],
+      "parentResultIds": [],
       "title": "Example Volume Integral",
       "kind": "Example",
       "cardType": "statement",
@@ -20453,6 +20790,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-7-volume-of-a-sphere"
       ],
+      "parentResultIds": [],
       "title": "Volume of a Sphere",
       "kind": "Example",
       "cardType": "statement",
@@ -20517,6 +20855,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-8-change-of-variables"
       ],
+      "parentResultIds": [],
       "title": "Example about Change of Variables",
       "kind": "Example",
       "cardType": "statement",
@@ -20581,6 +20920,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-10-surface-area-of-shell"
       ],
+      "parentResultIds": [],
       "title": "Surface Area of Shell",
       "kind": "Example",
       "cardType": "statement",
@@ -20645,6 +20985,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-11-flux-through-a-sphere"
       ],
+      "parentResultIds": [],
       "title": "Flux Through a Sphere",
       "kind": "Example",
       "cardType": "statement",
@@ -20709,6 +21050,7 @@
       "sourceIds": [
         "formal-line-area-surface-and-volume-integrals-example-5-12-flux-through-an-infinite-plane"
       ],
+      "parentResultIds": [],
       "title": "Flux Through an Infinite Plane",
       "kind": "Example",
       "cardType": "statement",
@@ -20773,6 +21115,7 @@
       "sourceIds": [
         "formal-integral-theorems-example-6-1-area-of-an-ellipse"
       ],
+      "parentResultIds": [],
       "title": "Area of an ellipse",
       "kind": "Example",
       "cardType": "statement",
@@ -20837,6 +21180,7 @@
       "sourceIds": [
         "formal-integral-theorems-example-6-2-statement-and-proof"
       ],
+      "parentResultIds": [],
       "title": "Example about Statement and Proof",
       "kind": "Example",
       "cardType": "statement",
@@ -20901,6 +21245,7 @@
       "sourceIds": [
         "formal-integral-theorems-example-6-2-statement-and-proof"
       ],
+      "parentResultIds": [],
       "title": "Example about Statement and Proof",
       "kind": "Example",
       "cardType": "counterexample",
@@ -20965,6 +21310,7 @@
       "sourceIds": [
         "formal-integral-theorems-example-6-3-statement-and-proof"
       ],
+      "parentResultIds": [],
       "title": "Example about Statement and Proof",
       "kind": "Example",
       "cardType": "statement",
@@ -21029,6 +21375,7 @@
       "sourceIds": [
         "formal-integral-theorems-example-6-4-spherical-annulus"
       ],
+      "parentResultIds": [],
       "title": "Spherical Annulus",
       "kind": "Example",
       "cardType": "statement",
@@ -21093,6 +21440,7 @@
       "sourceIds": [
         "formal-integral-theorems-example-6-4-spherical-annulus"
       ],
+      "parentResultIds": [],
       "title": "Spherical Annulus",
       "kind": "Example",
       "cardType": "counterexample",
@@ -21157,6 +21505,7 @@
       "sourceIds": [
         "formal-integral-theorems-example-6-5-maxwell-s-equations"
       ],
+      "parentResultIds": [],
       "title": "Example about Maxwell's Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -21221,6 +21570,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-example-7-1-electrostatics"
       ],
+      "parentResultIds": [],
       "title": "Electrostatics",
       "kind": "Example",
       "cardType": "statement",
@@ -21266,6 +21616,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-example-7-2-examples-of-solving-poisson-s-and-laplace-s-equations"
       ],
+      "parentResultIds": [],
       "title": "Examples of Solving Poisson’s and Laplace’s Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -21330,6 +21681,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-example-7-2-examples-of-solving-poisson-s-and-laplace-s-equations"
       ],
+      "parentResultIds": [],
       "title": "Examples of Solving Poisson’s and Laplace’s Equations",
       "kind": "Example",
       "cardType": "counterexample",
@@ -21394,6 +21746,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-example-7-3-charged-ball"
       ],
+      "parentResultIds": [],
       "title": "Charged Ball",
       "kind": "Example",
       "cardType": "statement",
@@ -21439,6 +21792,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-example-7-4-asymmetric-spheres"
       ],
+      "parentResultIds": [],
       "title": "Asymmetric Spheres",
       "kind": "Example",
       "cardType": "statement",
@@ -21484,6 +21838,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-example-7-4-asymmetric-spheres"
       ],
+      "parentResultIds": [],
       "title": "Asymmetric Spheres",
       "kind": "Example",
       "cardType": "counterexample",
@@ -21529,6 +21884,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-example-7-5-gravitational-cavity"
       ],
+      "parentResultIds": [],
       "title": "Gravitational Cavity",
       "kind": "Example",
       "cardType": "statement",
@@ -21593,6 +21949,7 @@
       "sourceIds": [
         "formal-laplace-s-and-poisson-s-equations-example-7-5-gravitational-cavity"
       ],
+      "parentResultIds": [],
       "title": "Gravitational Cavity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -21657,6 +22014,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-example-8-1-examples-of-rank-0-to-2-tensors"
       ],
+      "parentResultIds": [],
       "title": "Examples of rank 0 to 2 tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -21721,6 +22079,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-example-8-2-conductivity-tensor"
       ],
+      "parentResultIds": [],
       "title": "Conductivity Tensor",
       "kind": "Example",
       "cardType": "statement",
@@ -21785,6 +22144,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-example-8-2-conductivity-tensor"
       ],
+      "parentResultIds": [],
       "title": "Conductivity Tensor",
       "kind": "Example",
       "cardType": "counterexample",
@@ -21849,6 +22209,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-example-8-3-examples-of-inner-products"
       ],
+      "parentResultIds": [],
       "title": "Examples of Inner Products",
       "kind": "Example",
       "cardType": "statement",
@@ -21901,6 +22262,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-example-8-3-examples-of-inner-products"
       ],
+      "parentResultIds": [],
       "title": "Examples of Inner Products",
       "kind": "Example",
       "cardType": "counterexample",
@@ -21953,6 +22315,7 @@
       "sourceIds": [
         "formal-cartesian-tensors-example-8-4-decomposition-of-2nd-rank-tensors"
       ],
+      "parentResultIds": [],
       "title": "Example about Decomposition of 2nd Rank Tensors",
       "kind": "Example",
       "cardType": "statement",
@@ -22017,6 +22380,7 @@
       "sourceIds": [
         "method-vector-calculus-90"
       ],
+      "parentResultIds": [],
       "title": "Gauss's Flux Method",
       "kind": "Method",
       "cardType": "statement",
@@ -22081,6 +22445,7 @@
       "sourceIds": [
         "method-vector-calculus-98"
       ],
+      "parentResultIds": [],
       "title": "Gravitation",
       "kind": "Method",
       "cardType": "statement",
@@ -22126,6 +22491,7 @@
       "sourceIds": [
         "method-vector-calculus-99"
       ],
+      "parentResultIds": [],
       "title": "The Integral Solution of Poisson's Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -22190,6 +22556,7 @@
       "sourceIds": [
         "method-vector-calculus-100"
       ],
+      "parentResultIds": [],
       "title": "Harmonic Functions and The Maximum Principle",
       "kind": "Method",
       "cardType": "statement",
@@ -22254,6 +22621,7 @@
       "sourceIds": [
         "method-vector-calculus-101"
       ],
+      "parentResultIds": [],
       "title": "Harmonic Functions",
       "kind": "Method",
       "cardType": "statement",
@@ -22318,6 +22686,7 @@
       "sourceIds": [
         "method-vector-calculus-the-chain-rule-5"
       ],
+      "parentResultIds": [],
       "title": "How to use The Chain Rule",
       "kind": "Method",
       "cardType": "statement",
@@ -22380,6 +22749,7 @@
       "sourceIds": [
         "method-vector-calculus-laplacian-for-vector-fields-14"
       ],
+      "parentResultIds": [],
       "title": "How to use Laplacian for Vector Fields",
       "kind": "Method",
       "cardType": "statement",
@@ -22444,6 +22814,7 @@
       "sourceIds": [
         "method-vector-calculus-irrotational-and-conservative-vector-fields-15"
       ],
+      "parentResultIds": [],
       "title": "How to use Irrotational and Conservative Vector Fields",
       "kind": "Method",
       "cardType": "statement",
@@ -22508,6 +22879,7 @@
       "sourceIds": [
         "method-vector-calculus-solenoidal-or-incompressible-vector-fields-16"
       ],
+      "parentResultIds": [],
       "title": "How to use Solenoidal or Incompressible Vector Fields",
       "kind": "Method",
       "cardType": "statement",
@@ -22572,6 +22944,7 @@
       "sourceIds": [
         "method-vector-calculus-cylindrical-polar-coordinates-18"
       ],
+      "parentResultIds": [],
       "title": "How to use Cylindrical Polar Coordinates",
       "kind": "Method",
       "cardType": "statement",
@@ -22636,6 +23009,7 @@
       "sourceIds": [
         "method-vector-calculus-spherical-polar-coordinates-19"
       ],
+      "parentResultIds": [],
       "title": "How to use Spherical Polar Coordinates",
       "kind": "Method",
       "cardType": "statement",
@@ -22700,6 +23074,7 @@
       "sourceIds": [
         "method-vector-calculus-vector-differential-operators-in-curvilinear-systems-20"
       ],
+      "parentResultIds": [],
       "title": "How to use Vector Differential Operators in Curvilinear Systems",
       "kind": "Method",
       "cardType": "statement",
@@ -22764,6 +23139,7 @@
       "sourceIds": [
         "method-vector-calculus-cylindrical-polar-coordinates-22"
       ],
+      "parentResultIds": [],
       "title": "How to use Cylindrical Polar Coordinates",
       "kind": "Method",
       "cardType": "statement",
@@ -22828,6 +23204,7 @@
       "sourceIds": [
         "method-vector-calculus-spherical-polar-coordinates-23"
       ],
+      "parentResultIds": [],
       "title": "How to use Spherical Polar Coordinates",
       "kind": "Method",
       "cardType": "statement",
@@ -22892,6 +23269,7 @@
       "sourceIds": [
         "method-vector-calculus-frenet-serret-equations-26"
       ],
+      "parentResultIds": [],
       "title": "How to use Frenet-Serret Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -22956,6 +23334,7 @@
       "sourceIds": [
         "method-vector-calculus-poisson-s-equation-and-boundary-conditions-45"
       ],
+      "parentResultIds": [],
       "title": "How to use Poisson's Equation and Boundary Conditions",
       "kind": "Method",
       "cardType": "statement",
@@ -23020,6 +23399,7 @@
       "sourceIds": [
         "method-vector-calculus-superposition-of-solutions-47"
       ],
+      "parentResultIds": [],
       "title": "How to use Superposition of Solutions",
       "kind": "Method",
       "cardType": "statement",
@@ -23084,6 +23464,7 @@
       "sourceIds": [
         "method-vector-calculus-uniqueness-of-solutions-49"
       ],
+      "parentResultIds": [],
       "title": "How to use Uniqueness of Solutions",
       "kind": "Method",
       "cardType": "statement",
@@ -23148,6 +23529,7 @@
       "sourceIds": [
         "method-vector-calculus-vector-differential-operators-75"
       ],
+      "parentResultIds": [],
       "title": "How to use Vector Differential Operators",
       "kind": "Method",
       "cardType": "statement",
@@ -23212,6 +23594,7 @@
       "sourceIds": [
         "method-vector-calculus-example-about-modulus-of-a-vector-field-83"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Modulus of a Vector Field",
       "kind": "Method",
       "cardType": "statement",
@@ -23276,6 +23659,7 @@
       "sourceIds": [
         "method-vector-calculus-example-about-laplacian-for-scalar-fields-84"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Laplacian for Scalar Fields",
       "kind": "Method",
       "cardType": "statement",
@@ -23340,6 +23724,7 @@
       "sourceIds": [
         "method-vector-calculus-example-about-laplacian-for-vector-fields-86"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Laplacian for Vector Fields",
       "kind": "Method",
       "cardType": "statement",
@@ -23404,6 +23789,7 @@
       "sourceIds": [
         "method-vector-calculus-comparison-between-spherical-and-clylindrical-coordinates-87"
       ],
+      "parentResultIds": [],
       "title": "How to use Comparison between spherical and clylindrical coordinates",
       "kind": "Method",
       "cardType": "statement",
@@ -23468,6 +23854,7 @@
       "sourceIds": [
         "method-vector-calculus-gravitational-field-88"
       ],
+      "parentResultIds": [],
       "title": "How to use Gravitational Field",
       "kind": "Method",
       "cardType": "statement",
@@ -23532,6 +23919,7 @@
       "sourceIds": [
         "method-vector-calculus-example-about-maxwell-s-equations-108"
       ],
+      "parentResultIds": [],
       "title": "How to use Example about Maxwell's Equations",
       "kind": "Method",
       "cardType": "statement",
@@ -23596,6 +23984,7 @@
       "sourceIds": [
         "method-vector-calculus-examples-of-solving-poisson-s-and-laplace-s-equations-110"
       ],
+      "parentResultIds": [],
       "title": "How to use Examples of Solving Poisson’s and Laplace’s Equations",
       "kind": "Method",
       "cardType": "statement",

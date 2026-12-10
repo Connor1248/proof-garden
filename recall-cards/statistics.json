@@ -9,6 +9,7 @@
       "sourceIds": [
         "note-estimation-definition-1-bias-and-mean-squared-error"
       ],
+      "parentResultIds": [],
       "title": "Definition about Bias and mean squared error",
       "kind": "Definition",
       "cardType": "statement",
@@ -70,6 +71,7 @@
       "sourceIds": [
         "note-estimation-definition-3-bias-and-mean-squared-error"
       ],
+      "parentResultIds": [],
       "title": "Definition about Bias and mean squared error",
       "kind": "Definition",
       "cardType": "statement",
@@ -131,6 +133,7 @@
       "sourceIds": [
         "note-estimation-definition-5-bias-and-mean-squared-error"
       ],
+      "parentResultIds": [],
       "title": "Definition about Bias and mean squared error",
       "kind": "Definition",
       "cardType": "statement",
@@ -192,6 +195,7 @@
       "sourceIds": [
         "note-estimation-proposition-6-bias-variance-decomposition"
       ],
+      "parentResultIds": [],
       "title": "Bias-variance decomposition",
       "kind": "Proposition",
       "cardType": "statement",
@@ -254,6 +258,7 @@
       "sourceIds": [
         "note-estimation-proposition-6-bias-variance-decomposition"
       ],
+      "parentResultIds": [],
       "title": "Bias-variance decomposition",
       "kind": "Proposition",
       "cardType": "proof",
@@ -317,6 +322,7 @@
       "sourceIds": [
         "note-estimation-remark-8-bias-and-mean-squared-error"
       ],
+      "parentResultIds": [],
       "title": "Remark about Bias and mean squared error",
       "kind": "Remark",
       "cardType": "statement",
@@ -379,6 +385,7 @@
       "sourceIds": [
         "note-estimation-definition-10-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Definition about Sufficiency",
       "kind": "Definition",
       "cardType": "statement",
@@ -440,6 +447,7 @@
       "sourceIds": [
         "note-estimation-remark-11-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Remark about Sufficiency",
       "kind": "Remark",
       "cardType": "statement",
@@ -502,6 +510,7 @@
       "sourceIds": [
         "note-estimation-theorem-13-factorisation-criterion"
       ],
+      "parentResultIds": [],
       "title": "Factorisation criterion",
       "kind": "Theorem",
       "cardType": "statement",
@@ -564,6 +573,7 @@
       "sourceIds": [
         "note-estimation-theorem-13-factorisation-criterion"
       ],
+      "parentResultIds": [],
       "title": "Factorisation criterion",
       "kind": "Theorem",
       "cardType": "proof",
@@ -627,6 +637,7 @@
       "sourceIds": [
         "note-estimation-definition-16-minimal-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Definition about Minimal sufficiency",
       "kind": "Definition",
       "cardType": "statement",
@@ -688,6 +699,7 @@
       "sourceIds": [
         "note-estimation-remark-17-minimal-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Remark about Minimal sufficiency",
       "kind": "Remark",
       "cardType": "statement",
@@ -750,6 +762,7 @@
       "sourceIds": [
         "note-estimation-theorem-18-minimal-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Minimal sufficiency",
       "kind": "Theorem",
       "cardType": "statement",
@@ -812,6 +825,7 @@
       "sourceIds": [
         "note-estimation-theorem-18-minimal-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Minimal sufficiency",
       "kind": "Theorem",
       "cardType": "proof",
@@ -875,6 +889,7 @@
       "sourceIds": [
         "note-estimation-remark-19-minimal-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Remark about Minimal sufficiency",
       "kind": "Remark",
       "cardType": "statement",
@@ -937,6 +952,7 @@
       "sourceIds": [
         "note-estimation-theorem-21-rao-blackwell-theorem"
       ],
+      "parentResultIds": [],
       "title": "Rao-Blackwell theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -999,6 +1015,7 @@
       "sourceIds": [
         "note-estimation-theorem-21-rao-blackwell-theorem"
       ],
+      "parentResultIds": [],
       "title": "Rao-Blackwell theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1062,6 +1079,7 @@
       "sourceIds": [
         "note-estimation-remark-22-rao-blackwell-theorem"
       ],
+      "parentResultIds": [],
       "title": "Remark about Rao-Blackwell theorem",
       "kind": "Remark",
       "cardType": "statement",
@@ -1124,6 +1142,7 @@
       "sourceIds": [
         "note-estimation-definition-25-maximum-likelihood-estimation"
       ],
+      "parentResultIds": [],
       "title": "Definition about Maximum likelihood estimation",
       "kind": "Definition",
       "cardType": "statement",
@@ -1185,6 +1204,7 @@
       "sourceIds": [
         "note-estimation-definition-28-confidence-interval"
       ],
+      "parentResultIds": [],
       "title": "Definition about Confidence interval",
       "kind": "Definition",
       "cardType": "statement",
@@ -1246,6 +1266,7 @@
       "sourceIds": [
         "note-estimation-proposition-29-frequentist-interpretation"
       ],
+      "parentResultIds": [],
       "title": "Frequentist interpretation",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1308,6 +1329,7 @@
       "sourceIds": [
         "note-estimation-proposition-29-frequentist-interpretation"
       ],
+      "parentResultIds": [],
       "title": "Frequentist interpretation",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1371,6 +1393,7 @@
       "sourceIds": [
         "note-estimation-remark-30-confidence-interval"
       ],
+      "parentResultIds": [],
       "title": "Remark about Confidence interval",
       "kind": "Remark",
       "cardType": "statement",
@@ -1433,6 +1456,7 @@
       "sourceIds": [
         "note-estimation-proposition-32-confidence-interval"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Confidence interval",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1495,6 +1519,7 @@
       "sourceIds": [
         "note-estimation-proposition-32-confidence-interval"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Confidence interval",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1558,6 +1583,7 @@
       "sourceIds": [
         "note-estimation-remark-33-confidence-interval"
       ],
+      "parentResultIds": [],
       "title": "Remark about Confidence interval",
       "kind": "Remark",
       "cardType": "statement",
@@ -1620,6 +1646,7 @@
       "sourceIds": [
         "note-bayesian-estimation-definition-37-prior-and-posterior-distributions"
       ],
+      "parentResultIds": [],
       "title": "Definition about Prior and posterior distributions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1683,6 +1710,7 @@
       "sourceIds": [
         "note-bayesian-estimation-definition-40-credible-intervals"
       ],
+      "parentResultIds": [],
       "title": "Definition about Credible intervals",
       "kind": "Definition",
       "cardType": "statement",
@@ -1746,6 +1774,7 @@
       "sourceIds": [
         "note-bayesian-estimation-definition-43-credible-intervals"
       ],
+      "parentResultIds": [],
       "title": "Definition about Credible intervals",
       "kind": "Definition",
       "cardType": "statement",
@@ -1809,6 +1838,7 @@
       "sourceIds": [
         "note-bayesian-estimation-exercise-45-credible-intervals"
       ],
+      "parentResultIds": [],
       "title": "Exercise about Credible intervals",
       "kind": "Exercise",
       "cardType": "statement",
@@ -1873,6 +1903,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-48-simple-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Definition about Simple hypothesis",
       "kind": "Definition",
       "cardType": "statement",
@@ -1936,6 +1967,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-50-simple-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Definition about Simple hypothesis",
       "kind": "Definition",
       "cardType": "statement",
@@ -1999,6 +2031,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-51-simple-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Definition about Simple hypothesis",
       "kind": "Definition",
       "cardType": "statement",
@@ -2062,6 +2095,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-52-errors"
       ],
+      "parentResultIds": [],
       "title": "Errors",
       "kind": "Definition",
       "cardType": "statement",
@@ -2125,6 +2159,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-53-simple-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Definition about Simple hypothesis",
       "kind": "Definition",
       "cardType": "statement",
@@ -2188,6 +2223,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-54-simple-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Definition about Simple hypothesis",
       "kind": "Definition",
       "cardType": "statement",
@@ -2251,6 +2287,7 @@
       "sourceIds": [
         "note-testing-hypothesis-lemma-55-neyman-pearson-lemma"
       ],
+      "parentResultIds": [],
       "title": "Neyman-Pearson Lemma",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2315,6 +2352,7 @@
       "sourceIds": [
         "note-testing-hypothesis-lemma-55-neyman-pearson-lemma"
       ],
+      "parentResultIds": [],
       "title": "Neyman-Pearson Lemma",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2380,6 +2418,7 @@
       "sourceIds": [
         "note-testing-hypothesis-remark-56-simple-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Remark about Simple hypothesis",
       "kind": "Remark",
       "cardType": "statement",
@@ -2444,6 +2483,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-58-p-value"
       ],
+      "parentResultIds": [],
       "title": "Definition about p-value",
       "kind": "Definition",
       "cardType": "statement",
@@ -2507,6 +2547,7 @@
       "sourceIds": [
         "note-testing-hypothesis-proposition-59-p-value"
       ],
+      "parentResultIds": [],
       "title": "Proposition about p-value",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2571,6 +2612,7 @@
       "sourceIds": [
         "note-testing-hypothesis-proposition-59-p-value"
       ],
+      "parentResultIds": [],
       "title": "Proposition about p-value",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2636,6 +2678,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-60-composite-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Definition about Composite hypothesis",
       "kind": "Definition",
       "cardType": "statement",
@@ -2699,6 +2742,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-61-composite-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Definition about Composite hypothesis",
       "kind": "Definition",
       "cardType": "statement",
@@ -2762,6 +2806,7 @@
       "sourceIds": [
         "note-testing-hypothesis-claim-63-composite-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Claim about Composite hypothesis",
       "kind": "Claim",
       "cardType": "statement",
@@ -2826,6 +2871,7 @@
       "sourceIds": [
         "note-testing-hypothesis-claim-63-composite-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Claim about Composite hypothesis",
       "kind": "Claim",
       "cardType": "proof",
@@ -2891,6 +2937,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-64-composite-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Definition about Composite hypothesis",
       "kind": "Definition",
       "cardType": "statement",
@@ -2954,6 +3001,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-66-composite-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Definition about Composite hypothesis",
       "kind": "Definition",
       "cardType": "statement",
@@ -3017,6 +3065,7 @@
       "sourceIds": [
         "note-testing-hypothesis-theorem-68-wilk-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Wilk’s theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3081,6 +3130,7 @@
       "sourceIds": [
         "note-testing-hypothesis-theorem-68-wilk-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Wilk’s theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3146,6 +3196,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-70-pearson-s-2-statistics"
       ],
+      "parentResultIds": [],
       "title": "Pearson’s χ2 statistics",
       "kind": "Definition",
       "cardType": "statement",
@@ -3209,6 +3260,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-72-independence"
       ],
+      "parentResultIds": [],
       "title": "Definition about Independence",
       "kind": "Definition",
       "cardType": "statement",
@@ -3272,6 +3324,7 @@
       "sourceIds": [
         "note-testing-hypothesis-definition-74-tests-of-homogeneity"
       ],
+      "parentResultIds": [],
       "title": "Definition about Tests of homogeneity",
       "kind": "Definition",
       "cardType": "statement",
@@ -3335,6 +3388,7 @@
       "sourceIds": [
         "note-testing-hypothesis-theorem-75-tests-of-homogeneity"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Tests of homogeneity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3399,6 +3453,7 @@
       "sourceIds": [
         "note-testing-hypothesis-theorem-75-tests-of-homogeneity"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Tests of homogeneity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3464,6 +3519,7 @@
       "sourceIds": [
         "note-multivariate-normals-definition-78-definitions"
       ],
+      "parentResultIds": [],
       "title": "Definition about Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -3527,6 +3583,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-79-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Definitions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3591,6 +3648,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-79-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Definitions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3656,6 +3714,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-80-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Definitions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3720,6 +3779,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-80-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Definitions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3785,6 +3845,7 @@
       "sourceIds": [
         "note-multivariate-normals-definition-81-orthogonal-projection"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal projection",
       "kind": "Definition",
       "cardType": "statement",
@@ -3848,6 +3909,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-82-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Definitions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3912,6 +3974,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-82-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Definitions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3977,6 +4040,9 @@
       "sourceIds": [
         "note-multivariate-normals-corollary-83-definitions"
       ],
+      "parentResultIds": [
+        "note-multivariate-normals-proposition-82-definitions"
+      ],
       "title": "Corollary about Definitions",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4040,6 +4106,9 @@
       "sourceId": "note-multivariate-normals-corollary-83-definitions",
       "sourceIds": [
         "note-multivariate-normals-corollary-83-definitions"
+      ],
+      "parentResultIds": [
+        "note-multivariate-normals-proposition-82-definitions"
       ],
       "title": "Corollary about Definitions",
       "kind": "Corollary",
@@ -4106,6 +4175,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-84-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Definitions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4170,6 +4240,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-84-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Definitions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4235,6 +4306,7 @@
       "sourceIds": [
         "note-multivariate-normals-theorem-85-definitions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Definitions",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4299,6 +4371,7 @@
       "sourceIds": [
         "note-multivariate-normals-theorem-85-definitions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Definitions",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4364,6 +4437,7 @@
       "sourceIds": [
         "note-multivariate-normals-theorem-87-definitions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Definitions",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4428,6 +4502,7 @@
       "sourceIds": [
         "note-multivariate-normals-theorem-87-definitions"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Definitions",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4493,6 +4568,7 @@
       "sourceIds": [
         "note-multivariate-normals-remark-89-the-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Remark about The linear model",
       "kind": "Remark",
       "cardType": "statement",
@@ -4557,6 +4633,7 @@
       "sourceIds": [
         "note-multivariate-normals-definition-90-least-squared-estimation"
       ],
+      "parentResultIds": [],
       "title": "Least squared estimation",
       "kind": "Definition",
       "cardType": "statement",
@@ -4620,6 +4697,7 @@
       "sourceIds": [
         "note-multivariate-normals-theorem-91-gauss-markov"
       ],
+      "parentResultIds": [],
       "title": "Gauss-Markov",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4684,6 +4762,7 @@
       "sourceIds": [
         "note-multivariate-normals-theorem-91-gauss-markov"
       ],
+      "parentResultIds": [],
       "title": "Gauss-Markov",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4749,6 +4828,7 @@
       "sourceIds": [
         "note-multivariate-normals-remark-92-the-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Remark about The linear model",
       "kind": "Remark",
       "cardType": "statement",
@@ -4813,6 +4893,7 @@
       "sourceIds": [
         "note-multivariate-normals-definition-93-the-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Definition about The linear model",
       "kind": "Definition",
       "cardType": "statement",
@@ -4876,6 +4957,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-94-the-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The linear model",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4940,6 +5022,7 @@
       "sourceIds": [
         "note-multivariate-normals-proposition-94-the-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The linear model",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5005,6 +5088,7 @@
       "sourceIds": [
         "note-multivariate-normals-theorem-95-normal-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Normal linear model",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5069,6 +5153,7 @@
       "sourceIds": [
         "note-multivariate-normals-theorem-95-normal-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Normal linear model",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5134,6 +5219,7 @@
       "sourceIds": [
         "note-multivariate-normals-definition-96-student-t-distribution"
       ],
+      "parentResultIds": [],
       "title": "Student t-distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -5197,6 +5283,7 @@
       "sourceIds": [
         "note-multivariate-normals-definition-97-f-distribution"
       ],
+      "parentResultIds": [],
       "title": "F-distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -5260,6 +5347,7 @@
       "sourceIds": [
         "note-multivariate-normals-remark-98-normal-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Remark about Normal linear model",
       "kind": "Remark",
       "cardType": "statement",
@@ -5324,6 +5412,7 @@
       "sourceIds": [
         "note-multivariate-normals-remark-100-normal-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Remark about Normal linear model",
       "kind": "Remark",
       "cardType": "statement",
@@ -5388,6 +5477,7 @@
       "sourceIds": [
         "note-multivariate-normals-remark-103-the-f-test"
       ],
+      "parentResultIds": [],
       "title": "Remark about The F-test",
       "kind": "Remark",
       "cardType": "statement",
@@ -5452,6 +5542,7 @@
       "sourceIds": [
         "note-multivariate-normals-lemma-104-the-f-test"
       ],
+      "parentResultIds": [],
       "title": "Lemma about The F-test",
       "kind": "Lemma",
       "cardType": "statement",
@@ -5516,6 +5607,7 @@
       "sourceIds": [
         "note-multivariate-normals-lemma-104-the-f-test"
       ],
+      "parentResultIds": [],
       "title": "Lemma about The F-test",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5581,6 +5673,7 @@
       "sourceIds": [
         "note-multivariate-normals-remark-106-linear-models-with-orthogonal-predictors"
       ],
+      "parentResultIds": [],
       "title": "Remark about Linear models with orthogonal predictors",
       "kind": "Remark",
       "cardType": "statement",
@@ -5645,6 +5738,7 @@
       "sourceIds": [
         "note-multivariate-normals-remark-107-anova-test-analysis-of-variance"
       ],
+      "parentResultIds": [],
       "title": "Remark about ANOVA test (analysis of variance)",
       "kind": "Remark",
       "cardType": "statement",
@@ -5709,6 +5803,7 @@
       "sourceIds": [
         "note-multivariate-normals-lemma-110-permutation-tests-non-examinable"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Permutation tests (non-examinable)",
       "kind": "Lemma",
       "cardType": "statement",
@@ -5773,6 +5868,7 @@
       "sourceIds": [
         "note-multivariate-normals-lemma-110-permutation-tests-non-examinable"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Permutation tests (non-examinable)",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5838,6 +5934,9 @@
       "sourceIds": [
         "note-multivariate-normals-corollary-111-permutation-tests-non-examinable"
       ],
+      "parentResultIds": [
+        "note-multivariate-normals-lemma-110-permutation-tests-non-examinable"
+      ],
       "title": "Corollary about Permutation tests (non-examinable)",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5901,6 +6000,9 @@
       "sourceId": "note-multivariate-normals-corollary-111-permutation-tests-non-examinable",
       "sourceIds": [
         "note-multivariate-normals-corollary-111-permutation-tests-non-examinable"
+      ],
+      "parentResultIds": [
+        "note-multivariate-normals-lemma-110-permutation-tests-non-examinable"
       ],
       "title": "Corollary about Permutation tests (non-examinable)",
       "kind": "Corollary",
@@ -5967,6 +6069,7 @@
       "sourceIds": [
         "note-estimation-example-2-bias-and-mean-squared-error"
       ],
+      "parentResultIds": [],
       "title": "Example about Bias and mean squared error",
       "kind": "Example",
       "cardType": "statement",
@@ -6029,6 +6132,7 @@
       "sourceIds": [
         "note-estimation-example-4-bias-and-mean-squared-error"
       ],
+      "parentResultIds": [],
       "title": "Example about Bias and mean squared error",
       "kind": "Example",
       "cardType": "statement",
@@ -6091,6 +6195,7 @@
       "sourceIds": [
         "note-estimation-example-7-bias-and-mean-squared-error"
       ],
+      "parentResultIds": [],
       "title": "Example about Bias and mean squared error",
       "kind": "Example",
       "cardType": "statement",
@@ -6153,6 +6258,7 @@
       "sourceIds": [
         "note-estimation-example-9-pathological-example"
       ],
+      "parentResultIds": [],
       "title": "Pathological example",
       "kind": "Example",
       "cardType": "statement",
@@ -6215,6 +6321,7 @@
       "sourceIds": [
         "note-estimation-example-9-pathological-example"
       ],
+      "parentResultIds": [],
       "title": "Pathological example",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6277,6 +6384,7 @@
       "sourceIds": [
         "note-estimation-example-12-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Example about Sufficiency",
       "kind": "Example",
       "cardType": "statement",
@@ -6339,6 +6447,7 @@
       "sourceIds": [
         "note-estimation-example-14-minimal-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Example about Minimal sufficiency",
       "kind": "Example",
       "cardType": "statement",
@@ -6401,6 +6510,7 @@
       "sourceIds": [
         "note-estimation-example-15-minimal-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Example about Minimal sufficiency",
       "kind": "Example",
       "cardType": "statement",
@@ -6463,6 +6573,7 @@
       "sourceIds": [
         "note-estimation-example-20-minimal-sufficiency"
       ],
+      "parentResultIds": [],
       "title": "Example about Minimal sufficiency",
       "kind": "Example",
       "cardType": "statement",
@@ -6525,6 +6636,7 @@
       "sourceIds": [
         "note-estimation-example-2-1-rao-blackwell-theorem"
       ],
+      "parentResultIds": [],
       "title": "Example about Rao-Blackwell theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -6587,6 +6699,7 @@
       "sourceIds": [
         "note-estimation-example-2-2-maximum-likelihood-estimation"
       ],
+      "parentResultIds": [],
       "title": "Example about Maximum likelihood estimation",
       "kind": "Example",
       "cardType": "statement",
@@ -6649,6 +6762,7 @@
       "sourceIds": [
         "note-estimation-example-2-3-maximum-likelihood-estimation"
       ],
+      "parentResultIds": [],
       "title": "Example about Maximum likelihood estimation",
       "kind": "Example",
       "cardType": "statement",
@@ -6711,6 +6825,7 @@
       "sourceIds": [
         "note-estimation-example-2-4-maximum-likelihood-estimation"
       ],
+      "parentResultIds": [],
       "title": "Example about Maximum likelihood estimation",
       "kind": "Example",
       "cardType": "statement",
@@ -6773,6 +6888,7 @@
       "sourceIds": [
         "note-estimation-example-2-5-confidence-interval"
       ],
+      "parentResultIds": [],
       "title": "Example about Confidence interval",
       "kind": "Example",
       "cardType": "statement",
@@ -6835,6 +6951,7 @@
       "sourceIds": [
         "note-estimation-example-2-6-confidence-interval"
       ],
+      "parentResultIds": [],
       "title": "Example about Confidence interval",
       "kind": "Example",
       "cardType": "statement",
@@ -6897,6 +7014,7 @@
       "sourceIds": [
         "note-estimation-example-2-7-confidence-interval"
       ],
+      "parentResultIds": [],
       "title": "Example about Confidence interval",
       "kind": "Example",
       "cardType": "statement",
@@ -6959,6 +7077,7 @@
       "sourceIds": [
         "note-estimation-example-36-interpreting-confidence-intervals"
       ],
+      "parentResultIds": [],
       "title": "Interpreting confidence intervals",
       "kind": "Example",
       "cardType": "statement",
@@ -7021,6 +7140,7 @@
       "sourceIds": [
         "note-bayesian-estimation-example-3-1-prior-choice-is-clear"
       ],
+      "parentResultIds": [],
       "title": "Prior choice is clear",
       "kind": "Example",
       "cardType": "statement",
@@ -7085,6 +7205,7 @@
       "sourceIds": [
         "note-bayesian-estimation-example-3-2-prior-and-posterior-distributions"
       ],
+      "parentResultIds": [],
       "title": "Example about Prior and posterior distributions",
       "kind": "Example",
       "cardType": "statement",
@@ -7149,6 +7270,7 @@
       "sourceIds": [
         "note-bayesian-estimation-example-3-3-quadratic-loss"
       ],
+      "parentResultIds": [],
       "title": "Quadratic loss",
       "kind": "Example",
       "cardType": "statement",
@@ -7213,6 +7335,7 @@
       "sourceIds": [
         "note-bayesian-estimation-example-3-4-absolute-error-loss"
       ],
+      "parentResultIds": [],
       "title": "Absolute error loss",
       "kind": "Example",
       "cardType": "statement",
@@ -7277,6 +7400,7 @@
       "sourceIds": [
         "note-bayesian-estimation-example-3-5-credible-intervals"
       ],
+      "parentResultIds": [],
       "title": "Example about Credible intervals",
       "kind": "Example",
       "cardType": "statement",
@@ -7341,6 +7465,7 @@
       "sourceIds": [
         "note-bayesian-estimation-example-3-6-credible-intervals"
       ],
+      "parentResultIds": [],
       "title": "Example about Credible intervals",
       "kind": "Example",
       "cardType": "statement",
@@ -7405,6 +7530,7 @@
       "sourceIds": [
         "note-bayesian-estimation-example-47-sequential-analysis"
       ],
+      "parentResultIds": [],
       "title": "Sequential analysis",
       "kind": "Example",
       "cardType": "statement",
@@ -7469,6 +7595,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-49-simple-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Example about Simple hypothesis",
       "kind": "Example",
       "cardType": "statement",
@@ -7533,6 +7660,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-57-simple-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Example about Simple hypothesis",
       "kind": "Example",
       "cardType": "statement",
@@ -7597,6 +7725,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-62-composite-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Example about Composite hypothesis",
       "kind": "Example",
       "cardType": "statement",
@@ -7661,6 +7790,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-65-two-sided-test-for-normal-location"
       ],
+      "parentResultIds": [],
       "title": "Two sided test for normal location",
       "kind": "Example",
       "cardType": "statement",
@@ -7725,6 +7855,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-67-composite-hypothesis"
       ],
+      "parentResultIds": [],
       "title": "Example about Composite hypothesis",
       "kind": "Example",
       "cardType": "statement",
@@ -7789,6 +7920,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-69-goodness-of-fit-test-for-simple-null"
       ],
+      "parentResultIds": [],
       "title": "Example about Goodness-of-fit test for simple null",
       "kind": "Example",
       "cardType": "statement",
@@ -7853,6 +7985,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-71-goodness-of-fit-test-for-composite-null"
       ],
+      "parentResultIds": [],
       "title": "Example about Goodness-of-fit test for composite null",
       "kind": "Example",
       "cardType": "statement",
@@ -7917,6 +8050,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-73-clinical-trial"
       ],
+      "parentResultIds": [],
       "title": "Clinical trial",
       "kind": "Example",
       "cardType": "statement",
@@ -7981,6 +8115,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-76-tests-of-homogeneity"
       ],
+      "parentResultIds": [],
       "title": "Example about Tests of homogeneity",
       "kind": "Example",
       "cardType": "statement",
@@ -8045,6 +8180,7 @@
       "sourceIds": [
         "note-testing-hypothesis-example-77-tests-of-homogeneity"
       ],
+      "parentResultIds": [],
       "title": "Example about Tests of homogeneity",
       "kind": "Example",
       "cardType": "statement",
@@ -8109,6 +8245,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-86-application-of-mvn"
       ],
+      "parentResultIds": [],
       "title": "Application of MVN",
       "kind": "Example",
       "cardType": "statement",
@@ -8173,6 +8310,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-88-the-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Example about The linear model",
       "kind": "Example",
       "cardType": "statement",
@@ -8237,6 +8375,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-99-normal-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Example about Normal linear model",
       "kind": "Example",
       "cardType": "statement",
@@ -8301,6 +8440,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-99-normal-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Example about Normal linear model",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8365,6 +8505,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-101-normal-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Example about Normal linear model",
       "kind": "Example",
       "cardType": "statement",
@@ -8429,6 +8570,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-101-normal-linear-model"
       ],
+      "parentResultIds": [],
       "title": "Example about Normal linear model",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8493,6 +8635,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-102-car-insurance"
       ],
+      "parentResultIds": [],
       "title": "Car insurance",
       "kind": "Example",
       "cardType": "statement",
@@ -8557,6 +8700,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-105-linear-models-with-orthogonal-predictors"
       ],
+      "parentResultIds": [],
       "title": "Example about Linear models with orthogonal predictors",
       "kind": "Example",
       "cardType": "statement",
@@ -8621,6 +8765,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-105-linear-models-with-orthogonal-predictors"
       ],
+      "parentResultIds": [],
       "title": "Example about Linear models with orthogonal predictors",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8685,6 +8830,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-108-simple-linear-regression"
       ],
+      "parentResultIds": [],
       "title": "Simple linear regression",
       "kind": "Example",
       "cardType": "statement",
@@ -8749,6 +8895,7 @@
       "sourceIds": [
         "note-multivariate-normals-example-109-two-sample-testing"
       ],
+      "parentResultIds": [],
       "title": "Two-sample testing",
       "kind": "Example",
       "cardType": "statement",
@@ -8813,6 +8960,7 @@
       "sourceIds": [
         "section-estimation-estimation-1"
       ],
+      "parentResultIds": [],
       "title": "Estimation",
       "kind": "Example",
       "cardType": "statement",
@@ -8875,6 +9023,7 @@
       "sourceIds": [
         "section-bayesian-estimation-bayesian-estimation-8"
       ],
+      "parentResultIds": [],
       "title": "Bayesian estimation",
       "kind": "Example",
       "cardType": "statement",
@@ -8939,6 +9088,7 @@
       "sourceIds": [
         "section-testing-hypothesis-testing-hypothesis-11"
       ],
+      "parentResultIds": [],
       "title": "Testing hypothesis",
       "kind": "Example",
       "cardType": "statement",
@@ -9003,6 +9153,7 @@
       "sourceIds": [
         "section-testing-hypothesis-testing-hypothesis-11"
       ],
+      "parentResultIds": [],
       "title": "Testing hypothesis",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9067,6 +9218,7 @@
       "sourceIds": [
         "section-multivariate-normals-multivariate-normals-19"
       ],
+      "parentResultIds": [],
       "title": "Multivariate normals",
       "kind": "Example",
       "cardType": "statement",
@@ -9131,6 +9283,7 @@
       "sourceIds": [
         "section-multivariate-normals-confidence-in-predictions-23"
       ],
+      "parentResultIds": [],
       "title": "Confidence in predictions",
       "kind": "Example",
       "cardType": "statement",
@@ -9195,6 +9348,7 @@
       "sourceIds": [
         "section-multivariate-normals-hypothesis-testing-in-normal-linear-models-24"
       ],
+      "parentResultIds": [],
       "title": "Hypothesis testing in normal linear models",
       "kind": "Example",
       "cardType": "statement",

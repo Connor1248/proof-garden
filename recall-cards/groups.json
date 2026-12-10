@@ -9,6 +9,7 @@
       "sourceIds": [
         "definition-groups-1"
       ],
+      "parentResultIds": [],
       "title": "Examples and Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -58,6 +59,7 @@
       "sourceIds": [
         "definition-groups-2"
       ],
+      "parentResultIds": [],
       "title": "A Symmetries Viewpoint",
       "kind": "Definition",
       "cardType": "statement",
@@ -119,6 +121,7 @@
       "sourceIds": [
         "definition-groups-3"
       ],
+      "parentResultIds": [],
       "title": "An Algebraic Viewpoint",
       "kind": "Definition",
       "cardType": "statement",
@@ -168,6 +171,7 @@
       "sourceIds": [
         "definition-groups-11"
       ],
+      "parentResultIds": [],
       "title": "Dihedral Groups",
       "kind": "Definition",
       "cardType": "statement",
@@ -229,6 +233,7 @@
       "sourceIds": [
         "definition-groups-12"
       ],
+      "parentResultIds": [],
       "title": "Definition about Introduction To Groups",
       "kind": "Definition",
       "cardType": "statement",
@@ -290,6 +295,7 @@
       "sourceIds": [
         "definition-groups-13"
       ],
+      "parentResultIds": [],
       "title": "Geometric Lemmas",
       "kind": "Definition",
       "cardType": "statement",
@@ -339,6 +345,7 @@
       "sourceIds": [
         "definition-groups-18"
       ],
+      "parentResultIds": [],
       "title": "Cyclic Groups",
       "kind": "Definition",
       "cardType": "statement",
@@ -402,6 +409,7 @@
       "sourceIds": [
         "definition-groups-19"
       ],
+      "parentResultIds": [],
       "title": "Element Order",
       "kind": "Definition",
       "cardType": "statement",
@@ -465,6 +473,7 @@
       "sourceIds": [
         "theorem-groups-21"
       ],
+      "parentResultIds": [],
       "title": "Cosets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -529,6 +538,7 @@
       "sourceIds": [
         "theorem-groups-21"
       ],
+      "parentResultIds": [],
       "title": "Cosets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -594,6 +604,7 @@
       "sourceIds": [
         "theorem-groups-22"
       ],
+      "parentResultIds": [],
       "title": "Lagrange's Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -658,6 +669,7 @@
       "sourceIds": [
         "theorem-groups-22"
       ],
+      "parentResultIds": [],
       "title": "Lagrange's Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -723,6 +735,7 @@
       "sourceIds": [
         "theorem-groups-23"
       ],
+      "parentResultIds": [],
       "title": "Corollaries of Lagrange's Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -787,6 +800,7 @@
       "sourceIds": [
         "theorem-groups-23"
       ],
+      "parentResultIds": [],
       "title": "Corollaries of Lagrange's Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -852,6 +866,7 @@
       "sourceIds": [
         "theorem-groups-24"
       ],
+      "parentResultIds": [],
       "title": "Application to Number Theory",
       "kind": "Theorem",
       "cardType": "statement",
@@ -916,6 +931,7 @@
       "sourceIds": [
         "theorem-groups-24"
       ],
+      "parentResultIds": [],
       "title": "Application to Number Theory",
       "kind": "Theorem",
       "cardType": "proof",
@@ -981,6 +997,7 @@
       "sourceIds": [
         "definition-groups-25"
       ],
+      "parentResultIds": [],
       "title": "Definition about Group Actions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1044,6 +1061,7 @@
       "sourceIds": [
         "definition-groups-26"
       ],
+      "parentResultIds": [],
       "title": "Actions and Symmetry",
       "kind": "Definition",
       "cardType": "statement",
@@ -1107,6 +1125,7 @@
       "sourceIds": [
         "definition-groups-28"
       ],
+      "parentResultIds": [],
       "title": "Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1158,6 +1177,7 @@
       "sourceIds": [
         "definition-groups-29"
       ],
+      "parentResultIds": [],
       "title": "Orbit-Stabiliser Theorem",
       "kind": "Definition",
       "cardType": "statement",
@@ -1221,6 +1241,7 @@
       "sourceIds": [
         "theorem-groups-30"
       ],
+      "parentResultIds": [],
       "title": "Cauchy's Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1285,6 +1306,7 @@
       "sourceIds": [
         "theorem-groups-30"
       ],
+      "parentResultIds": [],
       "title": "Cauchy's Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1350,6 +1372,7 @@
       "sourceIds": [
         "definition-groups-32"
       ],
+      "parentResultIds": [],
       "title": "Introduction and Definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1401,6 +1424,7 @@
       "sourceIds": [
         "definition-groups-33"
       ],
+      "parentResultIds": [],
       "title": "Riemann Sphere and Möbius Transforms",
       "kind": "Definition",
       "cardType": "statement",
@@ -1458,6 +1482,7 @@
       "sourceIds": [
         "definition-groups-34"
       ],
+      "parentResultIds": [],
       "title": "Möbius Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -1521,6 +1546,7 @@
       "sourceIds": [
         "proposition-groups-35"
       ],
+      "parentResultIds": [],
       "title": "Fixed Points",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1585,6 +1611,7 @@
       "sourceIds": [
         "proposition-groups-35"
       ],
+      "parentResultIds": [],
       "title": "Fixed Points",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1650,6 +1677,7 @@
       "sourceIds": [
         "definition-groups-36"
       ],
+      "parentResultIds": [],
       "title": "Cross Ratio",
       "kind": "Definition",
       "cardType": "statement",
@@ -1713,6 +1741,7 @@
       "sourceIds": [
         "definition-groups-37"
       ],
+      "parentResultIds": [],
       "title": "Generating Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -1770,6 +1799,7 @@
       "sourceIds": [
         "theorem-groups-41"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1834,6 +1864,7 @@
       "sourceIds": [
         "theorem-groups-41"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1899,6 +1930,7 @@
       "sourceIds": [
         "theorem-groups-42"
       ],
+      "parentResultIds": [],
       "title": "Groups of Prime Order",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1963,6 +1995,7 @@
       "sourceIds": [
         "theorem-groups-42"
       ],
+      "parentResultIds": [],
       "title": "Groups of Prime Order",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2028,6 +2061,7 @@
       "sourceIds": [
         "theorem-groups-43"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2092,6 +2126,7 @@
       "sourceIds": [
         "theorem-groups-43"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2157,6 +2192,7 @@
       "sourceIds": [
         "definition-groups-44"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 6",
       "kind": "Definition",
       "cardType": "statement",
@@ -2220,6 +2256,7 @@
       "sourceIds": [
         "proposition-groups-46"
       ],
+      "parentResultIds": [],
       "title": "Summary",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2265,6 +2302,7 @@
       "sourceIds": [
         "proposition-groups-46"
       ],
+      "parentResultIds": [],
       "title": "Summary",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2311,6 +2349,7 @@
       "sourceIds": [
         "definition-groups-47"
       ],
+      "parentResultIds": [],
       "title": "Normal Subgroups",
       "kind": "Definition",
       "cardType": "statement",
@@ -2374,6 +2413,7 @@
       "sourceIds": [
         "definition-groups-49"
       ],
+      "parentResultIds": [],
       "title": "Isomorphism Theorem",
       "kind": "Definition",
       "cardType": "statement",
@@ -2437,6 +2477,7 @@
       "sourceIds": [
         "lemma-groups-57"
       ],
+      "parentResultIds": [],
       "title": "Conjugacy in Alternating Groups",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2501,6 +2542,7 @@
       "sourceIds": [
         "lemma-groups-57"
       ],
+      "parentResultIds": [],
       "title": "Conjugacy in Alternating Groups",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2566,6 +2608,7 @@
       "sourceIds": [
         "theorem-groups-60"
       ],
+      "parentResultIds": [],
       "title": "Change of Basis",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2630,6 +2673,7 @@
       "sourceIds": [
         "theorem-groups-60"
       ],
+      "parentResultIds": [],
       "title": "Change of Basis",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2695,6 +2739,7 @@
       "sourceIds": [
         "lemma-groups-62"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Groups",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2759,6 +2804,7 @@
       "sourceIds": [
         "lemma-groups-62"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Groups",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2824,6 +2870,7 @@
       "sourceIds": [
         "lemma-groups-63"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Group",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2888,6 +2935,7 @@
       "sourceIds": [
         "lemma-groups-63"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Group",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2953,6 +3001,7 @@
       "sourceIds": [
         "definition-groups-66"
       ],
+      "parentResultIds": [],
       "title": "Platonic and Dual Solids",
       "kind": "Definition",
       "cardType": "statement",
@@ -3004,6 +3053,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-1-binary-operation"
       ],
+      "parentResultIds": [],
       "title": "Binary Operation",
       "kind": "Definition",
       "cardType": "statement",
@@ -3065,6 +3115,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-2-group"
       ],
+      "parentResultIds": [],
       "title": "Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -3126,6 +3177,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-1-an-algebraic-viewpoint"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction To Groups",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3188,6 +3240,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-1-an-algebraic-viewpoint"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction To Groups",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3251,6 +3304,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-2-an-algebraic-viewpoint"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction To Groups",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3313,6 +3367,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-2-an-algebraic-viewpoint"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction To Groups",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3376,6 +3431,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-3-abelian-group"
       ],
+      "parentResultIds": [],
       "title": "Abelian Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -3437,6 +3493,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-4-group-order"
       ],
+      "parentResultIds": [],
       "title": "Group Order",
       "kind": "Definition",
       "cardType": "statement",
@@ -3498,6 +3555,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-5-finite-infinite-group"
       ],
+      "parentResultIds": [],
       "title": "Finite/Infinite Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -3559,6 +3617,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-6-bijection"
       ],
+      "parentResultIds": [],
       "title": "Bijection",
       "kind": "Definition",
       "cardType": "statement",
@@ -3620,6 +3679,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-7-permutation"
       ],
+      "parentResultIds": [],
       "title": "Permutation",
       "kind": "Definition",
       "cardType": "statement",
@@ -3681,6 +3741,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-8-symmetry-group"
       ],
+      "parentResultIds": [],
       "title": "Symmetry Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -3742,6 +3803,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-lemma-1-3-familiar-examples"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Introduction To Groups",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3804,6 +3866,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-lemma-1-3-familiar-examples"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Introduction To Groups",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3867,6 +3930,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-4-familiar-examples"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction To Groups",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3929,6 +3993,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-4-familiar-examples"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction To Groups",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3992,6 +4057,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-9-familiar-examples"
       ],
+      "parentResultIds": [],
       "title": "Definition about Introduction To Groups",
       "kind": "Definition",
       "cardType": "statement",
@@ -4053,6 +4119,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-10-subgroup"
       ],
+      "parentResultIds": [],
       "title": "Subgroup",
       "kind": "Definition",
       "cardType": "statement",
@@ -4114,6 +4181,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-11-proper-subgroup"
       ],
+      "parentResultIds": [],
       "title": "Proper Subgroup",
       "kind": "Definition",
       "cardType": "statement",
@@ -4175,6 +4243,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-5-subgroups-of-the-integers"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction To Groups",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4237,6 +4306,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-5-subgroups-of-the-integers"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Introduction To Groups",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4300,6 +4370,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-12-subgroup-generated-by-x"
       ],
+      "parentResultIds": [],
       "title": "Subgroup Generated by X",
       "kind": "Definition",
       "cardType": "statement",
@@ -4361,6 +4432,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-1-13-isometry"
       ],
+      "parentResultIds": [],
       "title": "Isometry",
       "kind": "Definition",
       "cardType": "statement",
@@ -4416,6 +4488,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-6-isometry-groups-in-c"
       ],
+      "parentResultIds": [],
       "title": "Isometry Groups in C",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4478,6 +4551,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-proposition-1-6-isometry-groups-in-c"
       ],
+      "parentResultIds": [],
       "title": "Isometry Groups in C",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4541,6 +4615,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-definition-26-geometric-lemmas"
       ],
+      "parentResultIds": [],
       "title": "Definition about Introduction To Groups",
       "kind": "Definition",
       "cardType": "statement",
@@ -4602,6 +4677,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-lemma-1-7-kite-lemma"
       ],
+      "parentResultIds": [],
       "title": "Kite Lemma",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4645,6 +4721,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-lemma-1-7-kite-lemma"
       ],
+      "parentResultIds": [],
       "title": "Kite Lemma",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4689,6 +4766,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-lemma-1-8-three-point-lemma"
       ],
+      "parentResultIds": [],
       "title": "Three Point Lemma",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4751,6 +4829,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-lemma-1-8-three-point-lemma"
       ],
+      "parentResultIds": [],
       "title": "Three Point Lemma",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4814,6 +4893,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-theorem-1-9-elements-of-dihedral-groups"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Introduction To Groups",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4876,6 +4956,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-theorem-1-9-elements-of-dihedral-groups"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Introduction To Groups",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4939,6 +5020,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-lemma-1-10-dihedral-relation"
       ],
+      "parentResultIds": [],
       "title": "Dihedral Relation",
       "kind": "Lemma",
       "cardType": "statement",
@@ -5001,6 +5083,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-lemma-1-10-dihedral-relation"
       ],
+      "parentResultIds": [],
       "title": "Dihedral Relation",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5064,6 +5147,7 @@
       "sourceIds": [
         "formal-homomorphisms-definition-2-1-homomorphims"
       ],
+      "parentResultIds": [],
       "title": "Homomorphims",
       "kind": "Definition",
       "cardType": "statement",
@@ -5115,6 +5199,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-1-homomorphisms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5179,6 +5264,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-1-homomorphisms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5244,6 +5330,7 @@
       "sourceIds": [
         "formal-homomorphisms-definition-2-2-isomorphism"
       ],
+      "parentResultIds": [],
       "title": "Isomorphism",
       "kind": "Definition",
       "cardType": "statement",
@@ -5307,6 +5394,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-2-isomorphisms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5371,6 +5459,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-2-isomorphisms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5436,6 +5525,7 @@
       "sourceIds": [
         "formal-homomorphisms-definition-2-3-image"
       ],
+      "parentResultIds": [],
       "title": "Image",
       "kind": "Definition",
       "cardType": "statement",
@@ -5499,6 +5589,7 @@
       "sourceIds": [
         "formal-homomorphisms-definition-2-4-kernel"
       ],
+      "parentResultIds": [],
       "title": "Kernel",
       "kind": "Definition",
       "cardType": "statement",
@@ -5562,6 +5653,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-3-image-and-kernel"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5626,6 +5718,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-3-image-and-kernel"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5691,6 +5784,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-5-cyclic-groups"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5755,6 +5849,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-5-cyclic-groups"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5820,6 +5915,7 @@
       "sourceIds": [
         "formal-homomorphisms-definition-2-5-cylic-group"
       ],
+      "parentResultIds": [],
       "title": "Cylic Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -5883,6 +5979,7 @@
       "sourceIds": [
         "formal-homomorphisms-theorem-2-6-cyclic-groups"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Homomorphisms",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5947,6 +6044,7 @@
       "sourceIds": [
         "formal-homomorphisms-theorem-2-6-cyclic-groups"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Homomorphisms",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6012,6 +6110,7 @@
       "sourceIds": [
         "formal-homomorphisms-lemma-2-7-element-order"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Homomorphisms",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6076,6 +6175,7 @@
       "sourceIds": [
         "formal-homomorphisms-lemma-2-7-element-order"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Homomorphisms",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6141,6 +6241,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-8-element-order"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6205,6 +6306,7 @@
       "sourceIds": [
         "formal-homomorphisms-proposition-2-8-element-order"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Homomorphisms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6270,6 +6372,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-theorem-3-1-simple-lagrange-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Simple Lagrange’s Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6334,6 +6437,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-theorem-3-1-simple-lagrange-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Simple Lagrange’s Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6399,6 +6503,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-definition-3-1-left-coset"
       ],
+      "parentResultIds": [],
       "title": "Left Coset",
       "kind": "Definition",
       "cardType": "statement",
@@ -6462,6 +6567,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-lemma-3-2-cosets"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Lagrange's Theorem",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6526,6 +6632,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-lemma-3-2-cosets"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Lagrange's Theorem",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6591,6 +6698,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-lemma-3-3-lagrange-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Lagrange's Theorem",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6655,6 +6763,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-lemma-3-3-lagrange-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Lagrange's Theorem",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6720,6 +6829,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-definition-3-2-index"
       ],
+      "parentResultIds": [],
       "title": "Index",
       "kind": "Definition",
       "cardType": "statement",
@@ -6783,6 +6893,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-theorem-3-4-lagrange-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Lagrange’s Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6847,6 +6958,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-theorem-3-4-lagrange-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Lagrange’s Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6912,6 +7024,9 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-corollary-3-4-1-corollaries-of-lagrange-s-theorem"
       ],
+      "parentResultIds": [
+        "formal-lagrange-s-theorem-theorem-3-4-lagrange-s-theorem"
+      ],
       "title": "Corollary about Lagrange's Theorem",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6975,6 +7090,9 @@
       "sourceId": "formal-lagrange-s-theorem-corollary-3-4-1-corollaries-of-lagrange-s-theorem",
       "sourceIds": [
         "formal-lagrange-s-theorem-corollary-3-4-1-corollaries-of-lagrange-s-theorem"
+      ],
+      "parentResultIds": [
+        "formal-lagrange-s-theorem-theorem-3-4-lagrange-s-theorem"
       ],
       "title": "Corollary about Lagrange's Theorem",
       "kind": "Corollary",
@@ -7041,6 +7159,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-definition-3-3-euler-totient-function"
       ],
+      "parentResultIds": [],
       "title": "Euler Totient Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -7104,6 +7223,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-theorem-3-5-fermat-euler"
       ],
+      "parentResultIds": [],
       "title": "Fermat-Euler",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7168,6 +7288,7 @@
       "sourceIds": [
         "formal-lagrange-s-theorem-theorem-3-5-fermat-euler"
       ],
+      "parentResultIds": [],
       "title": "Fermat-Euler",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7233,6 +7354,7 @@
       "sourceIds": [
         "formal-group-actions-definition-4-1-group-action"
       ],
+      "parentResultIds": [],
       "title": "Group Action",
       "kind": "Definition",
       "cardType": "statement",
@@ -7296,6 +7418,7 @@
       "sourceIds": [
         "formal-group-actions-theorem-4-1-action-homomorphism-equivalence"
       ],
+      "parentResultIds": [],
       "title": "Action Homomorphism Equivalence",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7360,6 +7483,7 @@
       "sourceIds": [
         "formal-group-actions-theorem-4-1-action-homomorphism-equivalence"
       ],
+      "parentResultIds": [],
       "title": "Action Homomorphism Equivalence",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7425,6 +7549,7 @@
       "sourceIds": [
         "formal-group-actions-theorem-4-2-cayley-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cayley’s Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7489,6 +7614,7 @@
       "sourceIds": [
         "formal-group-actions-theorem-4-2-cayley-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cayley’s Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7554,6 +7680,7 @@
       "sourceIds": [
         "formal-group-actions-definition-4-2-orbit"
       ],
+      "parentResultIds": [],
       "title": "Orbit",
       "kind": "Definition",
       "cardType": "statement",
@@ -7617,6 +7744,7 @@
       "sourceIds": [
         "formal-group-actions-definition-4-3-stabiliser"
       ],
+      "parentResultIds": [],
       "title": "Stabiliser",
       "kind": "Definition",
       "cardType": "statement",
@@ -7680,6 +7808,7 @@
       "sourceIds": [
         "formal-group-actions-definition-4-4-transitive"
       ],
+      "parentResultIds": [],
       "title": "Transitive",
       "kind": "Definition",
       "cardType": "statement",
@@ -7743,6 +7872,7 @@
       "sourceIds": [
         "formal-group-actions-definition-4-5-faithful"
       ],
+      "parentResultIds": [],
       "title": "Faithful",
       "kind": "Definition",
       "cardType": "statement",
@@ -7806,6 +7936,7 @@
       "sourceIds": [
         "formal-group-actions-proposition-4-3-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Group Actions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7870,6 +8001,7 @@
       "sourceIds": [
         "formal-group-actions-proposition-4-3-definitions"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Group Actions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7935,6 +8067,7 @@
       "sourceIds": [
         "formal-group-actions-theorem-4-4-orbit-stabilser-theorem"
       ],
+      "parentResultIds": [],
       "title": "Orbit-Stabilser Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7999,6 +8132,7 @@
       "sourceIds": [
         "formal-group-actions-theorem-4-4-orbit-stabilser-theorem"
       ],
+      "parentResultIds": [],
       "title": "Orbit-Stabilser Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8064,6 +8198,9 @@
       "sourceIds": [
         "formal-group-actions-corollary-4-4-1-orbit-stabiliser-theorem"
       ],
+      "parentResultIds": [
+        "formal-group-actions-theorem-4-4-orbit-stabilser-theorem"
+      ],
       "title": "Corollary about Group Actions",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8127,6 +8264,9 @@
       "sourceId": "formal-group-actions-corollary-4-4-1-orbit-stabiliser-theorem",
       "sourceIds": [
         "formal-group-actions-corollary-4-4-1-orbit-stabiliser-theorem"
+      ],
+      "parentResultIds": [
+        "formal-group-actions-theorem-4-4-orbit-stabilser-theorem"
       ],
       "title": "Corollary about Group Actions",
       "kind": "Corollary",
@@ -8193,6 +8333,7 @@
       "sourceIds": [
         "formal-group-actions-theorem-4-5-cauchy-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cauchy’s Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8257,6 +8398,7 @@
       "sourceIds": [
         "formal-group-actions-theorem-4-5-cauchy-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Cauchy’s Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8322,6 +8464,7 @@
       "sourceIds": [
         "formal-group-actions-definition-4-6-conjugate"
       ],
+      "parentResultIds": [],
       "title": "Conjugate",
       "kind": "Definition",
       "cardType": "statement",
@@ -8385,6 +8528,7 @@
       "sourceIds": [
         "formal-group-actions-definition-4-7-conjugacy-class"
       ],
+      "parentResultIds": [],
       "title": "Conjugacy Class",
       "kind": "Definition",
       "cardType": "statement",
@@ -8448,6 +8592,7 @@
       "sourceIds": [
         "formal-group-actions-proposition-4-6-cauchy-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Group Actions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8512,6 +8657,7 @@
       "sourceIds": [
         "formal-group-actions-proposition-4-6-cauchy-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Group Actions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8577,6 +8723,7 @@
       "sourceIds": [
         "formal-group-actions-definition-4-8-centraliser"
       ],
+      "parentResultIds": [],
       "title": "Centraliser",
       "kind": "Definition",
       "cardType": "statement",
@@ -8640,6 +8787,7 @@
       "sourceIds": [
         "formal-group-actions-definition-4-9-centre-of-a-group"
       ],
+      "parentResultIds": [],
       "title": "Centre of a group",
       "kind": "Definition",
       "cardType": "statement",
@@ -8703,6 +8851,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-definition-5-1-riemann-sphere"
       ],
+      "parentResultIds": [],
       "title": "Riemann Sphere",
       "kind": "Definition",
       "cardType": "statement",
@@ -8760,6 +8909,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-definition-5-2-m-obius-transform"
       ],
+      "parentResultIds": [],
       "title": "M¨obius Transform",
       "kind": "Definition",
       "cardType": "statement",
@@ -8823,6 +8973,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-definition-5-3-m-obius-group"
       ],
+      "parentResultIds": [],
       "title": "M¨obius Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -8886,6 +9037,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-proposition-5-1-riemann-sphere-and-m-bius-transforms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The Möbius Group",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8950,6 +9102,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-proposition-5-1-riemann-sphere-and-m-bius-transforms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The Möbius Group",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9015,6 +9168,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-theorem-5-2-m-obius-group"
       ],
+      "parentResultIds": [],
       "title": "M¨obius Group",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9079,6 +9233,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-theorem-5-2-m-obius-group"
       ],
+      "parentResultIds": [],
       "title": "M¨obius Group",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9144,6 +9299,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-definition-5-4-riemann-sphere-and-m-bius-transforms"
       ],
+      "parentResultIds": [],
       "title": "Definition about The Möbius Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -9207,6 +9363,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-lemma-5-3-3-point-lemma-for-m"
       ],
+      "parentResultIds": [],
       "title": "3-point Lemma for M",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9271,6 +9428,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-lemma-5-3-3-point-lemma-for-m"
       ],
+      "parentResultIds": [],
       "title": "3-point Lemma for M",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9336,6 +9494,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-proposition-5-4-riemann-sphere-and-m-bius-transforms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The Möbius Group",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9400,6 +9559,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-proposition-5-4-riemann-sphere-and-m-bius-transforms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The Möbius Group",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9465,6 +9625,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-lemma-5-5-triple-transitivity"
       ],
+      "parentResultIds": [],
       "title": "Triple Transitivity",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9510,6 +9671,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-lemma-5-5-triple-transitivity"
       ],
+      "parentResultIds": [],
       "title": "Triple Transitivity",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9556,6 +9718,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-proposition-5-6-riemann-sphere-and-m-bius-transforms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The Möbius Group",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9620,6 +9783,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-proposition-5-6-riemann-sphere-and-m-bius-transforms"
       ],
+      "parentResultIds": [],
       "title": "Proposition about The Möbius Group",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9685,6 +9849,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-definition-5-6-circle-in-c"
       ],
+      "parentResultIds": [],
       "title": "Circle in C∞",
       "kind": "Definition",
       "cardType": "statement",
@@ -9748,6 +9913,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-theorem-5-7-circles-and-m-obius-transformations"
       ],
+      "parentResultIds": [],
       "title": "Circles and M¨obius Transformations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9812,6 +9978,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-theorem-5-7-circles-and-m-obius-transformations"
       ],
+      "parentResultIds": [],
       "title": "Circles and M¨obius Transformations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9877,6 +10044,9 @@
       "sourceIds": [
         "formal-the-m-bius-group-corollary-5-7-1-preserving-circles"
       ],
+      "parentResultIds": [
+        "formal-the-m-bius-group-theorem-5-7-circles-and-m-obius-transformations"
+      ],
       "title": "Corollary about The Möbius Group",
       "kind": "Corollary",
       "cardType": "statement",
@@ -9940,6 +10110,9 @@
       "sourceId": "formal-the-m-bius-group-corollary-5-7-1-preserving-circles",
       "sourceIds": [
         "formal-the-m-bius-group-corollary-5-7-1-preserving-circles"
+      ],
+      "parentResultIds": [
+        "formal-the-m-bius-group-theorem-5-7-circles-and-m-obius-transformations"
       ],
       "title": "Corollary about The Möbius Group",
       "kind": "Corollary",
@@ -10006,6 +10179,7 @@
       "sourceIds": [
         "formal-small-finite-groups-definition-6-1-direct-product"
       ],
+      "parentResultIds": [],
       "title": "Direct Product",
       "kind": "Definition",
       "cardType": "statement",
@@ -10069,6 +10243,7 @@
       "sourceIds": [
         "formal-small-finite-groups-theorem-6-1-direct-product-theorem"
       ],
+      "parentResultIds": [],
       "title": "Direct Product Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10133,6 +10308,7 @@
       "sourceIds": [
         "formal-small-finite-groups-theorem-6-1-direct-product-theorem"
       ],
+      "parentResultIds": [],
       "title": "Direct Product Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10198,6 +10374,7 @@
       "sourceIds": [
         "formal-small-finite-groups-lemma-6-2-groups-of-order-4"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Small Finite Groups",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10262,6 +10439,7 @@
       "sourceIds": [
         "formal-small-finite-groups-lemma-6-2-groups-of-order-4"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Small Finite Groups",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10327,6 +10505,9 @@
       "sourceIds": [
         "formal-small-finite-groups-corollary-6-2-1-groups-of-order-6"
       ],
+      "parentResultIds": [
+        "formal-small-finite-groups-lemma-6-2-groups-of-order-4"
+      ],
       "title": "Corollary about Small Finite Groups",
       "kind": "Corollary",
       "cardType": "statement",
@@ -10390,6 +10571,9 @@
       "sourceId": "formal-small-finite-groups-corollary-6-2-1-groups-of-order-6",
       "sourceIds": [
         "formal-small-finite-groups-corollary-6-2-1-groups-of-order-6"
+      ],
+      "parentResultIds": [
+        "formal-small-finite-groups-lemma-6-2-groups-of-order-4"
       ],
       "title": "Corollary about Small Finite Groups",
       "kind": "Corollary",
@@ -10456,6 +10640,7 @@
       "sourceIds": [
         "formal-small-finite-groups-lemma-6-3-groups-of-order-4"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 4",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10520,6 +10705,7 @@
       "sourceIds": [
         "formal-small-finite-groups-lemma-6-3-groups-of-order-4"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 4",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10585,6 +10771,7 @@
       "sourceIds": [
         "formal-small-finite-groups-theorem-6-4-chinese-remainder-theorem"
       ],
+      "parentResultIds": [],
       "title": "Chinese Remainder Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10649,6 +10836,7 @@
       "sourceIds": [
         "formal-small-finite-groups-theorem-6-4-chinese-remainder-theorem"
       ],
+      "parentResultIds": [],
       "title": "Chinese Remainder Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10714,6 +10902,7 @@
       "sourceIds": [
         "formal-small-finite-groups-lemma-6-5-groups-of-order-6"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 6",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10778,6 +10967,7 @@
       "sourceIds": [
         "formal-small-finite-groups-lemma-6-5-groups-of-order-6"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 6",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10843,6 +11033,7 @@
       "sourceIds": [
         "formal-small-finite-groups-theorem-6-1-groups-of-order-6"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Small Finite Groups",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10907,6 +11098,7 @@
       "sourceIds": [
         "formal-small-finite-groups-theorem-6-1-groups-of-order-6"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Small Finite Groups",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10972,6 +11164,7 @@
       "sourceIds": [
         "formal-small-finite-groups-lemma-6-6-groups-of-order-8"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 8",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11036,6 +11229,7 @@
       "sourceIds": [
         "formal-small-finite-groups-lemma-6-6-groups-of-order-8"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 8",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11101,6 +11295,7 @@
       "sourceIds": [
         "formal-quotient-groups-definition-7-1-normal-subgroup"
       ],
+      "parentResultIds": [],
       "title": "Normal Subgroup",
       "kind": "Definition",
       "cardType": "statement",
@@ -11164,6 +11359,7 @@
       "sourceIds": [
         "formal-quotient-groups-lemma-7-1-normal-subgroups"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Quotient Groups",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11228,6 +11424,7 @@
       "sourceIds": [
         "formal-quotient-groups-lemma-7-1-normal-subgroups"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Quotient Groups",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11293,6 +11490,7 @@
       "sourceIds": [
         "formal-quotient-groups-theorem-7-2-quotient-groups"
       ],
+      "parentResultIds": [],
       "title": "Quotient Groups",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11357,6 +11555,7 @@
       "sourceIds": [
         "formal-quotient-groups-theorem-7-2-quotient-groups"
       ],
+      "parentResultIds": [],
       "title": "Quotient Groups",
       "kind": "Theorem",
       "cardType": "proof",
@@ -11422,6 +11621,7 @@
       "sourceIds": [
         "formal-quotient-groups-definition-7-2-quotient-groups"
       ],
+      "parentResultIds": [],
       "title": "Quotient Groups",
       "kind": "Definition",
       "cardType": "statement",
@@ -11485,6 +11685,7 @@
       "sourceIds": [
         "formal-quotient-groups-theorem-7-3-first-isomorphism-theorem"
       ],
+      "parentResultIds": [],
       "title": "First Isomorphism Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11549,6 +11750,7 @@
       "sourceIds": [
         "formal-quotient-groups-theorem-7-3-first-isomorphism-theorem"
       ],
+      "parentResultIds": [],
       "title": "First Isomorphism Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -11614,6 +11816,9 @@
       "sourceIds": [
         "formal-quotient-groups-corollary-7-3-1-simple-groups"
       ],
+      "parentResultIds": [
+        "formal-quotient-groups-theorem-7-3-first-isomorphism-theorem"
+      ],
       "title": "Corollary about Quotient Groups",
       "kind": "Corollary",
       "cardType": "statement",
@@ -11677,6 +11882,9 @@
       "sourceId": "formal-quotient-groups-corollary-7-3-1-simple-groups",
       "sourceIds": [
         "formal-quotient-groups-corollary-7-3-1-simple-groups"
+      ],
+      "parentResultIds": [
+        "formal-quotient-groups-theorem-7-3-first-isomorphism-theorem"
       ],
       "title": "Corollary about Quotient Groups",
       "kind": "Corollary",
@@ -11743,6 +11951,7 @@
       "sourceIds": [
         "formal-quotient-groups-definition-7-3-simple-group"
       ],
+      "parentResultIds": [],
       "title": "Simple Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -11806,6 +12015,7 @@
       "sourceIds": [
         "formal-permutations-definition-8-1-k-cycle"
       ],
+      "parentResultIds": [],
       "title": "k-cycle",
       "kind": "Definition",
       "cardType": "statement",
@@ -11869,6 +12079,7 @@
       "sourceIds": [
         "formal-permutations-definition-8-2-disjoint-cycles"
       ],
+      "parentResultIds": [],
       "title": "Disjoint Cycles",
       "kind": "Definition",
       "cardType": "statement",
@@ -11932,6 +12143,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-1-disjoint-cycles"
       ],
+      "parentResultIds": [],
       "title": "Disjoint Cycles",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11996,6 +12208,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-1-disjoint-cycles"
       ],
+      "parentResultIds": [],
       "title": "Disjoint Cycles",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12061,6 +12274,7 @@
       "sourceIds": [
         "formal-permutations-definition-8-3-generating-symmetric-groups"
       ],
+      "parentResultIds": [],
       "title": "Definition about Permutations",
       "kind": "Definition",
       "cardType": "statement",
@@ -12124,6 +12338,7 @@
       "sourceIds": [
         "formal-permutations-definition-8-4-transposition"
       ],
+      "parentResultIds": [],
       "title": "Transposition",
       "kind": "Definition",
       "cardType": "statement",
@@ -12187,6 +12402,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-2-transpositions-generate"
       ],
+      "parentResultIds": [],
       "title": "Transpositions Generate",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12251,6 +12467,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-2-transpositions-generate"
       ],
+      "parentResultIds": [],
       "title": "Transpositions Generate",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12316,6 +12533,7 @@
       "sourceIds": [
         "formal-permutations-definition-8-5-adjacent-transposition"
       ],
+      "parentResultIds": [],
       "title": "Adjacent Transposition",
       "kind": "Definition",
       "cardType": "statement",
@@ -12379,6 +12597,7 @@
       "sourceIds": [
         "formal-permutations-lemma-8-3-products-of-adjacent-transpositions"
       ],
+      "parentResultIds": [],
       "title": "Products of Adjacent Transpositions",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12443,6 +12662,7 @@
       "sourceIds": [
         "formal-permutations-lemma-8-3-products-of-adjacent-transpositions"
       ],
+      "parentResultIds": [],
       "title": "Products of Adjacent Transpositions",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12508,6 +12728,7 @@
       "sourceIds": [
         "formal-permutations-definition-8-6-parity"
       ],
+      "parentResultIds": [],
       "title": "Definition about Permutations",
       "kind": "Definition",
       "cardType": "statement",
@@ -12571,6 +12792,7 @@
       "sourceIds": [
         "formal-permutations-lemma-8-4-parity"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Permutations",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12635,6 +12857,7 @@
       "sourceIds": [
         "formal-permutations-lemma-8-4-parity"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Permutations",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12700,6 +12923,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-6-sign-homomorphism"
       ],
+      "parentResultIds": [],
       "title": "Sign Homomorphism",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12764,6 +12988,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-6-sign-homomorphism"
       ],
+      "parentResultIds": [],
       "title": "Sign Homomorphism",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12829,6 +13054,7 @@
       "sourceIds": [
         "formal-permutations-definition-8-7-odd-and-even-permutations"
       ],
+      "parentResultIds": [],
       "title": "Odd and Even Permutations",
       "kind": "Definition",
       "cardType": "statement",
@@ -12892,6 +13118,7 @@
       "sourceIds": [
         "formal-permutations-definition-8-8-alternating-group"
       ],
+      "parentResultIds": [],
       "title": "Alternating Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -12955,6 +13182,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-7-parity"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Permutations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13019,6 +13247,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-7-parity"
       ],
+      "parentResultIds": [],
       "title": "Theorem about Permutations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13084,6 +13313,7 @@
       "sourceIds": [
         "formal-permutations-lemma-8-8-conjuacy-classes-in-an"
       ],
+      "parentResultIds": [],
       "title": "Conjuacy Classes in An",
       "kind": "Lemma",
       "cardType": "statement",
@@ -13148,6 +13378,7 @@
       "sourceIds": [
         "formal-permutations-lemma-8-8-conjuacy-classes-in-an"
       ],
+      "parentResultIds": [],
       "title": "Conjuacy Classes in An",
       "kind": "Lemma",
       "cardType": "proof",
@@ -13213,6 +13444,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-9-a5-is-simple"
       ],
+      "parentResultIds": [],
       "title": "A5 is simple",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13277,6 +13509,7 @@
       "sourceIds": [
         "formal-permutations-theorem-8-9-a5-is-simple"
       ],
+      "parentResultIds": [],
       "title": "A5 is simple",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13342,6 +13575,7 @@
       "sourceIds": [
         "formal-matrix-groups-lemma-9-1-general-and-special-linear-groups"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Matrix Groups",
       "kind": "Lemma",
       "cardType": "statement",
@@ -13406,6 +13640,7 @@
       "sourceIds": [
         "formal-matrix-groups-lemma-9-1-general-and-special-linear-groups"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Matrix Groups",
       "kind": "Lemma",
       "cardType": "proof",
@@ -13471,6 +13706,7 @@
       "sourceIds": [
         "formal-matrix-groups-definition-9-1-general-linear-group"
       ],
+      "parentResultIds": [],
       "title": "General Linear Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -13534,6 +13770,7 @@
       "sourceIds": [
         "formal-matrix-groups-definition-9-2-special-linear-group"
       ],
+      "parentResultIds": [],
       "title": "Special Linear Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -13597,6 +13834,7 @@
       "sourceIds": [
         "formal-matrix-groups-proposition-9-3-change-of-basis"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrix Groups",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13661,6 +13899,7 @@
       "sourceIds": [
         "formal-matrix-groups-proposition-9-3-change-of-basis"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrix Groups",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13726,6 +13965,7 @@
       "sourceIds": [
         "formal-matrix-groups-proposition-9-4-m-bius-transformations-revisited"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrix Groups",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13790,6 +14030,7 @@
       "sourceIds": [
         "formal-matrix-groups-proposition-9-4-m-bius-transformations-revisited"
       ],
+      "parentResultIds": [],
       "title": "Proposition about Matrix Groups",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13855,6 +14096,7 @@
       "sourceIds": [
         "formal-matrix-groups-definition-9-3-orthogonal-group"
       ],
+      "parentResultIds": [],
       "title": "Orthogonal Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -13918,6 +14160,7 @@
       "sourceIds": [
         "formal-matrix-groups-lemma-9-5-polarisiation-identity"
       ],
+      "parentResultIds": [],
       "title": "Polarisiation Identity",
       "kind": "Lemma",
       "cardType": "statement",
@@ -13982,6 +14225,7 @@
       "sourceIds": [
         "formal-matrix-groups-lemma-9-5-polarisiation-identity"
       ],
+      "parentResultIds": [],
       "title": "Polarisiation Identity",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14047,6 +14291,7 @@
       "sourceIds": [
         "formal-matrix-groups-definition-9-4-special-orthogonal-group"
       ],
+      "parentResultIds": [],
       "title": "Special Orthogonal Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -14110,6 +14355,7 @@
       "sourceIds": [
         "formal-matrix-groups-definition-9-5-reflections"
       ],
+      "parentResultIds": [],
       "title": "Reflections",
       "kind": "Definition",
       "cardType": "statement",
@@ -14173,6 +14419,7 @@
       "sourceIds": [
         "formal-matrix-groups-lemma-9-8-reflections-and-rotations"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Matrix Groups",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14237,6 +14484,7 @@
       "sourceIds": [
         "formal-matrix-groups-lemma-9-8-reflections-and-rotations"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Matrix Groups",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14302,6 +14550,7 @@
       "sourceIds": [
         "formal-platonic-solids-definition-10-1-platonic-solid"
       ],
+      "parentResultIds": [],
       "title": "Platonic Solid",
       "kind": "Definition",
       "cardType": "statement",
@@ -14353,6 +14602,7 @@
       "sourceIds": [
         "formal-platonic-solids-definition-10-2-dual-solids"
       ],
+      "parentResultIds": [],
       "title": "Dual Solids",
       "kind": "Definition",
       "cardType": "statement",
@@ -14404,6 +14654,7 @@
       "sourceIds": [
         "formal-platonic-solids-lemma-10-2-uniqueness-of-an"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of An",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14449,6 +14700,7 @@
       "sourceIds": [
         "formal-platonic-solids-lemma-10-2-uniqueness-of-an"
       ],
+      "parentResultIds": [],
       "title": "Uniqueness of An",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14495,6 +14747,7 @@
       "sourceIds": [
         "formal-platonic-solids-lemma-10-3-rotational-symmetries"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Platonic Solids",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14540,6 +14793,7 @@
       "sourceIds": [
         "formal-platonic-solids-lemma-10-3-rotational-symmetries"
       ],
+      "parentResultIds": [],
       "title": "Lemma about Platonic Solids",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14586,6 +14840,7 @@
       "sourceIds": [
         "example-groups-4"
       ],
+      "parentResultIds": [],
       "title": "Familiar Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -14629,6 +14884,7 @@
       "sourceIds": [
         "example-groups-5"
       ],
+      "parentResultIds": [],
       "title": "Symmetric Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -14691,6 +14947,7 @@
       "sourceIds": [
         "example-groups-6"
       ],
+      "parentResultIds": [],
       "title": "Subgroups",
       "kind": "Example",
       "cardType": "statement",
@@ -14753,6 +15010,7 @@
       "sourceIds": [
         "example-groups-7"
       ],
+      "parentResultIds": [],
       "title": "Subgroups of the Integers",
       "kind": "Example",
       "cardType": "statement",
@@ -14815,6 +15073,7 @@
       "sourceIds": [
         "example-groups-8"
       ],
+      "parentResultIds": [],
       "title": "Other Examples of Subgroups",
       "kind": "Example",
       "cardType": "statement",
@@ -14877,6 +15136,7 @@
       "sourceIds": [
         "example-groups-9"
       ],
+      "parentResultIds": [],
       "title": "Generating Sets",
       "kind": "Example",
       "cardType": "statement",
@@ -14927,6 +15187,7 @@
       "sourceIds": [
         "example-groups-10"
       ],
+      "parentResultIds": [],
       "title": "Isometries",
       "kind": "Example",
       "cardType": "statement",
@@ -14977,6 +15238,7 @@
       "sourceIds": [
         "example-groups-14"
       ],
+      "parentResultIds": [],
       "title": "Elements of Dihedral Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -15039,6 +15301,7 @@
       "sourceIds": [
         "example-groups-15"
       ],
+      "parentResultIds": [],
       "title": "Homomorphisms",
       "kind": "Example",
       "cardType": "statement",
@@ -15103,6 +15366,7 @@
       "sourceIds": [
         "example-groups-16"
       ],
+      "parentResultIds": [],
       "title": "Isomorphisms",
       "kind": "Example",
       "cardType": "statement",
@@ -15155,6 +15419,7 @@
       "sourceIds": [
         "example-groups-17"
       ],
+      "parentResultIds": [],
       "title": "Image and Kernel",
       "kind": "Example",
       "cardType": "statement",
@@ -15219,6 +15484,7 @@
       "sourceIds": [
         "example-groups-20"
       ],
+      "parentResultIds": [],
       "title": "Dihedral Groups Revisited",
       "kind": "Example",
       "cardType": "statement",
@@ -15283,6 +15549,7 @@
       "sourceIds": [
         "example-groups-27"
       ],
+      "parentResultIds": [],
       "title": "Orbits and Stabilisers",
       "kind": "Example",
       "cardType": "statement",
@@ -15347,6 +15614,7 @@
       "sourceIds": [
         "example-groups-31"
       ],
+      "parentResultIds": [],
       "title": "Conjugation",
       "kind": "Example",
       "cardType": "statement",
@@ -15411,6 +15679,7 @@
       "sourceIds": [
         "example-groups-31"
       ],
+      "parentResultIds": [],
       "title": "Conjugation",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15475,6 +15744,7 @@
       "sourceIds": [
         "example-groups-38"
       ],
+      "parentResultIds": [],
       "title": "Circles",
       "kind": "Example",
       "cardType": "statement",
@@ -15533,6 +15803,7 @@
       "sourceIds": [
         "example-groups-39"
       ],
+      "parentResultIds": [],
       "title": "Generalised Circles",
       "kind": "Example",
       "cardType": "statement",
@@ -15597,6 +15868,7 @@
       "sourceIds": [
         "example-groups-40"
       ],
+      "parentResultIds": [],
       "title": "Preserving Circles",
       "kind": "Example",
       "cardType": "statement",
@@ -15661,6 +15933,7 @@
       "sourceIds": [
         "example-groups-45"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 8",
       "kind": "Example",
       "cardType": "statement",
@@ -15725,6 +15998,7 @@
       "sourceIds": [
         "example-groups-45"
       ],
+      "parentResultIds": [],
       "title": "Groups of Order 8",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15789,6 +16063,7 @@
       "sourceIds": [
         "example-groups-48"
       ],
+      "parentResultIds": [],
       "title": "Quotient Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -15853,6 +16128,7 @@
       "sourceIds": [
         "example-groups-50"
       ],
+      "parentResultIds": [],
       "title": "Simple Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -15917,6 +16193,7 @@
       "sourceIds": [
         "example-groups-51"
       ],
+      "parentResultIds": [],
       "title": "Introduction to Permutations",
       "kind": "Example",
       "cardType": "statement",
@@ -15981,6 +16258,7 @@
       "sourceIds": [
         "example-groups-52"
       ],
+      "parentResultIds": [],
       "title": "Cycles",
       "kind": "Example",
       "cardType": "statement",
@@ -16045,6 +16323,7 @@
       "sourceIds": [
         "example-groups-53"
       ],
+      "parentResultIds": [],
       "title": "Transpositions",
       "kind": "Example",
       "cardType": "statement",
@@ -16109,6 +16388,7 @@
       "sourceIds": [
         "example-groups-54"
       ],
+      "parentResultIds": [],
       "title": "Generating Symmetric Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -16173,6 +16453,7 @@
       "sourceIds": [
         "example-groups-55"
       ],
+      "parentResultIds": [],
       "title": "Parity",
       "kind": "Example",
       "cardType": "statement",
@@ -16218,6 +16499,7 @@
       "sourceIds": [
         "example-groups-56"
       ],
+      "parentResultIds": [],
       "title": "Conjugacy in Symmetric Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -16282,6 +16564,7 @@
       "sourceIds": [
         "example-groups-58"
       ],
+      "parentResultIds": [],
       "title": "Examples for Small Alternating Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -16346,6 +16629,7 @@
       "sourceIds": [
         "example-groups-58"
       ],
+      "parentResultIds": [],
       "title": "Examples for Small Alternating Groups",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16410,6 +16694,7 @@
       "sourceIds": [
         "example-groups-59"
       ],
+      "parentResultIds": [],
       "title": "General and Special Linear Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -16474,6 +16759,7 @@
       "sourceIds": [
         "example-groups-61"
       ],
+      "parentResultIds": [],
       "title": "Möbius Transformations Revisited",
       "kind": "Example",
       "cardType": "statement",
@@ -16538,6 +16824,7 @@
       "sourceIds": [
         "example-groups-64"
       ],
+      "parentResultIds": [],
       "title": "Special Orthogonal Group",
       "kind": "Example",
       "cardType": "statement",
@@ -16602,6 +16889,7 @@
       "sourceIds": [
         "example-groups-65"
       ],
+      "parentResultIds": [],
       "title": "Reflections and Rotations",
       "kind": "Example",
       "cardType": "statement",
@@ -16666,6 +16954,7 @@
       "sourceIds": [
         "example-groups-67"
       ],
+      "parentResultIds": [],
       "title": "Symmetries of a Tetrahedron",
       "kind": "Example",
       "cardType": "statement",
@@ -16730,6 +17019,7 @@
       "sourceIds": [
         "example-groups-68"
       ],
+      "parentResultIds": [],
       "title": "Full Symmetry Group",
       "kind": "Example",
       "cardType": "statement",
@@ -16794,6 +17084,7 @@
       "sourceIds": [
         "example-groups-69"
       ],
+      "parentResultIds": [],
       "title": "Rotational Symmetries",
       "kind": "Example",
       "cardType": "statement",
@@ -16858,6 +17149,7 @@
       "sourceIds": [
         "example-groups-70"
       ],
+      "parentResultIds": [],
       "title": "Symmetries of the Cube and Octahedron",
       "kind": "Example",
       "cardType": "statement",
@@ -16922,6 +17214,7 @@
       "sourceIds": [
         "example-groups-71"
       ],
+      "parentResultIds": [],
       "title": "Rotational Symmetries",
       "kind": "Example",
       "cardType": "statement",
@@ -16986,6 +17279,7 @@
       "sourceIds": [
         "example-groups-72"
       ],
+      "parentResultIds": [],
       "title": "Full Symmetry Group",
       "kind": "Example",
       "cardType": "statement",
@@ -17050,6 +17344,7 @@
       "sourceIds": [
         "example-groups-73"
       ],
+      "parentResultIds": [],
       "title": "Symmetries of the Dodecahedron and Icosahedron",
       "kind": "Example",
       "cardType": "statement",
@@ -17114,6 +17409,7 @@
       "sourceIds": [
         "example-groups-74"
       ],
+      "parentResultIds": [],
       "title": "Rotational Symmetries",
       "kind": "Example",
       "cardType": "statement",
@@ -17178,6 +17474,7 @@
       "sourceIds": [
         "example-groups-75"
       ],
+      "parentResultIds": [],
       "title": "Full Symmetry Group",
       "kind": "Example",
       "cardType": "statement",
@@ -17242,6 +17539,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-example-1-1-an-algebraic-viewpoint"
       ],
+      "parentResultIds": [],
       "title": "Example about An Algebraic Viewpoint",
       "kind": "Example",
       "cardType": "statement",
@@ -17304,6 +17602,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-example-1-2-trivial-group"
       ],
+      "parentResultIds": [],
       "title": "Trivial Group",
       "kind": "Example",
       "cardType": "statement",
@@ -17366,6 +17665,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-example-1-3-familiar-examples"
       ],
+      "parentResultIds": [],
       "title": "Example about Familiar Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -17428,6 +17728,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-example-1-4-subgroups-of-the-integers"
       ],
+      "parentResultIds": [],
       "title": "Example about Subgroups of the Integers",
       "kind": "Example",
       "cardType": "statement",
@@ -17490,6 +17791,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-example-1-6-other-examples-of-subgroups"
       ],
+      "parentResultIds": [],
       "title": "Example about Other Examples of Subgroups",
       "kind": "Example",
       "cardType": "statement",
@@ -17552,6 +17854,7 @@
       "sourceIds": [
         "formal-introduction-to-groups-example-1-7-geometric-lemmas"
       ],
+      "parentResultIds": [],
       "title": "Example about Geometric Lemmas",
       "kind": "Example",
       "cardType": "statement",
@@ -17614,6 +17917,7 @@
       "sourceIds": [
         "formal-homomorphisms-example-2-1-homomorphisms"
       ],
+      "parentResultIds": [],
       "title": "Example about Homomorphisms",
       "kind": "Example",
       "cardType": "statement",
@@ -17678,6 +17982,7 @@
       "sourceIds": [
         "formal-homomorphisms-example-2-2-isomorphisms"
       ],
+      "parentResultIds": [],
       "title": "Example about Isomorphisms",
       "kind": "Example",
       "cardType": "statement",
@@ -17742,6 +18047,7 @@
       "sourceIds": [
         "formal-homomorphisms-example-2-3-cyclic-groups"
       ],
+      "parentResultIds": [],
       "title": "Example about Cyclic Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -17806,6 +18112,7 @@
       "sourceIds": [
         "formal-group-actions-example-4-1-actions-and-symmetry"
       ],
+      "parentResultIds": [],
       "title": "Example about Actions and Symmetry",
       "kind": "Example",
       "cardType": "statement",
@@ -17870,6 +18177,7 @@
       "sourceIds": [
         "formal-group-actions-example-4-2-orbit-stabiliser-theorem"
       ],
+      "parentResultIds": [],
       "title": "Example about Orbit-Stabiliser Theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -17934,6 +18242,7 @@
       "sourceIds": [
         "formal-group-actions-example-4-3-orbit-stabiliser-theorem"
       ],
+      "parentResultIds": [],
       "title": "Example about Orbit-Stabiliser Theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -17998,6 +18307,7 @@
       "sourceIds": [
         "formal-group-actions-example-4-4-symmetries-of-a-cube"
       ],
+      "parentResultIds": [],
       "title": "Symmetries of a Cube",
       "kind": "Example",
       "cardType": "statement",
@@ -18062,6 +18372,7 @@
       "sourceIds": [
         "formal-group-actions-example-4-5-conjugate-in-abelian-groups"
       ],
+      "parentResultIds": [],
       "title": "Conjugate in Abelian Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -18126,6 +18437,7 @@
       "sourceIds": [
         "formal-group-actions-example-4-6-cauchy-s-theorem"
       ],
+      "parentResultIds": [],
       "title": "Example about Cauchy's Theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -18190,6 +18502,7 @@
       "sourceIds": [
         "formal-the-m-bius-group-example-5-1-riemann-sphere-and-m-bius-transforms"
       ],
+      "parentResultIds": [],
       "title": "Example about Riemann Sphere and Möbius Transforms",
       "kind": "Example",
       "cardType": "statement",
@@ -18254,6 +18567,7 @@
       "sourceIds": [
         "formal-small-finite-groups-example-6-1-klein-4-group"
       ],
+      "parentResultIds": [],
       "title": "Klein 4-Group",
       "kind": "Example",
       "cardType": "statement",
@@ -18318,6 +18632,7 @@
       "sourceIds": [
         "formal-small-finite-groups-example-6-2-the-quaternion-group"
       ],
+      "parentResultIds": [],
       "title": "The Quaternion Group",
       "kind": "Example",
       "cardType": "statement",
@@ -18382,6 +18697,7 @@
       "sourceIds": [
         "formal-quotient-groups-example-7-1-normal-subgroups"
       ],
+      "parentResultIds": [],
       "title": "Example about Normal Subgroups",
       "kind": "Example",
       "cardType": "statement",
@@ -18446,6 +18762,7 @@
       "sourceIds": [
         "formal-quotient-groups-example-7-2-isomorphism-theorem"
       ],
+      "parentResultIds": [],
       "title": "Example about Isomorphism Theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -18510,6 +18827,7 @@
       "sourceIds": [
         "formal-quotient-groups-example-7-3-simple-groups"
       ],
+      "parentResultIds": [],
       "title": "Example about Simple Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -18574,6 +18892,7 @@
       "sourceIds": [
         "formal-quotient-groups-example-7-4-simple-groups"
       ],
+      "parentResultIds": [],
       "title": "Example about Simple Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -18638,6 +18957,7 @@
       "sourceIds": [
         "formal-permutations-example-8-1-cycles"
       ],
+      "parentResultIds": [],
       "title": "Example about Cycles",
       "kind": "Example",
       "cardType": "statement",
@@ -18702,6 +19022,7 @@
       "sourceIds": [
         "formal-permutations-example-8-2-cycles"
       ],
+      "parentResultIds": [],
       "title": "Example about Cycles",
       "kind": "Example",
       "cardType": "statement",
@@ -18766,6 +19087,7 @@
       "sourceIds": [
         "formal-permutations-example-8-4-generating-symmetric-groups"
       ],
+      "parentResultIds": [],
       "title": "Example about Generating Symmetric Groups",
       "kind": "Example",
       "cardType": "statement",
@@ -18830,6 +19152,7 @@
       "sourceIds": [
         "formal-permutations-example-8-5-from-s3-to-a3"
       ],
+      "parentResultIds": [],
       "title": "From S3 to A3",
       "kind": "Example",
       "cardType": "statement",
@@ -18894,6 +19217,7 @@
       "sourceIds": [
         "formal-permutations-example-8-6-parity"
       ],
+      "parentResultIds": [],
       "title": "Example about Parity",
       "kind": "Example",
       "cardType": "statement",
@@ -18958,6 +19282,7 @@
       "sourceIds": [
         "formal-permutations-example-8-7-conjugacy-classes-of-s3"
       ],
+      "parentResultIds": [],
       "title": "Conjugacy Classes of S3",
       "kind": "Example",
       "cardType": "statement",
@@ -19022,6 +19347,7 @@
       "sourceIds": [
         "formal-permutations-example-8-8-a-conjugacy-class-in-s4"
       ],
+      "parentResultIds": [],
       "title": "A Conjugacy Class in S4",
       "kind": "Example",
       "cardType": "statement",
@@ -19086,6 +19412,7 @@
       "sourceIds": [
         "formal-permutations-example-8-8-a-conjugacy-class-in-s4"
       ],
+      "parentResultIds": [],
       "title": "A Conjugacy Class in S4",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19150,6 +19477,7 @@
       "sourceIds": [
         "formal-permutations-example-8-9-counting-a-centraliser"
       ],
+      "parentResultIds": [],
       "title": "Counting a Centraliser",
       "kind": "Example",
       "cardType": "statement",
@@ -19214,6 +19542,7 @@
       "sourceIds": [
         "formal-permutations-example-8-9-counting-a-centraliser"
       ],
+      "parentResultIds": [],
       "title": "Counting a Centraliser",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19278,6 +19607,7 @@
       "sourceIds": [
         "formal-permutations-example-145-parity"
       ],
+      "parentResultIds": [],
       "title": "Example about Parity",
       "kind": "Example",
       "cardType": "statement",
@@ -19342,6 +19672,7 @@
       "sourceIds": [
         "formal-permutations-example-145-parity"
       ],
+      "parentResultIds": [],
       "title": "Example about Parity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19406,6 +19737,7 @@
       "sourceIds": [
         "formal-permutations-example-8-10-conjugacy-classes-of-s4"
       ],
+      "parentResultIds": [],
       "title": "Conjugacy Classes of S4",
       "kind": "Example",
       "cardType": "statement",
@@ -19470,6 +19802,7 @@
       "sourceIds": [
         "formal-permutations-example-8-11-conjuacy-classes-in-a4"
       ],
+      "parentResultIds": [],
       "title": "Conjuacy Classes in A4",
       "kind": "Example",
       "cardType": "statement",
@@ -19534,6 +19867,7 @@
       "sourceIds": [
         "formal-permutations-example-8-11-conjuacy-classes-in-a4"
       ],
+      "parentResultIds": [],
       "title": "Conjuacy Classes in A4",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19598,6 +19932,7 @@
       "sourceIds": [
         "formal-permutations-example-8-12-conjugacy-in-s5"
       ],
+      "parentResultIds": [],
       "title": "Conjugacy in S5",
       "kind": "Example",
       "cardType": "statement",
@@ -19662,6 +19997,7 @@
       "sourceIds": [
         "formal-permutations-example-8-13-conjugacy-in-a5"
       ],
+      "parentResultIds": [],
       "title": "Conjugacy in A5",
       "kind": "Example",
       "cardType": "statement",
@@ -19726,6 +20062,7 @@
       "sourceIds": [
         "formal-permutations-example-8-13-conjugacy-in-a5"
       ],
+      "parentResultIds": [],
       "title": "Conjugacy in A5",
       "kind": "Example",
       "cardType": "counterexample",
@@ -19790,6 +20127,7 @@
       "sourceIds": [
         "formal-platonic-solids-example-10-1-cube-and-octahedron"
       ],
+      "parentResultIds": [],
       "title": "Cube and Octahedron",
       "kind": "Example",
       "cardType": "statement",

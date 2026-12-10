@@ -65,7 +65,7 @@ function answerBlocks(item, role) {
   if (['method', 'derivation', 'worked-example', 'counterexample'].includes(role)) return item.blocks || sourceBlocks;
   return sourceBlocks;
 }
-function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suffix = 'recall', sourceIds = [item.id]) {
+function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suffix = 'recall', sourceIds = [item.id], parentResultIds = []) {
   const title = item.title || item.number || 'this topic';
   const editorialAnswer = suffix === 'proof' ? editorialProofs[course.id]?.[item.id] : null;
   let prompt;
@@ -83,6 +83,7 @@ function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suf
     id: `${item.id}--${suffix}`,
     sourceId: item.id,
     sourceIds: unique(sourceIds),
+    parentResultIds: unique(parentResultIds),
     title,
     kind: item.kind,
     cardType: suffix === 'proof' ? 'proof' : role === 'counterexample' ? 'counterexample' : 'statement',
@@ -119,14 +120,18 @@ for (const course of courses) {
     else { seenContent.set(entryKey(item), item); sourceAliases.set(item.id, [item.id]); uniqueEntries.push(item); }
   }
   const cards = [];
+  const previousFormalByChapter = new Map();
   for (const item of uniqueEntries) {
     const chapterIndex = (data.chapters || []).findIndex(chapter => item.page >= chapter.range[0] && item.page <= chapter.range[1]);
     const chapter = data.chapters[Math.max(0, chapterIndex)];
     const role = formalKinds.has(item.kind) ? formalRole(item) : item.kind === 'Method' ? 'method' : item.kind === 'Derivation' ? 'derivation' : item.kind === 'Example' ? 'worked-example' : 'exam-application';
     const sourceIds = sourceAliases.get(item.id) || [item.id];
-    cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, role, 'recall', sourceIds));
-    if (proofKinds.has(item.kind)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'proof', 'proof', sourceIds));
-    if (isCounterexample(item)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'counterexample', 'counterexample', sourceIds));
+    const previousFormal = previousFormalByChapter.get(chapter?.id || 'unmapped');
+    const parentResultIds = item.kind === 'Corollary' && previousFormal ? [previousFormal.id] : [];
+    cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, role, 'recall', sourceIds, parentResultIds));
+    if (proofKinds.has(item.kind)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'proof', 'proof', sourceIds, parentResultIds));
+    if (isCounterexample(item)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'counterexample', 'counterexample', sourceIds, parentResultIds));
+    if (formalKinds.has(item.kind)) previousFormalByChapter.set(chapter?.id || 'unmapped', item);
   }
   fs.mkdirSync(outputDir, {recursive: true});
   fs.writeFileSync(path.join(outputDir, `${course.id}.json`), JSON.stringify({version: 3, source: 'explicit-static', courseId: course.id, cards}, null, 2) + '\n');

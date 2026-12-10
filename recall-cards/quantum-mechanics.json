@@ -9,6 +9,7 @@
       "sourceIds": [
         "proposition-1-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 1.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -71,6 +72,7 @@
       "sourceIds": [
         "proposition-1-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 1.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -390,6 +392,7 @@
       "sourceIds": [
         "definition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Square Integrable",
       "kind": "Definition",
       "cardType": "statement",
@@ -477,6 +480,7 @@
       "sourceIds": [
         "definition-2-2"
       ],
+      "parentResultIds": [],
       "title": "State",
       "kind": "Definition",
       "cardType": "statement",
@@ -521,6 +525,7 @@
       "sourceIds": [
         "definition-2-3"
       ],
+      "parentResultIds": [],
       "title": "Wavefunction",
       "kind": "Definition",
       "cardType": "statement",
@@ -584,6 +589,7 @@
       "sourceIds": [
         "definition-2-4"
       ],
+      "parentResultIds": [],
       "title": "Hilbert Space",
       "kind": "Definition",
       "cardType": "statement",
@@ -647,6 +653,7 @@
       "sourceIds": [
         "proposition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Superposition principle for wavefunctions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -731,6 +738,7 @@
       "sourceIds": [
         "proposition-2-1"
       ],
+      "parentResultIds": [],
       "title": "Superposition principle for wavefunctions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -990,6 +998,7 @@
       "sourceIds": [
         "definition-2-5"
       ],
+      "parentResultIds": [],
       "title": "Inner Product on H",
       "kind": "Definition",
       "cardType": "statement",
@@ -1041,6 +1050,7 @@
       "sourceIds": [
         "proposition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1099,6 +1109,7 @@
       "sourceIds": [
         "proposition-2-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1243,6 +1254,7 @@
       "sourceIds": [
         "definition-2-6"
       ],
+      "parentResultIds": [],
       "title": "Norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -1312,6 +1324,7 @@
       "sourceIds": [
         "definition-2-7"
       ],
+      "parentResultIds": [],
       "title": "Normalised",
       "kind": "Definition",
       "cardType": "statement",
@@ -1375,6 +1388,7 @@
       "sourceIds": [
         "definition-2-8"
       ],
+      "parentResultIds": [],
       "title": "Orthogonality",
       "kind": "Definition",
       "cardType": "statement",
@@ -1419,6 +1433,7 @@
       "sourceIds": [
         "definition-2-9"
       ],
+      "parentResultIds": [],
       "title": "Othonormal",
       "kind": "Definition",
       "cardType": "statement",
@@ -1478,6 +1493,7 @@
       "sourceIds": [
         "definition-2-10"
       ],
+      "parentResultIds": [],
       "title": "Complete",
       "kind": "Definition",
       "cardType": "statement",
@@ -1572,6 +1588,7 @@
       "sourceIds": [
         "lemma-2-3"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.3",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1657,6 +1674,7 @@
       "sourceIds": [
         "lemma-2-3"
       ],
+      "parentResultIds": [],
       "title": "Lemma 2.3",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1785,6 +1803,7 @@
       "sourceIds": [
         "proposition-2-4"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1869,6 +1888,7 @@
       "sourceIds": [
         "proposition-2-4"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2099,6 +2119,7 @@
       "sourceIds": [
         "definition-2-11"
       ],
+      "parentResultIds": [],
       "title": "Observable",
       "kind": "Definition",
       "cardType": "statement",
@@ -2162,6 +2183,7 @@
       "sourceIds": [
         "definition-2-12"
       ],
+      "parentResultIds": [],
       "title": "Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -2275,6 +2297,7 @@
       "sourceIds": [
         "definition-2-13"
       ],
+      "parentResultIds": [],
       "title": "Hermitian conjugate",
       "kind": "Definition",
       "cardType": "statement",
@@ -2338,6 +2361,7 @@
       "sourceIds": [
         "proposition-2-5"
       ],
+      "parentResultIds": [],
       "title": "Properties of hermitian conjugate",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2452,6 +2476,7 @@
       "sourceIds": [
         "proposition-2-5"
       ],
+      "parentResultIds": [],
       "title": "Properties of hermitian conjugate",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2584,6 +2609,7 @@
       "sourceIds": [
         "definition-2-14"
       ],
+      "parentResultIds": [],
       "title": "Hermitian Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -2647,6 +2673,7 @@
       "sourceIds": [
         "proposition-2-6"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.6",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2782,6 +2809,7 @@
       "sourceIds": [
         "proposition-2-6"
       ],
+      "parentResultIds": [],
       "title": "Proposition 2.6",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2907,6 +2935,7 @@
       "sourceIds": [
         "definition-2-15"
       ],
+      "parentResultIds": [],
       "title": "Projection Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -2976,6 +3005,7 @@
       "sourceIds": [
         "definition-2-16"
       ],
+      "parentResultIds": [],
       "title": "Expectation of value",
       "kind": "Definition",
       "cardType": "statement",
@@ -3039,6 +3069,7 @@
       "sourceIds": [
         "definition-2-17"
       ],
+      "parentResultIds": [],
       "title": "Stationary State",
       "kind": "Definition",
       "cardType": "statement",
@@ -3117,6 +3148,7 @@
       "sourceIds": [
         "theorem-2-7"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.7",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3181,6 +3213,7 @@
       "sourceIds": [
         "theorem-2-7"
       ],
+      "parentResultIds": [],
       "title": "Theorem 2.7",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3246,6 +3279,7 @@
       "sourceIds": [
         "lemma-3-1"
       ],
+      "parentResultIds": [],
       "title": "Lemma 3.1",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3310,6 +3344,7 @@
       "sourceIds": [
         "lemma-3-1"
       ],
+      "parentResultIds": [],
       "title": "Lemma 3.1",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3405,6 +3440,7 @@
       "sourceIds": [
         "proposition-3-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 3.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3469,6 +3505,7 @@
       "sourceIds": [
         "proposition-3-2"
       ],
+      "parentResultIds": [],
       "title": "Proposition 3.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3660,6 +3697,7 @@
       "sourceIds": [
         "definition-4-1"
       ],
+      "parentResultIds": [],
       "title": "Commutator",
       "kind": "Definition",
       "cardType": "statement",
@@ -3723,6 +3761,7 @@
       "sourceIds": [
         "definition-4-2"
       ],
+      "parentResultIds": [],
       "title": "Simultanously diagonalisable",
       "kind": "Definition",
       "cardType": "statement",
@@ -3794,6 +3833,7 @@
       "sourceIds": [
         "theorem-4-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3858,6 +3898,7 @@
       "sourceIds": [
         "theorem-4-1"
       ],
+      "parentResultIds": [],
       "title": "Theorem 4.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4072,6 +4113,7 @@
       "sourceIds": [
         "definition-4-3"
       ],
+      "parentResultIds": [],
       "title": "Uncertainty",
       "kind": "Definition",
       "cardType": "statement",
@@ -4135,6 +4177,7 @@
       "sourceIds": [
         "lemma-4-2"
       ],
+      "parentResultIds": [],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4199,6 +4242,7 @@
       "sourceIds": [
         "lemma-4-2"
       ],
+      "parentResultIds": [],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4294,6 +4338,7 @@
       "sourceIds": [
         "lemma-4-3"
       ],
+      "parentResultIds": [],
       "title": "Lemma 4.3",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4368,6 +4413,7 @@
       "sourceIds": [
         "lemma-4-3"
       ],
+      "parentResultIds": [],
       "title": "Lemma 4.3",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4511,6 +4557,7 @@
       "sourceIds": [
         "definition-4-4"
       ],
+      "parentResultIds": [],
       "title": "Anti-Commutator",
       "kind": "Definition",
       "cardType": "statement",
@@ -4574,6 +4621,7 @@
       "sourceIds": [
         "lemma-4-4"
       ],
+      "parentResultIds": [],
       "title": "Hermitian conjugates of commutators",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4653,6 +4701,7 @@
       "sourceIds": [
         "lemma-4-4"
       ],
+      "parentResultIds": [],
       "title": "Hermitian conjugates of commutators",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4757,6 +4806,7 @@
       "sourceIds": [
         "theorem-4-5"
       ],
+      "parentResultIds": [],
       "title": "Generalised uncertainty theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4827,6 +4877,7 @@
       "sourceIds": [
         "theorem-4-5"
       ],
+      "parentResultIds": [],
       "title": "Generalised uncertainty theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5072,6 +5123,7 @@
       "sourceIds": [
         "theorem-4-6"
       ],
+      "parentResultIds": [],
       "title": "Ehrenfest",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5130,6 +5182,7 @@
       "sourceIds": [
         "theorem-4-6"
       ],
+      "parentResultIds": [],
       "title": "Ehrenfest",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5336,6 +5389,7 @@
       "sourceIds": [
         "definition-4-5"
       ],
+      "parentResultIds": [],
       "title": "Harmonic oscillator ladder operators",
       "kind": "Definition",
       "cardType": "statement",
@@ -5411,6 +5465,7 @@
       "sourceIds": [
         "definition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Angular momentum operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -5474,6 +5529,7 @@
       "sourceIds": [
         "definition-5-2"
       ],
+      "parentResultIds": [],
       "title": "Total angular momentum operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -5537,6 +5593,7 @@
       "sourceIds": [
         "proposition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 5.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5601,6 +5658,7 @@
       "sourceIds": [
         "proposition-5-1"
       ],
+      "parentResultIds": [],
       "title": "Proposition 5.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5733,6 +5791,7 @@
       "sourceIds": [
         "example-2-1"
       ],
+      "parentResultIds": [],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -5849,6 +5908,7 @@
       "sourceIds": [
         "example-2-2"
       ],
+      "parentResultIds": [],
       "title": "Examples of operators and observables",
       "kind": "Example",
       "cardType": "statement",
@@ -6182,6 +6242,7 @@
       "sourceIds": [
         "example-2-3"
       ],
+      "parentResultIds": [],
       "title": "System with two eigenvalues",
       "kind": "Example",
       "cardType": "statement",
@@ -6474,6 +6535,7 @@
       "sourceIds": [
         "example-4-1"
       ],
+      "parentResultIds": [],
       "title": "Example 4.1",
       "kind": "Example",
       "cardType": "statement",
@@ -6591,6 +6653,7 @@
       "sourceIds": [
         "example-4-2"
       ],
+      "parentResultIds": [],
       "title": "Comparison to classical mechanics",
       "kind": "Example",
       "cardType": "statement",
@@ -6704,6 +6767,7 @@
       "sourceIds": [
         "example-5-1"
       ],
+      "parentResultIds": [],
       "title": "Example 5.1",
       "kind": "Example",
       "cardType": "statement",
@@ -6845,6 +6909,7 @@
       "sourceIds": [
         "method-1"
       ],
+      "parentResultIds": [],
       "title": "Core methods in Introduction",
       "kind": "Method",
       "cardType": "statement",
@@ -6920,6 +6985,7 @@
       "sourceIds": [
         "method-2"
       ],
+      "parentResultIds": [],
       "title": "Core methods in Foundations of Quantum Mechanics",
       "kind": "Method",
       "cardType": "statement",
@@ -7003,6 +7069,7 @@
       "sourceIds": [
         "method-3"
       ],
+      "parentResultIds": [],
       "title": "Core methods in 1D Solutions of the Schrödinger Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -7096,6 +7163,7 @@
       "sourceIds": [
         "method-4"
       ],
+      "parentResultIds": [],
       "title": "Core methods in Simultaneous Measurements in Quantum Mechanics",
       "kind": "Method",
       "cardType": "statement",
@@ -7215,6 +7283,7 @@
       "sourceIds": [
         "method-5"
       ],
+      "parentResultIds": [],
       "title": "Core methods in 3D Solutions to the Schrödinger Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -7288,6 +7357,7 @@
       "sourceIds": [
         "curated-method-1"
       ],
+      "parentResultIds": [],
       "title": "Normalize a wavefunction and compute probabilities",
       "kind": "Method",
       "cardType": "statement",
@@ -7391,6 +7461,7 @@
       "sourceIds": [
         "curated-method-2"
       ],
+      "parentResultIds": [],
       "title": "Find expectation and uncertainty of an observable",
       "kind": "Method",
       "cardType": "statement",
@@ -7454,6 +7525,7 @@
       "sourceIds": [
         "curated-method-3"
       ],
+      "parentResultIds": [],
       "title": "Solve a one-dimensional time-independent Schrödinger equation",
       "kind": "Method",
       "cardType": "statement",
@@ -7517,6 +7589,7 @@
       "sourceIds": [
         "curated-method-4"
       ],
+      "parentResultIds": [],
       "title": "Determine allowed bound states in a potential well",
       "kind": "Method",
       "cardType": "statement",
@@ -7600,6 +7673,7 @@
       "sourceIds": [
         "curated-method-5"
       ],
+      "parentResultIds": [],
       "title": "Compute reflection and transmission for a step or barrier",
       "kind": "Method",
       "cardType": "statement",
@@ -7663,6 +7737,7 @@
       "sourceIds": [
         "curated-method-6"
       ],
+      "parentResultIds": [],
       "title": "Use a commutator to test simultaneous observability",
       "kind": "Method",
       "cardType": "statement",
@@ -7736,6 +7811,7 @@
       "sourceIds": [
         "curated-method-7"
       ],
+      "parentResultIds": [],
       "title": "Solve the harmonic oscillator with ladder operators",
       "kind": "Method",
       "cardType": "statement",
@@ -7809,6 +7885,7 @@
       "sourceIds": [
         "curated-method-8"
       ],
+      "parentResultIds": [],
       "title": "Separate the Schrödinger equation in a central potential",
       "kind": "Method",
       "cardType": "statement",
@@ -7872,6 +7949,7 @@
       "sourceIds": [
         "curated-method-9"
       ],
+      "parentResultIds": [],
       "title": "Use angular momentum quantum numbers",
       "kind": "Method",
       "cardType": "statement",
@@ -7935,6 +8013,7 @@
       "sourceIds": [
         "derivation-1"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition concerning If the angular momentum L is quantised, then so are the radius r, velocity v, and energy E.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -8252,6 +8331,7 @@
       "sourceIds": [
         "derivation-6"
       ],
+      "parentResultIds": [],
       "title": "Derive: Superposition principle for wavefunctions",
       "kind": "Derivation",
       "cardType": "statement",
@@ -8509,6 +8589,7 @@
       "sourceIds": [
         "derivation-8"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition concerning 10",
       "kind": "Derivation",
       "cardType": "statement",
@@ -8657,6 +8738,7 @@
       "sourceIds": [
         "derivation-14"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the lemma concerning If {ψn} forms a complete and orthonormal, then we can write any ϕ ∈H as: ∞ ϕ = ∑︂ cnψn n=0 where the coefficients are given by cn = (ψn, ϕ).",
       "kind": "Derivation",
       "cardType": "statement",
@@ -8783,6 +8865,7 @@
       "sourceIds": [
         "derivation-15"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition concerning If ψ obeys the TDSE and |ψ| →0 as |x| →∞, then its normalisation factor N(t) is constant in time.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9011,6 +9094,7 @@
       "sourceIds": [
         "derivation-19"
       ],
+      "parentResultIds": [],
       "title": "Derive: Properties of hermitian conjugate",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9141,6 +9225,7 @@
       "sourceIds": [
         "derivation-21"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition about For a hermitian operator ˆA we have the following: i. The eigenvalues of a hermitian operator ˆA are all real. ii. Eigenstates ψ1 and…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9264,6 +9349,7 @@
       "sourceIds": [
         "derivation-25"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the theorem concerning Every solution to the TDSE can be written as a linear combination of stationary states.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9327,6 +9413,7 @@
       "sourceIds": [
         "derivation-26"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the lemma concerning 25",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9420,6 +9507,7 @@
       "sourceIds": [
         "derivation-27"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition concerning 28",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9609,6 +9697,7 @@
       "sourceIds": [
         "derivation-30"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the theorem concerning If ˆA and ˆB are hermitian operators, then they are simultaneously diagonalisable if and only if [ ˆA, ˆB] = 0.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9821,6 +9910,7 @@
       "sourceIds": [
         "derivation-32"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the lemma concerning For an observable A and state ψ: i. (∆ψA)2 ≥0. ii. (∆ψA)2 = 0 if and only if ψ is an eigenstate of A. 39",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9914,6 +10004,7 @@
       "sourceIds": [
         "derivation-33"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the lemma concerning If ψ, ϕ ∈H, then |(ϕ, ψ)|2 ≤(ϕ, ϕ)(ψ, ψ) with equality if and only if ψ = eiαϕ for some α ∈R.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10055,6 +10146,7 @@
       "sourceIds": [
         "derivation-35"
       ],
+      "parentResultIds": [],
       "title": "Derive: Hermitian conjugates of commutators",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10157,6 +10249,7 @@
       "sourceIds": [
         "derivation-36"
       ],
+      "parentResultIds": [],
       "title": "Derive: Generalised uncertainty theorem",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10400,6 +10493,7 @@
       "sourceIds": [
         "derivation-37"
       ],
+      "parentResultIds": [],
       "title": "Derive: Ehrenfest",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10610,6 +10704,7 @@
       "sourceIds": [
         "derivation-41"
       ],
+      "parentResultIds": [],
       "title": "Derive: Recall the proposition concerning If f(r) does not terminate, then R(r) is not be normalisable.",
       "kind": "Derivation",
       "cardType": "statement",
