@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "source": "explicit-static",
   "courseId": "geometry",
   "cards": [
@@ -22,7 +22,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A topological surface is a topological space Σ such that (a) ∀ρ ∈Σ, there is an open neighbourhood p ∈U ⊂Σ such that U is homeomorphic to R2, or a disc D2 ⊂R2, with its usual Euclidean topology. (b) Σ is Hausdorff and second countable (has a countable base) Remarks (1) R2 ∼= D(0, 1) = {x ∈R2 : ∥x∥< 1} (2) A space X is Hausdorff if for p ̸= q in X, there exists disjoint open sets with p ∈U and q ∈V in X. A space is second countable if it has a countable base, i.e. ∃{Ui}i∈N open sets such that every open set is a union of some of the Ui. Part (a) is the main point of the definition, and part (b) is technical honesty and convenience. (3) If X is Hausdorff / second countable so are subspaces of X. Euclidean space has these properties. (For second countable, consider open balls B(c, r) with c ∈Qn ⊂Rn and r ∈Q+ ⊂R+). Examples of Topological Surfaces (i) R2 the plane (ii) Any open set in R2, i.e. R2 \\ Z where Z is closed, for example Z = {0}, R2 \\ {0} is a surface, Z = {(0, 0) ∪{(0, Yn): n = 1, 2, . . . }} (iii) Graphs: f : R2 →R continuous graph: Γf = {(x, y, f(x, y)): (x, y) ∈R2} ⊂R3 subspace topology. Then this is a surface. Recall: if X, Y topological spaces, then the product topology on X × Y has basic open sets U × V where U ⊂X, V ⊂Y open. Feature: g: Z →X × Y is continuous if and only if πX ◦g: Z →X πY ◦g: Z →Y are both continuous (where πX : X ×Y →X and πY : X ×Y →Y are the canonical projections). Application: f : X →Y continuous, Γf ⊂X × Y is homeomorphic to X, S(x) = (x, f(x)) is continuous and then πX |f and S are inverse homeomorphisms. So Γf ∼= R2 for any f : R2 →R continuous, so Γf is a topological surface. (iv) The sphere: S2 = {(x, y, ) ∈R3 : x2 + y2 + z2 = 1} (subspace topology). π+ : S2 \\ {0, 0, 1} →R2 ((z = 0) ⊂R3) (x, y, z) 7→ \u0012 x 1 −z , y 1 −z \u0013 π+ is continuous and has an inverse (u, v) 7→ \u0012 2u u2 + v2 + 1, 2v u2 + v2 + 1, u2 + v2 −1 u2 + v2 + 1 \u0013 so π+ is a continuous bijection with continuous inverse and hence a homeomor- phism. Similarly: πi : S2 \\ {(0, 0, −1)} →R2} (x, y, z) 7→ \u0012 x 1 + z , y 1 + z \u0013 Stereographic projection from south pole, also a homeomorphism, so S2 is a topo- logical surface: the open sets S2 \\{(0, 0, 1)} and S2 \\{0, 0, −1} cover S2 is Haudorff and second countable (inherited from R3). Note: S2 is compact. (v) The real projective plane. The group Z2 acts on S2 by homeomorphisms via the antipodal map: a: S2 →S2, a(x, y, z) = (−x, −y, −z). Z2 ,→Homeo(S2), non- trivial element →a."
+              "text": "A topological surface is a topological space Σ such that (a) ∀ρ ∈Σ, there is an open neighbourhood p ∈U ⊂Σ such that U is homeomorphic to R2, or a disc D2 ⊂R2, with its usual Euclidean topology. (b) Σ is Hausdorff and second countable (has a countable base) Remarks (1) R2 ∼= D(0, 1) = {x ∈R2 : ∥x∥< 1} (2) A space X is Hausdorff if for p ̸= q in X, there exists disjoint open sets with p ∈U and q ∈V in X. A space is second countable if it has a countable base, i.e. ∃{Ui}i∈N open sets such that every open set is a union of some of the Ui. Part (a) is the main point of the definition, and part (b) is technical honesty and convenience. (3) If X is Hausdorff / second countable so are subspaces of X. Euclidean space has these properties. (For second countable, consider open balls B(c, r) with c ∈Qn ⊂Rn and r ∈Q+ ⊂R+). Examples of Topological Surfaces (i) R2 the plane (ii) Any open set in R2, i.e. R2 \\ Z where Z is closed, for example Z = {0}, R2 \\ {0} is a surface, Z = {(0, 0) ∪{(0, Yn): n = 1, 2, . . . }} (iii) Graphs: f : R2 →R continuous graph: Γf = {(x, y, f(x, y)): (x, y) ∈R2} ⊂R3 subspace topology. Then this is a surface. Recall: if X, Y topological spaces, then the product topology on X × Y has basic open sets U × V where U ⊂X, V ⊂Y open. Feature: g: Z →X × Y is continuous if and only if πX ◦g: Z →X πY ◦g: Z →Y are both continuous (where πX : X ×Y →X and πY : X ×Y →Y are the canonical projections). Application: f : X →Y continuous, Γf ⊂X × Y is homeomorphic to X, S(x) = (x, f(x)) is continuous and then πX |f and S are inverse homeomorphisms. So Γf ∼= R2 for any f : R2 →R continuous, so Γf is a topological surface. (iv) The sphere: S2 = {(x, y, ) ∈R3 : x2 + y2 + z2 = 1} (subspace topology). π+ : S2 \\ {0, 0, 1} →R2 ((z = 0) ⊂R3) (x, y, z) 7→ \u0012 x 1 −z , y 1 −z \u0013 π+ is continuous and has an inverse (u, v) 7→ \u0012 2u u2 + v2 + 1, 2v u2 + v2 + 1, u2 + v2 −1 u2 + v2 + 1 \u0013 so π+ is a continuous bijection with continuous inverse and hence a homeomor- phism. Similarly: πi : S2 \\ {(0, 0, −1)} →R2} (x, y, z) 7→ \u0012 x 1 + z , y 1 + z \u0013 Stereographic projection from south pole, also a homeomorphism, so S2 is a topo- logical surface: the open sets S2 \\{(0, 0, 1)} and S2 \\{0, 0, −1} cover S2 is Haudorff and second countable (inherited from R3). "
             }
           ]
         }
@@ -717,7 +717,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The connected sum Σ1#Σ2 is a topological surface (no proof in this course). If you want to learn more:  Introduction to topological manifolds by Jack Lee.  Introduction to smooth manifolds by Jack Lee. Start of lecture 4 More Examples (1) Octagon P: Cut in half: So P/ ∼looks like: (2) Now projective plane example: RP2 = S2/ ± 1 = (closed upper hemisphere)/(θ ∼−θ). 1.1 Triangulations and Euler Characteristic"
+              "text": "The connected sum Σ1#Σ2 is a topological surface (no proof in this course). If you want to learn more:  Introduction to topological manifolds by Jack Lee.  Introduction to smooth manifolds by Jack Lee. Start of lecture 4 More Examples (1) Octagon P: Cut in half: So P/ ∼looks like: (2) Now projective plane "
             }
           ]
         }
@@ -780,7 +780,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "proof in this course). If you want to learn more:  Introduction to topological manifolds by Jack Lee.  Introduction to smooth manifolds by Jack Lee. Start of lecture 4 More Examples (1) Octagon P: Cut in half: So P/ ∼looks like: (2) Now projective plane example: RP2 = S2/ ± 1 = (closed upper hemisphere)/(θ ∼−θ). 1.1 Triangulations and Euler Characteristic"
+              "text": "The connected sum Σ1#Σ2 is a topological surface (no proof in this course). If you want to learn more:  Introduction to topological manifolds by Jack Lee.  Introduction to smooth manifolds by Jack Lee. Start of lecture 4 More Examples (1) Octagon P: Cut in half: So P/ ∼looks like: (2) Now projective plane example: RP2 = S2/ ± 1 = (closed upper hemisphere)/(θ ∼−θ). 1.1 Triangulations and Euler Characteristic"
             }
           ]
         }
@@ -2348,7 +2348,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "(1) (b) implies all others. If Σ is locally {(x, y, g(x, y)) : (x, y) ∈V } then we get a chart from projection Πxy which is smooth and defined on an open neighbourhood of Σ, hence (b) implies (c). Also, it is cut out by f(x, y, z) = z −g(x, y) Clearly ∂f ∂z = 1 ̸= 0, (b) implies (c). Also σ(x, y) = (x, y, f(x, y)) is allowable and smooth: σx = (1, 0, gx) σy = (0, 1, gy) are linearly independent, (b) implies (d). (2) (a) implies (d) is part of the definition of being a smooth surface in R3 and hence locally diffeomorphic to R2 (the inverse of the local diffeomorphism is the allowable parametrisation). (3) (c) implies (b) was example number 2 above for the implicit function theorem. (4) We’ll show that (d) implies (b) and we’re done. Let p ∈Σ, σ : V →U ⊂Σ, σ(0) = p ∈U. σ = (σ1(u, v), σ2(u, v), σ3(u, v)) Dσ =   ∂σ1 ∂u ∂σ1 ∂v ∂σ2 ∂u ∂σ2 ∂v ∂σ3 ∂u ∂σ3 ∂v   So there exists 2 rows defining an invertible matrix. Suppose first two rows Πxy ◦σ : V →R2, D(Πxy ◦σ)|0 isomorphism. Then inverse function theorem implies locally invertible, let ϕ = Πxy ◦σ. Σ is now the graph of (x, y, σ(ϕ−1(x, y)) = (σ1(u, v), σ2(u, v), σ3(u, v)) ∈Σ Start of lecture 7 Examples (1) The ellipsoid E ⊂R3 is f−1(0), for f : R3 →R f(x, y, z) = x2 a2 + y2 b2 + z2 c2 −1 ∀p ∈E = f−1(0), Df|p ̸= 0, so E is a smooth surface in R2. (2) Surfaces of revolution. Let γ : [a, b] →R3 be a smooth map with image in the xz-plane γ(t) = (f(t), 0, g(t)) Assume γ is injective, γ′(t) ̸= 0∀t and f > 0. Rotate this curve around the z-axis. The associated surface of revolution as allowable parametrization σ(u, v) = (f(u) cos v, f(u) sin v, g(u)) (u, v) ⊆(a, b) × (θ, θ + 2π) θ ∈[0, 2π) fixed. σ homemorphic onto its image (check!) σu = (f′ cos v, f′ sin v, g′) σv = (−f sin v, f cos v, 0) and ∥σu × σv∥2 = f2(f′2 + g′2) ̸= 0. 1.3 Orientability V, V ′ ⊂R2 open, f : V →V ′ a diffeomorphism. Then at any x ∈V , Df|x ∈GL2(R). Let GL+ 2 (R) ⊂GL2(R) be the subgroup of matrices of positive determinant."
+              "text": "(1) (b) implies all others. If Σ is locally {(x, y, g(x, y)) : (x, y) ∈V } then we get a chart from projection Πxy which is smooth and defined on an open neighbourhood of Σ, hence (b) implies (c). Also, it is cut out by f(x, y, z) = z −g(x, y) Clearly ∂f ∂z = 1 ̸= 0, (b) implies (c). Also σ(x, y) = (x, y, f(x, y)) is allowable and smooth: σx = (1, 0, gx) σy = (0, 1, gy) are linearly independent, (b) implies (d). (2) (a) implies (d) is part of the definition of being a smooth surface in R3 and hence locally diffeomorphic to R2 (the inverse of the local diffeomorphism is the allowable parametrisation). (3) (c) implies (b) was example number 2 above for the implicit function theorem. (4) We’ll show that (d) implies (b) and we’re done. Let p ∈Σ, σ : V →U ⊂Σ, σ(0) = p ∈U. σ = (σ1(u, v), σ2(u, v), σ3(u, v)) Dσ =   ∂σ1 ∂u ∂σ1 ∂v ∂σ2 ∂u ∂σ2 ∂v ∂σ3 ∂u ∂σ3 ∂v   So there exists 2 rows defining "
             }
           ]
         }
@@ -5364,7 +5364,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "proofs of these theorems will be in Part II Differential Geometry. 3 Geodesics Recall, if γ : [a, b] →R3 is smooth then length(γ) = L(γ) = Z b a |γ′(0)|dt"
+              "text": "If Σ is a compact smooth surface in R3, then Z Σ κdAΣ = 2πχ(Σ) This is an amazing result because the left side of this equation is a quantity involving a lot of complicated geometric notions, but the right hand side is purely a topological property! The proofs of these theorems will be in Part II Differential Geometry. 3 Geodesics Recall, if γ : [a, b] →R3 is smooth then length(γ) = L(γ) = Z b a |γ′(0)|dt"
             }
           ]
         }
@@ -5957,7 +5957,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Need to prove γ is a critical point of E. τ : [a, b] →Σ any other curve connecting γ(a) to γ(b). E(γ) = (L(γ))2 b −a |˙γ| constant ≤(L(τ))2 b −a γ minimises length ≤E(τ) Hence γ is critical for E and hence a geodesic. But geodesics might not be global minimisers (examples coming up) but they are always local minimisers. (No proof in this course, see Wilson’s book). Examples (1) The plane R2 has σ(u, v) = (u, v, 0) and FFF du2 + dv2. Geodesic equations are d dt ( ˙u) = 0, d dt (˙v) = 0 So u(t) = αt + β, v(t) = γt + δ, which is a straight line parametrised by constant speed. (2) Take the unit sphere with σ given by spherical coordinates: σ(φ, θ) = (sin θ cos φ, sin θ sin φ, cos θ) σφ = (−sin θ sin φ, sin θ cos φ, 0) σθ = (cos θ cos φ, −cos θ sin φ, −sin θ) =⇒E = sin2 θ, F = 0, G = 1 L = 1 2(sin2 θ ˙φ2 + ˙θ2), L(θ, φ, ˙θ, ˙φ). Euler-Lagrange: ∂L ∂˙θ = ˙θ, ∂L ∂˙φ = sin2 θ ˙φ ∂L ∂φ = 0. (∗) ( d dt (sin2 θ ˙φ) = 0 ¨θ = sin θ cos θ ˙φ2 (∗) gives right away that the equator t 7→ \u0000t, π \u0001 is a geodesic. In fact all great circles parametrised with constant speed are geodesics. We can prove this by integrating (∗), but we can see this geometrically by notiving that such curves have ¨γ ⊥Tγ(t)S2. Since geodesics solve a second order ODE (ordinary differential equation) prescribing v ∈TpΣ determines the geodesic completely (proof next time). Thus great circles are all possible geodesics. Note that γ between p and q as in the picture does not minimise length. Start of lecture 16 Important example: Surface of revolution again! We take η(u) = (f(u), 0, g(u)) in the xz-plane and rotate about the z-axis. (η : [a, b] →R3 smooth, injective, η′ ̸= 0, f > 0). Take the usual σ: σ(u, v) = (f(u) cos v, f(u) sin v, g(u)) a < u < b, v ∈(0, 2π). The FFF is (f′2 + g′2)du2 + f2dv2 WLOG we assume η is parametrised by arc-length so the FFF becomes du2 + f2dv2 Then Lagrangian for the geodesics is L = 1 2( ˙u2 + f2 ˙v2) (E-L) equations implies ∂L ∂u = ff′ ˙v2 ∂L ∂˙u = ˙u =⇒ ¨u = ff′ ˙v2 d dt \u0012∂L ∂˙qi \u0013 = ∂L ∂qi ∂L ∂v = 0 ∂L ∂˙v = f2 ˙v (∗) ( d dt (f2 ˙v) = 0 ¨u = ff′ ˙v2 We also know that geodesics travel with constant speed: ( ˙u2 + f2 ˙v2 = const f2 ˙v = c"
+              "text": "Need to prove γ is a critical point of E. τ : [a, b] →Σ any other curve connecting γ(a) to γ(b). E(γ) = (L(γ))2 b −a |˙γ| constant ≤(L(τ))2 b −a γ minimises length ≤E(τ) Hence γ is critical for E and hence a geodesic. But geodesics might not be global minimisers (examples coming up) but they are always local minimisers. (No proof in this course, see Wilson’s book). Examples (1) The plane R2 has σ(u, v) = (u, v, 0) and FFF du2 + dv2. Geodesic equations are d dt ( ˙u) = 0, d dt (˙v) = 0 So u(t) = αt + β, v(t) = γt + δ, which is a straight line parametrised by constant speed. (2) Take the unit sphere with σ given by spherical coordinates: σ(φ, θ) = (sin θ cos φ, sin θ sin φ, cos θ) σφ = (−sin θ sin φ, sin θ cos φ, 0) σθ = (cos θ cos φ, −cos θ sin φ, −sin θ) =⇒E = sin2 θ, F = 0, G = 1 L = 1 2(sin2 θ ˙φ2 + ˙θ2), L(θ, φ, ˙θ, ˙φ). Euler-Lagrange: ∂L ∂˙θ = ˙θ, ∂L ∂˙φ = sin2 θ ˙φ ∂L ∂φ = 0. (∗) "
             }
           ]
         }
@@ -7003,7 +7003,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "proof next lecture). (3) All this works on any abstract smooth connected surface (Σ, g) equipped with a Riemmanian metric g. Start of lecture 19"
+              "text": "Given a Riemannian metric g on a connected open set V ⊂R2, define the length metric dg(p, q) = inf γ L(γ) where γ varies over all piece-wise smooth paths in V from p to q and L(γ) is com- puted using g. Then dg is a metric in V (in the sence of metric spaces!) Remarks / Examples (1) Given p, q ∈V , there is always a piece-wise smooth path connecting p to q. (2) dg(p, q) ≥0. Also dg(p, q) = dg(q, p) and dg(p, r) ≤dg(p, q) + dg(q, r) The only non-trivial claim is that dg(p, q) = 0 implies p = q (proof next lecture). (3) All this works on any abstract smooth connected surface (Σ, g) equipped with a Riemmanian metric g. Start of lecture 19"
             }
           ]
         }
@@ -8900,7 +8900,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A hyperbolic triangle is the region bounded by 3 hyperbolic lines, not two of which are ultraparallel. Vertices lying at infinity (∂H) are called ideal vertices. An ideal triangle has all its vertices ideal. Next lecture we’ll study triangles in more detail and compute their area. Start of lecture 22 Note: ghyp = 4(du2+dv2) (1−u2−v2)2 , so E = G, F = 0 so this is conformal to the flat metric. Angles computed with respect to ghyp agree with Euclidean angles. Hyperbolic cosine formula cosh C = cosh A cosh B −sinh A sinh B cos γ."
+              "text": "A hyperbolic triangle is the region bounded by 3 hyperbolic lines, not two of which are ultraparallel. Vertices lying at infinity (∂H) are called ideal vertices. An ideal triangle has all its vertices ideal. Next lecture we’ll study triangles in more detail and compute their area. Start of lecture 22 "
             }
           ]
         }
@@ -9295,7 +9295,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "proof. This will be an outline of the key points. Recall that: Analogously, a 4g-gon with side labels a1b1a−1 1 b−1 1 a2b2a−1 2 b−1 . . . agbga−1 g b−1 g would give (after gluing) an orientable surface Σg of genus g."
+              "text": "For each g ≥2, there exists an abstract Riemannian metric on the compact orientable surface of genus g with curvature κ ≡−1 (locally isometric to H). Recall g is the number of holes, χ = 2 −2g. g = 0, round sphere, κ = 1. g = 1, torus, R2/Z2 curvature κ ≡0. Sketch proof. This will be an outline of the key points. Recall that: Analogously, a 4g-gon with side labels a1b1a−1 1 b−1 1 a2b2a−1 2 b−1 . . . agbga−1 g b−1 g would give (after gluing) an orientable surface Σg of genus g."
             }
           ]
         }

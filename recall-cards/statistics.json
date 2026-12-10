@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "source": "explicit-static",
   "courseId": "statistics",
   "cards": [
@@ -5620,7 +5620,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "(I −P)(P −P1) = P −P1 −P + PP1 = 0. Then, note that P −P1 is clearly symmetric and (P −P1)(P −P1) = P 2 −PP1 −P1P + P 2 = P −P1 −P1 + P1 = P −P1 Hence P −P1 is an orthogonal projection and rank(P −P1) = Tr(P −P1) = TrP −TrP1 = p −(p −p0) = p0 We deduce that 2 log Λ is monotone increasing in ∥(P −P1)Y ∥2 ∥(I −P)Y ∥2 · 1/p0 1/(n −p) = F The F-statistic. Recall that ∥(I −P)Y ∥2 = ∥(I −P)ε∥2 ∼χ2 n−p · σ2. Under H0, (P −P1)Y = (P −P1)(Xβ + ε) = (P −P1)(X1β2 + ε) = (P −P1)ε Then σ−2∥(P −P1)ε∥2 ∼χ2 p0 and σ−2∥(I −P)ε∥2 ∼χ2 n−p. Furthermore, ((P −P1)ε, (I −P)ε)T is MVN and Cov ((P −P1)ε, (I −P)ε) = σ2(P −P1)(I −P) = 0 So (P −P1)ε and (I −P)ε are independent. Therefore, F = ∥(P−P1)Y ∥2 σ2p0 ∥(I−P)Y ∥2 σ2(n−p) ∼Fp0,n−p The generalised LRT of size α rejects when F > Fp0,n−p(α) Note. When p0 = 1 i.e. H0 : β1 = 0, the F-test is equivalent to the t-test introduced in Section 5.5: |ˆβ1| > tn−p \u0010α \u0011 s ˆσ2n(XTX)−1 n −p ⇔ˆβ2 1 > tn−p \u0010α \u00112 ˆσ2n(XTX)−1 n −p (since tn−p \u0010α \u0011 ∼F1,n−p(α)) ⇔ ˆβ2 1/(XTX)−1 ˆσ2n/(n −p) > F1,n−p(α) Note that ˆσ2n = ∥(I −P)Y ∥2. To show that this is equivalent to the F-test, it remains to show that ˆβ2 (XTX)−1 = ∥(P −P1)Y ∥2 p0(= 1) As p0 = 1, P −P1 is a rank-1 projection onto the 1-dimensional subspace spanned by (I −P1)X0 = v Then, ∥(P −P1)Y ∥2 = v ∥v∥ \u0012 v ∥v∥ \u0013T Y = ∥v2Y ∥2 ∥v∥2 = (XT 0 (I −P1)Y )2 ∥(I −P1)X0∥2 Moreover, XT 0 (I −P1) = XT 0 P(I −P1) = XT 0 (I −P1)P Hence, ∥(P −P1)Y ∥2 = (XT 0 (I −P1)PY )2 ∥(I −P1)X0∥2 = (XT 0 (I −P1)X ˆβ)2 ∥(I −P1)X0∥2 But (I −P1)X = [(I −P1)X0, 0, · · · , 0], so ∥(P −P1)Y ∥2 = ∥(I −P1)X0∥4 ˆβ2 ∥(I −P1)X0∥2 = ∥(I −P1)X0∥2 ˆβ2 Finally we can show that (exercise): (XTX)−1 11 = ∥(I −P1)X0∥2 Hint. Write XTX = \u0014XT 0 X0 XT 0 X1 XT 1 X0 XT 1 X1 \u0015 and apply Woodbury identity. [Lecture 15 finish] 5.7 Linear models with orthogonal predictors"
+              "text": "(I −P)(P −P1) = P −P1 −P + PP1 = 0. Then, note that P −P1 is clearly symmetric and (P −P1)(P −P1) = P 2 −PP1 −P1P + P 2 = P −P1 −P1 + P1 = P −P1 Hence P −P1 is an orthogonal projection and rank(P −P1) = Tr(P −P1) = TrP −TrP1 = p −(p −p0) = p0 We deduce that 2 log Λ is monotone increasing in ∥(P −P1)Y ∥2 ∥(I −P)Y ∥2 · 1/p0 1/(n −p) = F The F-statistic. Recall that ∥(I −P)Y ∥2 = ∥(I −P)ε∥2 ∼χ2 n−p · σ2. Under H0, (P −P1)Y = (P −P1)(Xβ + ε) = (P −P1)(X1β2 + ε) = (P −P1)ε Then σ−2∥(P −P1)ε∥2 ∼χ2 p0 and σ−2∥(I −P)ε∥2 ∼χ2 n−p. Furthermore, ((P −P1)ε, (I −P)ε)T is MVN and Cov ((P −P1)ε, (I −P)ε) = σ2(P −P1)(I −P) = 0 So (P −P1)ε and (I −P)ε are independent. Therefore, F = ∥(P−P1)Y ∥2 σ2p0 ∥(I−P)Y ∥2 σ2(n−p) ∼Fp0,n−p The generalised LRT of size α rejects when F > Fp0,n−p(α) Note. When p0 = 1 i.e. H0 : β1 = 0, the F-test is equivalent to the t-test introduced in Section 5.5: |ˆβ1| > tn−p \u0010α \u0011 s "
             }
           ]
         }

@@ -24,6 +24,7 @@ const errorsByRole = {
 
 function terms(value = '') { return String(value).toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(word => word.length > 3 && !stopWords.has(word)); }
 function unique(values) { return [...new Set(values.filter(Boolean))]; }
+function uniqueNumbers(values) { return [...new Set(values)]; }
 function entryKey(item) { return `${item.kind}|${String(item.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()}|${String(item.statement || item.text || '').replace(/\s+/g, ' ').trim()}`; }
 function formalRole(item) { return item.kind === 'Definition' ? 'definition' : 'theorem-use'; }
 function responseType(role) { return role === 'proof' ? 'proof-outline' : ['method', 'derivation', 'worked-example', 'counterexample', 'exam-application'].includes(role) ? 'worked-method' : 'short-answer'; }
@@ -44,26 +45,120 @@ function examLinks(item, rows) {
   }).filter(result => result.overlap > 0).sort((a, b) => b.overlap - a.overlap).slice(0, 3).map(({row}) => ({year: row.year, number: row.number, page: row.page, key: `${row.year}:${row.number}:${row.page}`}));
 }
 function isCounterexample(item) { return item.kind === 'Example' && /counterexample|not preserved|does not|fails to|cannot|false|not hold|failure|patholog/i.test(`${item.title || ''} ${item.recallCue || ''} ${item.text || ''}`); }
-function answerBlocks(item, role) {
+function blockText(block) {
+  return (block?.parts || []).map(part => part.kind === 'math' ? ` ${part.latex || ''} ` : part.text || '').join('');
+}
+function cleanBlock(block) {
+  if (!block) return null;
+  if (block.kind === 'math') return {kind: 'math', latex: block.latex || '', display: Boolean(block.display)};
+  return {
+    kind: block.kind || 'paragraph',
+    parts: (block.parts || []).map(part => part.kind === 'math'
+      ? {kind: 'math', latex: part.latex || '', display: Boolean(part.display)}
+      : {kind: 'text', text: part.text || ''})
+  };
+}
+function blockSize(blocks = []) { return JSON.stringify(blocks).length; }
+function paragraph(text) { return text ? [{kind: 'paragraph', parts: [{kind: 'text', text: String(text).trim()}]}] : []; }
+function clippedBlock(block, limit = 900, stopAt = null) {
+  const clean = cleanBlock(block);
+  if (!clean || clean.kind === 'math') return clean;
+  let remaining = limit;
+  const parts = [];
+  let stopped = false;
+  for (const part of clean.parts || []) {
+    if (remaining <= 0 || stopped) break;
+    if (part.kind === 'math') {
+      parts.push(part);
+      remaining -= String(part.latex || '').length;
+      continue;
+    }
+    let text = part.text || '';
+    if (stopAt) {
+      const match = text.search(stopAt);
+      if (match >= 0) {
+        text = text.slice(0, match);
+        stopped = true;
+      }
+    }
+    if (!text) continue;
+    let kept = text.slice(0, remaining);
+    if (kept.length < text.length) {
+      const boundary = Math.max(kept.lastIndexOf('. '), kept.lastIndexOf('; '), kept.lastIndexOf(', '), kept.lastIndexOf(' '));
+      if (boundary > Math.floor(remaining * 0.55)) kept = kept.slice(0, boundary + 1);
+    }
+    parts.push({...part, text: kept});
+    remaining -= kept.length;
+    if (kept.length < text.length) break;
+  }
+  return parts.length ? {...clean, parts} : null;
+}
+function compactBlocks(sourceBlocks = [], maxChars = 2400, options = {}) {
+  const blocks = sourceBlocks.filter(Boolean);
+  if (!blocks.length) return [];
+  const cleaned = blocks.map(cleanBlock).filter(Boolean);
+  if (blockSize(cleaned) <= maxChars) return cleaned;
+  const headCount = options.headCount || 3;
+  const tailCount = options.tailCount || 1;
+  const indexes = uniqueNumbers([
+    ...Array.from({length: Math.min(headCount, cleaned.length)}, (_, index) => index),
+    ...Array.from({length: Math.min(tailCount, cleaned.length)}, (_, index) => cleaned.length - 1 - index)
+  ]).map(Number);
+  const distinctIndexes = uniqueNumbers(indexes).sort((a, b) => a - b);
+  const result = [];
+  let remaining = maxChars;
+  for (const index of distinctIndexes) {
+    if (remaining <= 0) break;
+    const block = clippedBlock(cleaned[index], Math.min(900, remaining));
+    if (!block) continue;
+    result.push(block);
+    remaining -= JSON.stringify(block).length;
+  }
+  return result.length ? result : [clippedBlock(cleaned[0], maxChars)].filter(Boolean);
+}
+function compactStatementBlocks(item) {
   const sourceBlocks = item.statementBlocks?.length ? item.statementBlocks : item.blocks || [];
-  const blockSize = JSON.stringify(sourceBlocks).length;
-  const hasMath = sourceBlocks.some(block => block.kind === 'math' || (block.parts || []).some(part => part.kind === 'math'));
-  const paragraph = text => text ? [{kind: 'paragraph', parts: [{kind: 'text', text}]}] : [];
-  if (role === 'proof') {
-    if (item.proofBlocks?.length) return item.proofBlocks;
+  const marker = /\b(?:Intuition|Warning|Remark|Note|Example|Proof)\s*:/i;
+  const result = [];
+  let stopped = false;
+  for (const block of sourceBlocks) {
+    if (stopped) break;
+    const text = blockText(block);
+    const clipped = clippedBlock(block, 2400, marker);
+    if (clipped) result.push(clipped);
+    if (marker.test(text)) stopped = true;
+    if (blockSize(result) >= 2400) break;
+  }
+  if (result.length) return result;
+  return paragraph(item.statement || item.text || '');
+}
+function proofSkeletonBlocks(item) {
+  const sourceBlocks = item.proofBlocks?.length ? item.proofBlocks : item.blocks || item.statementBlocks || [];
+  if (!sourceBlocks.length) {
     const sourceText = String(item.text || '');
     const proofStart = sourceText.search(/\bproof\s*\.?/i);
-    if (proofStart >= 0) {
-      const proofText = sourceText.slice(proofStart);
-      const proofEnd = proofText.search(/[□∎]/);
-      return paragraph(proofEnd >= 0 ? proofText.slice(0, proofEnd + 1).trim() : proofText.trim());
-    }
-    return sourceBlocks;
+    return paragraph(proofStart >= 0 ? sourceText.slice(proofStart).split(/[□∎]/)[0] : item.proofNote || 'Reconstruct the proof from the stated hypotheses and conclusion.');
   }
-  if (formalKinds.has(item.kind) && item.statement && (blockSize > 4200 || !hasMath)) return paragraph(String(item.statement).trim());
-  if (item.statement && blockSize > 4200 && String(item.statement).length + 200 < blockSize) return paragraph(String(item.statement).trim());
-  if (['method', 'derivation', 'worked-example', 'counterexample'].includes(role)) return item.blocks || sourceBlocks;
-  return sourceBlocks;
+  const cleaned = sourceBlocks.map(cleanBlock).filter(Boolean);
+  const decisive = cleaned.map((block, index) => ({block, index, text: blockText(block)}))
+    .filter(row => /\b(?:therefore|thus|hence|consequently|it follows|we obtain|which proves|as required|it remains|suffices)\b/i.test(row.text))
+    .slice(0, 3).map(row => row.index);
+  const indexes = uniqueNumbers([
+    ...Array.from({length: Math.min(4, cleaned.length)}, (_, index) => index),
+    ...decisive,
+    ...Array.from({length: Math.min(2, cleaned.length)}, (_, index) => cleaned.length - 1 - index)
+  ]).map(Number).sort((a, b) => a - b);
+  const selected = indexes.map(index => cleaned[index]).filter(Boolean);
+  return compactBlocks(selected, 1800, {headCount: Math.min(4, selected.length), tailCount: Math.min(2, selected.length)});
+}
+function sourceBlocksFor(item, role) {
+  if (role === 'proof') return item.proofBlocks?.length ? item.proofBlocks : item.blocks || item.statementBlocks || [];
+  return item.statementBlocks?.length ? item.statementBlocks : item.blocks || [];
+}
+function answerBlocks(item, role) {
+  if (role === 'proof') return proofSkeletonBlocks(item);
+  if (formalKinds.has(item.kind)) return compactStatementBlocks(item);
+  return compactBlocks(item.blocks || item.statementBlocks || [], 2400, {headCount: 3, tailCount: 1});
 }
 function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suffix = 'recall', sourceIds = [item.id], parentResultIds = []) {
   const title = item.title || item.number || 'this topic';
@@ -90,7 +185,14 @@ function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suf
     recallRole: role,
     responseType: responseType(role),
     prompt,
-    answerBlocks: editorialAnswer ? [{kind: 'paragraph', parts: [{kind: 'text', text: editorialAnswer}]}] : answerBlocks(item, role),
+    answerBlocks: editorialAnswer ? paragraph(editorialAnswer) : answerBlocks(item, role),
+    ...(editorialAnswer ? {} : (() => {
+      const fullSource = sourceBlocksFor(item, role);
+      const compact = answerBlocks(item, role);
+      return blockSize(fullSource) > 2600 && blockSize(fullSource) > blockSize(compact) * 1.35
+        ? {sourceContextBlocks: fullSource.map(cleanBlock).filter(Boolean)}
+        : {};
+    })()),
     answerFormat: 'latex-mixed',
     proofNote: editorialAnswer ? 'Editorial proof skeleton added because the source notes did not include a captured proof.' : item.proofNote,
     rubric: rubric(role),
@@ -134,6 +236,6 @@ for (const course of courses) {
     if (formalKinds.has(item.kind)) previousFormalByChapter.set(chapter?.id || 'unmapped', item);
   }
   fs.mkdirSync(outputDir, {recursive: true});
-  fs.writeFileSync(path.join(outputDir, `${course.id}.json`), JSON.stringify({version: 3, source: 'explicit-static', courseId: course.id, cards}, null, 2) + '\n');
+  fs.writeFileSync(path.join(outputDir, `${course.id}.json`), JSON.stringify({version: 4, source: 'explicit-static', courseId: course.id, cards}, null, 2) + '\n');
   console.log(`${course.id}: ${cards.length} explicit cards`);
 }

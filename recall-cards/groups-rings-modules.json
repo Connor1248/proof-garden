@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "source": "explicit-static",
   "courseId": "groups-rings-modules",
   "cards": [
@@ -752,7 +752,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "1.2 Normal subgroups, quotients, and homomorphisms Let G be a group and H ≤G. When are two cosets of H in G equal? If gH = g′H, then g ∈g′H, so we may write g = g′h for some h ∈H. This then implies (g′)−1g ∈H, and the argument is reversible. So we record that gH = g′H ⇐⇒(g′)−1g ∈H. We denote the set of left cosets of H ≤G by (G : H) := {gH | g ∈G}. Does (G : H) carry a “natural\" group structure? We propose the formula g1H ·g2H = (g1g2)H. A warning: This rule a priori may depend on the way in which we write the cosets g1H and g2H. If g2H = g′ 2H, then g′ 2 = g2h for some h ∈H, so according to the rule, we calculate g1H · g′ 2H = (g1g′ 2H) = g1g2hH = g1g2H, as expected. But, if g1H = g′ 1H, then g′ 1 = g1h for some h ∈H, so we need g1g2H = g1hg2H for well-definedness. This is not automatic, but it is true if g−1 2 hg2 ∈H. We need this to hold for all h ∈H and all g2 ∈G in order for the proposed rule to define a group structure. This motivates the following:"
+              "text": "1.2 Normal subgroups, quotients, and homomorphisms Let G be a group and H ≤G. When are two cosets of H in G equal? If gH = g′H, then g ∈g′H, so we may write g = g′h for some h ∈H. This then implies (g′)−1g ∈H, and the argument is reversible. So we record that gH = g′H ⇐⇒(g′)−1g ∈H. We denote the set of left cosets of H ≤G by (G : H) := {gH | g ∈G}. Does (G : H) carry a “natural\" group structure? We propose the formula g1H ·g2H = (g1g2)H. A "
             }
           ]
         }
@@ -3657,7 +3657,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "proof for all n ≥5 via 3-cycle generation. We require three claims (n ≥5 throughout):"
+              "text": "Let n ≥5, then An is simple. We had previously shown this for n = 5 in Part IA Groups via conjugacy class counting. Here we give a different proof for all n ≥5 via 3-cycle generation. We require three claims (n ≥5 throughout):"
             }
           ]
         }
@@ -5632,7 +5632,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "H stabilises U, so hU = U for any h ∈H. In other words, for each u ∈U, the coset Hu is contained in U. Every u ∈U lies in some coset of H, and the cosets are disjoint. Since the cosets partition U, we get |H| | |U|. We know |Ω| /≡0 (mod p) and |Ω| = |O1| + . . . + |Or| where the Oi are the orbits. Since p ∤|Ω|, there exists an orbit, say Θ, whose size is coprime to p. Let T ∈Θ, then by the orbit-stabiliser theorem, pam = |G| = |Θ| |StabG(T)|. By Claim 1.50, |StabG(T)| | pa, so we are done because there are no factors of p in |Θ|. We now prove Sylow’s second theorem. In fact, we shall show a slightly stronger statement that if Q ≤G is a p-group in G and P ∈Sylp(G), then ∃g ∈G s.t. g−1Qg ⊆P, which implies the claim. Let Q act on G/P by q ∗gP = qgP, then the orbits of this action have size either 1 or divisible by p, but #G/P is not divisible by p, so there is a size 1 orbit. In other words, there exists some g ∈G s.t. qgP = gP for all q ∈Q. Rearranging, we have that ∀q ∈Q, g−1qg ∈P =⇒g−1Qg ⊆P. Finally, we prove Sylow’s third theorem. Recall that np := Sylp(G) . We need to show that np | |G| and np ≡1 (mod p). For the first part, the conjugation action of G on Sylp(G) has one orbit, which has size np. So, the orbit-stabiliser theorem gives the result. Now, for the second part, let P ∈Sylp(G) and consider P acting on Sylp(G) by conjugation. Orbit-stabiliser implies that the orbits have size 1 or size divisible by p. Now, {P} is a size 1 orbit, so it suffices to show all other orbits have size divisible by p. So, say {Q} is another size 1 orbit, so that for every h ∈P, h−1Qh = Q. Thus, P is contained in the normaliser NG(Q) of Q. Now, observe that Q ≤NG(Q) ≤G so Q ∈Sylp(NG(Q)). But, Q is normal in NG(Q) and P ∈Sylp(NG(Q)), so by Sylow’s second theorem, P = Q. Rings IB Groups, Rings, and Modules"
+              "text": "H stabilises U, so hU = U for any h ∈H. In other words, for each u ∈U, the coset Hu is contained in U. Every u ∈U lies in some coset of H, and the cosets are disjoint. Since the cosets partition U, we get |H| | |U|. We know |Ω| /≡0 (mod p) and |Ω| = |O1| + . . . + |Or| where the Oi are the orbits. Since p ∤|Ω|, there exists an orbit, say Θ, whose size is coprime to p. Let T ∈Θ, then by the orbit-stabiliser theorem, pam = |G| = |Θ| |StabG(T)|. By Claim 1.50, |StabG(T)| | pa, so we are done because there are no factors of p in |Θ|. We now prove Sylow’s second theorem. In fact, we shall show a slightly stronger statement that if Q ≤G is a p-group in G and P ∈Sylp(G), then ∃g ∈G s.t. g−1Qg ⊆P, which implies the claim. Let Q act on G/P by q ∗gP = qgP, then the orbits of this action have size either 1 or divisible by p, but #G/P is not divisible by p, so there is a size 1 orbit. In other "
             }
           ]
         }
@@ -5824,7 +5824,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "An element u ∈R is a unit iff ∃v ∈R s.t. uv = 1. A warning: This notion does not interact well with subrings e.g. 2 ∈Z ≤Q, but 2 is a unit in Q but not in Z. Rings IB Groups, Rings, and Modules"
+              "text": "An element u ∈R is a unit iff ∃v ∈R s.t. uv = 1. A "
             }
           ]
         }
@@ -6272,7 +6272,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let R and S be rings. A function f : R →S is a ring homomorphism iff the following conditions are satisfied: (i) f(r1 +R r2) = f(r1) +S f(r2); (ii) f(0R) = 0S; (iii) f(r1 ·R r2) = f(r1) ·S f(r2); (iv) f(1R) = 1S. A warning: (iv) is not implied by (iii). Rings IB Groups, Rings, and Modules"
+              "text": "Let R and S be rings. A function f : R →S is a ring homomorphism iff the following conditions are satisfied: (i) f(r1 +R r2) = f(r1) +S f(r2); (ii) f(0R) = 0S; (iii) f(r1 ·R r2) = f(r1) ·S f(r2); (iv) f(1R) = 1S. A "
             }
           ]
         }
@@ -6660,7 +6660,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A subset I ⊆R is called an ideal written I ⊴R iff (i) I is a subgroup; (ii) If a ∈I and b ∈R, then ab ∈I. A warning: Usually, an ideal is not a subring. Indeed, if 1R ∈I for I ⊴R, then I = R."
+              "text": "A subset I ⊆R is called an ideal written I ⊴R iff (i) I is a subgroup; (ii) If a ∈I and b ∈R, then ab ∈I. A "
             }
           ]
         }
@@ -14237,7 +14237,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A subset S ⊆M freely generates M iff (i) S generates M, and (ii) any set function f : S →N to another R-module N extends to an R-module homomorphism φf : M →N s.t. φf(s) = f(s) for s ∈S. A module is free iff it is finitely generated by such an S ⊆M, and we call S a basis. A warning: Unlike a basis for a vector space (even with the axiom of choice), a free generating set need not exist! Consider the Z-module Z/2: If it were free, the only possibility for a basis is S = {1}, but this is not free because if we set N = Z and f(1) = 1, then we would need a non-zero homomorphism Z/2Z →Z, and no such homomorphism exists."
+              "text": "A subset S ⊆M freely generates M iff (i) S generates M, and (ii) any set function f : S →N to another R-module N extends to an R-module homomorphism φf : M →N s.t. φf(s) = f(s) for s ∈S. A module is free iff it is finitely generated by such an S ⊆M, and we call S a basis. A "
             }
           ]
         }
@@ -14756,7 +14756,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Matrices A, B over R are equivalent iff A can be obtained from B via row and column operations, i.e. A = QBT −1, where Q, T are invertible matrices. A warning: Over a field, every matrix is equivalent to \u0012Ir \u0013 , but \u00122 \u0013 over Z cannot be further reduced."
+              "text": "Matrices A, B over R are equivalent iff A can be obtained from B via row and column operations, i.e. A = QBT −1, where Q, T are invertible matrices. A "
             }
           ]
         }

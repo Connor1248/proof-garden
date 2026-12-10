@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "source": "explicit-static",
   "courseId": "complex-analysis",
   "cards": [
@@ -5064,7 +5064,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let ϕ, ψ be closed piecewise-C1 paths in a domain U, say ϕ, ψ : [a, b] →U, ϕ(a) = ϕ(b), ψ(a) = ψ(b). We say ϕ, ψ are homotopic (ϕ ≃ψ) iff ∃Φ : [a, b] × [0, 1] →U s.t. Φ is continuous, Φ|[a,b]×{0} = ϕ, Φ|[a,b]×{1} = ψ, and ∀t ∈[0, 1], Φ|[a,b]×{t} is a closed piecewise-C1 path. We call such a Φ a homotopy between ϕ and ψ. By definition, U is simply connected if every loop ϕ : [a, b] →U, ϕ(a) = ϕ(b), is homotopic to a constant loop ψ : [a, b] →U, ψ(t) = ψ(a) ∀t ∈[a, b]. We shall state the following without proof: Fact. U is simply connected iff whenever ϕ is a piecewise-C1 closed path, ∃Φ a homotopy to the constant path s.t. ∀t, Φ|[a,b]×{t} is a piecewise-C1 closed path."
+              "text": "Let ϕ, ψ be closed piecewise-C1 paths in a domain U, say ϕ, ψ : [a, b] →U, ϕ(a) = ϕ(b), ψ(a) = ψ(b). We say ϕ, ψ are homotopic (ϕ ≃ψ) iff ∃Φ : [a, b] × [0, 1] →U s.t. Φ is continuous, Φ|[a,b]×{0} = ϕ, Φ|[a,b]×{1} = ψ, and ∀t ∈[0, 1], Φ|[a,b]×{t} is a closed piecewise-C1 path. We call such a Φ a homotopy between ϕ and ψ. By definition, U is simply connected if every loop ϕ : [a, b] →U, ϕ(a) = ϕ(b), is homotopic to a constant loop ψ : [a, b] →U, ψ(t) = ψ(a) ∀t ∈[a, b]. We shall state the following without "
             }
           ]
         }

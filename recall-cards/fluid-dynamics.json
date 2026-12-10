@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "source": "explicit-static",
   "courseId": "fluid-dynamics",
   "cards": [
@@ -86,7 +86,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A pathline (particle path) is the trajectory of a fluid ‘par- ticle’ (≡a very small blob of fluid). The pathline x = x(t; x0) of the particle at x0 at t = 0 found from dx dt = u(x, t) with x = x0 at t = 0 one particle at many times. For example, u = (1, t) =⇒x = x0 + t, y = y0 + 1 2t2 =⇒y = y0 + 1 2(x −x0)2 Can consider lots of particles, for example at x0 in a given region, to see how the shape and position of a dyed patch of fluid evolves – useful for thinking about transport (pollutant, aerosols) and mixing problems. For a steady flow (only), streamlines and pathlines are the same. 1.2 The Material Derivative Rate of change moving along with the fluid (material). For example: F varies along the flow. For any quantity F(x, t), the rate of change (with time) seen by an observer moving with the fluid, dF dt is found from δF = F(x + δx, t + δt) −F(x, t) = δx · ∇F + δt∂F ∂t + higher order terms Displacement of observer moving with the fluid δx = u(x, t)δt + h.o.t.. DF Dt = ∂F ∂t + u · ∇F where DF Dt is the material / Lagrangian derivative, ∂F ∂t is the local / Eulerian derivative and u · ∇F is the convectional advective derivative. Start of lecture 2 1.3 Conservation of Mass"
+              "text": "A pathline (particle path) is the trajectory of a fluid ‘par- ticle’ (≡a very small blob of fluid). The pathline x = x(t; x0) of the particle at x0 at t = 0 found from dx dt = u(x, t) with x = x0 at t = 0 one particle at many times. For example, u = (1, t) =⇒x = x0 + t, y = y0 + 1 2t2 =⇒y = y0 + 1 2(x −x0)2 Can consider lots of particles, for example at x0 in a given region, to see how the shape and position of a dyed patch of fluid evolves – useful for thinking about transport (pollutant, aerosols) and mixing problems. For a steady flow (only), streamlines and pathlines are the same. 1.2 The Material Derivative Rate of change moving along with the fluid (material). For "
             }
           ]
         }
@@ -280,7 +280,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "= For example C = πa2(2Ω) above is constant for a material circle a(t) = a(0)e−1 2 βt. 3 Introduction to Viscous Flow Section 2 was about inviscid flow.  We neglected friction (viscous stresses) between layers of fluid or boundaries.  Inviscid fluid exerts only a normal stress −pn.  Forces −∇p + f were balanced by inertia ρ Du Dt .  If f = −∇χ then energy and angular momentum are conserved. With viscous flow, we will find:  Velocity gradients give rise to visous stresses (friction)  Fluids also exert tangential (shear) stresses on boundaries  New term in equation of motion  Dissipation of energy (non-examinabl) and diffusion of vorticity. We will focus on simple case of 2D parallel viscous flow u = (u(y, t), 0, 0) – the full treatment of viscosity is in Part II. Start of lecture 7 3.1 Plane Couette Flow and Viscosity Steady flow between parallel plates driven only by the motion of the top plate. Find experimatelly for simple (Newtonian) fluids – air, water, oild, syrup, glycerol – that (i) Fluid velocity is U on the top plate and 0 on the bottom plate. (ii) The fluid velocity varies linearly between the top and bottom plates. (iii) Tangential force per unit area τ3 is. . . TODO By considering a slab of fluid a < y < b as a Couette Flow, for example deduce: The tangential shear stress exerted by the + side on the −side of a surface y = const is τ3 = µ∂u ∂n For example, the fluid exerts a shear stress µ∂u ∂y on the bottom plate and −µ∂u ∂y on the top plate (n into fluid) 3.2 2D Parallel Viscous Flow Steady case with f = 0 Steady =⇒no acceleration =⇒forces exerted by the surrounding fluid on the dashed rectangle must balance. In the x-direction p(x)δy −p(x + δx)δy + µ ∂u ∂y y+δy δx −µ ∂u ∂y y δx = 0 Divide by δxδy and take the limit: −∂p ∂x + µ∂2u ∂y2 = 0 and similarly in the y-direction −∂p ∂y = 0 General Case For 2D unsteady parallel viscous flow u = (u(y, t), 0, 0) with body force f = (fx, fy, 0) (Sheet 2 Question 1) p∂u ∂t = −∂p ∂x + µ∂2u ∂y2 + fx 0 = −∂p ∂y + fy Note: u(u(y, t), 0, 0) =⇒∇· u = 0 and (u · ∇)u = 0. No-slip boundary condition It has been verified experimentally (down to molecular scales) that at a rigid boundary viscous fluids satisfy a no slip boundary condition: the tangential component of the fluid must equal that of the boundary. Combined with the mass conserving kinematic boundary condition u = U (contrast with u · n = U · n only for inviscid fluids)."
+              "text": "= For example C = πa2(2Ω) above is constant for a material circle a(t) = a(0)e−1 2 βt. 3 Introduction to Viscous Flow Section 2 was about inviscid flow.  We neglected friction (viscous stresses) between layers of fluid or boundaries.  Inviscid fluid exerts only a normal stress −pn.  Forces −∇p + f were balanced by inertia ρ Du Dt .  If f = −∇χ then energy and angular momentum are conserved. With viscous flow, we will find:  Velocity gradients give rise to visous stresses (friction)  Fluids also exert tangential (shear) stresses on boundaries  New term in equation of motion  Dissipation of energy (non-examinabl) and diffusion of vorticity. We will focus on simple case of 2D parallel viscous flow u = (u(y, t), 0, 0) – the full treatment of viscosity is in Part II. Start of lecture 7 3.1 Plane Couette Flow and Viscosity Steady flow between parallel plates driven only by the motion "
             }
           ]
         }
@@ -340,6 +340,17 @@
       "responseType": "worked-method",
       "prompt": "Can you work through the example “Example about Conservation of Mass” without looking at the notes?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "Experience says OK if fluid is air, because air is compressible, velocities make density go up (and pressure goes up). Problem if fluid is water because density of water is approximately constant, so velocities would imply mass destroyed. Suggests there must be a relationship between ρ(x, t) and u(x, t) as mass is not destroyed or created. Consider an arbitrary volume V , fixed in space, bounded by a surface ∂V with outward normal n. Mass in V , R V ρdV , can only change due to flow of mass across the bounding surface ∂V . Volume out over δA in time δt is uδt · nδA. Mass out is ρu · nδAδt d dt Z V ρdV = − Z ρu · ndA Z V ∂ρ ∂t dV = − Z V ∇· (ρu)dV The two left expressions are equal for fixed V , and the two right expressions are equal by Divergence Theorem. Since this is true for arbitrary V , ∂ρ ∂t + ∇· (ρu) = 0 ρu is the mass flux. Using ∇· (ρu) = u · ∇ρ + ρ∇· u can rewrite as Dρ Dt = "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -405,6 +416,17 @@
       "responseType": "worked-method",
       "prompt": "Can you work through the example “Example about Stream Function for 2D Incompressible Flow” without looking at the notes?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "u = (y, x), ∇· u = 0 so a stream function exists. ∂ψ ∂y = y so ψ = 2y2 + f(x). −∂ψ ∂x = x so f(x) = −1 2x2. Streamlines are 1 2(y2 −x2) = const. 2D Incompressible Flow in Polar Coordinates u = (ur(r, θ), uθ(r, θ), 0) A = (0, 0, ψ(r, θ)) =⇒u = ∇× A = \u00121 r ∂ψ ∂θ , −∂ψ ∂r , 0 \u0013 ∇· u = 1 r ∂ ∂r(ru) + 1 r ∂uθ ∂θ = 0 Note (Non-examinable). Axisymmetric Flow, in spherical polar coordinates (r, θ, ϕ), has uϕ = ∂ ∂ϕ = 0 If ∇· u = 0 and we take A = \u0010 0, 0, ∂Ψ(r,θ ∂r sin θ \u0011 then u = \u0012 r2 sin θ ∂Ψ ∂θ , − r sin θ ∂Ψ ∂r , 0 \u0013 is parallel to contours of Ψ. The Stokes stream function Ψ(r, θ) – stream tubes. (see textbooks for other properties). Start of lecture 3 2 Dynamics of Inviscid Flow 2.1 Surface and Volume Forces Two types of force act on a fluid (liquid / gases) (i) Those proportional to the volume, like gravity (ii) Those proportional to the area, like pressure or viscous stress (friction "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -995,6 +1017,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "Consider a semi-infinite fluid domain y > 0, initially at rest, no applied pressure gradient and f = 0. At t = 0, the boundary at y = 0 starts to move with velocity (U, 0) ρ∂u ∂t = −∂p ∂x |{z} +µ∂2u ∂y2 + fx |{z} u = 0 (t = 0, y →∞) u = U at y = 0, t > 0(no-slip) Hence the velocity satisfies the diffusion equation ∂u ∂t = ν ∂2u ∂y2 where the kenimatic velocity ν = µ ρ can be thought of as a diffusivity for momentum (or vorticity – see later). For other solutions of the diffusion equation see Methods (for example separation of variables, Fourier Transforms, Green’s functions etc) and Sheet 2 Questions 4 and 5. Here there is no externally imposed length scale for y since 0 < y < ∞. But we need a lengthscale! Can find a similarity solution using a scaling argument (see IA DEs, IA D&R). ∂u ∂t = ν ∂2u ∂y2 suggests u t ∼ν u y2 . u(0) = U suggests u ∼U. Hence y ∼(νt) 2 . Try u = Uf(η) where η "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "Consider a semi-infinite fluid domain y > 0, initially at rest, no applied pressure gradient and f = 0. At t = 0, the boundary at y = 0 starts to move with velocity (U, 0) ρ∂u ∂t = −∂p ∂x |{z} +µ∂2u ∂y2 + fx |{z} u = 0 (t = 0, y →∞) u = U at y = 0, t > 0(no-slip) Hence the velocity satisfies the diffusion equation ∂u ∂t = ν ∂2u ∂y2 where the kenimatic velocity ν = µ ρ can be thought of as a diffusivity for momentum (or vorticity – see later). For other solutions of the diffusion equation see Methods (for example separation of variables, Fourier Transforms, Green’s functions etc) and Sheet 2 Questions 4 and 5. Here there is no externally imposed length scale for y since 0 < y < ∞. But we need a lengthscale! Can find a similarity solution using a scaling argument (see IA DEs, IA D&R). ∂u ∂t = ν ∂2u ∂y2 suggests u t ∼ν u y2 . u(0) = U suggests u ∼U. Hence y ∼(νt) 2 . Try u = Uf(η) where η = y (ηt) =⇒ ∂η ∂t = −1 η t =⇒−1 2ηf′ = f′′ =⇒−1 2η = f′′ f′ =⇒−1 4η2 = ln f′ + constant =⇒f = A + B Z ∞ η e−1 4 η′2dη′ f(∞) = 0, f(0) = 1 implies A =), B = √π hence u = U erfc \u0010 y √ νt \u0011 . same shape – self-similar – but with width ↑as (νt) 2 . Comments and Variations (1) Pure dimensional analysis would also allow y ut or yU ν as dimensionless groups, but the equations show these are not relevant – the equations and scaling arguments are better! (2) Kinematic and dynamic viscosity ρ µ ν Water 103kgm−3 10−3pas 10−6m2s−1 Water 103kgm−3 10−3pas 10−6m2s−1 Water 103kgm−3 10−3pas 10−6m2s−1 (a) νair ≈20νwater so motion spreads further / faster in air. (b) Sheer stress exerted by fluid on the plate τs = µ∂u ∂y = −µU (νt) f′(0) = −µUj √ πνt µ √ν water ≈200 µ √ν air so water exerts a much bigger stress. (3) Now add a stationary boundary at y = h Have 2 relevant length scales h and (νt) 2 . If h ≫(νt) 2 expect boundary to have little (exponentially small) effect on the previous solution. As t →∞expect to approach steady Couette flow (linear profile). Deviations from this steady state decay like e−kt with k ∝ ν h2 and are small for νt ≫h2 (Example Sheet 2, Question 5) =⇒Characteristic timescale T = h2 ν for diffusion accross the cell. For example h = 10cm, T = 0.07s for golden syrup, but 3hrs for water. t ≪T effects of viscosity ar econfined to a “boundary layers” δ ∼(νt) 2 . t ≫T almost steady, viscosity dominant everywhere. (4) Simple oscillating boundary (Example Sheet 2 Question 4) Imposed timescale 1 ω during which velocity variation can diffuse \u0000 ν m \u0001 1 Start of lecture 9 (5) Add a stationary boundary Compare either timescales ν h2 and 1 ω or lengthscales \u0000 ν ω \u0001 1 2 and h. Then dimensionless parameter S = ωh2 ν (Stokes number). s ≫1 looks like (4) with δ ∼ \u0000 ν ω \u0001 1 2 ≪h, s ≫1 looks like Couette flow (linear profile) with amplitude U(t). These examples illustrate that the inviscid solution (ν ≡0, =⇒ u = 0 and slip at boundary) is not uniformly the same as the limit of “small” viscosity (smallness means ν ≪h2 t or ≪ωh2) but the viscous effects only felt in thin boundary layers δ ≪h. 3.4 The Navier-Stokes Equation In Part II it is shown that τ(x, t; n) = −pn + µ[(n · ∇)u + (∇u) · n)] and hence the flow satisfies the Navier-Stokes equation ρDu Dt = −∇p + µ∇2u + f ∇· u = 0 This reduces to the Euler equation if µ = 0 and to the parallel viscous flow equations if u = (u(y, t), 0, 0). When is viscosity important? The Reynolds Number Suppose a flow has a characteristic lengthscale L and velocity scale U. For example Assume the characteristic timescale T is L U (or steady) and let the characteristic scale of the pressure difference be denoted by P (to be found). Estimate the scale of the terms in the Navier-Stokes Equation: ∂u ∂t + u · ∇u = −1 ρ∇p + ν∇2u ∼ U L/U ∼U2 L ∼ p ρL ∼ν U L2 : : p ρU2 : ν LU ≡ Re The Reynolds number Re ≡UL ν is a dimensionless parameter describing the relative importance of inertia and viscosity: ρ Du Dt µ∇2u ∼Re If Re ≪1 then expect ρ Du Dt ≪µ∇2u, inertia negligible, and can approximate the N-S equation by the Stokes equations 0 = −∇p + µ∇2u + f ∇· u = 0 Scaling for pressure p ∼µU L like viscous stress. If Re ≫1 expect µ∇2u ≪ρDu Dt and viscosity negligible (except perhaps in thin boundary layers at rigit boundaries). Approximate the N-S equation by the Euler equation ρ Du Dt = −∇p + f ouside the boundary layer. Pressure scaling P ∼pU2 like Bernoulli. How thin are the boundary layers? For example On timescale L U viscous diffusion affects the velocity over a distance δ ∼ \u0000ν L U \u0001 1 2 or δ L ∼ \u0000 ν LU \u0001 1 2 = R e . 3.5 Stagnation Point Flow: An Illustrative Example Consider the 2D inviscid incompressible flow u = (Ex, −Ey) in y > 0, ψ = Exy and p = p0 −1 2ρE2(x2 + y2) (Bernoulli) Solves ρ(u · ∇)u = −∇p, v = 0 on y = 0. Also satisfies the N-S equation, but not the viscous no-slip boundary condition u = 0 if y = 0 is a rigid boundary. Fortunately, and unusually, there is an exact solution for this case! Try / guess ψ = Exf(y) =⇒u = (Exf′, −Ef). Want f(0) = f′(0) = 0 and f(y) ≈y as y →∞. Substitute into (u · ∇)u = −1 ρ∇p + ν∇2u, x-component: \u0012 Exf′ ∂ ∂x −Ef ∂ ∂y \u0013 Exf′ = −1 ρ ∂ϕ ∂x + ν \u0012 ∂2 ∂x2 + ∂2 ∂y2 \u0013 (Exf′) =⇒E2x(f′2 −ff′′) = −1 ρ ∂p ∂x + νExf′′′ (1) Similarly, y-component: E2f′f = −1 ρ ∂ϕ ∂y −νEf′′ (2) ∂ ∂x(2) =⇒ ∂2p ∂x∂y = 0 =⇒p = X(x) + Y(y) (1) =⇒∂p ∂x ∝x f′ →1 as y →∞=⇒X(x) = p0 −1 2ρE2x2 =⇒f′2 −ff′′ = 1 + ν E f′′′ Rescale f(y) = δF(η) where η = y δ and δ = \u0000 ν E \u0001 1 2 . So F ′′′ = F ′2 −FF ′′ −1, F(0) = F ′(0) = 0, F ′ →1 as η →∞. Solve numerically: For η ≳2, F ′ ≈1, F ≈η −0.6. y ≳wp ν E , u ≈Ex, v ≈−E(y −0.65). Start of lecture 10 3.6 The Vorticity Equation for Viscous Flow ∇× (ν∇2u) = ν∇2w! Take curl of Navier-Stokes, and use the previous derivation from Euler (Section 2.5.2) to obtain ∂w ∂t + (u · ∇)w = (w · ∇)u + ν∇2w ((u · ∇)w is advection, (w · ∇)u is vortex stretching, ν∇2u is diffusion). For Re ≫1: Away from rigid boundaries, vorticity is dominantly advected and am- plified by vortex stretching, and the final term is small. At rigid boundaries vorticity is generated by the no-slip boundary condition and diffuses a short distance to form a boundary layer. For parallel flow: u = (u(y, t), 0, 0) =⇒ω = (0, 0, ω(y, t)) where ω = −∂u ∂t ∂ω ∂t = ν ∂2ω ∂t2 diffusion equation. 4 Inviscid Irrotational Flow AKA Potential Flow. 4.1 The Velocity Potential In inviscid flow, if ω = ∇× u = 0 at t = 0 (irrotational flow) then Dω Dt = (ω · ∇)u =⇒∇× u = 0 ∀t ≥0 “irrotational flow remains irrotational” in inviscid flow. ∇× u = 0 implies there exists a velocity potential ϕ(x, t) u = ∇ϕ (for example ϕ = R x u · dx). Note: (1) The + sign (cf f = −∇χ) (2) Can add any f(t) without changing u. Incompressibility ∇· u = 0 implies ∇2ϕ = 0 Kinematic boundary condition u · n = U · n implies n · ∇ϕ = U · n So solving the Euler equation for an irrotational flow reduces to solving the more familiar, and linear, Laplace’s equation with Neumann boundary conditions (or ∂ϕ ∂n) – the solution is non-zero because of the boundary conditions. Important examples of irrotational flow are flows starting from rest or with uniform flow upstream. 4.2 Examples For simple boundaries (spheres, cylinders, rectangular channel, half-space). We can build solutions using separable solutions to ∇2ϕ = 0 in suitable coordinate systems cf Methods.  Cartesians: for example uniform flow, u = U =⇒ϕ = U · x = U1x1 + U2y + U3z For example ϕ = Z(z)X(x) with Z(z) =      e±kz cosh kz sinh kz X(x) =      e±ikx cos kx sin kx so that ∇2ϕ = 0. Corresponding flows are periodic in the x-direction, for example waves in section 5.  Spherical coordinates: General axisymmetric solution to ∇2ϕ = 0 in spherical coordinates is ϕ = X n≥0 (Anrn + Bnrn−1)Pn(cos θ) where Pn is a Legendre polynomial. We will only need the first few simple modes. (for example ϕ = A0 =⇒u = 0) For example ϕ = B r =⇒u = ∇ϕ = −B r2 er radial flow ∝1 r2 . Volume fluw across any sphere r = a is q = Z r=a u · ndA = 4πA2 \u0012 −B a2 \u0013 = −4πB independent of a (by mass conservation). ϕ = −q 4πr gives a point source of strength (volume flux) q. (q < 0 gives a point sink). For"
             }
           ]
@@ -1120,6 +1153,17 @@
       "responseType": "worked-method",
       "prompt": "Can you work through the example “Example about Examples” without looking at the notes?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "ϕ = U cos θ r2 =⇒u = ∇ϕ = · · · =⇒ Another example: Uniform flow past a stationary sphere:      ∇2ϕ = 0 in r > a irrotational / incompressible ϕ →Ur cos θ as r →∞ far-field u · n = ∂ϕ ∂r = 0 on r = a kinematic bc Linear problem, forcing α cos θ = P1(cos θ). Try ϕ = U cos θ \u0000r + B r2 \u0001 : ∂ϕ ∂r r=a = U cos θ \u0012 1 −2B r2 \u0013 r=a =⇒B = a3 =⇒ϕ = U cos θ \u0012 r + a3 2r2 \u0013 =⇒u = ∇ϕ = \u0012∂ϕ ∂r , 1 r ∂ϕ ∂θ , 0 \u0013 in sphericals = \u0012 U cos θ \u0012 1 −a3 r3 \u0013 , −U sin θ \u0012 1 + a3 2r3 \u0013 , 0 \u0013  Cylindrical Geometry / 2D Flow: General solution to ∇2ϕ = 0 in plane polars is ϕ = C0 + A0 ln r + B0θ + X n≥1 (Anrn + Bnr−n)(Cn cos nθ + Dn sin nθ) – again we will only need a few modes. Start of lecture 11 For example ϕ = q 2π ln r implies u = q 2πrer, radial flow ur ∝1 r. Flux across any circle r = a is 2πaur = q (indepdendent of a). Called a 2D point source of strength q (line source in 3D). For example ϕ = κ 2πθ "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [

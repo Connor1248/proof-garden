@@ -1,4 +1,4 @@
-export const RECALL_VERSION = 3;
+export const RECALL_VERSION = 4;
 
 export const RECALL_ROLES = [
   'definition', 'theorem-use', 'proof', 'derivation', 'method',

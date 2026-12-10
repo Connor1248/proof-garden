@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "source": "explicit-static",
   "courseId": "electromagnetism",
   "cards": [
@@ -17,6 +17,17 @@
       "responseType": "short-answer",
       "prompt": "State “Theorem about Spherical symmetry”, list its hypotheses, and explain the idea or exam situation in which it is useful.",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "to obtain Gauss’s law Z S E · dS = Q ε0 where Q = R V ρdV is the total charge in V . Gauss’s law is the integral version of (M1) and is valid generally. electric flux ∝total charge enclosed In special situations we can use Gauss’s law together with symmetry to deduce E from ρ, by choosing the Gaussian surface S appropriately. 2.1.1 Spherical symmetry Consider a spherically symmetric charge distribution, ρ(r) in spherical coordinates, with total charge Q contained within an outer radius R. To have spherical symmetry, the electric field should have the form E = E(r)er This will satisfy (M3’), as required. To find E(r), apply Gauss’s law to a sphere of radius r. If r > R then Z S E · dS = E(r) Z S er · dS = E(r) Z S dS = E(r)4πr2 = Q ε0 Thus E = Q 4πε0r2 er So the external electric field of a spherically symmetric body depends only on the total charge. The Lorentz force on a particle of charge q in r > R is F = qE = Qq 4πε0r2 er This is the Coulomb force between charged particles. The force is repulsive if the charges have the same sign (Qq > 0) and attractive if they have opposite signs (Qq < 0). In the limit R →0, we obtain the electric field of a point charge Q, corresponding to ρ = Qδ(x). Comparison with gravity There is a close analogy between the Coulomb force and the gravitational force between massive particles, F = −GMm r2 er Both involve an inverse-square law and the product of the charges / masses. However:  While gravity is always attractive, electric forces can be repulsive or attractive.  Gravity is very much weaker. For example, for two protons the ratio of the electric to gravitational forces is e2 4πε0Gm2ρ ≈1036 On the atomic scale, gravity is irrelevant. But + and −charges balance so accurately that on the planetary scale, gravity is dominant. 2.1.2 Cylindrical symmetry Consider a cylindrically symmetric charge distribution, ρ(r) in cylindrical polar coordi- nates, with total charge λ per unit length contained within an outer radius R. To have cylindrical symmetry, bfE = E(r)er (Will satisfy (M3’) as required.) To find E(r), apply Gauss’s law to a cylinder of radius r and arbitrary length L. If r > R then Z S E · dS = E(r) Z S er · dS = E(r) Z S (curved part) dS = E(r)2πrL = λL ε0 Thus E = λ 2πε0rer In the limit R →0 we obtain the electric field of a line charge λ per unit length, corresponding to ρ = λδ(x)δ(y) 2.1.3 Planar symmetry Planar "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -149,6 +160,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "show that the magnetic flux through a thin wire Ci due to a current Ij around another thin wire Cj is Fij = LijIJ, where the mutual inductance is Lij = µ0 4π Z Ci Z Cj dxi · dxj |xi −xj = Lji (Hint: Use A) When the current I around a circuit C is varied, an emf E = −dF dt = −LdI dt is induced. In a small timer interval δt, a charge δQ = Iδt flows around C and the work done on it by the Lorentz force is δW = EδQ = −LI dI dt δt So the rate at which work is done by the current on the EM field is −dW dt = LI dI dt = d dt (1 2LI2) Consider reaching a magnetostatic state by building up the current from 0 to I. The energy stored is U = 1 2LI2 = 1 2IF = I Z C A · dx = 1 Z J · AdV analogous to U = 1 R ρΦdV in electrostatics. Now, using (M3′) we have U = 2µ0 Z (∇× B) · A ddV and (∇× B) · A = ∇· (B × A) + b · (∇× A). If we take the integral over all space then the first term gives zero by the "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "show that the magnetic flux through a thin wire Ci due to a current Ij around another thin wire Cj is Fij = LijIJ, where the mutual inductance is Lij = µ0 4π Z Ci Z Cj dxi · dxj |xi −xj = Lji (Hint: Use A) When the current I around a circuit C is varied, an emf E = −dF dt = −LdI dt is induced. In a small timer interval δt, a charge δQ = Iδt flows around C and the work done on it by the Lorentz force is δW = EδQ = −LI dI dt δt So the rate at which work is done by the current on the EM field is −dW dt = LI dI dt = d dt (1 2LI2) Consider reaching a magnetostatic state by building up the current from 0 to I. The energy stored is U = 1 2LI2 = 1 2IF = I Z C A · dx = 1 Z J · AdV analogous to U = 1 R ρΦdV in electrostatics. Now, using (M3′) we have U = 2µ0 Z (∇× B) · A ddV and (∇× B) · A = ∇· (B × A) + b · (∇× A). If we take the integral over all space then the first term gives zero by the divergence theorem, since |B| = O \u0012 1 |x|3 \u0013 and |A| = O \u0012 1 |x|2 \u0013 as |x| →∞for a finite current distribution, leaving U = Z |B|2 2µ0 dV as the energy stored in the magnetic field. 4.2 Ohm’s law In a stationary conductor J = σE where σ is the electrical conductivity. This is not a fundamental physical law but a constitutive relation, a macroscopic property of a material. Inverse relation E = σ−1J where σ−1 is the resistivity (usually denoted ρ – both σ and ρ conflict with notation for charge densities). A perfect conductor corresponds to the limit σ →∞(so E = 0) and a perfect insulator to σ →0 (so J = 0). Consider a straight wire of length L in the direction of the unit vector n and with uniform cross-sectional area A and conductivity σ. If the electric field is E = En where E = const then J = σEn and the total current is I = σEA. The potential difference (voltage) along the wire is V = Z E · dx = EL = IL σA V = IR where R = L σA is the resistance of the wire. Accompanying the resistance of a wire is Joule heating (or Ohmic heating): conversion of EM energy into heat at the rate I2R. If the voltage V is maintained by a batter, then V I = I2R is the rate at which the emf of the battery (E = V ) does work to maintain the I. 4.3 Time-dependent electric fields Scalar and vector potentials In electrodynamics we can no longer write E = −∇Φ. But (M2) still allows us to write B = ∇× A and (M3) then gives ∇× \u0012 E + ∂A ∂t \u0013 = 0 allowing us to write E = −∇Φ −∂A ∂t generalising the electrostatic expression. Under a time-dependent gauge transformation A′ = A + ∇χ, Φ′ = Φ −∂χ ∂t where χ(x, t) is any scalar field, then both E and B are unchanged. The displacement current In magnetostatics we used Amp`ere’s law Z C B · dx = µ0 Z S J · dS = µ0I or its differential form (M4’) ∇× B = µ0J For t-dependent situations (M4) ∇× B = µ0 \u0012 J + ε0 ∂E ∂t \u0013 contains an extra term, the displacement current. Why is it needed? Without it, we would have ∇· J = 0, which describes charge conser- vation in a situation where ρ is constrained to remain constant. But suppose we place free particles of positive charge in some locallised region. Repulsice Coulomb forces cause the particles to separate, implying ∇· J > 0. We have seen that charge conservation in the correct form ∂ρ ∂t + ∇· J = 0 follows from Maxwell’s equations including the displacement current. Start of lecture 10 4.4 Electromagnetic waves The Wave Equation Consider freely evolving electric and magnetic fields in a vaccuum, in the absence of charges and currents: ∇· E = 0 (M1) ∇· B = 0 (M2) ∇× E = −∂B ∂t (M3) ∇× B = µ0ε0 ∂E ∂t (M4) Eliminate B by taking ∂ ∂t (M4) and substituting (M3): µ0ε0 ∂E ∂t = ∂ ∂t(∇× B) = ∇× ∂B ∂t = −∇× (∇× E) = ∇2E where we use the identity ∇× (∇× E) = ∇(∇· E) −∇2E and (M1). Alternatively, eliminate E by taking ∂ ∂t (M3) and substituting (M4): ∂2B ∂t2 = −∂ ∂t(∇× E) = −∇× ∂E ∂t = − µ0ε0 ∇× (∇× B) = µ0ε0 ∇2B using the same identity and (M2). So each (Cartesian) component of E and B satisfies the wave equation ∂2u ∂t2 = c2∇2u with wave speed c = √µ0ε0 which is the speed of light (in a vaccuum), c = 2.997923458 × 108ms−1. This is of course because light is an electromagnetic wave involving oscillations of E and B. Depending on the wavelength, EM waves can be radio waves, microwaves, infrared, ultraviolet, X-rays, gamma rays, etc. Plane Electromagnetic Waves Consider a plane wave in which E and B depend only on (x, t) and not on (y, z). A simple example is E = E(x, t)ey where E(x, t) satisfies the 1D wave equation ∂2E ∂t2 = c2 ∂2E ∂t2 The general solution E(x, t) = f(x −ct) + g(x + ct) is the sum of a wave travelling without change of form in the +x direction and another travelling in the −x direction. What is the corresponding B? We have ∂B ∂t = −∇× E = −∂E ∂x ez = (−f′(x −ct) −g′(x + ct))ez and so B = B(x, t)ez with B(x, t) = 1 c(f(x −ct) −g(x + ct)) This also satisfies ∇× B = µ0ε0 ∂E ∂t (exercise). Of particular importance is a monochromatic wave of a single angular frequency ω, for"
             }
           ]
@@ -209,6 +231,17 @@
       "responseType": "worked-method",
       "prompt": "Can you work through the example “Exercise about Electromagnetic waves” without looking at the notes?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "work out how B evolves. Reflection from a conductor Suppose a perfect conductor occupies the half-space x > 0. An incident wave approach- ing the surface x = 0 in the +x direction has the form Einc = Re \u0010 E0ei(kx−ωt)ey \u0011 where we take k > 0, ω = ck > 0 and E0 ∈R. Inside the conductor, we have E = 0. Since the tangential components of E are contin- uous at the surface ([n × E] = 0) we require Ey = 0 at x = 0. This can be satisfied by adding a reflected wave Eref = Re \u0010 −E0ei(−kx−ωt)ey \u0011 propagating in the −x direction. The combined solution is E = Einc + Eref = Re \u00002iE0 sin(kx)e−iωtey \u0001 = 2E0 sin(kx) sin(ωt)ey which is a standing wave. The corresponding field is B = Re \u0012E0 c ei(kx−ωt)ez \u0013 + Re \u0012E0 c ei(−kx−ωt)ez \u0013 = Re \u00122E0 c cos(kx)e−iωtez \u0013 = 2E0 c cos(kx) cos(ωt)ez Inside the conductor, B = 0 (since ∂B ∂t = −∇× E and B is harmonic in time). So there is a tangential discontinuity in B "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -279,6 +312,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "show that ηµ ν = δµ ν. A tensor may be symmetric or antisymmetric on a pair of its indices if they are both “down” or both “up”. Exercise: Show that this property is preserved if both indices are raised or lowered. 5.1 Charge conservation The equation of charge conservation, ∂ρ ∂t + ∇· J = 0 can be written in the form of a spacetime divergence, ∂µJµ = 0 (1) by defining the charge-curent density 4-vector (or 4-current density) Jµ = (ρc, J) Equation (1) is a scalar (Lorentz invariant) equation, i.e. valid in any inertial frame. Consider a Lorentz boost in standard configuration. Suppose, in frame S, we have uniform distribution of charge particles at rest, with charge q and (proper) number density (number per unit volume) n. Then ρ = nq and J = 0, giving Jµ = (nqc, 0) in S In frame S′, the particles have 3-velocity (−v, 0, 0). Their number density increases to γn because of length "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "show that ηµ ν = δµ ν. A tensor may be symmetric or antisymmetric on a pair of its indices if they are both “down” or both “up”. Exercise: Show that this property is preserved if both indices are raised or lowered. 5.1 Charge conservation The equation of charge conservation, ∂ρ ∂t + ∇· J = 0 can be written in the form of a spacetime divergence, ∂µJµ = 0 (1) by defining the charge-curent density 4-vector (or 4-current density) Jµ = (ρc, J) Equation (1) is a scalar (Lorentz invariant) equation, i.e. valid in any inertial frame. Consider a Lorentz boost in standard configuration. Suppose, in frame S, we have uniform distribution of charge particles at rest, with charge q and (proper) number density (number per unit volume) n. Then ρ = nq and J = 0, giving Jµ = (nqc, 0) in S In frame S′, the particles have 3-velocity (−v, 0, 0). Their number density increases to γn because of length contraction in the x-direction. So ρ′ = γnq and J′ = γnq(−v, 0, 0), giving J′µ = (γnqc, −γnqv, 0, 0) in S′ These are consistent with the Lorentz Transformation of a 4-vector. Now suppose that, in S, we have a wire in which particles of charge +q and number density n+ move along the wire with 3-velocity (u, 0, 0) and particles of charge −q and number density n−= n+ move with 3-velocity (−u, 0, 0). The net charge density is ρ = n+q −n−q = 0 and the net current density is J = n+q(u, 0, 0) −n−q(−u, 0, 0) = (2n+qu, 0, 0) The wire is uncharged but carries a current. So E = 0 and B ̸= 0. In S′, the + and −particles have different x-velocities ∂± −v ∂1 ∓uv c2 and therefore different charge densities because of length contraction. The wire has a net charge and therefore E′ = 0. So a magnetic field in one frame can produce an electric field in another (and vice versa). 5.2 Electromagnetic tensor The relativistic equation of motion for a massive particle dP µ dτ = fµ (2) where τ is the proper time and fµ is the 4-force. Since P · P = −m2c2 is constant, fµ must satisfy f · P = 0. In detail, d dτ (ηµνP µP ν) = ηµν \u0012dP µ dτ P ν + P µ dP ν dτ \u0013 = ηµν(fµP ν + P µfν) = 2ηµνfµP ν = 2fµP µ = 0 How can we express the Lorentz force as a 4-vector (or covector)? (All known charged particles are massive). It should be ∝q and linear in Uµ. Assume fµ = qFµνUν (3) for some (0, 2) tensor Fµν. Then f · P = 0 ⇐⇒qmFµνUµUν = 0 and is satisfied for all U if Fµν is antisymmetric. The spatial components of (3) are fi = q(Fi0U0 + FijUj) = γuq(Fi0c + Fijuj) For this to agree with γuq(Ei + εijkujBk) (the factor of γu comes from converting d dt into d dτ ) we require Fi0 = Ei c , Fij = εijkBk. By antisymmetry, F00 = 0, F0i = −Ei c Thus, Fµν =      −Ex c −Ey c −Ez c Ex c Bz −By Ey c −Bz Bx Ez c By −Bx      is the electromagnetic (field) tensor. Neither E nor B is the spatial part of a 4-vector. However, for a particle with 4-velocity U, FµνUν is a covector that equals (0, E) in the particle’s rest frame. By construction, the spatial components of (2) give the relativistic equation of motion dp dτ = γuq(E + u × B) where p = γumu is the relativistic 3-momentum. Equivalently, dp dτ = q(E + u × B) = F which is familiar. The time component of (2) is dP 0 dτ = f0 = −f0 = −qF0iUi = qEi c γuui equivalent to dE dτ = qγuE · u or dE dt = qE · u = F · u which is also familiar. Start of lecture 15 5.3 The 4-potential We previously wrote E = −∇ϕ −∂A ∂t , in terms of scalar and vector potentials. What does this mean for Fµν? Fi0 = Ei c = v −1 c ∂ϕ ∂xi −1 c ∂Ai ∂t = ∂i \u0012 −ϕ c \u0013 −∂0Ai Fij = εijkBk = εijkεklm∂lAm = ∂iAj −∂jAi We can interpret Fµν as the antisymmetric derivative Fµν = ∂µAν −∂νAµ of the covector Aµ = \u0012 −ϕ c , A \u0013 The related 4-vector is the 4-potential Aµ = \u0012ϕ c , A \u0013 . A gauge transformation ˜A = A + ∇χ, ˜ϕ = ϕ −∂χ ∂t corresponds to replacing Aµ with ˜Aµ = Aµ + ∂µχ i.e. adding ∂µχ = \u0010 c ∂χ ∂t , ∇χ \u0011 to Aµ = \u0010 −ϕ c , A \u0011 . This leaves Fµν unaffected, because ∂µ(∂νχ) −∂ν(∂µχ) = 0. The spacetime equivalent of the Coulomb gauge is the Lorentz gauge in which ∂µAµ = 0. If ∂µAµ ̸= 0 then we can make a gauge transformation such that ∂µ ˜Aµ = 0 by choosing χ to be the solution of the forced wave equation −□χ = ∂µAµ (Note that ∂µ∂µχ = ηµν∂µ∂νχ = □χ). 5.4 Lorentz transformation of E and B Since Fµν is a (0, 2) tensor, it transforms as F ′ µν = (λ−1)ρ µ(λ−1)σ νFρσ In matrix notation, F ′ = (λ−1)⊤F(Λ−1) For a Lorentz boots in standard configuration, Λ−1 =     γ γβ γβ γ     Hence (exercise): F ′ 01 = γ2(F01 + β2F10 + β(F00 + F11) = γ2(1 −β2)F01 = F01 F ′ 02 = γ(F02 + βF12) F ′ 03 = γ(F03 + βF13) F ′ 12 = γ(F12 + βF02) F ′ 13 = γ(F13 + βF03) F ′ 23 = F23 From which we deduce E′ x = Ex B′ x = Bx E′ y = γ(Ey −vBz) B′ y = γ \u0010 By + v c2 Ez \u0011 E′ z = γ(Ez + vBy) B′ z = γ \u0010 Bz −v c2 Ey \u0011 More generally if v is the velocity of S′ with respect to S, E′ ∥= E∥ B′ ∥= B∥ E′ ⊥= γ(E⊥+ v × B⊥) B′ ⊥= γ \u0012 B⊥−1 c2 v × E⊥ \u0013 where we decompose E and B into components parallel and perpendicular to v: E = E∥+ E⊥ B = B∥+ B⊥ Fµν can be double raised to make F µν =     Ex/c Ey/c Ez/c −Ex/c 0Bz −By −Ey/c −Bz Bx −Ez/c By −Bx    = −F µν Thus F 00 = 0 F 0i = Ei c F i0 = −Ei c F ij = εijkBk We can find two Lorentz-invariant combinations of E and B by forming scalars from Fµν: FµνF µν = F00F 00 + F0iF 0i + Fi0F i0 + Fij + Fij = 0 + \u0012 −Ei c \u0013 Ei c + Ei c \u0012 −Ei c \u0013 + εijkBkεijlBl = −2|E|2 c2 + 2δklBkBl = −2 c2 \u0000|E|2 −c2|B|2\u0001 εµνρσF µνF ρσ = ε0ijkF 0iF jk + εi0jkF i0F jk + εij0kF ijF 0k + εijk0F ijF k0 = εijk Ei c εjklBl −εijk \u0012 −Ei c \u0013 εjklBl + εijkεijlBl Ek c −εijkεijlBl \u0012 −Ek c \u0013 = 4εijk Ei c εjklBl = 8 cδilEiBl = 8 cE · B where we used ε0ijk = εijk and permutations. Thus |E|2 −c2|B|2 is a scalar and E · B is a pseudoscalar. For example, if E ⊥B in one inertial frame then they are perpendicular in any frame."
             }
           ]
@@ -339,6 +383,17 @@
       "responseType": "worked-method",
       "prompt": "Can you work through the example “Example about Conductors” without looking at the notes?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "A point charge q at position (0, 0, h) in a half-space (z > 0) bounded by an earthed conducting wall (Φ = 0 on z = 0). By the method of images, the solution in z > 0 is identical to that of a dipole, with image charge −q at (0, 0, −h). The wall coincides with an equipotential of the dipole. The induced surface charge density on the wall can be worked out from σ ε0 = n · E = Ez = − 2qh 4πε0(r2 + h2)3/2 (r = p x2 + y2). The total induced surface charge is Z ∞ σ2πrdr = −qh Z ∞ rdr (r2 + h2)3/2 = −q (equal to the image charge). Capacitors A simple capacitor consists of two separated conductors carrying charges ±Q. If the potential difference (voltage) between them is V , then the capacitance is defined by C = Q V and depends only on the geometry, because Φ depends on linearly on Q. For example, two infinite parallel plates separated by distance d. Let the plate surfaces at z = 0, d have "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -602,6 +657,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "A νρ µ σ = ∂µBνρ σ where ∂µ = ∂ ∂Xµ  The contraction of an (r, s) tensor (with r, s > 0) on a pair of its indices produces an (r −1, s −1) tensor, for example Aµ ρ = Bµν ρν This works only if the pair consists of one “up” and one “down” index. The summation convention on spacetime requires the repeated Greek index to appear once up and once down. Note that, for example X µ=0 XµXµ = c2t2 + |x|2 is not a scalar (Lorentz invariant), unlike X · X = −c2t2 + |x|2. A tensor is isotropic if its components are the same in every inertial frame. The metric tensor ηµν = diag(−1, 1, 1, 1) is an isotropic (0, 2) tensor, and its inverse ηµν = diag(−1, 1, 1, 1) is an isotropic (2, 0) tensor (exercise). The Kronecker delta symbol δµ ν = diag(1, 1, 1, 1) is an isotropic (1, 1) tensor (exercise). The Levi-Civita epsilon symbol εµνρσ =      +1 if (µ, ν, ρ, σ) is an even permutation −1 if (µ, ν, ρ, σ) "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "A νρ µ σ = ∂µBνρ σ where ∂µ = ∂ ∂Xµ  The contraction of an (r, s) tensor (with r, s > 0) on a pair of its indices produces an (r −1, s −1) tensor, for example Aµ ρ = Bµν ρν This works only if the pair consists of one “up” and one “down” index. The summation convention on spacetime requires the repeated Greek index to appear once up and once down. Note that, for example X µ=0 XµXµ = c2t2 + |x|2 is not a scalar (Lorentz invariant), unlike X · X = −c2t2 + |x|2. A tensor is isotropic if its components are the same in every inertial frame. The metric tensor ηµν = diag(−1, 1, 1, 1) is an isotropic (0, 2) tensor, and its inverse ηµν = diag(−1, 1, 1, 1) is an isotropic (2, 0) tensor (exercise). The Kronecker delta symbol δµ ν = diag(1, 1, 1, 1) is an isotropic (1, 1) tensor (exercise). The Levi-Civita epsilon symbol εµνρσ =      +1 if (µ, ν, ρ, σ) is an even permutation −1 if (µ, ν, ρ, σ) is an odd permutation otherwise is an isotropic pseudo-tensor of type (0, 4) (see Example Sheet 3 Question 5). A pseudo- tensor of type (r, s) satisfies the same transformation law as a tensor but with an extra factor of det(Λ) = ±1. The LT matrix Λ is not a tensor. A tensor equation is one in which every term is a tensor of the same type and transforms identically under a LT. Suh an equation is said to be covariant and is valid in any inertial frame. Vector calculus in spactime The spacetime derivative of a scalar field f(X) is a covector field ∂µf = (∂0f, ∂if) = \u00121 c ∂f ∂t , ∇f \u0013 The spacetime divergence of a (4-)vector field V (X) = (V 0, v) is a scalar field: ∂µV µ = ∂∂0V 0 + ∂iV i = 1 c ∂V 0 ∂t + ∇· v In R3 the curl involves the antisymmetric part of the derivative of a vector field. The spacetime equivalent is the antisymmetric derivative of a covector field Y (X), a tensor of type (0, 2): ∂µYν −∂νYν . The generalisation of the Laplacian ∇2 is the d’Alembertian, a scalar differential operator □= ηµν∂µ∂ν = −∂0∂0 + ∂i∂i = −1 c2 ∂2 ∂t2 + ∇2 The wave equation for a scalar field f(X) is □f = 0. This is a scalar equation only for waves that travel at c. Start of lecture 14 Raising and Lowering The metric tensor provides an isomorphism between vectors (V µ) and covectors (Vµ): V µ = ηµνVν, Vµ = ηµνV ν These operations are known as raising and lowering indices. Raising or lowering simply changes the sign of the 0 (time) component, while leaving the spatial components unchanged. So raising or lowering a Roman index changes nothing. For example: for the 4-velocity: Uµ = γu = γu(c, u), Uµ = γu(−c, u) or the derivative: ∂µf = \u00121 c ∂f ∂t , ∇f \u0013 , ∂µf = \u0012 −1 c ∂f ∂t , ∇f \u0013 The inner product of two 4-vectors can be written variously as V · W = ηµνV µW ν = V µWµ = VµW µ = ηµνVµWν Raising and lowering can be applied to any tensor index, for example T ν µ = ηµρT ρν T µ ν = ηνρT µρ"
             }
           ]
@@ -662,6 +728,17 @@
       "responseType": "worked-method",
       "prompt": "Can you work through the example “Boosted line charge” without looking at the notes?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "From Section 2.1.2, the electric field of a line charge λ per unit length along the x-axis is E = λ 2πε0(y2 + z2)(0, y, z) while B = 0 for static charge. Under a standard Lorentz boost, E′ = γλ 2πε0(y2 + z2)(0, y, z) = γλ 2πε0(y′2 + z′2 (0, y′, z′) B′ = γv c2 λ 2πε0(y2 + z2)(0, z, −y) = µ0γλv 2π(y′2 + z′2)(0, z′, −y′) E′ can be understood as the electric field of a line charge λ′ = γλ per unit length along the x′-axis. (Length contraction enhances the charge density). B′ can be understood as the magnetic field due to a current I′ = −λ′v along the x′-axis. (The line charge moves with velocity −v in S′). Start of lecture 16 5.5 Maxwell’s equations How do we write Maxwell’s equations ∇· E = ρ ε0 (M1) ∇· B = 0 (M2) ∇× E = −∂B ∂t (M3) ∇× B = µ0 \u0012 J + ε0 ∂E ∂t \u0013 (M4) in a covariant form? Using the relations: F 0i = −F i0 = Ei c , F ij = εijkBk, J0 = ρc, Ji = Ji, c2 = µ0ε0 (M1) becomes c∂0i i "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [

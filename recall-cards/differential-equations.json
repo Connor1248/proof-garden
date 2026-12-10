@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "source": "explicit-static",
   "courseId": "differential-equations",
   "cards": [
@@ -22,7 +22,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 2\nIntegration\n2.1\nIntegrals as Riemann Sums\nDefinition 2.1 (Integral):\nThe integral of a (suitably well-defined) function f(x) is the limit of a sum.\nFor example:\nˆ b\na\nf(x) dx = lim\nN→∞\nN−1\n∑︂\nn=0\nf(xn)∆x\nwhere ∆x = b−a\nN\nand xn = a + n∆x. This is the left Riemann sum and is visualised in the\nfollowing diagram:\nx\nf(x)\na\nb\nx0\nx1\nx2\nx3\nx4\n· · ·\nxN−1\nDefinition 2.2 (Riemann Integrable):\nA function f(x) is Riemann integrable if the generalised Riemann sum does not depend\non how exactly we choose the rectangles in the limit provided all ∆x →0 in the limit.\nFor example we could have non-uniform ∆x or evaluate f at the centre or right of each\ninterval.\nTo show how this is related to the area under a curve consider a single interval:\n10"
+              "text": "Chapter 2 Integration 2.1 Integrals as Riemann Sums Definition 2.1 (Integral): The integral of a (suitably well-defined) function f(x) is the limit of a sum. For "
             }
           ]
         }
@@ -86,7 +86,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 2. Integration\n1A Differential Equations\nx\nf(x)\n· · ·\n· · ·\nxn\n∆x\nxn+1\nTheorem 2.1 (Mean Value Theorem):\nFor continuous f(x), the area under the curve from xn to xn+1 is:\nAn = (xn+1 −xn)f(cn) = ∆xf(cn)\nfor some cn with xn ≤cn ≤xn+1.\nProof . This is the integral form of the mean value theorem which will be proven in\nAnalysis I.\n□\nIf f(x) is differentiable, we can use the stronger case of theorem 1.5 (Taylor’s Theorem) to\nwrite:\nf(cn) = f(xn) + O(cn −xn)\nas cn −xn →0\n= f(xn) + O(∆x) since ∆x ≥cn −xn\nSo we have that:\nAn = ∆xf(xn) + O((∆x)2)\nas ∆x →0\nTherefore the total area from x = a to x = b is:\nA = lim\nN→∞\nN−1\n∑︂\nn=0\nAn\n= lim\nN→∞\nN−1\n∑︂\nn=0\nf(xn)∆x + lim\nN→∞NO\n[︄(︃b −a\nN\n)︃2]︄\n⏞\n⏟⏟\n⏞\nO(1/N)\n=\nˆ b\na\nf(x) dx + 0\n2.2\nFundamental Theorem of Calculus\nTheorem 2.2 (Fundemental Theorem of Calculus):\nIf we define:\nF(x) =\nˆ x\na\nf(t) dt\nthen:\ndF\ndx = d\ndx\n(︃ˆ x\na\nf(t) dt\n)︃\n= f(x)\n11"
+              "text": "Chapter 2. Integration 1A Differential Equations x f(x) · · · · · · xn ∆x xn+1 Theorem 2.1 (Mean Value Theorem): For continuous f(x), the area under the curve from xn to xn+1 is: An = (xn+1 −xn)f(cn) = ∆xf(cn) for some cn with xn ≤cn ≤xn+1. Proof . This is the integral form of the mean value theorem which will be proven in Analysis I. □ If f(x) is differentiable, we can use the stronger case of theorem 1.5 (Taylor’s Theorem) to write: f(cn) = f(xn) + O(cn −xn) as cn −xn →0 = f(xn) + O(∆x) since ∆x ≥cn −xn So we have that: An = ∆xf(xn) + O((∆x)2) as ∆x →0 Therefore the total area from x = a to x = b is: A = lim N→∞ N−1 ∑︂ n=0 An = lim N→∞ N−1 ∑︂ n=0 f(xn)∆x + lim N→∞NO [︄(︃b −a N )︃2]︄ ⏞ ⏟⏟ ⏞ O(1/N) = ˆ b a f(x) dx + 0 2.2 Fundamental Theorem of Calculus Theorem 2.2 (Fundemental Theorem of Calculus): If we define: F(x) = ˆ x a f(t) dt then: dF dx = d dx (︃ˆ x a f(t) dt )︃ = f(x) 11"
             }
           ]
         }
@@ -132,7 +132,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . This is the integral form of the mean value theorem which will be proven in\nAnalysis I.\n□"
+              "text": "Chapter 2. Integration 1A Differential Equations x f(x) · · · · · · xn ∆x xn+1 Theorem 2.1 (Mean Value Theorem): For continuous f(x), the area under the curve from xn to xn+1 is: An = (xn+1 −xn)f(cn) = ∆xf(cn) for some cn with xn ≤cn ≤xn+1. Proof . This is the integral form of the mean value theorem which will be proven in Analysis I. □ If f(x) is differentiable, we can use the stronger case of theorem 1.5 (Taylor’s Theorem) to write: f(cn) = f(xn) + O(cn −xn) as cn −xn →0 = f(xn) + O(∆x) since ∆x ≥cn −xn So we have that: An = ∆xf(xn) + O((∆x)2) as ∆x →0 Therefore the total area from x = a to x = b is: A = lim N→∞ N−1 ∑︂ n=0 An = lim N→∞ N−1 ∑︂ n=0 f(xn)∆x + lim N→∞NO [︄(︃b −a N )︃2]︄ ⏞ ⏟⏟ ⏞ O(1/N) = ˆ b a f(x) dx + 0 2.2 Fundamental Theorem of Calculus Theorem 2.2 (Fundemental Theorem of Calculus): If we define: F(x) = ˆ x a f(t) dt then: dF dx = d dx (︃ˆ x a f(t) dt )︃ = f(x) 11"
             }
           ]
         }
@@ -179,7 +179,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 2. Integration\n1A Differential Equations\nProof .\ndF\ndx = lim\nh→0\n1\nh\n[︄ˆ x+h\na\nf(t) dt −\nˆ x\na\nf(t) dt\n]︄\n= lim\nh→0\n1\nh\n[︄ˆ x+h\nx\nf(t) dt\n]︄\n= lim\nh→0\n1\nh [hf(c)] with x ≤c ≤x + h from theorem 2.1 (MVT)\n= lim\nh→0[f(x) + O(c −x)] from theorem 1.5 (Taylor’s Theorem)\n= lim\nh→0[f(x) + O(h)] since h ≥c −x\n= f(x)\n□\nNote: F(x) is a solution to the differential equation:\ndF\ndx = f(x) with F(a) = 0\nCorollary 2.2.1:\nWe can swap the limits for:\nd\ndx\n(︄ˆ b\nx\nf(t) dt\n)︄\n= −f(x)\nWe can use the chain rule to get:\nd\ndx\n(︄ˆ g(x)\na\nf(t) dt\n)︄\n= d\ndx F(g(x))\n= dF\ndg\ndg\ndx\n= f(g(x))g′(x)\nNotation: We denote indefinite integrals as:\nˆ\nf(x) dx or\nˆ x\nf(t) dt\nIn the latter case, the unspecified lower limit gives rise to the integration constant.\n2.3\nIntegration Techniques\n2.3.1\nSubstitution\nIf the integrand contains a function of another function, it might help to substitute for the\ninner function.\nExample 2.1:\nConsider:\nI =\nˆ\n1 −2x\n√\nx −x2 dx\n12"
+              "text": "Chapter 2. Integration 1A Differential Equations Proof . dF dx = lim h→0 1 h [︄ˆ x+h a f(t) dt − ˆ x a f(t) dt ]︄ = lim h→0 1 h [︄ˆ x+h x f(t) dt ]︄ = lim h→0 1 h [hf(c)] with x ≤c ≤x + h from theorem 2.1 (MVT) = lim h→0[f(x) + O(c −x)] from theorem 1.5 (Taylor’s Theorem) = lim h→0[f(x) + O(h)] since h ≥c −x = f(x) □ "
             }
           ]
         }
@@ -225,7 +225,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof .\ndF\ndx = lim\nh→0\n1\nh\n[︄ˆ x+h\na\nf(t) dt −\nˆ x\na\nf(t) dt\n]︄\n= lim\nh→0\n1\nh\n[︄ˆ x+h\nx\nf(t) dt\n]︄\n= lim\nh→0\n1\nh [hf(c)] with x ≤c ≤x + h from theorem 2.1 (MVT)\n= lim\nh→0[f(x) + O(c −x)] from theorem 1.5 (Taylor’s Theorem)\n= lim\nh→0[f(x) + O(h)] since h ≥c −x\n= f(x)\n□"
+              "text": "Chapter 2. Integration 1A Differential Equations Proof . dF dx = lim h→0 1 h [︄ˆ x+h a f(t) dt − ˆ x a f(t) dt ]︄ = lim h→0 1 h [︄ˆ x+h x f(t) dt ]︄ = lim h→0 1 h [hf(c)] with x ≤c ≤x + h from theorem 2.1 (MVT) = lim h→0[f(x) + O(c −x)] from theorem 1.5 (Taylor’s Theorem) = lim h→0[f(x) + O(h)] since h ≥c −x = f(x) □ Note: F(x) is a solution to the differential equation: dF dx = f(x) with F(a) = 0 Corollary 2.2.1: We can swap the limits for: d dx (︄ˆ b x f(t) dt )︄ = −f(x) We can use the chain rule to get: d dx (︄ˆ g(x) a f(t) dt )︄ = d dx F(g(x)) = dF dg dg dx = f(g(x))g′(x) Notation: We denote indefinite integrals as: ˆ f(x) dx or ˆ x f(t) dt In the latter case, the unspecified lower limit gives rise to the integration constant. 2.3 Integration Techniques 2.3.1 Substitution If the integrand contains a function of another function, it might help to substitute for the inner function. Example 2.1: Consider: I = ˆ 1 −2x √ x −x2 dx 12"
             }
           ]
         }
@@ -272,7 +272,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 2. Integration\n1A Differential Equations\nProof .\ndF\ndx = lim\nh→0\n1\nh\n[︄ˆ x+h\na\nf(t) dt −\nˆ x\na\nf(t) dt\n]︄\n= lim\nh→0\n1\nh\n[︄ˆ x+h\nx\nf(t) dt\n]︄\n= lim\nh→0\n1\nh [hf(c)] with x ≤c ≤x + h from theorem 2.1 (MVT)\n= lim\nh→0[f(x) + O(c −x)] from theorem 1.5 (Taylor’s Theorem)\n= lim\nh→0[f(x) + O(h)] since h ≥c −x\n= f(x)\n□\nNote: F(x) is a solution to the differential equation:\ndF\ndx = f(x) with F(a) = 0\nCorollary 2.2.1:\nWe can swap the limits for:\nd\ndx\n(︄ˆ b\nx\nf(t) dt\n)︄\n= −f(x)\nWe can use the chain rule to get:\nd\ndx\n(︄ˆ g(x)\na\nf(t) dt\n)︄\n= d\ndx F(g(x))\n= dF\ndg\ndg\ndx\n= f(g(x))g′(x)\nNotation: We denote indefinite integrals as:\nˆ\nf(x) dx or\nˆ x\nf(t) dt\nIn the latter case, the unspecified lower limit gives rise to the integration constant.\n2.3\nIntegration Techniques\n2.3.1\nSubstitution\nIf the integrand contains a function of another function, it might help to substitute for the\ninner function.\nExample 2.1:\nConsider:\nI =\nˆ\n1 −2x\n√\nx −x2 dx\n12"
+              "text": "Chapter 2. Integration 1A Differential Equations Proof . dF dx = lim h→0 1 h [︄ˆ x+h a f(t) dt − ˆ x a f(t) dt ]︄ = lim h→0 1 h [︄ˆ x+h x f(t) dt ]︄ = lim h→0 1 h [hf(c)] with x ≤c ≤x + h from theorem 2.1 (MVT) = lim h→0[f(x) + O(c −x)] from theorem 1.5 (Taylor’s Theorem) = lim h→0[f(x) + O(h)] since h ≥c −x = f(x) □ "
             }
           ]
         }
@@ -337,7 +337,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof .\ndF\ndx = lim\nh→0\n1\nh\n[︄ˆ x+h\na\nf(t) dt −\nˆ x\na\nf(t) dt\n]︄\n= lim\nh→0\n1\nh\n[︄ˆ x+h\nx\nf(t) dt\n]︄\n= lim\nh→0\n1\nh [hf(c)] with x ≤c ≤x + h from theorem 2.1 (MVT)\n= lim\nh→0[f(x) + O(c −x)] from theorem 1.5 (Taylor’s Theorem)\n= lim\nh→0[f(x) + O(h)] since h ≥c −x\n= f(x)\n□"
+              "text": "Chapter 2. Integration 1A Differential Equations Proof . dF dx = lim h→0 1 h [︄ˆ x+h a f(t) dt − ˆ x a f(t) dt ]︄ = lim h→0 1 h [︄ˆ x+h x f(t) dt ]︄ = lim h→0 1 h [hf(c)] with x ≤c ≤x + h from theorem 2.1 (MVT) = lim h→0[f(x) + O(c −x)] from theorem 1.5 (Taylor’s Theorem) = lim h→0[f(x) + O(h)] since h ≥c −x = f(x) □ Note: F(x) is a solution to the differential equation: dF dx = f(x) with F(a) = 0 Corollary 2.2.1: We can swap the limits for: d dx (︄ˆ b x f(t) dt )︄ = −f(x) We can use the chain rule to get: d dx (︄ˆ g(x) a f(t) dt )︄ = d dx F(g(x)) = dF dg dg dx = f(g(x))g′(x) Notation: We denote indefinite integrals as: ˆ f(x) dx or ˆ x f(t) dt In the latter case, the unspecified lower limit gives rise to the integration constant. 2.3 Integration Techniques 2.3.1 Substitution If the integrand contains a function of another function, it might help to substitute for the inner function. Example 2.1: Consider: I = ˆ 1 −2x √ x −x2 dx 12"
             }
           ]
         }
@@ -403,7 +403,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 3. Partial Differentiation\n1A Differential Equations\nUsing theorem 1.5 (Taylor’s Theorem) as δx →0:\nf(x + δx, y) −f(x, y) = fx(x, y)δx + o(δx)\nAgain using theorem 1.5 first as δy →0 then again as δx →0:\nf(x + δx, y + δy) −f(x + δx, y) = fy(x + δx, y)δy + o(δy)\n= [fy(x, y) + fyx(x, y)δx + o(δx)]δy + o(δy)\nSubstituting back into the original expression for δf:\nδf = [fy(x, y) + fyx(x, y)δx + o(δx)]δy + fx(x, y)δx + o(δy) + o(δx)\n= fx(x, y)δx + fy(x, y)δy + fyx(x, y)(δx)(δy) + o(δx)δy + o(δy) + o(δx)\n= fx(x, y)δx + fy(x, y)δy + o(δx, δy)\nTaking the limit as δx, δy →0 yields:\nTheorem 3.2 (Differential Form of the Chain Rule for Partial Derivatives):\nThe differential df of f(x, y) is:\ndf = ∂f\n∂x dx + ∂f\n∂y dy\nSo for the path x(t), y(t):\nd\ndt (f(x(t), y(t))) =\nlim\nδx,δy,δt→0\n[︃∂f\n∂x\nδx\nδt + ∂f\n∂y\nδy\nδt\n]︃\n= ∂f\n∂x\ndx\ndt + ∂f\n∂y\ndy\ndt\nIf we instead parametrise the path by the x coordinate then:\nd\ndx f(x, y(x)) = ∂f\n∂x\nd\ndx (x)\n⏞⏟⏟⏞\n=1\n+∂f\n∂y\ndy\ndx = ∂f\n∂x + ∂f\n∂y\ndy\ndx\nTheorem 3.3 (Integral Form of the Multivariate Chain Rule):\n∆f =\nˆ\ndf =\nˆ ∂f\n∂x dx +\nˆ ∂f\n∂y dy\nWhere ∆f is the change in f between the endpoints of the path.\nFor f(x(t), y(t)):\n∆f =\nˆ (︃∂f\n∂x\ndx\ndt + ∂f\n∂y\ndy\ndt\n)︃\ndt =\nˆ df\ndt dt\nThis means that we will just get the difference between the values of f at the endpoints\nand thus the result does not depend on the particular path for a given pair of endpoints.\nThis is explored further in Vector Calculus.\n3.4\nApplications of the Multivariate Chain Rule\n3.4.1\nChange in Variables\nIt is often useful to write a differential equation in a different coordinate system.\nFor\nexample, it might be useful to convert from Cartesian (x, y) to plane polar (r, θ).\n17"
+              "text": "Chapter 3. Partial Differentiation 1A Differential Equations Using theorem 1.5 (Taylor’s Theorem) as δx →0: f(x + δx, y) −f(x, y) = fx(x, y)δx + o(δx) Again using theorem 1.5 first as δy →0 then again as δx →0: f(x + δx, y + δy) −f(x + δx, y) = fy(x + δx, y)δy + o(δy) = [fy(x, y) + fyx(x, y)δx + o(δx)]δy + o(δy) Substituting back into the original expression for δf: δf = [fy(x, y) + fyx(x, y)δx + o(δx)]δy + fx(x, y)δx + o(δy) + o(δx) = fx(x, y)δx + fy(x, y)δy + fyx(x, y)(δx)(δy) + o(δx)δy + o(δy) + o(δx) = fx(x, y)δx + fy(x, y)δy + o(δx, δy) Taking the limit as δx, δy →0 yields: Theorem 3.2 (Differential Form of the Chain Rule for Partial Derivatives): The differential df of f(x, y) is: df = ∂f ∂x dx + ∂f ∂y dy So for the path x(t), y(t): d dt (f(x(t), y(t))) = lim δx,δy,δt→0 [︃∂f ∂x δx δt + ∂f ∂y δy δt ]︃ = ∂f ∂x dx dt + ∂f ∂y dy dt If we instead parametrise the path by the x coordinate then: d dx f(x, y(x)) = ∂f ∂x d dx (x) ⏞⏟⏟⏞ =1 +∂f ∂y dy dx = ∂f ∂x + ∂f ∂y dy dx Theorem 3.3 (Integral Form of the Multivariate Chain Rule): ∆f = ˆ df = ˆ ∂f ∂x dx + ˆ ∂f ∂y dy Where ∆f is the change in f between the endpoints of the path. For f(x(t), y(t)): ∆f = ˆ (︃∂f ∂x dx dt + ∂f ∂y dy dt )︃ dt = ˆ df dt dt This means that we will just get the difference between the values of f at the endpoints and thus the result does not depend on the particular path for a given pair of endpoints. This is explored further in Vector Calculus. 3.4 Applications of the Multivariate Chain Rule 3.4.1 Change in Variables It is often useful to write a differential equation in a different coordinate system. For example, it might be useful to convert from Cartesian (x, y) to plane polar (r, θ). 17"
             }
           ]
         }
@@ -522,7 +522,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 3. Partial Differentiation\n1A Differential Equations\nUsing theorem 1.5 (Taylor’s Theorem) as δx →0:\nf(x + δx, y) −f(x, y) = fx(x, y)δx + o(δx)\nAgain using theorem 1.5 first as δy →0 then again as δx →0:\nf(x + δx, y + δy) −f(x + δx, y) = fy(x + δx, y)δy + o(δy)\n= [fy(x, y) + fyx(x, y)δx + o(δx)]δy + o(δy)\nSubstituting back into the original expression for δf:\nδf = [fy(x, y) + fyx(x, y)δx + o(δx)]δy + fx(x, y)δx + o(δy) + o(δx)\n= fx(x, y)δx + fy(x, y)δy + fyx(x, y)(δx)(δy) + o(δx)δy + o(δy) + o(δx)\n= fx(x, y)δx + fy(x, y)δy + o(δx, δy)\nTaking the limit as δx, δy →0 yields:\nTheorem 3.2 (Differential Form of the Chain Rule for Partial Derivatives):\nThe differential df of f(x, y) is:\ndf = ∂f\n∂x dx + ∂f\n∂y dy\nSo for the path x(t), y(t):\nd\ndt (f(x(t), y(t))) =\nlim\nδx,δy,δt→0\n[︃∂f\n∂x\nδx\nδt + ∂f\n∂y\nδy\nδt\n]︃\n= ∂f\n∂x\ndx\ndt + ∂f\n∂y\ndy\ndt\nIf we instead parametrise the path by the x coordinate then:\nd\ndx f(x, y(x)) = ∂f\n∂x\nd\ndx (x)\n⏞⏟⏟⏞\n=1\n+∂f\n∂y\ndy\ndx = ∂f\n∂x + ∂f\n∂y\ndy\ndx\nTheorem 3.3 (Integral Form of the Multivariate Chain Rule):\n∆f =\nˆ\ndf =\nˆ ∂f\n∂x dx +\nˆ ∂f\n∂y dy\nWhere ∆f is the change in f between the endpoints of the path.\nFor f(x(t), y(t)):\n∆f =\nˆ (︃∂f\n∂x\ndx\ndt + ∂f\n∂y\ndy\ndt\n)︃\ndt =\nˆ df\ndt dt\nThis means that we will just get the difference between the values of f at the endpoints\nand thus the result does not depend on the particular path for a given pair of endpoints.\nThis is explored further in Vector Calculus.\n3.4\nApplications of the Multivariate Chain Rule\n3.4.1\nChange in Variables\nIt is often useful to write a differential equation in a different coordinate system.\nFor\nexample, it might be useful to convert from Cartesian (x, y) to plane polar (r, θ).\n17"
+              "text": "Chapter 3. Partial Differentiation 1A Differential Equations Using theorem 1.5 (Taylor’s Theorem) as δx →0: f(x + δx, y) −f(x, y) = fx(x, y)δx + o(δx) Again using theorem 1.5 first as δy →0 then again as δx →0: f(x + δx, y + δy) −f(x + δx, y) = fy(x + δx, y)δy + o(δy) = [fy(x, y) + fyx(x, y)δx + o(δx)]δy + o(δy) Substituting back into the original expression for δf: δf = [fy(x, y) + fyx(x, y)δx + o(δx)]δy + fx(x, y)δx + o(δy) + o(δx) = fx(x, y)δx + fy(x, y)δy + fyx(x, y)(δx)(δy) + o(δx)δy + o(δy) + o(δx) = fx(x, y)δx + fy(x, y)δy + o(δx, δy) Taking the limit as δx, δy →0 yields: Theorem 3.2 (Differential Form of the Chain Rule for Partial Derivatives): The differential df of f(x, y) is: df = ∂f ∂x dx + ∂f ∂y dy So for the path x(t), y(t): d dt (f(x(t), y(t))) = lim δx,δy,δt→0 [︃∂f ∂x δx δt + ∂f ∂y δy δt ]︃ = ∂f ∂x dx dt + ∂f ∂y dy dt If we instead parametrise the path by the x coordinate then: d dx f(x, y(x)) = ∂f ∂x d dx (x) ⏞⏟⏟⏞ =1 +∂f ∂y dy dx = ∂f ∂x + ∂f ∂y dy dx Theorem 3.3 (Integral Form of the Multivariate Chain Rule): ∆f = ˆ df = ˆ ∂f ∂x dx + ˆ ∂f ∂y dy Where ∆f is the change in f between the endpoints of the path. For f(x(t), y(t)): ∆f = ˆ (︃∂f ∂x dx dt + ∂f ∂y dy dt )︃ dt = ˆ df dt dt This means that we will just get the difference between the values of f at the endpoints and thus the result does not depend on the particular path for a given pair of endpoints. This is explored further in Vector Calculus. 3.4 Applications of the Multivariate Chain Rule 3.4.1 Change in Variables It is often useful to write a differential equation in a different coordinate system. For example, it might be useful to convert from Cartesian (x, y) to plane polar (r, θ). 17"
             }
           ]
         }
@@ -653,7 +653,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 3. Partial Differentiation\n1A Differential Equations\nWe can do this by thinking of a function f(x, y) as f(x(r, θ), y(r, θ)). Then from the multi-\nvariate chain rule (theorem 3.3):\n∂f\n∂r\n⃓⃓⃓⃓\nθ\n= ∂f\n∂x\n⃓⃓⃓⃓\ny\n∂x\n∂r\n⃓⃓⃓⃓\nθ\n+ ∂f\n∂y\n⃓⃓⃓⃓\nx\n∂y\n∂r\n⃓⃓⃓⃓\nθ\n∂f\n∂θ\n⃓⃓⃓⃓\nr\n= ∂f\n∂x\n⃓⃓⃓⃓\ny\n∂x\n∂θ\n⃓⃓⃓⃓\nr\n+ ∂f\n∂y\n⃓⃓⃓⃓\nx\n∂y\n∂θ\n⃓⃓⃓⃓\nr\n3.4.2\nImplicit Differentiation\nConsider the surface in 3D space given by f(x, y, z) = constant. This implicitly defines\nz = z(x, y), y = y(x, z), x = x(y, z) but we may not be able to find these forms explicitly.\nExample 3.3:\nConsider the surface defined by:\nxy + y2z + z5 = 1\n(3.1)\nWe cannot find z as a function of x and y but we can still evaluate partial derivatives. If\nwe take the derivative of equation (3.1) with respect to x holding y fixed we get:\ny + y2 ∂z\n∂x\n⃓⃓⃓⃓\ny\n+ 5z4 ∂z\n∂x\n⃓⃓⃓⃓\ny\n= 0\nand so:\n∂z\n∂x\n⃓⃓⃓⃓\ny\n= −\ny\ny2 + 5z4\nWarning: In cases like these we need to be clear on what variables are being held fixed.\nIn general, if f(x, y, z) = constant then the multi-variate chain rule gives:\n0 = df = ∂f\n∂x\n⃓⃓⃓⃓\ny,z\ndx + ∂f\n∂y\n⃓⃓⃓⃓\nx,z\ndy + ∂f\n∂z\n⃓⃓⃓⃓\nx,y\ndz\nWarning: We can’t vary x, y, and z independently and stay on the surface.\nThis is important as on the surface we have ∂f/∂x|y = 0.\nHowever, in general,\n∂f/∂x|y,z ̸= 0 as we cannot vary x whilst keeping y and z fixed and expect to stay\non the surface where df = 0.\nIf we want to find (∂z/∂x)|y on the surface we first start by holding y fixed:\n0 = ∂f\n∂x\n⃓⃓⃓⃓\ny\n= ∂f\n∂x\n⃓⃓⃓⃓\ny,z\n∂x\n∂x\n⃓⃓⃓⃓\ny\n⏞⏟⏟⏞\n=1\n+ ∂f\n∂y\n⃓⃓⃓⃓\nx,z\n∂y\n∂x\n⃓⃓⃓⃓\ny\n⏞⏟⏟⏞\n=0\n+ ∂f\n∂z\n⃓⃓⃓⃓\nx,y\n∂z\n∂x\n⃓⃓⃓⃓\ny\n= ∂f\n∂x\n⃓⃓⃓⃓\ny,z\n+ ∂f\n∂z\n⃓⃓⃓⃓\nx,y\n∂z\n∂x\n⃓⃓⃓⃓\ny\nWe can now rearrange to obtain:\n∂z\n∂x\n⃓⃓⃓⃓\ny\n= −\n(∂f/∂x)|y,z\n(∂f/∂z)|x,y\nWe can carry out a similar process to obtain:\n∂x\n∂y\n⃓⃓⃓⃓\nz\n= −\n(∂f/∂y)|x,z\n(∂f/∂x)|y,z\nand:\n∂y\n∂z\n⃓⃓⃓⃓\nx\n= −\n(∂f/∂z)"
+              "text": "Chapter 3. Partial Differentiation 1A Differential Equations We can do this by thinking of a function f(x, y) as f(x(r, θ), y(r, θ)). Then from the multi- variate chain rule (theorem 3.3): ∂f ∂r ⃓⃓⃓⃓ θ = ∂f ∂x ⃓⃓⃓⃓ y ∂x ∂r ⃓⃓⃓⃓ θ + ∂f ∂y ⃓⃓⃓⃓ x ∂y ∂r ⃓⃓⃓⃓ θ ∂f ∂θ ⃓⃓⃓⃓ r = ∂f ∂x ⃓⃓⃓⃓ y ∂x ∂θ ⃓⃓⃓⃓ r + ∂f ∂y ⃓⃓⃓⃓ x ∂y ∂θ ⃓⃓⃓⃓ r 3.4.2 Implicit Differentiation Consider the surface in 3D space given by f(x, y, z) = constant. This implicitly defines z = z(x, y), y = y(x, z), x = x(y, z) but we may not be able to find these forms explicitly. Example 3.3: Consider the surface defined by: xy + y2z + z5 = 1 (3.1) We cannot find z as a function of x and y but we can still evaluate partial derivatives. If we take the derivative of equation (3.1) with respect to x holding y fixed we get: y + y2 ∂z ∂x ⃓⃓⃓⃓ y + 5z4 ∂z ∂x ⃓⃓⃓⃓ y = 0 and so: ∂z ∂x ⃓⃓⃓⃓ y = − y y2 + 5z4 "
             }
           ]
         }
@@ -772,7 +772,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 5. Higher Order Linear ODEs\n1A Differential Equations\nNote: In this case with solution vectors, the Wronskian is the determinant of the fun-\ndamental matrix, that is:\nW(x) = det(Ψ(x)) =\n⃓⃓⃓⃓⃓⃓\n↑\n↑\n↑\nY1\nY2\n· · ·\nYn\n↓\n↓\n↓\n⃓⃓⃓⃓⃓⃓\nRecall that if a matrix has linearly dependant columns then its determinant is 0. Therefore\nwe have:\n{yi(x)} is linearly dependant =⇒{Yi(x)} is linearly dependant ∀x =⇒W(x) = 0 ∀x\nTaking the contrapositive, it follows that if W(x) ̸= 0 for some x, then the set of functions\n{yi(x)} is linearly independent.\nWarning: W(x) = 0 ∀x does not necessarily imply that {yi(x)} are linearly dependant.\nExample 5.6:\nConsider again the DE from example 5.2:\ny′′ + 4y = 0\nWe can calculate the Wronskian using the solution vectors we found earlier:\nW(x) =\n⃓⃓⃓⃓\ny1\ny2\ny′\n1\ny′\n2\n⃓⃓⃓⃓=\n⃓⃓⃓⃓\ncos 2x\nsin 2x\n−2 sin 2x\n2 cos 2x\n⃓⃓⃓⃓= 2(cos2 2x + sin2 2x) = 2\nSince W(0) = 2 ̸= 0, y1 and y2 are linearly independent.\n5.4\nAbel’s Theorem\nTheorem 5.1:\nGiven any two solutions of:\ny′′ + p(x)y′ + q(x)y = 0\nIf p(x) and q(x) are continuous on an interval I, then either W(x) = 0 ∀x ∈I or\nW(x) ̸= 0 ∀x ∈I.\nProof .\nW(x) = y1y′\n2 −y2y′\n1\nW ′(x) = \b\b\n\b\ny′\n1y′\n2 + y1y′′\n2 −\b\b\n\b\ny′\n2y′\n1 −y2y′′\n1\n= y1y′′\n2 −y2y′′\n1\n= −y1(py′\n2 + qy2) + y2(py′\n1 + qy1)\n= −p(x)(y1y′\n2 −y2y′\n1)\n= −p(x)W(x)\nSo we now have a separable ODE for W(x), solving yields:\nW(x) = A exp\n[︃\n−\nˆ x\np(u) du\n]︃\nAt x = x0, we have:\nA = W(x0) exp\n[︃ˆ x0\np(u) du\n]︃\n46"
+              "text": "Chapter 5. Higher Order Linear ODEs 1A Differential Equations "
             }
           ]
         }
@@ -818,7 +818,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof .\nW(x) = y1y′\n2 −y2y′\n1\nW ′(x) = \b\b\n\b\ny′\n1y′\n2 + y1y′′\n2 −\b\b\n\b\ny′\n2y′\n1 −y2y′′\n1\n= y1y′′\n2 −y2y′′\n1\n= −y1(py′\n2 + qy2) + y2(py′\n1 + qy1)\n= −p(x)(y1y′\n2 −y2y′\n1)\n= −p(x)W(x)\nSo we now have a separable ODE for W(x), solving yields:\nW(x) = A exp\n[︃\n−\nˆ x\np(u) du\n]︃\nAt x = x0, we have:\nA = W(x0) exp\n[︃ˆ x0\np(u) du\n]︃\n46"
+              "text": "Chapter 5. Higher Order Linear ODEs 1A Differential Equations Note: In this case with solution vectors, the Wronskian is the determinant of the fun- damental matrix, that is: W(x) = det(Ψ(x)) = ⃓⃓⃓⃓⃓⃓ ↑ ↑ ↑ Y1 Y2 · · · Yn ↓ ↓ ↓ ⃓⃓⃓⃓⃓⃓ Recall that if a matrix has linearly dependant columns then its determinant is 0. Therefore we have: {yi(x)} is linearly dependant =⇒{Yi(x)} is linearly dependant ∀x =⇒W(x) = 0 ∀x Taking the contrapositive, it follows that if W(x) ̸= 0 for some x, then the set of functions {yi(x)} is linearly independent. Warning: W(x) = 0 ∀x does not necessarily imply that {yi(x)} are linearly dependant. Example 5.6: Consider again the DE from example 5.2: y′′ + 4y = 0 We can calculate the Wronskian using the solution vectors we found earlier: W(x) = ⃓⃓⃓⃓ y1 y2 y′ 1 y′ 2 ⃓⃓⃓⃓= ⃓⃓⃓⃓ cos 2x sin 2x −2 sin 2x 2 cos 2x ⃓⃓⃓⃓= 2(cos2 2x + sin2 2x) = 2 Since W(0) = 2 ̸= 0, y1 and y2 are linearly independent. 5.4 Abel’s Theorem Theorem 5.1: Given any two solutions of: y′′ + p(x)y′ + q(x)y = 0 If p(x) and q(x) are continuous on an interval I, then either W(x) = 0 ∀x ∈I or W(x) ̸= 0 ∀x ∈I. Proof . W(x) = y1y′ 2 −y2y′ 1 W ′(x) = \b\b \b y′ 1y′ 2 + y1y′′ 2 −\b\b \b y′ 2y′ 1 −y2y′′ 1 = y1y′′ 2 −y2y′′ 1 = −y1(py′ 2 + qy2) + y2(py′ 1 + qy1) = −p(x)(y1y′ 2 −y2y′ 1) = −p(x)W(x) So we now have a separable ODE for W(x), solving yields: W(x) = A exp [︃ − ˆ x p(u) du ]︃ At x = x0, we have: A = W(x0) exp [︃ˆ x0 p(u) du ]︃ 46"
             }
           ]
         }
@@ -865,7 +865,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 5. Higher Order Linear ODEs\n1A Differential Equations\n5.5\nLinear Equidimensional ODEs\nDefinition 5.4:\nA linear second order ODE is equidimensional if it has form:\nax2y′′ + bxy′ + cy = f(x)\n(5.2)\nwith a, b, c constants.\nNomenclature:\n• The name equidimensional originates from the fact that the quantities on the left\nhand side have consistent physical dimensions.\n• Equations of this form are also sometimes referred to as Euler-Cauchy equations.\n5.5.1\nScaling Property\nIf it is homogeneous, then we have a scaling property of solutions.\nProposition 5.2:\nIf g(x) is a solution of equation (5.2) with f(x) = 0 (i.e. it is homogeneous), then so is\ny = g(αx) where α is a constant.\nProof . Setting y(x) = g(αx), we have:\ndy\ndx = d\ndx (g(αx)) = αg′(αx)\nxdy\ndx = (αx)g′(αx)\nx2 d2y\ndx2 = (αx)2g′′(αx)\nSubstituting back into equation (5.2) yields:\nax2 d2y\ndx2 + bxdy\ndx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx)\n= au2g′′(u) + bug′(u) + cg(u)\n(u = αx)\n= 0 as g(u) is a solution\nso y(x) = g(αx) is also a solution.\n□\n5.5.2\nSolving By Eigenfunctions\nNotice that:\nx d\ndx (xk) = kxk\nso xk is an eigenfunction of x d\ndx with eigenvalue k. We will then look for a complimentary\nfunction of the form yc = xk.\nxk[ak(k −1) + bk + c] = 0\nSince this is true for all x we must have:\nak2 + k(b −a) + c = 0\nIn general this will have two roots k1 and k2. If k1 ̸= k2, then the general complimentary\nfunction is:\nyc = Axk1 + Bxk2\n48"
+              "text": "Chapter 5. Higher Order Linear ODEs 1A Differential Equations 5.5 Linear Equidimensional ODEs Definition 5.4: A linear second order ODE is equidimensional if it has form: ax2y′′ + bxy′ + cy = f(x) (5.2) with a, b, c constants. Nomenclature: • The name equidimensional originates from the fact that the quantities on the left hand side have consistent physical dimensions. • Equations of this form are also sometimes referred to as Euler-Cauchy equations. 5.5.1 Scaling Property If it is homogeneous, then we have a scaling property of solutions. Proposition 5.2: If g(x) is a solution of equation (5.2) with f(x) = 0 (i.e. it is homogeneous), then so is y = g(αx) where α is a constant. Proof . Setting y(x) = g(αx), we have: dy dx = d dx (g(αx)) = αg′(αx) xdy dx = (αx)g′(αx) x2 d2y dx2 = (αx)2g′′(αx) Substituting back into equation (5.2) yields: ax2 d2y dx2 + bxdy dx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx) = au2g′′(u) + bug′(u) + cg(u) (u = αx) = 0 as g(u) is a solution so y(x) = g(αx) is also a solution. □ 5.5.2 Solving By Eigenfunctions Notice that: x d dx (xk) = kxk so xk is an eigenfunction of x d dx with eigenvalue k. We will then look for a complimentary function of the form yc = xk. xk[ak(k −1) + bk + c] = 0 Since this is true for all x we must have: ak2 + k(b −a) + c = 0 In general this will have two roots k1 and k2. If k1 ̸= k2, then the general complimentary function is: yc = Axk1 + Bxk2 48"
             }
           ]
         }
@@ -929,7 +929,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 5. Higher Order Linear ODEs\n1A Differential Equations\n5.5\nLinear Equidimensional ODEs\nDefinition 5.4:\nA linear second order ODE is equidimensional if it has form:\nax2y′′ + bxy′ + cy = f(x)\n(5.2)\nwith a, b, c constants.\nNomenclature:\n• The name equidimensional originates from the fact that the quantities on the left\nhand side have consistent physical dimensions.\n• Equations of this form are also sometimes referred to as Euler-Cauchy equations.\n5.5.1\nScaling Property\nIf it is homogeneous, then we have a scaling property of solutions.\nProposition 5.2:\nIf g(x) is a solution of equation (5.2) with f(x) = 0 (i.e. it is homogeneous), then so is\ny = g(αx) where α is a constant.\nProof . Setting y(x) = g(αx), we have:\ndy\ndx = d\ndx (g(αx)) = αg′(αx)\nxdy\ndx = (αx)g′(αx)\nx2 d2y\ndx2 = (αx)2g′′(αx)\nSubstituting back into equation (5.2) yields:\nax2 d2y\ndx2 + bxdy\ndx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx)\n= au2g′′(u) + bug′(u) + cg(u)\n(u = αx)\n= 0 as g(u) is a solution\nso y(x) = g(αx) is also a solution.\n□\n5.5.2\nSolving By Eigenfunctions\nNotice that:\nx d\ndx (xk) = kxk\nso xk is an eigenfunction of x d\ndx with eigenvalue k. We will then look for a complimentary\nfunction of the form yc = xk.\nxk[ak(k −1) + bk + c] = 0\nSince this is true for all x we must have:\nak2 + k(b −a) + c = 0\nIn general this will have two roots k1 and k2. If k1 ̸= k2, then the general complimentary\nfunction is:\nyc = Axk1 + Bxk2\n48"
+              "text": "Chapter 5. Higher Order Linear ODEs 1A Differential Equations 5.5 Linear Equidimensional ODEs Definition 5.4: A linear second order ODE is equidimensional if it has form: ax2y′′ + bxy′ + cy = f(x) (5.2) with a, b, c constants. Nomenclature: • The name equidimensional originates from the fact that the quantities on the left hand side have consistent physical dimensions. • Equations of this form are also sometimes referred to as Euler-Cauchy equations. 5.5.1 Scaling Property If it is homogeneous, then we have a scaling property of solutions. Proposition 5.2: If g(x) is a solution of equation (5.2) with f(x) = 0 (i.e. it is homogeneous), then so is y = g(αx) where α is a constant. Proof . Setting y(x) = g(αx), we have: dy dx = d dx (g(αx)) = αg′(αx) xdy dx = (αx)g′(αx) x2 d2y dx2 = (αx)2g′′(αx) Substituting back into equation (5.2) yields: ax2 d2y dx2 + bxdy dx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx) = au2g′′(u) + bug′(u) + cg(u) (u = αx) = 0 as g(u) is a solution so y(x) = g(αx) is also a solution. □ 5.5.2 Solving By Eigenfunctions Notice that: x d dx (xk) = kxk so xk is an eigenfunction of x d dx with eigenvalue k. We will then look for a complimentary function of the form yc = xk. xk[ak(k −1) + bk + c] = 0 Since this is true for all x we must have: ak2 + k(b −a) + c = 0 In general this will have two roots k1 and k2. If k1 ̸= k2, then the general complimentary function is: yc = Axk1 + Bxk2 48"
             }
           ]
         }
@@ -987,7 +987,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 5. Higher Order Linear ODEs\n1A Differential Equations\n5.5\nLinear Equidimensional ODEs\nDefinition 5.4:\nA linear second order ODE is equidimensional if it has form:\nax2y′′ + bxy′ + cy = f(x)\n(5.2)\nwith a, b, c constants.\nNomenclature:\n• The name equidimensional originates from the fact that the quantities on the left\nhand side have consistent physical dimensions.\n• Equations of this form are also sometimes referred to as Euler-Cauchy equations.\n5.5.1\nScaling Property\nIf it is homogeneous, then we have a scaling property of solutions.\nProposition 5.2:\nIf g(x) is a solution of equation (5.2) with f(x) = 0 (i.e. it is homogeneous), then so is\ny = g(αx) where α is a constant.\nProof . Setting y(x) = g(αx), we have:\ndy\ndx = d\ndx (g(αx)) = αg′(αx)\nxdy\ndx = (αx)g′(αx)\nx2 d2y\ndx2 = (αx)2g′′(αx)\nSubstituting back into equation (5.2) yields:\nax2 d2y\ndx2 + bxdy\ndx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx)\n= au2g′′(u) + bug′(u) + cg(u)\n(u = αx)\n= 0 as g(u) is a solution\nso y(x) = g(αx) is also a solution.\n□\n5.5.2\nSolving By Eigenfunctions\nNotice that:\nx d\ndx (xk) = kxk\nso xk is an eigenfunction of x d\ndx with eigenvalue k. We will then look for a complimentary\nfunction of the form yc = xk.\nxk[ak(k −1) + bk + c] = 0\nSince this is true for all x we must have:\nak2 + k(b −a) + c = 0\nIn general this will have two roots k1 and k2. If k1 ̸= k2, then the general complimentary\nfunction is:\nyc = Axk1 + Bxk2\n48"
+              "text": "Chapter 5. Higher Order Linear ODEs 1A Differential Equations 5.5 Linear Equidimensional ODEs Definition 5.4: A linear second order ODE is equidimensional if it has form: ax2y′′ + bxy′ + cy = f(x) (5.2) with a, b, c constants. Nomenclature: • The name equidimensional originates from the fact that the quantities on the left hand side have consistent physical dimensions. • Equations of this form are also sometimes referred to as Euler-Cauchy equations. 5.5.1 Scaling Property If it is homogeneous, then we have a scaling property of solutions. Proposition 5.2: If g(x) is a solution of equation (5.2) with f(x) = 0 (i.e. it is homogeneous), then so is y = g(αx) where α is a constant. Proof . Setting y(x) = g(αx), we have: dy dx = d dx (g(αx)) = αg′(αx) xdy dx = (αx)g′(αx) x2 d2y dx2 = (αx)2g′′(αx) Substituting back into equation (5.2) yields: ax2 d2y dx2 + bxdy dx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx) = au2g′′(u) + bug′(u) + cg(u) (u = αx) = 0 as g(u) is a solution so y(x) = g(αx) is also a solution. □ 5.5.2 Solving By Eigenfunctions Notice that: x d dx (xk) = kxk so xk is an eigenfunction of x d dx with eigenvalue k. We will then look for a complimentary function of the form yc = xk. xk[ak(k −1) + bk + c] = 0 Since this is true for all x we must have: ak2 + k(b −a) + c = 0 In general this will have two roots k1 and k2. If k1 ̸= k2, then the general complimentary function is: yc = Axk1 + Bxk2 48"
             }
           ]
         }
@@ -1051,7 +1051,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Multivariate Functions: Applications\n1A Differential Equations\nˆs\n∇f\nθ\nUsing the definition of the scalar product, we see that:\ndf\nds = ˆs · ∇f = cos θ|∇f|\nNote: As an alternative, we could have defined ∇f geometrically as the vector such\nthat:\ndf\nds = ˆs · ∇f\nfor all ˆs.\n6.1.1\nProperties of the Gradient Vector\ni. Direction of ∇f is that in which f increases most rapidly as the directional derivative\nis greatest when ˆs is parallel to ∇f\nii. The magnitude of ∇f is the max rate of change of f at a particular point:\n|∇f| = max\n∀θ\n(︃df\nds\n)︃\niii. If ˆs is parallel to contours of f (curves of constant f), then:\ndf\nds = 0 = ˆs · ∇f\nTherefore, ∇f is perpendicular to the contours of f.\n6.2\nStationary Points\nThere is always at least one direction where df\nds = 0, i.e. when ˆs is parallel to the contours\nof f. So to define the notion of a stationary point, we require that df\nds = 0 in all directions,\nnot just that df\nds = 0 for some ˆs.\nDefinition 6.3 (Stationary Point):\nA stationary point is a point where:\ndf\nds = 0 ∀ˆs ∈Rn with |ˆs| = 1\nSo at stationary points:\nˆs · ∇f = 0 ∀ˆs =⇒∇f = 0\n6.2.1\nTypes of Stationary Points\nLocal Maximum\nFor a local maximum, ∇f points towards the maximum point. Contours are usually locally\nelliptical around a maximum.\n72"
+              "text": "Chapter 6. Multivariate Functions: Applications 1A Differential Equations ˆs ∇f θ Using the definition of the scalar product, we see that: df ds = ˆs · ∇f = cos θ|∇f| "
             }
           ]
         }
@@ -1115,7 +1115,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Multivariate Functions: Applications\n1A Differential Equations\nˆs\n∇f\nθ\nUsing the definition of the scalar product, we see that:\ndf\nds = ˆs · ∇f = cos θ|∇f|\nNote: As an alternative, we could have defined ∇f geometrically as the vector such\nthat:\ndf\nds = ˆs · ∇f\nfor all ˆs.\n6.1.1\nProperties of the Gradient Vector\ni. Direction of ∇f is that in which f increases most rapidly as the directional derivative\nis greatest when ˆs is parallel to ∇f\nii. The magnitude of ∇f is the max rate of change of f at a particular point:\n|∇f| = max\n∀θ\n(︃df\nds\n)︃\niii. If ˆs is parallel to contours of f (curves of constant f), then:\ndf\nds = 0 = ˆs · ∇f\nTherefore, ∇f is perpendicular to the contours of f.\n6.2\nStationary Points\nThere is always at least one direction where df\nds = 0, i.e. when ˆs is parallel to the contours\nof f. So to define the notion of a stationary point, we require that df\nds = 0 in all directions,\nnot just that df\nds = 0 for some ˆs.\nDefinition 6.3 (Stationary Point):\nA stationary point is a point where:\ndf\nds = 0 ∀ˆs ∈Rn with |ˆs| = 1\nSo at stationary points:\nˆs · ∇f = 0 ∀ˆs =⇒∇f = 0\n6.2.1\nTypes of Stationary Points\nLocal Maximum\nFor a local maximum, ∇f points towards the maximum point. Contours are usually locally\nelliptical around a maximum.\n72"
+              "text": "Chapter 6. Multivariate Functions: Applications 1A Differential Equations ˆs ∇f θ Using the definition of the scalar product, we see that: df ds = ˆs · ∇f = cos θ|∇f| "
             }
           ]
         }
@@ -1179,7 +1179,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Chapter 6. Multivariate Functions: Applications\n1A Differential Equations\nˆs\n∇f\nθ\nUsing the definition of the scalar product, we see that:\ndf\nds = ˆs · ∇f = cos θ|∇f|\nNote: As an alternative, we could have defined ∇f geometrically as the vector such\nthat:\ndf\nds = ˆs · ∇f\nfor all ˆs.\n6.1.1\nProperties of the Gradient Vector\ni. Direction of ∇f is that in which f increases most rapidly as the directional derivative\nis greatest when ˆs is parallel to ∇f\nii. The magnitude of ∇f is the max rate of change of f at a particular point:\n|∇f| = max\n∀θ\n(︃df\nds\n)︃\niii. If ˆs is parallel to contours of f (curves of constant f), then:\ndf\nds = 0 = ˆs · ∇f\nTherefore, ∇f is perpendicular to the contours of f.\n6.2\nStationary Points\nThere is always at least one direction where df\nds = 0, i.e. when ˆs is parallel to the contours\nof f. So to define the notion of a stationary point, we require that df\nds = 0 in all directions,\nnot just that df\nds = 0 for some ˆs.\nDefinition 6.3 (Stationary Point):\nA stationary point is a point where:\ndf\nds = 0 ∀ˆs ∈Rn with |ˆs| = 1\nSo at stationary points:\nˆs · ∇f = 0 ∀ˆs =⇒∇f = 0\n6.2.1\nTypes of Stationary Points\nLocal Maximum\nFor a local maximum, ∇f points towards the maximum point. Contours are usually locally\nelliptical around a maximum.\n72"
+              "text": "Chapter 6. Multivariate Functions: Applications 1A Differential Equations ˆs ∇f θ Using the definition of the scalar product, we see that: df ds = ˆs · ∇f = cos θ|∇f| "
             }
           ]
         }
@@ -1299,7 +1299,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Informally, if limx→x0 f(x) = A then f(x) can be made arbitrarily close to A by making x sufficiently close to x0. (Note that we don’t require that f(x0) = A). This is explored further in Analysis I. Note: For the derivative to exist we require both the left and right-handed limits to exist and be equal: lim h→0−and lim h→0+ exist and are equal"
+              "text": "Informally, if limx→x0 f(x) = A then f(x) can be made arbitrarily close to A by making x sufficiently close to x0. (Note that we don’t require that f(x0) = A). This is explored further in Analysis I. "
             }
           ]
         }
@@ -1505,7 +1505,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . Suppose that we have a remainder/error term ϵ(h) before taking the limit in a derivative: f(x0 + h) −f(x0) = hf ′(x0) + ϵ(h) lim h→0 [︃f(x0 + h) −f(x0) h ]︃ = f ′(x0) + lim h→0 ϵ(h) h From the definition of f′(x) the final limit term vanishes so we have limh→0 ϵ(h)/h = 0 and so ϵ(h) = o(h) as h →0. This means that the error term is of order o(h) so we can write: f(x0 + h) = f(x0) + hf ′(x0) + o(h) as h →0 □"
+              "text": "f(x0 + h) = f(x0) + hf ′(x0) + o(h) as h →0 Proof . Suppose that we have a remainder/error term ϵ(h) before taking the limit in a derivative: f(x0 + h) −f(x0) = hf ′(x0) + ϵ(h) lim h→0 [︃f(x0 + h) −f(x0) h ]︃ = f ′(x0) + lim h→0 ϵ(h) h From the definition of f′(x) the final limit term vanishes so we have limh→0 ϵ(h)/h = 0 and so ϵ(h) = o(h) as h →0. This means that the error term is of order o(h) so we can write: f(x0 + h) = f(x0) + hf ′(x0) + o(h) as h →0 □ 1.2.2 Rules for Differentiation We can introduce some rules of differentiation to make it easier to differentiate composite functions."
             }
           ]
         }
@@ -1728,7 +1728,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . See Example Sheet 1 Q2. □"
+              "text": "If f(x) = u(x)v(x), then: df dx = v du dx + udv dx Proof . See Example Sheet 1 Q2. □ If we replace v ↦→v−1 and also apply the chain rule then we get the quotient rule: d dx (︂u v )︂ = vu′ −uv′ v2 We can also generalise the product rule to the n-th derivative using Leibniz’s rule:"
             }
           ]
         }
@@ -1849,7 +1849,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . Use induction and the product rule. □"
+              "text": "If f(x) = u(x)v(x), then: dnf dxn = n ∑︂ r=0 (︃n r )︃dru dxr dn−rv dxn−r Proof . Use induction and the product rule. □ 1.3 Taylor Series"
             }
           ]
         }
@@ -2031,7 +2031,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For f(x) n times differentiable at x0 we have: f(x0 + h) = f(x0) + hf ′(x0) + h2 2! f ′′(x0) + · · · + hn n! f (n)(x0) + En(h) Where En(h) is an “error/remainder” with En(h) = o(hn) as h →0. Further, if f(n+1)(x) exists and is continuous ∀x ∈(x0, x0 + h) then En(h) = O(hn+1) as h →0. Remark: En = O(hn+1) is a stronger statement than o(hn) as h →0. For example hn+ 1 2 is o(hn) but it is not O(hn+1). We can set x = x0 + h which allows us to rewrite theorem 1.5: f(x) = f(x0) + (x −x0)f ′(x0) + 1 2!(x −x0)2f ′′(x0) + · · · + 1 n!(x −x0)nf (n)(x0) + En = Pn(x) + En This means that Pn(x) provides a local approximation to f(x) in the vicinity of x0 with error o(hn) or O(hn+1) depending on the conditions. If limn→∞En = 0 then the Taylor series Tf(x) converges to f(x)."
+              "text": "For f(x) n times differentiable at x0 we have: f(x0 + h) = f(x0) + hf ′(x0) + h2 2! f ′′(x0) + · · · + hn n! f (n)(x0) + En(h) Where En(h) is an “error/remainder” with En(h) = o(hn) as h →0. Further, if f(n+1)(x) exists and is continuous ∀x ∈(x0, x0 + h) then En(h) = O(hn+1) as h →0. "
             }
           ]
         }
@@ -2209,7 +2209,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . See Analysis I. □"
+              "text": "If f (n+1)(x) exists and is continuous ∀x ∈(x0, x0 + h) then: En(h) = f (n+1)(xn) hn+1 (n + 1)! = f (n+1)(xn)(x −x0)n+1 (n + 1)! for some x0 < xn < x0 + h. 1A Differential Equations Proof . See Analysis I. □ This can be used to establish a bound on the error of a taylor polynomial approximation when x = x0 + h."
             }
           ]
         }
@@ -2330,7 +2330,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof (Specific case with continious derivatives). From theorem 1.5, as x →x0: f(x) = f(x0) ⏞⏟⏟⏞ =0 +(x −x0)f ′(x0) + o(x −x0) g(x) = g(x0) ⏞⏟⏟⏞ =0 +(x −x0)g′(x0) + o(x −x0) Thus we have: lim x→x0 f(x) g(x) = lim x→x0 [︄ f ′(x0) + o(x−x0) x−x0 g′(x0) + o(x−x0) x−x0 ]︄ = lim x→x0 f ′(x) g′(x) by continuity of first derivatives □"
+              "text": "Let f(x) and g(x) be differentiable at x0, and: lim x→x0 f(x) = lim x→x0 g(x) = 0 or ∞ Then if g′(x0) ̸= 0 we have that: lim x→x0 f(x) g(x) = lim x→x0 f ′(x) g′(x) provided the limit on the RHS exists. Proof (Specific case with continious derivatives). From theorem 1.5, as x →x0: f(x) = f(x0) ⏞⏟⏟⏞ =0 +(x −x0)f ′(x0) + o(x −x0) g(x) = g(x0) ⏞⏟⏟⏞ =0 +(x −x0)g′(x0) + o(x −x0) Thus we have: lim x→x0 f(x) g(x) = lim x→x0 [︄ f ′(x0) + o(x−x0) x−x0 g′(x0) + o(x−x0) x−x0 ]︄ = lim x→x0 f ′(x) g′(x) by continuity of first derivatives □ L’Hˆopital’s rule can be generalised to higher order derivatives if we still have an indeterm- 1A Differential Equations inate form after applying it once. That is, if f′(x0) = g′(x0) = 0 then: lim x→x0 f(x) g(x) = lim x→x0 f ′′(x) g′′(x)"
             }
           ]
         }
@@ -2388,7 +2388,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The integral of a (suitably well-defined) function f(x) is the limit of a sum. For example: ˆ b a f(x) dx = lim N→∞ N−1 ∑︂ n=0 f(xn)∆x where ∆x = b−a N and xn = a + n∆x. This is the left Riemann sum and is visualised in the following diagram: x f(x) a b x0 x1 x2 x3 x4 · · · xN−1"
+              "text": "The integral of a (suitably well-defined) function f(x) is the limit of a sum. For "
             }
           ]
         }
@@ -2569,7 +2569,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . This is the integral form of the mean value theorem which will be proven in Analysis I. □"
+              "text": "For continuous f(x), the area under the curve from xn to xn+1 is: An = (xn+1 −xn)f(cn) = ∆xf(cn) for some cn with xn ≤cn ≤xn+1. Proof . This is the integral form of the mean value theorem which will be proven in Analysis I. □ If f(x) is differentiable, we can use the stronger case of theorem 1.5 (Taylor’s Theorem) to write: f(cn) = f(xn) + O(cn −xn) as cn −xn →0 = f(xn) + O(∆x) since ∆x ≥cn −xn So we have that: An = ∆xf(xn) + O((∆x)2) as ∆x →0 Therefore the total area from x = a to x = b is: A = lim N→∞ N−1 ∑︂ n=0 An = lim N→∞ N−1 ∑︂ n=0 f(xn)∆x + lim N→∞NO [︄(︃b −a N )︃2]︄ ⏞ ⏟⏟ ⏞ O(1/N) = ˆ b a f(x) dx + 0 2.2 Fundamental Theorem of Calculus"
             }
           ]
         }
@@ -2889,7 +2889,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If f has continuous mixed 2nd derivatives then: ∂2f ∂y∂x = ∂2f ∂x∂y That is, partial derivatives commute. Remark: If we have f(x, y, z) then: ∂f ∂x ≡∂f ∂x ⃓⃓⃓⃓ y,z ̸= ∂f ∂x ⃓⃓⃓⃓ y (in general) 3.3 Multivariate Chain Rule Given a path (x(t), y(t)) through the (x, y)-plane and f(x, y) what is df dt along this path? Consider the change in f under a small change in (x, y), that is (x, y) ↦→(x + δx, y + δy). δf = f(x + δx, y + δy) −f(x, y) = [f(x + δx, y + δy) −f(x + δx, y)] + [f(x + δx, y) −f(x, y)] 1A Differential Equations Using theorem 1.5 (Taylor’s Theorem) as δx →0: f(x + δx, y) −f(x, y) = fx(x, y)δx + o(δx) Again using theorem 1.5 first as δy →0 then again as δx →0: f(x + δx, y + δy) −f(x + δx, y) = fy(x + δx, y)δy + o(δy) = [fy(x, y) + fyx(x, y)δx + o(δx)]δy + o(δy) Substituting back into the original expression for δf: δf = [fy(x, y) + fyx(x, y)δx + o(δx)]δy + fx(x, y)δx + o(δy) + o(δx) = fx(x, y)δx + fy(x, y)δy + fyx(x, y)(δx)(δy) + o(δx)δy + o(δy) + o(δx) = fx(x, y)δx + fy(x, y)δy + o(δx, δy) Taking the limit as δx, δy →0 yields:"
+              "text": "If f has continuous mixed 2nd derivatives then: ∂2f ∂y∂x = ∂2f ∂x∂y That is, partial derivatives commute. "
             }
           ]
         }
@@ -3244,7 +3244,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The reciprocal rule for derivatives applies if same variables are being held fixed: ∂x ∂z ⃓⃓⃓⃓ y = − (∂f/∂z)|x,y (∂f/∂x)|y,z = (∂z/∂x)|y Warning: To apply the reciprocal rule you need to ensure that the same variables are being held fixed. For example, in general: ∂r ∂x ⃓⃓⃓⃓ y ̸= (∂x/∂r)|θ 3.5 Differentiation Under the Integral Sign Consider a family of functions f(x, c) where c is a parameter. Define the function I(c) as: I(c) = ˆ b(c) a(c) f(x, c) dx"
+              "text": "The reciprocal rule for derivatives applies if same variables are being held fixed: ∂x ∂z ⃓⃓⃓⃓ y = − (∂f/∂z)|x,y (∂f/∂x)|y,z = (∂z/∂x)|y "
             }
           ]
         }
@@ -3428,7 +3428,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . From the definition of the derivative we have that: dI dc = lim δc→0 δc [︄ˆ b(c+δc) a(c+δc) f(x, c + δc) dx − ˆ b(c) a(c) f(x, c) dx ]︄ The first integral can be split up into three integrals: ˆ b(c+δc) a(c+δc) = ˆ b(c) a(c) + ˆ b(c+δc) b(c) − ˆ a(c+δc) a(c) We can first handle the integrals with matching bounds: lim δc→0 δc [︄ˆ b(c) a(c) f(x, c + δc) dx − ˆ b(c) a(c) f(x, c) dx ]︄ = lim δ→0 δc ˆ b(c) a(c) (f(x, c + δc) −f(x, c)) dx = ˆ n(c) a(c) lim δc→0 f(x, c + δc) −f(x, c) δc dx = ˆ b(c) a(c) ∂f ∂c dx 1A Differential Equations Now for the integral from b(c) to b(c + δc), by the Mean Value Theorem (theorem 2.1) we have that for some b(c) ≤¯x ≤b(c + δc): ˆ b(c+δc) b(c) f(x, c + δc) dx = (b(c + δc) −b(c))f(¯x, c + δc) so: lim δc→0 δc [︄ˆ b(c+δc) b(c) f(x, c + δc) dx ]︄ = lim δc→0 δc [(b(c + δc) −b(c))f(¯x, c + δc)] = (︃ lim δc→0 b(c + δc) −b(c) δc )︃(︃ lim δc→0 f(¯x, c + δc) )︃ = db dc f(b(c), c) We can apply a similar process for the other remaining integral yielding: lim δc→0 δc [︄ˆ a(c+δc) a(c) f(x, c + δc) dx ]︄ = da dc f(a(c), c) Combining all of the above integrals gives the desired result. □"
+              "text": "For I(c) as defined above: dI dc = ˆ b(c) a(c) ∂f ∂c dx + f(b(c), c)db dc −f(a(c), c)da dc Proof . From the definition of the derivative we have that: dI dc = lim δc→0 δc [︄ˆ b(c+δc) a(c+δc) f(x, c + δc) dx − ˆ b(c) a(c) f(x, c) dx ]︄ The first integral can be split up into three integrals: ˆ b(c+δc) a(c+δc) = ˆ b(c) a(c) + ˆ b(c+δc) b(c) − ˆ a(c+δc) a(c) We can first handle the integrals with matching bounds: lim δc→0 δc [︄ˆ b(c) a(c) f(x, c + δc) dx − ˆ b(c) a(c) f(x, c) dx ]︄ = lim δ→0 δc ˆ b(c) a(c) (f(x, c + δc) −f(x, c)) dx = ˆ n(c) a(c) lim δc→0 f(x, c + δc) −f(x, c) δc dx = ˆ b(c) a(c) ∂f ∂c dx 1A Differential Equations Now for the integral from b(c) to b(c + δc), by the Mean Value Theorem (theorem 2.1) we have that for some b(c) ≤¯x ≤b(c + δc): ˆ b(c+δc) b(c) f(x, c + δc) dx = (b(c + δc) −b(c))f(¯x, c + δc) so: lim δc→0 δc [︄ˆ b(c+δc) b(c) f(x, c + δc) dx ]︄ = lim δc→0 δc [(b(c + δc) −b(c))f(¯x, c + δc)] = (︃ lim δc→0 b(c + δc) −b(c) δc )︃(︃ lim δc→0 f(¯x, c + δc) )︃ = db dc f(b(c), c) We can apply a similar process for the other remaining integral yielding: lim δc→0 δc [︄ˆ a(c+δc) a(c) f(x, c + δc) dx ]︄ = da dc f(a(c), c) Combining all of the above integrals gives the desired result. □"
             }
           ]
         }
@@ -3610,7 +3610,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A homogeneous ODE is one in which all terms involve the dependant variable or its derivatives. This means that y = 0 is always a solution of a homogeneous ODE. This is called the “trivial solution”. Remark: For any linear homogeneous ODE, any constant multiple of a solution is also a solution as we can just cancel the factor on both sides. 4.2.1 Homogeneous Linear ODEs with Constant Coefficients"
+              "text": "A homogeneous ODE is one in which all terms involve the dependant variable or its derivatives. This means that y = 0 is always a solution of a homogeneous ODE. This is called the “trivial solution”. "
             }
           ]
         }
@@ -3738,7 +3738,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A forced ODE is one which includes terms that do not include the dependant variable or its derivatives. Such ODEs are often also called non-homogeneous or inhomogeneous. Remark: Unlike with homogeneous ODEs, y = 0 is not always a solution to a forced ODE. 1A Differential Equations Method To Solved Forced ODEs i. Find any solution of the full forced equation. This gives you a particular integral (P.I.), yp(x). ii. Find complimentary function (C.F.), yc(x), that satisfies the corresponding homogen- eous equation. iii. We then have that y(x) = yp(x) + yc(x) satisfies the full equation. Since we know it will only have one independent solution, we are done. Warning: This only works for linear forced ODEs otherwise the superposition of two solutions is not always a solution. 4.3.1 Constant Forcing"
+              "text": "A forced ODE is one which includes terms that do not include the dependant variable or its derivatives. Such ODEs are often also called non-homogeneous or inhomogeneous. "
             }
           ]
         }
@@ -3925,7 +3925,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . See IA Vector Calculus section 5.1.3. □"
+              "text": "1A Differential Equations If ∂P ∂y = ∂Q ∂x throughout a simply connected domain D, P dx + Q dy is an exact differ- ential of a single-valued function f(x, y) in D. Proof . See IA Vector Calculus section 5.1.3. □"
             }
           ]
         }
@@ -4543,7 +4543,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "1A Differential Equations A set of n functions {fi(x)} is linearly dependant if: n ∑︂ i=1 Cifi(x) = 0 ∀x for n constants, Ci, not all of which are 0. If such constants do not exist (i.e. all of them are 0), then the functions are said to be linearly independent. Remark: This is the same idea as linear dependence for vectors apart from it needs to be true for all values of x. Equivalently, if one or more of the functions fi(x) can be written as a linear combination of the others, they are linearly dependant. 5.1.1 Complimentary Functions Recall that eλx is an eigenfunction of the operator d dx : d dx eλx = λeλx We see that eλx is also an eigenfunction of D since: D(eλx) = a d2 dx2 eλx + b d dx eλx + c = (aλ2 + bλ + c) ⏞ ⏟⏟ ⏞ eigenvalue eλx The complimentary functions of equation (5.1) satisfy Dyc = 0, that is, they are eigenfunc- tions with eigenvalue 0. We then obtain the characteristic equation: aλ2 + bλ + c = 0 Since this is a 2nd degree polynomial it must have two roots λ1 and λ2 in C. Case 1: (λ1 ̸= λ2) We then have two linearly independent complimentary functions: yc1 ∝eλ1x and yc2 ∝eλ2x So the most general complimentary function is a linear combination of these two: yc = C1yc1(x) + C2yc2(x) So yc1 and yc2 for a basis for the space of solutions for the homogeneous equation. Note that if the roots are complex, we get oscillatory behaviour. Remark: If the roots of the characteristic equation are ±k ∈R, it is often advisable to use the general form: yc = A cosh kx + B sinh kx Case 2: (λ = λ2 – Degenerate Case) This means that we have only one linearly independent complimentary function of the form eλ1x. See example 5.3 for how to deal with this case."
+              "text": "1A Differential Equations A set of n functions {fi(x)} is linearly dependant if: n ∑︂ i=1 Cifi(x) = 0 ∀x for n constants, Ci, not all of which are 0. If such constants do not exist (i.e. all of them are 0), then the functions are said to be linearly independent. "
             }
           ]
         }
@@ -4607,7 +4607,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The Wronskian of n functions {yi} is defined to be the following determinant: W(x) = ⃓⃓⃓⃓⃓⃓⃓⃓⃓ y1 y2 · · · yn y′ y′ · · · y′ n ... ... ... ... y(n−1) y(n−1) · · · y(n−1) n ⃓⃓⃓⃓⃓⃓⃓⃓⃓ 1A Differential Equations Note: In this case with solution vectors, the Wronskian is the determinant of the fun- damental matrix, that is: W(x) = det(Ψ(x)) = ⃓⃓⃓⃓⃓⃓ ↑ ↑ ↑ Y1 Y2 · · · Yn ↓ ↓ ↓ ⃓⃓⃓⃓⃓⃓ Recall that if a matrix has linearly dependant columns then its determinant is 0. Therefore we have: {yi(x)} is linearly dependant =⇒{Yi(x)} is linearly dependant ∀x =⇒W(x) = 0 ∀x Taking the contrapositive, it follows that if W(x) ̸= 0 for some x, then the set of functions {yi(x)} is linearly independent. Warning: W(x) = 0 ∀x does not necessarily imply that {yi(x)} are linearly dependant."
+              "text": "The Wronskian of n functions {yi} is defined to be the following determinant: W(x) = ⃓⃓⃓⃓⃓⃓⃓⃓⃓ y1 y2 · · · yn y′ y′ · · · y′ n ... ... ... ... y(n−1) y(n−1) · · · y(n−1) n ⃓⃓⃓⃓⃓⃓⃓⃓⃓ 1A Differential Equations "
             }
           ]
         }
@@ -4871,7 +4871,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . Then W ′(x) = 0 =⇒W(x) = C. □"
+              "text": "If p(x) = 0 then W(x) is a constant. Proof . Then W ′(x) = 0 =⇒W(x) = C. □ We can find W(x) without knowing solutions to the ODE."
             }
           ]
         }
@@ -5001,7 +5001,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If g(x) is a solution of equation (5.2) with f(x) = 0 (i.e. it is homogeneous), then so is y = g(αx) where α is a constant. Proof . Setting y(x) = g(αx), we have: dy dx = d dx (g(αx)) = αg′(αx) xdy dx = (αx)g′(αx) x2 d2y dx2 = (αx)2g′′(αx) Substituting back into equation (5.2) yields: ax2 d2y dx2 + bxdy dx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx) = au2g′′(u) + bug′(u) + cg(u) (u = αx) = 0 as g(u) is a solution so y(x) = g(αx) is also a solution. □ 5.5.2 Solving By Eigenfunctions Notice that: x d dx (xk) = kxk so xk is an eigenfunction of x d dx with eigenvalue k. We will then look for a complimentary function of the form yc = xk. xk[ak(k −1) + bk + c] = 0 Since this is true for all x we must have: ak2 + k(b −a) + c = 0 In general this will have two roots k1 and k2. If k1 ̸= k2, then the general complimentary function is: yc = Axk1 + Bxk2 1A Differential Equations with A, B constants. 5.5.3 Solving By Substitution If we substitute z = ln x, we obtain: dy dz = dx dz dy dx = ez dy dx = xdy dx and: d2y dz2 = ez dy dx + e2z d2y dx2 = dy dz + x2 d2y dx2 So equation (5.2) becomes: a (︃d2y dz2 −dy dz )︃ + bdy dz + cy = f(ez) ad2y dz2 + (b −a)dy dz + cy = f(ez) This is now a second order linear ODE with constant coefficients. So yc ∝eλz and has characteristic equation: aλ2 + (b −a)λ + c = 0 This will have the same solutions as the equation for k1, k2 from the eigenfunction method (section 5.5.2). In the non-degenerate case we have: yc = Aek1z + Bek2z = Axk1 + Bxk2 We also know from example 5.3 that in the degenerate case we have: yc = (A + Bz)ekz = (A + B(ln x))xk 5.6 Inhomogeneous (Forced) 2nd Order ODEs This section covers methods to find particular integrals. 5.6.1 Constant Coefficients Recall that these have general form: ad2y dx2 + bdy dx + cy = f(x) After we have found the complimentary function we need to determine a single particular integral. It is helpful to know what kind of particular integrals are likely to work for different types of forcing function f(x). In general, this is the most “general” form of the type of function f is, for example: f(x) Try particular integral of form emx Aemx sin kx or cos kx A sin kx + B cos kx Polynomial pn(x) Polynomial qn(x) = anxn + an−1xn−1 + · · · + a1x + a0 We can then determine the constants in these particular integrals by substituting into the ODE. Since it is a linear ODE, we can also superpose terms to try and find a particular integral."
+              "text": "If g(x) is a solution of equation (5.2) with f(x) = 0 (i.e. it is homogeneous), then so is y = g(αx) where α is a constant. Proof . Setting y(x) = g(αx), we have: dy dx = d dx (g(αx)) = αg′(αx) xdy dx = (αx)g′(αx) x2 d2y dx2 = (αx)2g′′(αx) Substituting back into equation (5.2) yields: ax2 d2y dx2 + bxdy dx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx) = au2g′′(u) + bug′(u) + cg(u) (u = αx) = 0 as g(u) is a solution so y(x) = g(αx) is also a solution. □ 5.5.2 Solving By Eigenfunctions Notice that: x d dx (xk) = kxk so xk is an eigenfunction of x d dx with eigenvalue k. We will then look for a complimentary function of the form yc = xk. xk[ak(k −1) + bk + c] = 0 Since this is true for all x we must have: ak2 + k(b −a) + c = 0 In general this will have two roots k1 and k2. If k1 ̸= k2, then the general complimentary function is: yc = Axk1 + Bxk2 1A Differential Equations with A, B constants. 5.5.3 Solving By Substitution If we substitute z = ln x, we obtain: dy dz = dx dz dy dx = ez dy dx = xdy dx and: d2y dz2 = ez dy dx + e2z d2y dx2 = dy dz + x2 d2y dx2 So equation (5.2) becomes: a (︃d2y dz2 −dy dz )︃ + bdy dz + cy = f(ez) ad2y dz2 + (b −a)dy dz + cy = f(ez) This is now a second order linear ODE with constant coefficients. So yc ∝eλz and has characteristic equation: aλ2 + (b −a)λ + c = 0 This will have the same solutions as the equation for k1, k2 from the eigenfunction method (section 5.5.2). In the non-degenerate case we have: yc = Aek1z + Bek2z = Axk1 + Bxk2 We also know from example 5.3 that in the degenerate case we have: yc = (A + Bz)ekz = (A + B(ln x))xk 5.6 Inhomogeneous (Forced) 2nd Order ODEs This section covers methods to find particular integrals. 5.6.1 Constant Coefficients Recall that these have general form: ad2y dx2 + bdy dx + cy = f(x) After we have found the complimentary function we need to determine a single particular integral. It is helpful to know what kind of particular integrals are likely to work for different types of forcing function f(x). In general, this is the most “general” form of the type of function f is, for "
             }
           ]
         }
@@ -5066,7 +5066,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Proof . Setting y(x) = g(αx), we have: dy dx = d dx (g(αx)) = αg′(αx) xdy dx = (αx)g′(αx) x2 d2y dx2 = (αx)2g′′(αx) Substituting back into equation (5.2) yields: ax2 d2y dx2 + bxdy dx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx) = au2g′′(u) + bug′(u) + cg(u) (u = αx) = 0 as g(u) is a solution so y(x) = g(αx) is also a solution. □"
+              "text": "If g(x) is a solution of equation (5.2) with f(x) = 0 (i.e. it is homogeneous), then so is y = g(αx) where α is a constant. Proof . Setting y(x) = g(αx), we have: dy dx = d dx (g(αx)) = αg′(αx) xdy dx = (αx)g′(αx) x2 d2y dx2 = (αx)2g′′(αx) Substituting back into equation (5.2) yields: ax2 d2y dx2 + bxdy dx + cy = a(αx)2g′′(αx) + b(αx)g′(αx) + cg(αx) = au2g′′(u) + bug′(u) + cg(u) (u = αx) = 0 as g(u) is a solution so y(x) = g(αx) is also a solution. □ 5.5.2 Solving By Eigenfunctions Notice that: x d dx (xk) = kxk so xk is an eigenfunction of x d dx with eigenvalue k. We will then look for a complimentary function of the form yc = xk. xk[ak(k −1) + bk + c] = 0 Since this is true for all x we must have: ak2 + k(b −a) + c = 0 In general this will have two roots k1 and k2. If k1 ̸= k2, then the general complimentary function is: yc = Axk1 + Bxk2 1A Differential Equations with A, B constants. "
             }
           ]
         }
@@ -5132,7 +5132,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The Dirac delta function is defined by: δ(t) = lim ε→0 D(t; ε) 1A Differential Equations Note: This is technically a distribution not a function and only “makes sense” when used inside of an integral. Properties i. δ(t) = 0 ∀t ̸= 0 ii. ´ ∞ −∞δ(t) dt = 1 iii. For all functions g(t) that are continuous at t = 0: ˆ ∞ −∞ g(t)δ(t) dt = lim ε→0 ˆ ∞ −∞ g(t)D(t; ε) dt = g(0) lim ε→0 ˆ ∞ −∞ D(t; ε) dt = g(0) This is known as the sampling property. More generally, for a function g(t) continuous at t = t0: ˆ b a g(t)δ(t −t0) dt = ⎧ ⎪ ⎨ ⎪ ⎩ g(t0) if a < t0 < b if t0 < a or t0 > b undefined if t0 = a or t0 = b where b > a. 5.8.2 Delta Function Forcing Consider a 2nd order linear ODE with non-constant coefficients and forcing term δ(t): y′′ + p(x)y′ + q(x)y = δ(x) where p, q are assumed to be continuous and y is continuous at x = 0. For x < 0 and x > 0, we just have the homogeneous equation: y′′ + p(x)y′ + q(x)y = 0 But we have a discontinuity in y′ at x = 0. Integrating from −ε to ε and then taking the limit as ε →0+ yields: lim ε→0+([y′]ε −ε) + p(0) lim ε→0+([y]ε −ε) ⏞ ⏟⏟ ⏞ 0 if y continuous + lim ε→0+ (︃ˆ ε −ε q(x)y dx )︃ ⏞ ⏟⏟ ⏞ 0 if y finite = 1 So we then have: lim ε→0+ [y′]ε −ε = 1 This is known as the jump condition. Note: The continuity of y at x = 0 is required otherwise y′ would be like y′ ∝δ(x) with y′′ being even worse behaved and so it would not be possible for it to be a solution to the DE. (Further discussion on this later)"
+              "text": "The Dirac delta function is defined by: δ(t) = lim ε→0 D(t; ε) 1A Differential Equations "
             }
           ]
         }
@@ -5191,6 +5191,17 @@
       "responseType": "short-answer",
       "prompt": "State the definition “Heaviside Step Function” precisely, including every condition and piece of notation.",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "The Heaviside step function is defined by: H(x) = ˆ x −∞ δ(t) dt From the properties of the Dirac delta, it follows that: H(x) = ⎧ ⎪ ⎨ ⎪ ⎩ if x < 0 if x > 0 undefined if x = 0 1A Differential Equations From the fundamental theorem of calculus (theorem 2.2), we also see that H′(x) = δ(x). This makes sense as it is constant everywhere apart from 0 where it suddenly jumps up to 1. When plotted, H(x) looks like a step: x H(x) We can also define the ramp function: r(x) = ˆ x −∞ H(x) dx = {︄ if x ≤0 x if x ≥0 x r(x) "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -5260,7 +5271,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The point x = x0 is an ordinary point if q(x) p(x) and r(x) p(x) are analytic at x0. Otherwise, x0 is a singular point. Note: For our purposes, analytic means that we require p(x) q(x) and r(x) p(x) have a Taylor series about x = x0 which converge in a region around x0."
+              "text": "The point x = x0 is an ordinary point if q(x) p(x) and r(x) p(x) are analytic at x0. Otherwise, x0 is a singular point. "
             }
           ]
         }
@@ -5388,7 +5399,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "i. If x = x0 is an ordinary point, then there are two linearly independent solutions of the form: y = ∞ ∑︂ n=0 an(x −x0)n which are convergent in some neighbourhood of x0. That is, the solutions have a Taylor series about x0 convergent in some neighbourhood of x0. 1A Differential Equations ii. If x = x0 is a regular singular point, then there is at least one solution of the form: y = ∞ ∑︂ n=0 an(x −x0)n+σ = (x −x0)σ ∞ ∑︂ n=0 an(x −x0)n where σ ∈C and a0 ̸= 0 (as if we had a0 = 0, the sum would effectively start at n = 1 so we could re-index and so σ would not be unique). This is called a Frobenius series. Note: In the case of a regular singular point, there is no guarantee that we obtain two linearly independent solutions. The series solution method may fail completely for an irregular singular point."
+              "text": "i. If x = x0 is an ordinary point, then there are two linearly independent solutions of the form: y = ∞ ∑︂ n=0 an(x −x0)n which are convergent in some neighbourhood of x0. That is, the solutions have a Taylor series about x0 convergent in some neighbourhood of x0. 1A Differential Equations ii. If x = x0 is a regular singular point, then there is at least one solution of the form: y = ∞ ∑︂ n=0 an(x −x0)n+σ = (x −x0)σ ∞ ∑︂ n=0 an(x −x0)n where σ ∈C and a0 ̸= 0 (as if we had a0 = 0, the sum would effectively start at n = 1 so we could re-index and so σ would not be unique). This is called a Frobenius series. "
             }
           ]
         }
@@ -5533,7 +5544,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The directional derivative of f in the direction of ˆs is: df ds = ˆs · ∇f where ˆs is a unit vector. This tells us the rate of change of f(x, y) in the direction of ˆs. 1A Differential Equations ˆs ∇f θ Using the definition of the scalar product, we see that: df ds = ˆs · ∇f = cos θ|∇f| Note: As an alternative, we could have defined ∇f geometrically as the vector such that: df ds = ˆs · ∇f for all ˆs. 6.1.1 Properties of the Gradient Vector i. Direction of ∇f is that in which f increases most rapidly as the directional derivative is greatest when ˆs is parallel to ∇f ii. The magnitude of ∇f is the max rate of change of f at a particular point: |∇f| = max ∀θ (︃df ds )︃ iii. If ˆs is parallel to contours of f (curves of constant f), then: df ds = 0 = ˆs · ∇f Therefore, ∇f is perpendicular to the contours of f. 6.2 Stationary Points There is always at least one direction where df ds = 0, i.e. when ˆs is parallel to the contours of f. So to define the notion of a stationary point, we require that df ds = 0 in all directions, not just that df ds = 0 for some ˆs."
+              "text": "The directional derivative of f in the direction of ˆs is: df ds = ˆs · ∇f where ˆs is a unit vector. This tells us the rate of change of f(x, y) in the direction of ˆs. 1A Differential Equations ˆs ∇f θ Using the definition of the scalar product, we see that: df ds = ˆs · ∇f = cos θ|∇f| "
             }
           ]
         }
@@ -13218,6 +13229,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "Consider the ODE: ¨y + ω2 0y = sin(ω0t) The homogeneous form of this is simple harmonic motion with angular frequency ω0. However, we have a forcing term at a natural frequency ω0. We say that the oscillator is driven resonantly because: yc(t) = A sin(ω0t) + B cos(ω0t) so the oscillator is driven at a forcing frequency equal to the natural frequency. Consider the detuned equation: ¨y + ω2 0y = sin(ωt) for some ω ̸= ω0. Try a particular integral yp(t) = C sin(ωt) + D cos(ωt): ˙yp = Cω cos(ωt) −Dω sin(ωt) ¨yp = −Cω2 sin(ωt) −Dω2 cos(ωt) Therefore: (Cω2 0 −Cω2) sin(ωt) + (Dω2 0 −Dω) cos(ωt) = sin(ωt) So D = 0 and: (ω2 0 −ω2)C = 1 =⇒C = ω2 0 −ω2 However, notice that the limit as ω →ω0 does not exist. 1A Differential Equations We can try adding in a complimentary function to regularise the limit. yp(t) = ω2 0 −ω2 (sin(ωt) −sin(ω0t) ⏞ ⏟⏟ ⏞ C.F. ) Since we have just added a complimentary "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "Consider the ODE: ¨y + ω2 0y = sin(ω0t) The homogeneous form of this is simple harmonic motion with angular frequency ω0. However, we have a forcing term at a natural frequency ω0. We say that the oscillator is driven resonantly because: yc(t) = A sin(ω0t) + B cos(ω0t) so the oscillator is driven at a forcing frequency equal to the natural frequency. Consider the detuned equation: ¨y + ω2 0y = sin(ωt) for some ω ̸= ω0. Try a particular integral yp(t) = C sin(ωt) + D cos(ωt): ˙yp = Cω cos(ωt) −Dω sin(ωt) ¨yp = −Cω2 sin(ωt) −Dω2 cos(ωt) Therefore: (Cω2 0 −Cω2) sin(ωt) + (Dω2 0 −Dω) cos(ωt) = sin(ωt) So D = 0 and: (ω2 0 −ω2)C = 1 =⇒C = ω2 0 −ω2 However, notice that the limit as ω →ω0 does not exist. 1A Differential Equations We can try adding in a complimentary function to regularise the limit. yp(t) = ω2 0 −ω2 (sin(ωt) −sin(ω0t) ⏞ ⏟⏟ ⏞ C.F. ) Since we have just added a complimentary function, this still satisfies the detuned equa- tion. We can now try to evaluate this indeterminate limit using L’Hˆopitals rule, sec- tion 1.4: lim ω→ω0 yp(t) = lim ω→ω0 [︃t cos(ωt) −2ω ]︃ = −t 2ω0 cos(ω0t) Therefore the particular integral of the original equation is: yp(t) = −t 2ω0 cos(ω0t) Notice that the amplitude of this solution grows with t, this is referred to as resonance. In general, if the forcing term is a linear combination of complimentary functions, the particular integral is of the form: yp(t) = t × (Non-resonant P.I) We can obtain the non-resonant particular integral from the earlier table in section 5.6.1. Note: If the homogeneous equation is degenerate, we may need to try: yp(t) = t2 × (Non-resonant P.I.) as the complimentary function will already have a term with a factor of t. Resonances in Equidimensional ODEs Consider: ax2y′′ + bxy′ + cy = f(x) We know that the general complimentary function is: yc = Axk1 + Bxk2 provided we are in the non-degenerate case (k1 ̸= k2). In the non-resonant case, if f(x) ∝xm, then we should try a particular integral of the form Cxm for m ̸= k1 and m ̸= k2. In the resonant case, i.e. f(x) ∝xk1 or xk2, then the particular integral is: yp ∝(ln x)xk1 This follows from our earlier transformation by z = ln x in section 5.5.3. From we know that for the degenerate with constant coefficients the particular integral is yp = zek1z. This then becomes yp = (ln x)xk1 after substituting back in with x. Note: If the homogeneous equation is also degenerate (i.e. k1 = k2), we may need to try: yp = (ln x)2xk1 5.6.2 Variation of Parameters Variation of parameters is a systematic method to find a particular integral given two linearly independent complimentary functions. Consider the general form of a 2nd order linear ODE with non-constant coefficients: y′′ + p(x)y′ + q(x)y = f(x) with linearly independent complimentary functions y1 and y2. Since we know that y1 and y2 are linearly independent, the solution vectors Y1(x) and Y2(x) are linearly independent for all x so we can use them as a basis for phase space at any x. 1A Differential Equations Because they form a basis, we can write the solution vector for the particular integral, Yp, as a linear combination of Y1 and Y2 where the coefficients are functions of x: Yp(x) = u(x)Y1(x) + v(x)Y2(x) We can from equations using the components of this to make it easier to solve: First Component: yp(x) = u(x)y1(x) + v(x)y2(x) Second Component: yp(x)′ = u(x)y′ 1(x) + v(x)y′ 2(x) Start by taking the derivative of the second component: y′′ p = uy′′ 1 + u′y′ 1 + vy′′ 2 + v′y′ from the original ODE we have: f(x) = y′′ p + py′ p + qyp = uy′′ 1 + u′y′ 1 + vy′′ 2 + v′y′ 2 + p(x)[uy′ 1 + vy′ 2] + q(x)[uy1 + vy2] = u[y′′ 1 + p(x)y′ 1 + q(x)y1 ⏞ ⏟⏟ ⏞ =0 ] + v[y′′ 2 + p(x)y′ 2 + q(x)y2 ⏞ ⏟⏟ ⏞ =0 ] + u′y′ 1 + v′y′ = u′y′ 1 + v′y′ since y1 and y2 are complimentary functions. The second component must be consistent with the derivative of the first component, there- fore: u′y1 +\u001a\u001a uy′ 1 + v′y2 +\u001a\u001a vy′ 2 = \u001a\u001a uy′ 1 +\u001a\u001a vy′ u′y1 + v′y2 = 0 We can then combine these two equations into a matrix equation: (︃y1 y2 y′ y′ )︃(︃u′ v′ )︃ = (︃0 f )︃ =⇒ (︃ u′ v′ )︃ = 1 W (︃ y′ −y2 −y′ y1 )︃(︃ f )︃ Where W(x) = y1y′ 2 −y2y′ 1 is the Wronskian, section 5.3. Therefore: u′ = −y2 W f, v′ = y1 W f We can then integrate to yield: u = ˆ x y1(t)f(t) W(t) dt, v = ˆ x y2(t)f(t) W(t) dt Substituting back into the equation from the first component yields: yp(x) = y2(x) ˆ x y1(t)f(t) W(t) dt −y1(x) ˆ x y2(t)f(t) W(t) dt Note that changing the lower limit/including an integration constant is unnecessary as it only adds multiples of the complimentary functions so the particular integral will still satisfy the original ODE regardless."
             }
           ]
@@ -13283,6 +13305,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "Consider the ODE: ¨y + ω2 0y = sin(ω0t) The homogeneous form of this is simple harmonic motion with angular frequency ω0. However, we have a forcing term at a natural frequency ω0. We say that the oscillator is driven resonantly because: yc(t) = A sin(ω0t) + B cos(ω0t) so the oscillator is driven at a forcing frequency equal to the natural frequency. Consider the detuned equation: ¨y + ω2 0y = sin(ωt) for some ω ̸= ω0. Try a particular integral yp(t) = C sin(ωt) + D cos(ωt): ˙yp = Cω cos(ωt) −Dω sin(ωt) ¨yp = −Cω2 sin(ωt) −Dω2 cos(ωt) Therefore: (Cω2 0 −Cω2) sin(ωt) + (Dω2 0 −Dω) cos(ωt) = sin(ωt) So D = 0 and: (ω2 0 −ω2)C = 1 =⇒C = ω2 0 −ω2 However, notice that the limit as ω →ω0 does not exist. 1A Differential Equations We can try adding in a complimentary function to regularise the limit. yp(t) = ω2 0 −ω2 (sin(ωt) −sin(ω0t) ⏞ ⏟⏟ ⏞ C.F. ) Since we have just added a complimentary "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "Consider the ODE: ¨y + ω2 0y = sin(ω0t) The homogeneous form of this is simple harmonic motion with angular frequency ω0. However, we have a forcing term at a natural frequency ω0. We say that the oscillator is driven resonantly because: yc(t) = A sin(ω0t) + B cos(ω0t) so the oscillator is driven at a forcing frequency equal to the natural frequency. Consider the detuned equation: ¨y + ω2 0y = sin(ωt) for some ω ̸= ω0. Try a particular integral yp(t) = C sin(ωt) + D cos(ωt): ˙yp = Cω cos(ωt) −Dω sin(ωt) ¨yp = −Cω2 sin(ωt) −Dω2 cos(ωt) Therefore: (Cω2 0 −Cω2) sin(ωt) + (Dω2 0 −Dω) cos(ωt) = sin(ωt) So D = 0 and: (ω2 0 −ω2)C = 1 =⇒C = ω2 0 −ω2 However, notice that the limit as ω →ω0 does not exist. 1A Differential Equations We can try adding in a complimentary function to regularise the limit. yp(t) = ω2 0 −ω2 (sin(ωt) −sin(ω0t) ⏞ ⏟⏟ ⏞ C.F. ) Since we have just added a complimentary function, this still satisfies the detuned equa- tion. We can now try to evaluate this indeterminate limit using L’Hˆopitals rule, sec- tion 1.4: lim ω→ω0 yp(t) = lim ω→ω0 [︃t cos(ωt) −2ω ]︃ = −t 2ω0 cos(ω0t) Therefore the particular integral of the original equation is: yp(t) = −t 2ω0 cos(ω0t) Notice that the amplitude of this solution grows with t, this is referred to as resonance. In general, if the forcing term is a linear combination of complimentary functions, the particular integral is of the form: yp(t) = t × (Non-resonant P.I) We can obtain the non-resonant particular integral from the earlier table in section 5.6.1. Note: If the homogeneous equation is degenerate, we may need to try: yp(t) = t2 × (Non-resonant P.I.) as the complimentary function will already have a term with a factor of t. Resonances in Equidimensional ODEs Consider: ax2y′′ + bxy′ + cy = f(x) We know that the general complimentary function is: yc = Axk1 + Bxk2 provided we are in the non-degenerate case (k1 ̸= k2). In the non-resonant case, if f(x) ∝xm, then we should try a particular integral of the form Cxm for m ̸= k1 and m ̸= k2. In the resonant case, i.e. f(x) ∝xk1 or xk2, then the particular integral is: yp ∝(ln x)xk1 This follows from our earlier transformation by z = ln x in section 5.5.3. From we know that for the degenerate with constant coefficients the particular integral is yp = zek1z. This then becomes yp = (ln x)xk1 after substituting back in with x. Note: If the homogeneous equation is also degenerate (i.e. k1 = k2), we may need to try: yp = (ln x)2xk1 5.6.2 Variation of Parameters Variation of parameters is a systematic method to find a particular integral given two linearly independent complimentary functions. Consider the general form of a 2nd order linear ODE with non-constant coefficients: y′′ + p(x)y′ + q(x)y = f(x) with linearly independent complimentary functions y1 and y2. Since we know that y1 and y2 are linearly independent, the solution vectors Y1(x) and Y2(x) are linearly independent for all x so we can use them as a basis for phase space at any x. 1A Differential Equations Because they form a basis, we can write the solution vector for the particular integral, Yp, as a linear combination of Y1 and Y2 where the coefficients are functions of x: Yp(x) = u(x)Y1(x) + v(x)Y2(x) We can from equations using the components of this to make it easier to solve: First Component: yp(x) = u(x)y1(x) + v(x)y2(x) Second Component: yp(x)′ = u(x)y′ 1(x) + v(x)y′ 2(x) Start by taking the derivative of the second component: y′′ p = uy′′ 1 + u′y′ 1 + vy′′ 2 + v′y′ from the original ODE we have: f(x) = y′′ p + py′ p + qyp = uy′′ 1 + u′y′ 1 + vy′′ 2 + v′y′ 2 + p(x)[uy′ 1 + vy′ 2] + q(x)[uy1 + vy2] = u[y′′ 1 + p(x)y′ 1 + q(x)y1 ⏞ ⏟⏟ ⏞ =0 ] + v[y′′ 2 + p(x)y′ 2 + q(x)y2 ⏞ ⏟⏟ ⏞ =0 ] + u′y′ 1 + v′y′ = u′y′ 1 + v′y′ since y1 and y2 are complimentary functions. The second component must be consistent with the derivative of the first component, there- fore: u′y1 +\u001a\u001a uy′ 1 + v′y2 +\u001a\u001a vy′ 2 = \u001a\u001a uy′ 1 +\u001a\u001a vy′ u′y1 + v′y2 = 0 We can then combine these two equations into a matrix equation: (︃y1 y2 y′ y′ )︃(︃u′ v′ )︃ = (︃0 f )︃ =⇒ (︃ u′ v′ )︃ = 1 W (︃ y′ −y2 −y′ y1 )︃(︃ f )︃ Where W(x) = y1y′ 2 −y2y′ 1 is the Wronskian, section 5.3. Therefore: u′ = −y2 W f, v′ = y1 W f We can then integrate to yield: u = ˆ x y1(t)f(t) W(t) dt, v = ˆ x y2(t)f(t) W(t) dt Substituting back into the equation from the first component yields: yp(x) = y2(x) ˆ x y1(t)f(t) W(t) dt −y1(x) ˆ x y2(t)f(t) W(t) dt Note that changing the lower limit/including an integration constant is unnecessary as it only adds multiples of the complimentary functions so the particular integral will still satisfy the original ODE regardless."
             }
           ]
@@ -13343,6 +13376,17 @@
       "responseType": "worked-method",
       "prompt": "What does this example about Variation of Parameters involve?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "Consider again the ODE from example 5.2: y′′ + 4y = sin 2x ⏞⏟⏟⏞ f(x) 1A Differential Equations This has complimentary functions: y1 = sin 2x, y2 = cos 2x so the Wronskian is W(x) = −2 (see example 5.6). Note that because f(x) is a linear combination of complimentary functions, the forcing is resonant. We can then use variation of parameters to find a particular integral: yp(x) = −1 2 cos 2x ˆ x sin(2u) sin(2u) du − (︃ −1 )︃ sin 2x ˆ x cos(2u) sin(2u) du = −1 4 cos 2x ˆ x (1 −cos 4u) du + 1 4 sin 2x ˆ x sin 4u du = −1 4 cos 2x [︃ x −1 4 sin 4x ]︃ + 1 4 sin 2x [︃ −1 4 cos 4x ]︃ = −1 4 cos 2x [︃ x −1 2 sin 2x cos 2x ]︃ −1 16 sin 2x[2 cos2 2x −1] = −1 4x cos 2x + 1 16 sin 2x ⏞ ⏟⏟ ⏞ C.F. Since sin 2x is a complimentary function, it can be removed, thus yp = −1 4x cos 2x which is x × (Non-resonant P.I.), as expected. 5.7 Forced ODEs – Transients and Damping Consider a mass m attached to the "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -14063,6 +14107,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "Find series solutions about x = 0 of (1 −x2)y′′ −2xy′ + 2y = 0 From example 5.16, we see that x = 0 is an ordinary point and so we expect to find two linearly independent series solutions. Try y = ∑︁∞ n=0 anxn. We then have: y′ = ∞ ∑︂ n=1 nanxn−1 and y′′ = ∞ ∑︂ n=2 n(n −1)anxn−2 For convenience, multiply the ODE by x2. (1 −x2) · x2y′′ −2x · x2y′ + 2x2y = 0 Now substituting in yields: ∞ ∑︂ n=2 an[(1 −x2)n(n −1)]xn −2 ∞ ∑︂ n=1 annxn+2 + 2 ∞ ∑︂ n=0 anxn+2 = 0 We can rewrite the first sum as: ∞ ∑︂ n=2 an[(1 −x2)n(n −1)]xn = ∞ ∑︂ n=2 ann(n −1)xn − ∞ ∑︂ n=2 ann(n −1)xn+2 = ∞ ∑︂ n=2 ann(n −1)xn − ∞ ∑︂ n=4 an−2(n −2)(n −3)xn (n ↦→n −2) = ∞ ∑︂ n=2 ann(n −1)xn − ∞ ∑︂ n=2 an−2(n −2)(n −3)xn The second sum can also be rewritten as follows: −2 ∞ ∑︂ n=1 annxn+2 = −2 ∞ ∑︂ n=3 an−2(n −2)xn (n ↦→n −2) = −2 ∞ ∑︂ n=2 an−2(n −2)xn Similarly, for the third sum, we can re-index n ↦→n −2 ∞ ∑︂ n=0 anxn+2 = 2 ∞ "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "Find series solutions about x = 0 of (1 −x2)y′′ −2xy′ + 2y = 0 From example 5.16, we see that x = 0 is an ordinary point and so we expect to find two linearly independent series solutions. Try y = ∑︁∞ n=0 anxn. We then have: y′ = ∞ ∑︂ n=1 nanxn−1 and y′′ = ∞ ∑︂ n=2 n(n −1)anxn−2 For convenience, multiply the ODE by x2. (1 −x2) · x2y′′ −2x · x2y′ + 2x2y = 0 Now substituting in yields: ∞ ∑︂ n=2 an[(1 −x2)n(n −1)]xn −2 ∞ ∑︂ n=1 annxn+2 + 2 ∞ ∑︂ n=0 anxn+2 = 0 We can rewrite the first sum as: ∞ ∑︂ n=2 an[(1 −x2)n(n −1)]xn = ∞ ∑︂ n=2 ann(n −1)xn − ∞ ∑︂ n=2 ann(n −1)xn+2 = ∞ ∑︂ n=2 ann(n −1)xn − ∞ ∑︂ n=4 an−2(n −2)(n −3)xn (n ↦→n −2) = ∞ ∑︂ n=2 ann(n −1)xn − ∞ ∑︂ n=2 an−2(n −2)(n −3)xn The second sum can also be rewritten as follows: −2 ∞ ∑︂ n=1 annxn+2 = −2 ∞ ∑︂ n=3 an−2(n −2)xn (n ↦→n −2) = −2 ∞ ∑︂ n=2 an−2(n −2)xn Similarly, for the third sum, we can re-index n ↦→n −2 ∞ ∑︂ n=0 anxn+2 = 2 ∞ ∑︂ n=2 an−2xn 1A Differential Equations The sums now all go from n = 2 →∞and only contain xn so we can easily equate coefficients of xn for n ≥2: ann(n −1) −an−2(n −2)(n −3) −2an−2(n −2) + 2an−2 = 0 =⇒n(n −1)an = (n2 −5n + 6 + 2n −4 −2)an−2 = n(n −3)an−2 an = n −3 n −1an−2 Advice: Whilst this method is very explicit, it is quite slow and it is often considerably faster to try to directly find the coefficient of xn as in example 5.19. So we have found a recurrence relation for an. Note that because a0 and a1 are not determined, they are arbitrary constants in the general solution. Consider first the odd terms of the sequence. Notice that: a3 = 3 −3 3 −1a1 = 0 So a3 = a5 = a7 = · · · = 0. Therefore, one solution is y = a1x. Note that this is an even function of x. Now considering the even terms of the sequence an = n −3 n −1an−2 = (︃\u0018\u0018\u0018 n −3 n −1 )︃(︃n −5 \u0018\u0018\u0018 n −3 )︃ an−4 = · · · = − n −1a0 Therefore, a second solution is: y = a0 (︃ 1 −x2 −x4 3 −x6 5 −· · · )︃ which is an even function of x, so we have separated the solution into an even and an odd component. Note that: ln(1 ± x) = ±x −x2 2 ± x3 3 −x4 4 ± x5 5 + · · · x ln(1 ± x) = ±x2 −x3 2 ± x4 3 −x5 4 ± x6 5 + · · · =⇒x(ln(1 + x) −ln(1 −x)) = 2x2 + 2x4 + 2x6 + · · · Therefore y = a0 [︃ 1 −1 2(x ln(1 + x) −x ln(1 −x)) ]︃ = a0 [︃ 1 −x 2 ln (︃1 + x 1 −x )︃]︃ Alternatively, we could also notice that: x2 + x4 3 + x6 5 + · · · = x [︃ x + x3 3 + x5 5 + · · · ]︃ = x [︃ˆ (1 + x2 + x4 + · · · ) dx ]︃ = x [︃ˆ 1 −x2 dx ]︃ = x artanh(x) 1A Differential Equations In this example, we are able to write the general solution in closed form: y = a1x + a0 [︃ 1 −x 2 ln (︃1 + x 1 −x )︃]︃ Note the divergent behaviour near the singular points x = ±1."
             }
           ]
@@ -14123,6 +14178,17 @@
       "responseType": "worked-method",
       "prompt": "What does the example “Regular Singular Point” state, and what hypotheses does it require?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "4xy′′ + 2(1 −x2)y′ −xy = 0 Since 2(1−x2) 4x is not analytic at x = 0 but 2(1−x2) is analytic at x = 0, x = 0 is a regular singular point. For convenience, we start by multiplying the DE by x. 4x2y′′ + 2(1 −x2)xy′ −x2y = 0 Try y = ∑︁∞ n=0 anxn+σ, where a0 ̸= 0. ∞ ∑︂ n=0 anxn+σ[4 (n + σ) (n + σ −1) + 2(1 −x2)(n + σ) −x2] = 0 We will look at the lowest power of x to determine σ, the lowest power is xσ which only occurs when n = 0. Comparing coefficients, we get: a0[4σ(σ −1) + 2σ] = 0 2a0σ(2σ −1) = 0 This is called the indicial equation. Since a0 ̸= 0, we have either σ = 0 or σ = 1 2. The next lowest power of x is xσ+1 which only occurs when n = 1: a1[4(σ + 1)σ + 2(σ + 1)] = 0 2a1(σ + 1)(2σ + 1) = 0 Since σ = 0 or σ = 1 2, we must have a1 = 0. Now consider xn+σ for n ≥2. Because n ≥2, we get contributions from xn−2+σ · x2 so we could expect to see an−2: an4(n + σ)(n + σ −1) + 2an(n + σ) "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -14193,6 +14259,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "4xy′′ + 2(1 −x2)y′ −xy = 0 Since 2(1−x2) 4x is not analytic at x = 0 but 2(1−x2) is analytic at x = 0, x = 0 is a regular singular point. For convenience, we start by multiplying the DE by x. 4x2y′′ + 2(1 −x2)xy′ −x2y = 0 Try y = ∑︁∞ n=0 anxn+σ, where a0 ̸= 0. ∞ ∑︂ n=0 anxn+σ[4 (n + σ) (n + σ −1) + 2(1 −x2)(n + σ) −x2] = 0 We will look at the lowest power of x to determine σ, the lowest power is xσ which only occurs when n = 0. Comparing coefficients, we get: a0[4σ(σ −1) + 2σ] = 0 2a0σ(2σ −1) = 0 This is called the indicial equation. Since a0 ̸= 0, we have either σ = 0 or σ = 1 2. The next lowest power of x is xσ+1 which only occurs when n = 1: a1[4(σ + 1)σ + 2(σ + 1)] = 0 2a1(σ + 1)(2σ + 1) = 0 Since σ = 0 or σ = 1 2, we must have a1 = 0. Now consider xn+σ for n ≥2. Because n ≥2, we get contributions from xn−2+σ · x2 so we could expect to see an−2: an4(n + σ)(n + σ −1) + 2an(n + σ) "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "4xy′′ + 2(1 −x2)y′ −xy = 0 Since 2(1−x2) 4x is not analytic at x = 0 but 2(1−x2) is analytic at x = 0, x = 0 is a regular singular point. For convenience, we start by multiplying the DE by x. 4x2y′′ + 2(1 −x2)xy′ −x2y = 0 Try y = ∑︁∞ n=0 anxn+σ, where a0 ̸= 0. ∞ ∑︂ n=0 anxn+σ[4 (n + σ) (n + σ −1) + 2(1 −x2)(n + σ) −x2] = 0 We will look at the lowest power of x to determine σ, the lowest power is xσ which only occurs when n = 0. Comparing coefficients, we get: a0[4σ(σ −1) + 2σ] = 0 2a0σ(2σ −1) = 0 This is called the indicial equation. Since a0 ̸= 0, we have either σ = 0 or σ = 1 2. The next lowest power of x is xσ+1 which only occurs when n = 1: a1[4(σ + 1)σ + 2(σ + 1)] = 0 2a1(σ + 1)(2σ + 1) = 0 Since σ = 0 or σ = 1 2, we must have a1 = 0. Now consider xn+σ for n ≥2. Because n ≥2, we get contributions from xn−2+σ · x2 so we could expect to see an−2: an4(n + σ)(n + σ −1) + 2an(n + σ) −2an−2(n + σ −2) −an−2 = 0 2(n + σ)(2n + 2σ −1)an = (2n + 2σ −3)an−2 First, consider σ = 0: 2n(2n −1)an = (2n −3)an−2 an = 2n −3 2n(2n −1)an−2 which us a recurrence relation for an. For the odd terms, we have a1 = 0 so a3 = a5 = a7 = · · · = 0. For the even terms: a2 = 4 · 3a0, a4 = 8 · 7a2 = 5 · 1 8 · 7 · 4 · 3a0 Therefore: y1 = a0 [︃ 1 + x2 4 · 3 + 5x4 8 · 7 · 4 · 3 + · · · ]︃ which is just a Taylor series. 1A Differential Equations Now considering σ = 1 2: (︃ n + 1 )︃ (2n + 1 −1)an = (2n + 1 −3)an−2 2n(2n + 1)an = 2(n −1)an−2 an = n −1 n(2n + 1)a0 For the odd terms, we again have a1 = a3 = a5 = a7 = · · · = 0. For the even terms: a2 = 2 · 5a0, a4 = 4 · 9x2 = 3 · 1 4 · 9 · 2 · 5a0, . . . Therefore: y2 = b0x [︃ 1 + x2 2 · 5 + 3x4 4 · 9 · 2 · 5 + · · · ]︃ We relabeled the constant to b0 as it does not have to be the same constant as in y1 as we expect to have two arbitrary constants in the final solution. Note that this is an example of a Frobenius series. Note: In this example, we were able to find two linearly independent solutions but we know from theorem 5.3 that this is not generally the case. 5.10.3 Second Solutions We are guaranteed to get one series solution about a regular singular point, but whether we get a second linearly independent such solution depends on the roots of the indicial equation, say σ1 and σ2. Case 1: (σ2 −σ1 not an integer) In this case, we get two linearly independent series solutions: y1 = (x −x0)σ1 ∞ ∑︂ n=0 an(x −x0)n y2 = (x −x0)σ2 ∞ ∑︂ n=0 bn(x −x0)n Note that if R(σ1) < R(σ2) then y1 will dominate as x gets close to x0. Case 2: (σ2 −σ1 is a non-zero integer) In this case, we get one series solution involving the larger root, say σ2 > σ1. y1 = (x −x0)σ2 ∞ ∑︂ n=0 an(x −x0)n The second solution has the form: y2 = (x −x0)σ1 ∞ ∑︂ n=0 bn(x −x0)n + Cy1(x) ln(x −x0) where C is a constant that may or may not be zero. C is determined in terms of a0 and b0, so we will have two arbitrary constants, as required. Case 3: (σ2 = σ1 = σ – Degenerate case) This is the similar to the second case, but we require C ̸= 0 so that the two solutions are linearly independent."
             }
           ]
@@ -14253,6 +14330,17 @@
       "responseType": "worked-method",
       "prompt": "What does the example “Case 2” state, and what hypotheses does it require?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "1A Differential Equations x2y′′ −xy = 0 Since −1 x is not analytic at x = 0 but −x is analytic at x = 0, x = 0 is a regular singular point. Try y = ∑︁∞ n=0 anxn+σ, where a0 ̸= 0. ∞ ∑︂ n=0 [︁ an(n + σ)(n + σ −1)xn+σ −anxn+σ+1]︁ = 0 In this case, the lowest power of x is xσ which is only obtained when n = 0: a0σ(σ −1) = 0 So σ1 = 0 and σ2 = 1. σ2 −σ1 = 1 which is a non-zero integer so we are indeed in case 2. For n ≥1, since we can obtain xn+σ from xn−1+σ+1, we should expect to see an−1: an(n + σ)(n + σ −1) −an−1 = 0 Starting with σ2 = 1: an = an−1 n(n + 1) =⇒an = a0 n!(n + 1)! Therefore: y1 = a0x [︃ 1 + x 2 + x2 12 + x3 144 + · · · ]︃ Now with σ1 = 0 we have: ann(n −1) = an−1 But when n = 1, we have a0 = 0 which is a contradiction. So as expected, we cant find another series solution like we did previously. At this point, to obtain a second linearly independent solution, we can either "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -14453,6 +14541,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "Find and classify the stationary points of: f(x, y) = 4x3 −12xy + y2 + 10y + 6 ∇f = (fx, fy) = (12x2 −12y, −12x + 2y + 10) We have stationary points when both fx and fy are 0. fx = 0 =⇒y = x2 fy = 0 =⇒−12x + 2y + 10 = 0 Combining the above we have: −12x + 2x2 + 10 = 0 x2 −6x + 5 = 0 This has roots at x = 1 and x = 5. Therefore the stationary points are at (1, 1) and (5, 25). Now to compute the Hessian we first find: fxx = 24x, fxy = −12, fyy = 2 So: H = (︃24x −12 −12 )︃ First, considering the stationary point (1, 1): H|(1,1) = (︃ −12 −12 )︃ So |H1| = 24 and |H2| = −96. So the signature is +, −which doesn’t match either of the conditions in theorem 6.1, thus H is indefinite. Since the diagonalised form of H has the same determinant and |H| ̸= 0, the product of all eigenvalues is non-zero. Therefore, all eigenvalues are non-zero and have mixed signs so we have a saddle point. Now, "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "Find and classify the stationary points of: f(x, y) = 4x3 −12xy + y2 + 10y + 6 ∇f = (fx, fy) = (12x2 −12y, −12x + 2y + 10) We have stationary points when both fx and fy are 0. fx = 0 =⇒y = x2 fy = 0 =⇒−12x + 2y + 10 = 0 Combining the above we have: −12x + 2x2 + 10 = 0 x2 −6x + 5 = 0 This has roots at x = 1 and x = 5. Therefore the stationary points are at (1, 1) and (5, 25). Now to compute the Hessian we first find: fxx = 24x, fxy = −12, fyy = 2 So: H = (︃24x −12 −12 )︃ First, considering the stationary point (1, 1): H|(1,1) = (︃ −12 −12 )︃ So |H1| = 24 and |H2| = −96. So the signature is +, −which doesn’t match either of the conditions in theorem 6.1, thus H is indefinite. Since the diagonalised form of H has the same determinant and |H| ̸= 0, the product of all eigenvalues is non-zero. Therefore, all eigenvalues are non-zero and have mixed signs so we have a saddle point. Now, considering the stationary point (5, 25) H|(5,25) = (︃120 −12 −12 )︃ So |H1| = 120 and |H2| = 240 −144 = 96. So the signature is +, +, so we see from theorem 6.1 that H is positive definite. Therefore we have a local minimum. Near the saddle point, the contours satisfy 24(δx)2 −24(δx)(δy) + 2(δy)2 = constant If we find the eigenvalues and eigenvectors of H|(5,25), this will define an ellipse aligned with the principal axes of H|(5,25). (For more details see Vectors and Matrices 4.6) 1A Differential Equations 6.4 Systems of Linear ODEs Consider y1(t) and y2(t) with: ˙y1 = ay1 + by2 + f1(t) ˙y2 = cy1 + dy2 + f2(t) where a, b, c, d are constants. We can also write this in vector form: ˙Y = MY + F where: M = (︃a b c d )︃ , Y = (︃y1(t) y2(t) )︃ , F = (︃f1(t) f2(t) )︃ There are two ways to solve systems like these. Convert to higher order ODE for one variable We can convert the system into a higher order ODE for a single variable: ¨y1 = a ˙y1 + b ˙y2 + ˙f1 = a ˙y1 + b(cy1 + dy2 + f2) + ˙f1 = a ˙y1 + bcy1 + d( ˙y1 −ay1 −f1) + bf2 + ˙f1 Therefore: ¨y1 −(a + d) ˙y1 + (ad −bc)y1 = bf2 −df1 + ˙f1 So we have a linear second order ODE with constant coefficients. Solve directly with matrix methods Solving using matrix methods may be more convenient, especially as we generalise to higher order systems. Remark: We may sometimes write a higher order ODE as a set of 1st order ODEs as it can make them more convenient to solve numerically using a computer. For example, consider the ODE: ¨y + a ˙y + b ˙y = f Let y1 = y and y2 = ˙y so: ˙y1 = y2, ˙y2 = ¨y = −ay2 −by1 + f In matrix form this can be written as: ˙Y = (︃0 −b −a )︃ Y + (︃0 f )︃ where Y = (︃y1 y2 )︃ . 6.4.1 Matrix Methods Consider the system: ˙Y = MY + F(t) The process of solving this using matrix methods is quite similar to how we solved 2nd order linear ODEs with constant coefficients in section 5.1. 1A Differential Equations i. We first write: Y = Yc + Yp Where Yc is the complementary function and satisfies the homogeneous equation: ˙Yc = MYc and Yp is the particular integral that satisfies the whole system. ii. We then look for Yc of the form: Yc = veλt where v is a constant vector. ˙Yc = λveλt = λYc = MYc =⇒eλt(Mv) = eλt(λv) Since this is true for all t, we must have: Mv = λv so v is an eigenvector of M and λ is the corresponding eigenvalue. For a system of n equations, we will have n such Yc provided the eigenvalues are distinct. iii. Finally, we need to find a Yp that satisfies the whole system."
             }
           ]
@@ -14513,6 +14612,17 @@
       "responseType": "worked-method",
       "prompt": "What does this example about Matrix Methods involve?",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "˙Y = (︃ −4 −2 )︃ ⏞ ⏟⏟ ⏞ M Y + (︃ )︃ et ⏞⏟⏟⏞ F Try Yc = veλt. To find the values of λ, we need to find the eigenvalues of M Mv = λv =⇒det(M −λI) = 0 ⃓⃓⃓⃓ −4 −λ −2 −λ ⃓⃓⃓⃓= λ2 + 6λ −16 = 0 =⇒λ1 = 2, λ2 = −8 Which have corresponding eigenvectors: v1 = (︃4 )︃ , v2 = (︃−6 )︃ Therefore the complimentary function is: Yc = a (︃4 )︃ e2t + b (︃−6 )︃ e−8t where a, b are constants. Since the forcing term is of the form (︃ )︃ et, we try Yp = uet where u is a constant vector. u = Mu + (︃4 )︃ (I −M)u = (︃ )︃ u = (I −M)−1 (︃4 )︃ 1A Differential Equations Note that we know that (I −M)−1 exists as 1 is not an eigenvalue of M. Evaluating this we get: u = (︃−4 −1 )︃ =⇒Yp = − (︃4 )︃ et So the general solution is then: Y(t) = a (︃ )︃ e2t + b (︃−6 )︃ e−8t − (︃4 )︃ et where a, b are arbitrary constants. Remark: If F = ueλt where λ an eigenvalue of M, then the matrix (λI −M) is not invertible so we cannot solve "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -14583,6 +14693,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "˙Y = (︃ −4 −2 )︃ ⏞ ⏟⏟ ⏞ M Y + (︃ )︃ et ⏞⏟⏟⏞ F Try Yc = veλt. To find the values of λ, we need to find the eigenvalues of M Mv = λv =⇒det(M −λI) = 0 ⃓⃓⃓⃓ −4 −λ −2 −λ ⃓⃓⃓⃓= λ2 + 6λ −16 = 0 =⇒λ1 = 2, λ2 = −8 Which have corresponding eigenvectors: v1 = (︃4 )︃ , v2 = (︃−6 )︃ Therefore the complimentary function is: Yc = a (︃4 )︃ e2t + b (︃−6 )︃ e−8t where a, b are constants. Since the forcing term is of the form (︃ )︃ et, we try Yp = uet where u is a constant vector. u = Mu + (︃4 )︃ (I −M)u = (︃ )︃ u = (I −M)−1 (︃4 )︃ 1A Differential Equations Note that we know that (I −M)−1 exists as 1 is not an eigenvalue of M. Evaluating this we get: u = (︃−4 −1 )︃ =⇒Yp = − (︃4 )︃ et So the general solution is then: Y(t) = a (︃ )︃ e2t + b (︃−6 )︃ e−8t − (︃4 )︃ et where a, b are arbitrary constants. Remark: If F = ueλt where λ an eigenvalue of M, then the matrix (λI −M) is not invertible so we cannot solve "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "˙Y = (︃ −4 −2 )︃ ⏞ ⏟⏟ ⏞ M Y + (︃ )︃ et ⏞⏟⏟⏞ F Try Yc = veλt. To find the values of λ, we need to find the eigenvalues of M Mv = λv =⇒det(M −λI) = 0 ⃓⃓⃓⃓ −4 −λ −2 −λ ⃓⃓⃓⃓= λ2 + 6λ −16 = 0 =⇒λ1 = 2, λ2 = −8 Which have corresponding eigenvectors: v1 = (︃4 )︃ , v2 = (︃−6 )︃ Therefore the complimentary function is: Yc = a (︃4 )︃ e2t + b (︃−6 )︃ e−8t where a, b are constants. Since the forcing term is of the form (︃ )︃ et, we try Yp = uet where u is a constant vector. u = Mu + (︃4 )︃ (I −M)u = (︃ )︃ u = (I −M)−1 (︃4 )︃ 1A Differential Equations Note that we know that (I −M)−1 exists as 1 is not an eigenvalue of M. Evaluating this we get: u = (︃−4 −1 )︃ =⇒Yp = − (︃4 )︃ et So the general solution is then: Y(t) = a (︃ )︃ e2t + b (︃−6 )︃ e−8t − (︃4 )︃ et where a, b are arbitrary constants. Remark: If F = ueλt where λ an eigenvalue of M, then the matrix (λI −M) is not invertible so we cannot solve for u as we did above. In this case, provided M has distinct eigenvalues, we should try a particular integral of the form: Yp = (a + bt)eλt for constant vectors a, b. 6.4.2 Non-Degenerate Phase Portraits Recap: In section 4.8, we saw examples of 1D phase portraits that demonstrated how the solutions of a system of a single differential equation evolved. This generalises to higher dimensions: The phase space for a system of n first order ODEs has points: Y = ⎛ ⎜ ⎝ y1 ... yn ⎞ ⎟ ⎠ A phase portrait shows the solution trajectories through phase space. For autonomous systems (those which have no explicit t dependence in the DE), there is exactly one trajectory through each point in phase space, except at fixed points. Consider a homogeneous system of ODEs given by: ˙Y = MY. Since it is homogeneous, we have a fixed point given by the vector Y = 0. For n = 2, the general solution for the non degenerate case (λ1 ̸= λ2) is: Y(t) = av1eλ1t + bv2eλ2t where λ1 and λ2 are the eigenvalues of M and v1 and v2 are their corresponding eigen- vectors. For λ1 ̸= 0, λ2 ̸= 0 and λ1 ̸= λ2. There are a few possibilities: Case 1: (λ1 and λ2 are real and have opposite signs – Saddle Node) WLOG we can assume λ1 > 0 and λ2 < 0. Note that since the eigenvalues are real, we can choose v1 and v2 to be real. 1A Differential Equations y1 y2 Note that, since λ2 < 0, when a = 0, solutions flow along the line of v2 towards the fixed point. Conversely, since λ1 > 0, when b = 0, solutions flow along the line of v1 away from the fixed point. Furthermore, the solutions only cross at the fixed point as this is an autonomous system. This type of fixed point where some solutions are flowing away and others are flowing inwards is called a saddle point or saddle node Case 2: (λ1 and λ2 are real and have the same sign) WLOG we can assume |λ1| > |λ2| and again can choose v1 and v2 to be real. Case 2.i: (λ1, λ2 > 0 – Unstable Node) y1 y2 Since both λ1, λ2 > 0, solutions on v1 and v2 flow away from the fixed point. Moreover, since |λ1| > |λ2|, as t gets large the term with eλ1t dominates so solution trajectories tend towards the line of v1. This type of fixed point where all solutions are flowing away is called a unstable node Case 2.ii: (λ1, λ2 < 0 – Stable Node) Same as in the previous case but with the arrows reversed. The shape is still the same as now it is large negative t that determines the shape away from the origin so since |λ1| > |λ2| solution trajectories tend towards the line v1 as t shrinks. In this case, since all solutions flow towards the fixed point, it is called a stable node. 1A Differential Equations Case 3: (λ1 and λ2 are a complex conjugate pair) So λ2 = λ1. We can also choose the eigenvectors so that they are conjugate, that is, v2 = v1. The solution is then: Y(t) = Cv1eλ1t + Dv2eλ2t = Cv1eR(λ1)teiI(λ1)t + Dv1eR(λ1)te−iI(λ1)t = Cv1eR(λ1)teiI(λ1)t + Dv1eR(λ1)teiI(λ1)t = Cv1eR(λ1)teiI(λ1)t + Cv1eR(λ1)teiI(λ1)t Note that we picked D = C so that Y is a sum of a complex vector and its conjugate and is therefore real. Case 3.i: (R(λ1) < 0) In this case, as t increases, the magnitude of the solutions decrease so we get a stable spiral, where solution trajectories spiral inwards. y1 y2 Case 3.ii: (R(λ1) > 0) As t increases, the magnitude of the solutions increases so we get an unstable spiral, where solution trajectories spiral outwards. This looks the same as the previous case but with the arrows pointing outwards. Case 3.iii: (R(λ1) = 0) In this case, Y(t) is periodic. We have a centre and solutions form closed elliptical trajectories around the centre. 1A Differential Equations y1 y2 If we want to determine the direction of rotation for these trajectories, we can calculate ˙Y at a particular point. For example, if ˙y2 > 0 at Y = (1, 0), then the rotation is anti-clockwise. 6.5 Non-Linear Dynamical Systems We can use the techniques we studied for linear systems to investigate the nature of equi- librium points in non-linear systems. Consider an autonomous system of 2 non-linear first order ODEs: ˙x = f(x, y), ˙y = g(x, y) where f and g are general functions of x and y without explicit t dependence. An equilibrium or fixed point (x0, y0) of this system is a point at which ˙x = 0 and ˙y = 0. We therefore need to solve: f(x0, y0) = 0 = g(x0, y0) to determine the fixed points. The nature of such fixed points can be determined with perturbation analysis, similarly to in section 4.7.1. We can perturb around (x0, y0) by using: (x(t), y(t)) = (x0 + ξ(t), y0 + η(t)) for small perturbations ξ, η. We can use the multivariate Taylor series to approximate ˙ξ around the fixed point: ˙ξ = f(x0 + ξ, y0 + η) ≈f(x0, y0) ⏞ ⏟⏟ ⏞ +ξ ∂f ∂x(x0, y0) + η ∂f ∂y (x0, y0) Similarly: ˙η ≈ξ ∂g ∂x(x0, y0) + η ∂g ∂y (x0, y0) We can write this in matrix form as: (︃˙ξ ˙η )︃ = (︃ fx fy gx gy )︃⃓⃓⃓⃓ (x0,y0) ⏞ ⏟⏟ ⏞ M at (x0,y0) (︃ ξ η )︃ 1A Differential Equations This is a linear autonomous system of homogeneous ODEs so the eigenvalues of M determine the stability of the fixed points as in section 6.4.2."
             }
           ]
@@ -14648,6 +14769,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "Let x(t) be the number of prey and y(t) be the number of predators. We model the prey population as: ˙x = αx −βx2 −γxy where α, β, γ are positive constants. Term Modelling Reason αx Excess births over natural deaths −βx2 Competition over scarce resources −γxy Prey killed by predators We model predator population as: ˙y = εxy −δy where ε, δ are positive constants. Term Modelling Reason εxy Birth rate, increases with prey δy Natural death rate For ease, consider the specific case of: ˙x = 8x −2x2 −2xy = f(x, y) ˙y = xy −y = g(x, y) To find the fixed points, we need to solve the system: ˙x = 2x(4 −x −y) = 0 and ˙y = y(x −1) = 0 this has 3 solutions, namely, (0, 0), (1, 3), and (4, 0). We also need to determine M so we can analyse the stability of the fixed points. M = (︃fx fy gx gy )︃ = (︃8 −4x −2y −2x y x −1 )︃ Fixed point at (0, 0) M|(0,0) = (︃8 −1 )︃ Eigenvalues -1 Eigenvectors (1, 0)T "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "Let x(t) be the number of prey and y(t) be the number of predators. We model the prey population as: ˙x = αx −βx2 −γxy where α, β, γ are positive constants. Term Modelling Reason αx Excess births over natural deaths −βx2 Competition over scarce resources −γxy Prey killed by predators We model predator population as: ˙y = εxy −δy where ε, δ are positive constants. Term Modelling Reason εxy Birth rate, increases with prey δy Natural death rate For ease, consider the specific case of: ˙x = 8x −2x2 −2xy = f(x, y) ˙y = xy −y = g(x, y) To find the fixed points, we need to solve the system: ˙x = 2x(4 −x −y) = 0 and ˙y = y(x −1) = 0 this has 3 solutions, namely, (0, 0), (1, 3), and (4, 0). We also need to determine M so we can analyse the stability of the fixed points. M = (︃fx fy gx gy )︃ = (︃8 −4x −2y −2x y x −1 )︃ Fixed point at (0, 0) M|(0,0) = (︃8 −1 )︃ Eigenvalues -1 Eigenvectors (1, 0)T (0, 1)T We have two real eigenvalues of opposite signs so we have a saddle point at (0, 0). Fixed point at (4, 0) M|(4,0) = (︃−8 −8 )︃ Eigenvalues -8 Eigenvectors (1, 0)T (8, −11)T This means we have a saddle point at (4, 0) Fixed point at (1, 3) M|(1,3) = (︃−2 −2 )︃ The eigenvalues are −1 ± √ 5. These are a complex conjugate pair so we have periodic behaviour. Since R(λ) < 0, we have a stable spiral at (1, 3). At (ξ, η) = (1, 0): ( ˙ξ, ˙η) = (−2, 3) 1A Differential Equations so we have an anticlockwise spiral. Phase Portrait Sketch As we are modeling the number of predator/prey we can only have positive values of x and y so we only need to sketch the first quadrant. Using our analysis, we can sketch what the behaviour of the solutions will be near each of the fixed points: Near (0, 0) ξ η Near (4, 0) ξ η Near (1, 3) ξ η Finally, we can combine this information to predict what the phase portrait looks like even if we cannot solve the system directly: y x Solutions flow in from the bottom left and right and spiral into the stable fixed point at (1, 3). 6.6 Partial Differential Equations Partial differential equations (PDEs) are differential equations with multiple independent variables. We are going to illustrate some introductory ideas with wave equations. 6.6.1 First Order Wave Equation Consider the function ψ(x, t) where x is position and t is time governed by the PDE: ∂ψ ∂t −c∂ψ ∂x = 0 where c is a constant with dimensions of speed. We can employ the method of characteristics to solve this PDE. How does ψ vary along a path x(t)? On the path we have ψ(x(t), t) so we can use the 1A Differential Equations multivariate chain rule (section 3.3) to yield: dψ dt = ∂ψ ∂t + ∂ψ ∂x dx dt = ∂ψ ∂x (︃ c + dx dt )︃ If we choose x(t) such that dx dt = −c, then: x(t) = x0 −ct where x0 is a constant on the path and is also used to label the path. By construction, on such paths dψ dt = 0 so ψ is constant along the path. These paths are referred to as characteristics of the PDE. t x x = x0 −ct Characteristics of ψ x(1) x(2) x(3) x(4) x(5) Since ψ is constant along characteristics, suppose for each characteristic the value of ψ along the characteristic x = x0 −ct is given by f(x0) for an arbitrary function differentiable f. The general solution to the first order wave equation is then: ψ(x, t) = f(x0) = f(x + ct) for some arbitrary differentiable function f. Differentiating this, we can easily check that every function of this form satisfies the PDE. We also see that this satisfies the PDE with the initial condition ψ(x, t = 0) = f(x). Functions of this form translate the x dependence of ψ in the negative x direction by ct at time t. ψ x ψ(x, 0) ψ(x, t) ct These solutions are left moving wave solutions and only have waves propagating in a single direction."
             }
           ]
@@ -14702,6 +14834,17 @@
       "responseType": "worked-method",
       "prompt": "Give and explain the counterexample in “Predator-prey Model”. State the tempting claim it defeats and identify the exact failure.",
       "answerBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "Let x(t) be the number of prey and y(t) be the number of predators. We model the prey population as: ˙x = αx −βx2 −γxy where α, β, γ are positive constants. Term Modelling Reason αx Excess births over natural deaths −βx2 Competition over scarce resources −γxy Prey killed by predators We model predator population as: ˙y = εxy −δy where ε, δ are positive constants. Term Modelling Reason εxy Birth rate, increases with prey δy Natural death rate For ease, consider the specific case of: ˙x = 8x −2x2 −2xy = f(x, y) ˙y = xy −y = g(x, y) To find the fixed points, we need to solve the system: ˙x = 2x(4 −x −y) = 0 and ˙y = y(x −1) = 0 this has 3 solutions, namely, (0, 0), (1, 3), and (4, 0). We also need to determine M so we can analyse the stability of the fixed points. M = (︃fx fy gx gy )︃ = (︃8 −4x −2y −2x y x −1 )︃ Fixed point at (0, 0) M|(0,0) = (︃8 −1 )︃ Eigenvalues -1 Eigenvectors (1, 0)T "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
         {
           "kind": "paragraph",
           "parts": [
@@ -14831,7 +14974,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We can also have a forced wave equation, for example: ∂ψ ∂t + 5∂ψ ∂x = e−t with boundary condition ψ(x, 0) = e−x2. The characteristics have: dx dt = 5 =⇒x = x0 + 5t Along these characteristics we can write ψ(x, t) = ψ(x(t), t) and so: dψ dt = ∂ψ ∂t + ∂ψ ∂x dx dt = e−t −5∂ψ ∂x + 5∂ψ ∂x = e−t Integrating with respect to t, since the constant of integration depends on the character- istic we have ψ(x, t) = f(x0) −e−t. So the general solution is: ψ(x, t) = f(x −5t) −e−t for an arbitrary differentiable function f. Applying the boundary condition: ψ(x, 0) = f(x) −1 = e−x2 =⇒f(x) = 1 + e−x2 So the final solution is: ψ(x, t) = 1 + e−(x−5t)2 −e−t Similarly to in the unforced wave equation, the x dependence is translated by 5t, however, ψ is also translated by the e−t term. 6.6.2 Second Order Wave Equation The first order wave equation only describes waves propagating in one direction. However, many physical systems have waves propagating in two directions. These can be modelled by the second order wave equation: ∂2ψ ∂t2 −c2 ∂2ψ ∂x2 = 0 where the constant c has dimensions of speed. Since partial derivatives commute, we can factor the operator acting on ψ as: (︃∂ ∂t −c ∂ ∂x )︃(︃∂ ∂t + c ∂ ∂x )︃ = ∂2 ∂t2 −c ∂2 ∂x∂t + c ∂2 ∂t∂x −c2 ∂2 ∂x2 = ∂2 ∂t2 −c2 ∂2 ∂x2 1A Differential Equations Therefore, the PDE becomes: (︃∂ ∂t −c ∂ ∂x )︃(︃∂ ∂t + c ∂ ∂x )︃ ψ = 0 A function f(x + ct) is sent to 0 by the first operator as we saw in the case of the first order wave equation and similarly a function g(x −ct) is sent to 0 by the second operator. Since these two operators commute, both f(x + ct) and g(x −ct) are solutions as we can just rearrange the operators so that the function is sent to zero by the first operator The operator is also linear so f(x+ct)+g(x−ct) is also a solution for arbitrary differentiable functions f, g. But how do we know what this is the most general solution? Let ξ = x + ct and η = x −ct, we then have: ∂ ∂x ⃓⃓⃓⃓ t = ∂ξ ∂x ⃓⃓⃓⃓ t ⏞⏟⏟⏞ ∂ ∂ξ ⃓⃓⃓⃓ η + ∂η ∂x ⃓⃓⃓⃓ t ⏞⏟⏟⏞ ∂ ∂η ⃓⃓⃓⃓ ξ ∂ ∂t ⃓⃓⃓⃓ x = ∂ξ ∂t ⃓⃓⃓⃓ x ⏞⏟⏟⏞ c ∂ ∂ξ ⃓⃓⃓⃓ η + ∂η ∂t ⃓⃓⃓⃓ x ⏞⏟⏟⏞ −c ∂ ∂η ⃓⃓⃓⃓ ξ We can combine these to get: ∂ ∂t −c ∂ ∂x = −2c ∂ ∂η ∂ ∂t + c ∂ ∂x = 2c ∂ ∂ξ So the wave equation becomes: −4c2 ∂2ψ ∂ξ∂η = 0 We can then integrate this twice, first with respect to ξ and then with respect to η: ∂ψ ∂η = ˜︁g(η) =⇒ψ(ξ, η) = f(ξ) + g(η) So we have exhibited the most general solution: ψ(x, t) = f(x + ct) + g(x −ct)"
+              "text": "We can also have a forced wave equation, for example: ∂ψ ∂t + 5∂ψ ∂x = e−t with boundary condition ψ(x, 0) = e−x2. The characteristics have: dx dt = 5 =⇒x = x0 + 5t Along these characteristics we can write ψ(x, t) = ψ(x(t), t) and so: dψ dt = ∂ψ ∂t + ∂ψ ∂x dx dt = e−t −5∂ψ ∂x + 5∂ψ ∂x = e−t Integrating with respect to t, since the constant of integration depends on the character- istic we have ψ(x, t) = f(x0) −e−t. So the general solution is: ψ(x, t) = f(x −5t) −e−t for an arbitrary differentiable function f. Applying the boundary condition: ψ(x, 0) = f(x) −1 = e−x2 =⇒f(x) = 1 + e−x2 So the final solution is: ψ(x, t) = 1 + e−(x−5t)2 −e−t Similarly to in the unforced wave equation, the x dependence is translated by 5t, however, ψ is also translated by the e−t term. 6.6.2 Second Order Wave Equation The first order wave equation only describes waves propagating in one direction. However, "
             }
           ]
         }
@@ -18567,6 +18710,17 @@
           "parts": [
             {
               "kind": "text",
+              "text": "˙Y = (︃ −4 −2 )︃ ⏞ ⏟⏟ ⏞ M Y + (︃ )︃ et ⏞⏟⏟⏞ F Try Yc = veλt. To find the values of λ, we need to find the eigenvalues of M Mv = λv =⇒det(M −λI) = 0 ⃓⃓⃓⃓ −4 −λ −2 −λ ⃓⃓⃓⃓= λ2 + 6λ −16 = 0 =⇒λ1 = 2, λ2 = −8 Which have corresponding eigenvectors: v1 = (︃4 )︃ , v2 = (︃−6 )︃ Therefore the complimentary function is: Yc = a (︃4 )︃ e2t + b (︃−6 )︃ e−8t where a, b are constants. Since the forcing term is of the form (︃ )︃ et, we try Yp = uet where u is a constant vector. u = Mu + (︃4 )︃ (I −M)u = (︃ )︃ u = (I −M)−1 (︃4 )︃ 1A Differential Equations Note that we know that (I −M)−1 exists as 1 is not an eigenvalue of M. Evaluating this we get: u = (︃−4 −1 )︃ =⇒Yp = − (︃4 )︃ et So the general solution is then: Y(t) = a (︃ )︃ e2t + b (︃−6 )︃ e−8t − (︃4 )︃ et where a, b are arbitrary constants. Remark: If F = ueλt where λ an eigenvalue of M, then the matrix (λI −M) is not invertible so we cannot solve "
+            }
+          ]
+        }
+      ],
+      "sourceContextBlocks": [
+        {
+          "kind": "paragraph",
+          "parts": [
+            {
+              "kind": "text",
               "text": "˙Y = (︃ −4 −2 )︃ ⏞ ⏟⏟ ⏞ M Y + (︃ )︃ et ⏞⏟⏟⏞ F Try Yc = veλt. To find the values of λ, we need to find the eigenvalues of M Mv = λv =⇒det(M −λI) = 0 ⃓⃓⃓⃓ −4 −λ −2 −λ ⃓⃓⃓⃓= λ2 + 6λ −16 = 0 =⇒λ1 = 2, λ2 = −8 Which have corresponding eigenvectors: v1 = (︃4 )︃ , v2 = (︃−6 )︃ Therefore the complimentary function is: Yc = a (︃4 )︃ e2t + b (︃−6 )︃ e−8t where a, b are constants. Since the forcing term is of the form (︃ )︃ et, we try Yp = uet where u is a constant vector. u = Mu + (︃4 )︃ (I −M)u = (︃ )︃ u = (I −M)−1 (︃4 )︃ 1A Differential Equations Note that we know that (I −M)−1 exists as 1 is not an eigenvalue of M. Evaluating this we get: u = (︃−4 −1 )︃ =⇒Yp = − (︃4 )︃ et So the general solution is then: Y(t) = a (︃ )︃ e2t + b (︃−6 )︃ e−8t − (︃4 )︃ et where a, b are arbitrary constants. Remark: If F = ueλt where λ an eigenvalue of M, then the matrix (λI −M) is not invertible so we cannot solve for u as we did above. In this case, provided M has distinct eigenvalues, we should try a particular integral of the form: Yp = (a + bt)eλt for constant vectors a, b. 6.4.2 Non-Degenerate Phase Portraits Recap: In section 4.8, we saw examples of 1D phase portraits that demonstrated how the solutions of a system of a single differential equation evolved. This generalises to higher dimensions: The phase space for a system of n first order ODEs has points: Y = ⎛ ⎜ ⎝ y1 ... yn ⎞ ⎟ ⎠ A phase portrait shows the solution trajectories through phase space. For autonomous systems (those which have no explicit t dependence in the DE), there is exactly one trajectory through each point in phase space, except at fixed points. Consider a homogeneous system of ODEs given by: ˙Y = MY. Since it is homogeneous, we have a fixed point given by the vector Y = 0. For n = 2, the general solution for the non degenerate case (λ1 ̸= λ2) is: Y(t) = av1eλ1t + bv2eλ2t where λ1 and λ2 are the eigenvalues of M and v1 and v2 are their corresponding eigen- vectors. For λ1 ̸= 0, λ2 ̸= 0 and λ1 ̸= λ2. There are a few possibilities: Case 1: (λ1 and λ2 are real and have opposite signs – Saddle Node) WLOG we can assume λ1 > 0 and λ2 < 0. Note that since the eigenvalues are real, we can choose v1 and v2 to be real. 1A Differential Equations y1 y2 Note that, since λ2 < 0, when a = 0, solutions flow along the line of v2 towards the fixed point. Conversely, since λ1 > 0, when b = 0, solutions flow along the line of v1 away from the fixed point. Furthermore, the solutions only cross at the fixed point as this is an autonomous system. This type of fixed point where some solutions are flowing away and others are flowing inwards is called a saddle point or saddle node Case 2: (λ1 and λ2 are real and have the same sign) WLOG we can assume |λ1| > |λ2| and again can choose v1 and v2 to be real. Case 2.i: (λ1, λ2 > 0 – Unstable Node) y1 y2 Since both λ1, λ2 > 0, solutions on v1 and v2 flow away from the fixed point. Moreover, since |λ1| > |λ2|, as t gets large the term with eλ1t dominates so solution trajectories tend towards the line of v1. This type of fixed point where all solutions are flowing away is called a unstable node Case 2.ii: (λ1, λ2 < 0 – Stable Node) Same as in the previous case but with the arrows reversed. The shape is still the same as now it is large negative t that determines the shape away from the origin so since |λ1| > |λ2| solution trajectories tend towards the line v1 as t shrinks. In this case, since all solutions flow towards the fixed point, it is called a stable node. 1A Differential Equations Case 3: (λ1 and λ2 are a complex conjugate pair) So λ2 = λ1. We can also choose the eigenvectors so that they are conjugate, that is, v2 = v1. The solution is then: Y(t) = Cv1eλ1t + Dv2eλ2t = Cv1eR(λ1)teiI(λ1)t + Dv1eR(λ1)te−iI(λ1)t = Cv1eR(λ1)teiI(λ1)t + Dv1eR(λ1)teiI(λ1)t = Cv1eR(λ1)teiI(λ1)t + Cv1eR(λ1)teiI(λ1)t Note that we picked D = C so that Y is a sum of a complex vector and its conjugate and is therefore real. Case 3.i: (R(λ1) < 0) In this case, as t increases, the magnitude of the solutions decrease so we get a stable spiral, where solution trajectories spiral inwards. y1 y2 Case 3.ii: (R(λ1) > 0) As t increases, the magnitude of the solutions increases so we get an unstable spiral, where solution trajectories spiral outwards. This looks the same as the previous case but with the arrows pointing outwards. Case 3.iii: (R(λ1) = 0) In this case, Y(t) is periodic. We have a centre and solutions form closed elliptical trajectories around the centre. 1A Differential Equations y1 y2 If we want to determine the direction of rotation for these trajectories, we can calculate ˙Y at a particular point. For example, if ˙y2 > 0 at Y = (1, 0), then the rotation is anti-clockwise. 6.5 Non-Linear Dynamical Systems We can use the techniques we studied for linear systems to investigate the nature of equi- librium points in non-linear systems. Consider an autonomous system of 2 non-linear first order ODEs: ˙x = f(x, y), ˙y = g(x, y) where f and g are general functions of x and y without explicit t dependence. An equilibrium or fixed point (x0, y0) of this system is a point at which ˙x = 0 and ˙y = 0. We therefore need to solve: f(x0, y0) = 0 = g(x0, y0) to determine the fixed points. The nature of such fixed points can be determined with perturbation analysis, similarly to in section 4.7.1. We can perturb around (x0, y0) by using: (x(t), y(t)) = (x0 + ξ(t), y0 + η(t)) for small perturbations ξ, η. We can use the multivariate Taylor series to approximate ˙ξ around the fixed point: ˙ξ = f(x0 + ξ, y0 + η) ≈f(x0, y0) ⏞ ⏟⏟ ⏞ +ξ ∂f ∂x(x0, y0) + η ∂f ∂y (x0, y0) Similarly: ˙η ≈ξ ∂g ∂x(x0, y0) + η ∂g ∂y (x0, y0) We can write this in matrix form as: (︃˙ξ ˙η )︃ = (︃ fx fy gx gy )︃⃓⃓⃓⃓ (x0,y0) ⏞ ⏟⏟ ⏞ M at (x0,y0) (︃ ξ η )︃ 1A Differential Equations This is a linear autonomous system of homogeneous ODEs so the eigenvalues of M determine the stability of the fixed points as in section 6.4.2."
             }
           ]
@@ -18697,7 +18851,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We can also have a forced wave equation, for example: ∂ψ ∂t + 5∂ψ ∂x = e−t with boundary condition ψ(x, 0) = e−x2. The characteristics have: dx dt = 5 =⇒x = x0 + 5t Along these characteristics we can write ψ(x, t) = ψ(x(t), t) and so: dψ dt = ∂ψ ∂t + ∂ψ ∂x dx dt = e−t −5∂ψ ∂x + 5∂ψ ∂x = e−t Integrating with respect to t, since the constant of integration depends on the character- istic we have ψ(x, t) = f(x0) −e−t. So the general solution is: ψ(x, t) = f(x −5t) −e−t for an arbitrary differentiable function f. Applying the boundary condition: ψ(x, 0) = f(x) −1 = e−x2 =⇒f(x) = 1 + e−x2 So the final solution is: ψ(x, t) = 1 + e−(x−5t)2 −e−t Similarly to in the unforced wave equation, the x dependence is translated by 5t, however, ψ is also translated by the e−t term. 6.6.2 Second Order Wave Equation The first order wave equation only describes waves propagating in one direction. However, many physical systems have waves propagating in two directions. These can be modelled by the second order wave equation: ∂2ψ ∂t2 −c2 ∂2ψ ∂x2 = 0 where the constant c has dimensions of speed. Since partial derivatives commute, we can factor the operator acting on ψ as: (︃∂ ∂t −c ∂ ∂x )︃(︃∂ ∂t + c ∂ ∂x )︃ = ∂2 ∂t2 −c ∂2 ∂x∂t + c ∂2 ∂t∂x −c2 ∂2 ∂x2 = ∂2 ∂t2 −c2 ∂2 ∂x2 1A Differential Equations Therefore, the PDE becomes: (︃∂ ∂t −c ∂ ∂x )︃(︃∂ ∂t + c ∂ ∂x )︃ ψ = 0 A function f(x + ct) is sent to 0 by the first operator as we saw in the case of the first order wave equation and similarly a function g(x −ct) is sent to 0 by the second operator. Since these two operators commute, both f(x + ct) and g(x −ct) are solutions as we can just rearrange the operators so that the function is sent to zero by the first operator The operator is also linear so f(x+ct)+g(x−ct) is also a solution for arbitrary differentiable functions f, g. But how do we know what this is the most general solution? Let ξ = x + ct and η = x −ct, we then have: ∂ ∂x ⃓⃓⃓⃓ t = ∂ξ ∂x ⃓⃓⃓⃓ t ⏞⏟⏟⏞ ∂ ∂ξ ⃓⃓⃓⃓ η + ∂η ∂x ⃓⃓⃓⃓ t ⏞⏟⏟⏞ ∂ ∂η ⃓⃓⃓⃓ ξ ∂ ∂t ⃓⃓⃓⃓ x = ∂ξ ∂t ⃓⃓⃓⃓ x ⏞⏟⏟⏞ c ∂ ∂ξ ⃓⃓⃓⃓ η + ∂η ∂t ⃓⃓⃓⃓ x ⏞⏟⏟⏞ −c ∂ ∂η ⃓⃓⃓⃓ ξ We can combine these to get: ∂ ∂t −c ∂ ∂x = −2c ∂ ∂η ∂ ∂t + c ∂ ∂x = 2c ∂ ∂ξ So the wave equation becomes: −4c2 ∂2ψ ∂ξ∂η = 0 We can then integrate this twice, first with respect to ξ and then with respect to η: ∂ψ ∂η = ˜︁g(η) =⇒ψ(ξ, η) = f(ξ) + g(η) So we have exhibited the most general solution: ψ(x, t) = f(x + ct) + g(x −ct)"
+              "text": "We can also have a forced wave equation, for example: ∂ψ ∂t + 5∂ψ ∂x = e−t with boundary condition ψ(x, 0) = e−x2. The characteristics have: dx dt = 5 =⇒x = x0 + 5t Along these characteristics we can write ψ(x, t) = ψ(x(t), t) and so: dψ dt = ∂ψ ∂t + ∂ψ ∂x dx dt = e−t −5∂ψ ∂x + 5∂ψ ∂x = e−t Integrating with respect to t, since the constant of integration depends on the character- istic we have ψ(x, t) = f(x0) −e−t. So the general solution is: ψ(x, t) = f(x −5t) −e−t for an arbitrary differentiable function f. Applying the boundary condition: ψ(x, 0) = f(x) −1 = e−x2 =⇒f(x) = 1 + e−x2 So the final solution is: ψ(x, t) = 1 + e−(x−5t)2 −e−t Similarly to in the unforced wave equation, the x dependence is translated by 5t, however, ψ is also translated by the e−t term. 6.6.2 Second Order Wave Equation The first order wave equation only describes waves propagating in one direction. However, "
             }
           ]
         }
