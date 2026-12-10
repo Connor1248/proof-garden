@@ -98,6 +98,10 @@ function syncRoute({replace = false} = {}) {
   const hash = routeHash();
   if (location.hash === hash) return;
   history[replace ? 'replaceState' : 'pushState']({}, '', hash);
+  // pushState changes the address bar but does not emit hashchange. Re-apply
+  // the route as well so a click cannot leave the URL ahead of the view when
+  // a cached page or a responsive navigation transition is still settling.
+  if (!replace) window.dispatchEvent(new Event('hashchange'));
 }
 
 function setActiveNav(view) {
