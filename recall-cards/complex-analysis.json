@@ -6,6 +6,9 @@
     {
       "id": "note-complex-differentiation-definition-1-1-background-language--recall",
       "sourceId": "note-complex-differentiation-definition-1-1-background-language",
+      "sourceIds": [
+        "note-complex-differentiation-definition-1-1-background-language"
+      ],
       "title": "Definition about Background language",
       "kind": "Definition",
       "cardType": "statement",
@@ -58,6 +61,9 @@
     {
       "id": "note-complex-differentiation-definition-1-2-differentiable-holomorphic-entire-maps--recall",
       "sourceId": "note-complex-differentiation-definition-1-2-differentiable-holomorphic-entire-maps",
+      "sourceIds": [
+        "note-complex-differentiation-definition-1-2-differentiable-holomorphic-entire-maps"
+      ],
       "title": "Differentiable/holomorphic/entire maps",
       "kind": "Definition",
       "cardType": "statement",
@@ -116,6 +122,9 @@
     {
       "id": "note-complex-differentiation-remark-1-background-language--recall",
       "sourceId": "note-complex-differentiation-remark-1-background-language",
+      "sourceIds": [
+        "note-complex-differentiation-remark-1-background-language"
+      ],
       "title": "Remark about Background language",
       "kind": "Remark",
       "cardType": "statement",
@@ -175,6 +184,9 @@
     {
       "id": "note-complex-differentiation-proposition-1-3-cauchy-riemann-equations--recall",
       "sourceId": "note-complex-differentiation-proposition-1-3-cauchy-riemann-equations",
+      "sourceIds": [
+        "note-complex-differentiation-proposition-1-3-cauchy-riemann-equations"
+      ],
       "title": "Cauchy–Riemann equations",
       "kind": "Proposition",
       "cardType": "statement",
@@ -234,6 +246,9 @@
     {
       "id": "note-complex-differentiation-proposition-1-3-cauchy-riemann-equations--proof",
       "sourceId": "note-complex-differentiation-proposition-1-3-cauchy-riemann-equations",
+      "sourceIds": [
+        "note-complex-differentiation-proposition-1-3-cauchy-riemann-equations"
+      ],
       "title": "Cauchy–Riemann equations",
       "kind": "Proposition",
       "cardType": "proof",
@@ -294,6 +309,9 @@
     {
       "id": "note-complex-differentiation-remark-2-the-cauchy-riemann-equations--recall",
       "sourceId": "note-complex-differentiation-remark-2-the-cauchy-riemann-equations",
+      "sourceIds": [
+        "note-complex-differentiation-remark-2-the-cauchy-riemann-equations"
+      ],
       "title": "Remark about The Cauchy–Riemann equations",
       "kind": "Remark",
       "cardType": "statement",
@@ -353,6 +371,9 @@
     {
       "id": "note-complex-differentiation-remark-3-conformal-maps--recall",
       "sourceId": "note-complex-differentiation-remark-3-conformal-maps",
+      "sourceIds": [
+        "note-complex-differentiation-remark-3-conformal-maps"
+      ],
       "title": "Remark about Conformal maps",
       "kind": "Remark",
       "cardType": "statement",
@@ -412,6 +433,9 @@
     {
       "id": "note-complex-differentiation-proposition-1-4-conformal-maps--recall",
       "sourceId": "note-complex-differentiation-proposition-1-4-conformal-maps",
+      "sourceIds": [
+        "note-complex-differentiation-proposition-1-4-conformal-maps"
+      ],
       "title": "Proposition about Conformal maps",
       "kind": "Proposition",
       "cardType": "statement",
@@ -471,6 +495,9 @@
     {
       "id": "note-complex-differentiation-proposition-1-4-conformal-maps--proof",
       "sourceId": "note-complex-differentiation-proposition-1-4-conformal-maps",
+      "sourceIds": [
+        "note-complex-differentiation-proposition-1-4-conformal-maps"
+      ],
       "title": "Proposition about Conformal maps",
       "kind": "Proposition",
       "cardType": "proof",
@@ -531,6 +558,9 @@
     {
       "id": "note-complex-differentiation-remark-4-conformal-maps--recall",
       "sourceId": "note-complex-differentiation-remark-4-conformal-maps",
+      "sourceIds": [
+        "note-complex-differentiation-remark-4-conformal-maps"
+      ],
       "title": "Remark about Conformal maps",
       "kind": "Remark",
       "cardType": "statement",
@@ -590,6 +620,9 @@
     {
       "id": "note-complex-differentiation-definition-1-5-conformal-map--recall",
       "sourceId": "note-complex-differentiation-definition-1-5-conformal-map",
+      "sourceIds": [
+        "note-complex-differentiation-definition-1-5-conformal-map"
+      ],
       "title": "Conformal map",
       "kind": "Definition",
       "cardType": "statement",
@@ -648,6 +681,9 @@
     {
       "id": "note-complex-differentiation-definition-1-6-conformal-equivalence--recall",
       "sourceId": "note-complex-differentiation-definition-1-6-conformal-equivalence",
+      "sourceIds": [
+        "note-complex-differentiation-definition-1-6-conformal-equivalence"
+      ],
       "title": "Conformal equivalence",
       "kind": "Definition",
       "cardType": "statement",
@@ -706,6 +742,9 @@
     {
       "id": "note-complex-differentiation-remark-5-conformal-maps--recall",
       "sourceId": "note-complex-differentiation-remark-5-conformal-maps",
+      "sourceIds": [
+        "note-complex-differentiation-remark-5-conformal-maps"
+      ],
       "title": "Remark about Conformal maps",
       "kind": "Remark",
       "cardType": "statement",
@@ -765,6 +804,9 @@
     {
       "id": "note-complex-differentiation-definition-1-7-simply-connected-domain--recall",
       "sourceId": "note-complex-differentiation-definition-1-7-simply-connected-domain",
+      "sourceIds": [
+        "note-complex-differentiation-definition-1-7-simply-connected-domain"
+      ],
       "title": "Simply-connected domain",
       "kind": "Definition",
       "cardType": "statement",
@@ -823,6 +865,9 @@
     {
       "id": "note-complex-differentiation-theorem-1-8-riemann-mapping-theorem--recall",
       "sourceId": "note-complex-differentiation-theorem-1-8-riemann-mapping-theorem",
+      "sourceIds": [
+        "note-complex-differentiation-theorem-1-8-riemann-mapping-theorem"
+      ],
       "title": "Riemann mapping theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -882,6 +927,9 @@
     {
       "id": "note-complex-differentiation-theorem-1-8-riemann-mapping-theorem--proof",
       "sourceId": "note-complex-differentiation-theorem-1-8-riemann-mapping-theorem",
+      "sourceIds": [
+        "note-complex-differentiation-theorem-1-8-riemann-mapping-theorem"
+      ],
       "title": "Riemann mapping theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -942,6 +990,9 @@
     {
       "id": "note-complex-differentiation-remark-6-power-series--recall",
       "sourceId": "note-complex-differentiation-remark-6-power-series",
+      "sourceIds": [
+        "note-complex-differentiation-remark-6-power-series"
+      ],
       "title": "Remark about Power series",
       "kind": "Remark",
       "cardType": "statement",
@@ -1001,6 +1052,9 @@
     {
       "id": "note-complex-differentiation-theorem-1-9-power-series--recall",
       "sourceId": "note-complex-differentiation-theorem-1-9-power-series",
+      "sourceIds": [
+        "note-complex-differentiation-theorem-1-9-power-series"
+      ],
       "title": "Theorem about Power series",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1060,6 +1114,9 @@
     {
       "id": "note-complex-differentiation-theorem-1-9-power-series--proof",
       "sourceId": "note-complex-differentiation-theorem-1-9-power-series",
+      "sourceIds": [
+        "note-complex-differentiation-theorem-1-9-power-series"
+      ],
       "title": "Theorem about Power series",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1120,6 +1177,9 @@
     {
       "id": "note-complex-differentiation-corollary-1-10-power-series--recall",
       "sourceId": "note-complex-differentiation-corollary-1-10-power-series",
+      "sourceIds": [
+        "note-complex-differentiation-corollary-1-10-power-series"
+      ],
       "title": "Corollary about Power series",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1179,6 +1239,9 @@
     {
       "id": "note-complex-differentiation-corollary-1-10-power-series--proof",
       "sourceId": "note-complex-differentiation-corollary-1-10-power-series",
+      "sourceIds": [
+        "note-complex-differentiation-corollary-1-10-power-series"
+      ],
       "title": "Corollary about Power series",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1239,6 +1302,9 @@
     {
       "id": "note-complex-differentiation-definition-1-11-logarithm-branch--recall",
       "sourceId": "note-complex-differentiation-definition-1-11-logarithm-branch",
+      "sourceIds": [
+        "note-complex-differentiation-definition-1-11-logarithm-branch"
+      ],
       "title": "Logarithm branch",
       "kind": "Definition",
       "cardType": "statement",
@@ -1297,6 +1363,9 @@
     {
       "id": "note-complex-differentiation-proposition-1-12-exponentials-and-branch-cuts--recall",
       "sourceId": "note-complex-differentiation-proposition-1-12-exponentials-and-branch-cuts",
+      "sourceIds": [
+        "note-complex-differentiation-proposition-1-12-exponentials-and-branch-cuts"
+      ],
       "title": "Proposition about Exponentials and branch cuts",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1356,6 +1425,9 @@
     {
       "id": "note-complex-differentiation-proposition-1-12-exponentials-and-branch-cuts--proof",
       "sourceId": "note-complex-differentiation-proposition-1-12-exponentials-and-branch-cuts",
+      "sourceIds": [
+        "note-complex-differentiation-proposition-1-12-exponentials-and-branch-cuts"
+      ],
       "title": "Proposition about Exponentials and branch cuts",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1416,6 +1488,9 @@
     {
       "id": "note-contour-integration-remark-7-basic-definitions--recall",
       "sourceId": "note-contour-integration-remark-7-basic-definitions",
+      "sourceIds": [
+        "note-contour-integration-remark-7-basic-definitions"
+      ],
       "title": "Remark about Basic definitions",
       "kind": "Remark",
       "cardType": "statement",
@@ -1477,6 +1552,9 @@
     {
       "id": "note-contour-integration-definition-2-1-basic-definitions--recall",
       "sourceId": "note-contour-integration-definition-2-1-basic-definitions",
+      "sourceIds": [
+        "note-contour-integration-definition-2-1-basic-definitions"
+      ],
       "title": "Definition about Basic definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1531,6 +1609,9 @@
     {
       "id": "note-contour-integration-remark-8-basic-definitions--recall",
       "sourceId": "note-contour-integration-remark-8-basic-definitions",
+      "sourceIds": [
+        "note-contour-integration-remark-8-basic-definitions"
+      ],
       "title": "Remark about Basic definitions",
       "kind": "Remark",
       "cardType": "statement",
@@ -1592,6 +1673,9 @@
     {
       "id": "note-contour-integration-definition-2-2-branch-point--recall",
       "sourceId": "note-contour-integration-definition-2-2-branch-point",
+      "sourceIds": [
+        "note-contour-integration-definition-2-2-branch-point"
+      ],
       "title": "Branch point",
       "kind": "Definition",
       "cardType": "statement",
@@ -1652,6 +1736,9 @@
     {
       "id": "note-contour-integration-definition-2-3-basic-definitions--recall",
       "sourceId": "note-contour-integration-definition-2-3-basic-definitions",
+      "sourceIds": [
+        "note-contour-integration-definition-2-3-basic-definitions"
+      ],
       "title": "Definition about Basic definitions",
       "kind": "Definition",
       "cardType": "statement",
@@ -1706,6 +1793,9 @@
     {
       "id": "note-contour-integration-proposition-2-4-basic-definitions--recall",
       "sourceId": "note-contour-integration-proposition-2-4-basic-definitions",
+      "sourceIds": [
+        "note-contour-integration-proposition-2-4-basic-definitions"
+      ],
       "title": "Proposition about Basic definitions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1761,6 +1851,9 @@
     {
       "id": "note-contour-integration-proposition-2-4-basic-definitions--proof",
       "sourceId": "note-contour-integration-proposition-2-4-basic-definitions",
+      "sourceIds": [
+        "note-contour-integration-proposition-2-4-basic-definitions"
+      ],
       "title": "Proposition about Basic definitions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1817,6 +1910,9 @@
     {
       "id": "note-contour-integration-definition-2-5-contour--recall",
       "sourceId": "note-contour-integration-definition-2-5-contour",
+      "sourceIds": [
+        "note-contour-integration-definition-2-5-contour"
+      ],
       "title": "Contour",
       "kind": "Definition",
       "cardType": "statement",
@@ -1877,6 +1973,9 @@
     {
       "id": "note-contour-integration-definition-2-6-fundamental-theorem-of-calculus--recall",
       "sourceId": "note-contour-integration-definition-2-6-fundamental-theorem-of-calculus",
+      "sourceIds": [
+        "note-contour-integration-definition-2-6-fundamental-theorem-of-calculus"
+      ],
       "title": "Definition about Fundamental theorem of calculus",
       "kind": "Definition",
       "cardType": "statement",
@@ -1937,6 +2036,9 @@
     {
       "id": "note-contour-integration-remark-9-fundamental-theorem-of-calculus--recall",
       "sourceId": "note-contour-integration-remark-9-fundamental-theorem-of-calculus",
+      "sourceIds": [
+        "note-contour-integration-remark-9-fundamental-theorem-of-calculus"
+      ],
       "title": "Remark about Fundamental theorem of calculus",
       "kind": "Remark",
       "cardType": "statement",
@@ -1998,6 +2100,9 @@
     {
       "id": "note-contour-integration-theorem-2-7-fundamental-theorem-of-calculus--recall",
       "sourceId": "note-contour-integration-theorem-2-7-fundamental-theorem-of-calculus",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-7-fundamental-theorem-of-calculus"
+      ],
       "title": "Theorem about Fundamental theorem of calculus",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2059,6 +2164,9 @@
     {
       "id": "note-contour-integration-theorem-2-7-fundamental-theorem-of-calculus--proof",
       "sourceId": "note-contour-integration-theorem-2-7-fundamental-theorem-of-calculus",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-7-fundamental-theorem-of-calculus"
+      ],
       "title": "Theorem about Fundamental theorem of calculus",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2121,6 +2229,9 @@
     {
       "id": "note-contour-integration-definition-2-8-antiderivative--recall",
       "sourceId": "note-contour-integration-definition-2-8-antiderivative",
+      "sourceIds": [
+        "note-contour-integration-definition-2-8-antiderivative"
+      ],
       "title": "Antiderivative",
       "kind": "Definition",
       "cardType": "statement",
@@ -2181,6 +2292,9 @@
     {
       "id": "note-contour-integration-remark-10-cauchy-s-theorem--recall",
       "sourceId": "note-contour-integration-remark-10-cauchy-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-remark-10-cauchy-s-theorem"
+      ],
       "title": "Remark about Cauchy's theorem",
       "kind": "Remark",
       "cardType": "statement",
@@ -2242,6 +2356,9 @@
     {
       "id": "note-contour-integration-lemma-2-9-estimation-lemma-ml-inequality--recall",
       "sourceId": "note-contour-integration-lemma-2-9-estimation-lemma-ml-inequality",
+      "sourceIds": [
+        "note-contour-integration-lemma-2-9-estimation-lemma-ml-inequality"
+      ],
       "title": "Estimation lemma/ML-inequality",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2303,6 +2420,9 @@
     {
       "id": "note-contour-integration-lemma-2-9-estimation-lemma-ml-inequality--proof",
       "sourceId": "note-contour-integration-lemma-2-9-estimation-lemma-ml-inequality",
+      "sourceIds": [
+        "note-contour-integration-lemma-2-9-estimation-lemma-ml-inequality"
+      ],
       "title": "Estimation lemma/ML-inequality",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2365,6 +2485,9 @@
     {
       "id": "note-contour-integration-theorem-2-10-converse-of-ftc--recall",
       "sourceId": "note-contour-integration-theorem-2-10-converse-of-ftc",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-10-converse-of-ftc"
+      ],
       "title": "Converse of FTC",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2426,6 +2549,9 @@
     {
       "id": "note-contour-integration-theorem-2-10-converse-of-ftc--proof",
       "sourceId": "note-contour-integration-theorem-2-10-converse-of-ftc",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-10-converse-of-ftc"
+      ],
       "title": "Converse of FTC",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2488,6 +2614,9 @@
     {
       "id": "note-contour-integration-definition-2-11-cauchy-s-theorem--recall",
       "sourceId": "note-contour-integration-definition-2-11-cauchy-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-definition-2-11-cauchy-s-theorem"
+      ],
       "title": "Definition about Cauchy's theorem",
       "kind": "Definition",
       "cardType": "statement",
@@ -2548,6 +2677,9 @@
     {
       "id": "note-contour-integration-lemma-2-12-cauchy-s-integral-formula--recall",
       "sourceId": "note-contour-integration-lemma-2-12-cauchy-s-integral-formula",
+      "sourceIds": [
+        "note-contour-integration-lemma-2-12-cauchy-s-integral-formula"
+      ],
       "title": "Lemma about Cauchy's integral formula",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2609,6 +2741,9 @@
     {
       "id": "note-contour-integration-lemma-2-12-cauchy-s-integral-formula--proof",
       "sourceId": "note-contour-integration-lemma-2-12-cauchy-s-integral-formula",
+      "sourceIds": [
+        "note-contour-integration-lemma-2-12-cauchy-s-integral-formula"
+      ],
       "title": "Lemma about Cauchy's integral formula",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2671,6 +2806,9 @@
     {
       "id": "note-contour-integration-theorem-2-13-cauchy-s-theorem-for-triangles--recall",
       "sourceId": "note-contour-integration-theorem-2-13-cauchy-s-theorem-for-triangles",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-13-cauchy-s-theorem-for-triangles"
+      ],
       "title": "Cauchy’s theorem for triangles",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2732,6 +2870,9 @@
     {
       "id": "note-contour-integration-theorem-2-13-cauchy-s-theorem-for-triangles--proof",
       "sourceId": "note-contour-integration-theorem-2-13-cauchy-s-theorem-for-triangles",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-13-cauchy-s-theorem-for-triangles"
+      ],
       "title": "Cauchy’s theorem for triangles",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2794,6 +2935,9 @@
     {
       "id": "note-contour-integration-corollary-2-14-convex-cauchy--recall",
       "sourceId": "note-contour-integration-corollary-2-14-convex-cauchy",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-14-convex-cauchy"
+      ],
       "title": "Convex Cauchy",
       "kind": "Corollary",
       "cardType": "statement",
@@ -2855,6 +2999,9 @@
     {
       "id": "note-contour-integration-corollary-2-14-convex-cauchy--proof",
       "sourceId": "note-contour-integration-corollary-2-14-convex-cauchy",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-14-convex-cauchy"
+      ],
       "title": "Convex Cauchy",
       "kind": "Corollary",
       "cardType": "proof",
@@ -2917,6 +3064,9 @@
     {
       "id": "note-contour-integration-proposition-2-15-cauchy-s-integral-formula--recall",
       "sourceId": "note-contour-integration-proposition-2-15-cauchy-s-integral-formula",
+      "sourceIds": [
+        "note-contour-integration-proposition-2-15-cauchy-s-integral-formula"
+      ],
       "title": "Proposition about Cauchy's integral formula",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2978,6 +3128,9 @@
     {
       "id": "note-contour-integration-proposition-2-15-cauchy-s-integral-formula--proof",
       "sourceId": "note-contour-integration-proposition-2-15-cauchy-s-integral-formula",
+      "sourceIds": [
+        "note-contour-integration-proposition-2-15-cauchy-s-integral-formula"
+      ],
       "title": "Proposition about Cauchy's integral formula",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3040,6 +3193,9 @@
     {
       "id": "note-contour-integration-corollary-2-16-cauchy-s-integral-formula--recall",
       "sourceId": "note-contour-integration-corollary-2-16-cauchy-s-integral-formula",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-16-cauchy-s-integral-formula"
+      ],
       "title": "Corollary about Cauchy's integral formula",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3101,6 +3257,9 @@
     {
       "id": "note-contour-integration-corollary-2-16-cauchy-s-integral-formula--proof",
       "sourceId": "note-contour-integration-corollary-2-16-cauchy-s-integral-formula",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-16-cauchy-s-integral-formula"
+      ],
       "title": "Corollary about Cauchy's integral formula",
       "kind": "Corollary",
       "cardType": "proof",
@@ -3163,6 +3322,9 @@
     {
       "id": "note-contour-integration-theorem-2-17-cauchy-s-integral-formula--recall",
       "sourceId": "note-contour-integration-theorem-2-17-cauchy-s-integral-formula",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-17-cauchy-s-integral-formula"
+      ],
       "title": "Cauchy’s integral formula",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3224,6 +3386,9 @@
     {
       "id": "note-contour-integration-theorem-2-17-cauchy-s-integral-formula--proof",
       "sourceId": "note-contour-integration-theorem-2-17-cauchy-s-integral-formula",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-17-cauchy-s-integral-formula"
+      ],
       "title": "Cauchy’s integral formula",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3286,6 +3451,9 @@
     {
       "id": "note-contour-integration-corollary-2-18-mean-value-property--recall",
       "sourceId": "note-contour-integration-corollary-2-18-mean-value-property",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-18-mean-value-property"
+      ],
       "title": "Mean value property",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3347,6 +3515,9 @@
     {
       "id": "note-contour-integration-corollary-2-18-mean-value-property--proof",
       "sourceId": "note-contour-integration-corollary-2-18-mean-value-property",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-18-mean-value-property"
+      ],
       "title": "Mean value property",
       "kind": "Corollary",
       "cardType": "proof",
@@ -3409,6 +3580,9 @@
     {
       "id": "note-contour-integration-corollary-2-19-local-maximum-principle--recall",
       "sourceId": "note-contour-integration-corollary-2-19-local-maximum-principle",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-19-local-maximum-principle"
+      ],
       "title": "Local maximum principle",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3470,6 +3644,9 @@
     {
       "id": "note-contour-integration-corollary-2-19-local-maximum-principle--proof",
       "sourceId": "note-contour-integration-corollary-2-19-local-maximum-principle",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-19-local-maximum-principle"
+      ],
       "title": "Local maximum principle",
       "kind": "Corollary",
       "cardType": "proof",
@@ -3532,6 +3709,9 @@
     {
       "id": "note-contour-integration-theorem-2-20-liouville-s-theorem--recall",
       "sourceId": "note-contour-integration-theorem-2-20-liouville-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-20-liouville-s-theorem"
+      ],
       "title": "Liouville’s theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3593,6 +3773,9 @@
     {
       "id": "note-contour-integration-theorem-2-20-liouville-s-theorem--proof",
       "sourceId": "note-contour-integration-theorem-2-20-liouville-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-20-liouville-s-theorem"
+      ],
       "title": "Liouville’s theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3655,6 +3838,9 @@
     {
       "id": "note-contour-integration-corollary-2-21-fundamental-theorem-of-algebra--recall",
       "sourceId": "note-contour-integration-corollary-2-21-fundamental-theorem-of-algebra",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-21-fundamental-theorem-of-algebra"
+      ],
       "title": "Fundamental theorem of algebra",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3716,6 +3902,9 @@
     {
       "id": "note-contour-integration-corollary-2-21-fundamental-theorem-of-algebra--proof",
       "sourceId": "note-contour-integration-corollary-2-21-fundamental-theorem-of-algebra",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-21-fundamental-theorem-of-algebra"
+      ],
       "title": "Fundamental theorem of algebra",
       "kind": "Corollary",
       "cardType": "proof",
@@ -3778,6 +3967,9 @@
     {
       "id": "note-contour-integration-theorem-2-22-taylor-s-theorem--recall",
       "sourceId": "note-contour-integration-theorem-2-22-taylor-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-22-taylor-s-theorem"
+      ],
       "title": "Taylor’s theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3839,6 +4031,9 @@
     {
       "id": "note-contour-integration-theorem-2-22-taylor-s-theorem--proof",
       "sourceId": "note-contour-integration-theorem-2-22-taylor-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-22-taylor-s-theorem"
+      ],
       "title": "Taylor’s theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3901,6 +4096,9 @@
     {
       "id": "note-contour-integration-remark-11-taylor-series--recall",
       "sourceId": "note-contour-integration-remark-11-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-remark-11-taylor-series"
+      ],
       "title": "Remark about Taylor series",
       "kind": "Remark",
       "cardType": "statement",
@@ -3962,6 +4160,9 @@
     {
       "id": "note-contour-integration-corollary-2-23-taylor-series--recall",
       "sourceId": "note-contour-integration-corollary-2-23-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-23-taylor-series"
+      ],
       "title": "Corollary about Taylor series",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4023,6 +4224,9 @@
     {
       "id": "note-contour-integration-corollary-2-23-taylor-series--proof",
       "sourceId": "note-contour-integration-corollary-2-23-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-23-taylor-series"
+      ],
       "title": "Corollary about Taylor series",
       "kind": "Corollary",
       "cardType": "proof",
@@ -4085,6 +4289,9 @@
     {
       "id": "note-contour-integration-theorem-2-24-morera-s-theorem--recall",
       "sourceId": "note-contour-integration-theorem-2-24-morera-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-24-morera-s-theorem"
+      ],
       "title": "Morera’s theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4146,6 +4353,9 @@
     {
       "id": "note-contour-integration-theorem-2-24-morera-s-theorem--proof",
       "sourceId": "note-contour-integration-theorem-2-24-morera-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-24-morera-s-theorem"
+      ],
       "title": "Morera’s theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4208,6 +4418,9 @@
     {
       "id": "note-contour-integration-corollary-2-25-taylor-series--recall",
       "sourceId": "note-contour-integration-corollary-2-25-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-25-taylor-series"
+      ],
       "title": "Corollary about Taylor series",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4269,6 +4482,9 @@
     {
       "id": "note-contour-integration-corollary-2-25-taylor-series--proof",
       "sourceId": "note-contour-integration-corollary-2-25-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-25-taylor-series"
+      ],
       "title": "Corollary about Taylor series",
       "kind": "Corollary",
       "cardType": "proof",
@@ -4331,6 +4547,9 @@
     {
       "id": "note-contour-integration-corollary-2-26-taylor-series--recall",
       "sourceId": "note-contour-integration-corollary-2-26-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-26-taylor-series"
+      ],
       "title": "Corollary about Taylor series",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4392,6 +4611,9 @@
     {
       "id": "note-contour-integration-corollary-2-26-taylor-series--proof",
       "sourceId": "note-contour-integration-corollary-2-26-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-corollary-2-26-taylor-series"
+      ],
       "title": "Corollary about Taylor series",
       "kind": "Corollary",
       "cardType": "proof",
@@ -4454,6 +4676,9 @@
     {
       "id": "note-contour-integration-theorem-57-taylor-series--recall",
       "sourceId": "note-contour-integration-theorem-57-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-theorem-57-taylor-series"
+      ],
       "title": "Theorem about Taylor series",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4515,6 +4740,9 @@
     {
       "id": "note-contour-integration-theorem-57-taylor-series--proof",
       "sourceId": "note-contour-integration-theorem-57-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-theorem-57-taylor-series"
+      ],
       "title": "Theorem about Taylor series",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4577,6 +4805,9 @@
     {
       "id": "note-contour-integration-theorem-2-27-cauchy-s-theorem-for-simply-connected-domains--recall",
       "sourceId": "note-contour-integration-theorem-2-27-cauchy-s-theorem-for-simply-connected-domains",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-27-cauchy-s-theorem-for-simply-connected-domains"
+      ],
       "title": "Cauchy’s theorem for simply-connected domains",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4638,6 +4869,9 @@
     {
       "id": "note-contour-integration-theorem-2-27-cauchy-s-theorem-for-simply-connected-domains--proof",
       "sourceId": "note-contour-integration-theorem-2-27-cauchy-s-theorem-for-simply-connected-domains",
+      "sourceIds": [
+        "note-contour-integration-theorem-2-27-cauchy-s-theorem-for-simply-connected-domains"
+      ],
       "title": "Cauchy’s theorem for simply-connected domains",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4700,6 +4934,9 @@
     {
       "id": "note-contour-integration-definition-2-28-homotopic-paths--recall",
       "sourceId": "note-contour-integration-definition-2-28-homotopic-paths",
+      "sourceIds": [
+        "note-contour-integration-definition-2-28-homotopic-paths"
+      ],
       "title": "Homotopic paths",
       "kind": "Definition",
       "cardType": "statement",
@@ -4760,6 +4997,9 @@
     {
       "id": "note-contour-integration-proposition-2-29-taylor-series--recall",
       "sourceId": "note-contour-integration-proposition-2-29-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-proposition-2-29-taylor-series"
+      ],
       "title": "Proposition about Taylor series",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4821,6 +5061,9 @@
     {
       "id": "note-contour-integration-proposition-2-29-taylor-series--proof",
       "sourceId": "note-contour-integration-proposition-2-29-taylor-series",
+      "sourceIds": [
+        "note-contour-integration-proposition-2-29-taylor-series"
+      ],
       "title": "Proposition about Taylor series",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4883,6 +5126,9 @@
     {
       "id": "note-singularities-definition-3-1-zeroes-of-holomorphic-functions--recall",
       "sourceId": "note-singularities-definition-3-1-zeroes-of-holomorphic-functions",
+      "sourceIds": [
+        "note-singularities-definition-3-1-zeroes-of-holomorphic-functions"
+      ],
       "title": "Definition about Zeroes of holomorphic functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -4943,6 +5189,9 @@
     {
       "id": "note-singularities-proposition-3-2-principle-of-isolated-zeroes--recall",
       "sourceId": "note-singularities-proposition-3-2-principle-of-isolated-zeroes",
+      "sourceIds": [
+        "note-singularities-proposition-3-2-principle-of-isolated-zeroes"
+      ],
       "title": "Principle of isolated zeroes",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5004,6 +5253,9 @@
     {
       "id": "note-singularities-proposition-3-2-principle-of-isolated-zeroes--proof",
       "sourceId": "note-singularities-proposition-3-2-principle-of-isolated-zeroes",
+      "sourceIds": [
+        "note-singularities-proposition-3-2-principle-of-isolated-zeroes"
+      ],
       "title": "Principle of isolated zeroes",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5066,6 +5318,9 @@
     {
       "id": "note-singularities-theorem-3-3-identity-theorem--recall",
       "sourceId": "note-singularities-theorem-3-3-identity-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-3-identity-theorem"
+      ],
       "title": "Identity theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5127,6 +5382,9 @@
     {
       "id": "note-singularities-theorem-3-3-identity-theorem--proof",
       "sourceId": "note-singularities-theorem-3-3-identity-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-3-identity-theorem"
+      ],
       "title": "Identity theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5189,6 +5447,9 @@
     {
       "id": "note-singularities-remark-12-zeroes-of-holomorphic-functions--recall",
       "sourceId": "note-singularities-remark-12-zeroes-of-holomorphic-functions",
+      "sourceIds": [
+        "note-singularities-remark-12-zeroes-of-holomorphic-functions"
+      ],
       "title": "Remark about Zeroes of holomorphic functions",
       "kind": "Remark",
       "cardType": "statement",
@@ -5250,6 +5511,9 @@
     {
       "id": "note-singularities-corollary-3-4-global-maximum-principle--recall",
       "sourceId": "note-singularities-corollary-3-4-global-maximum-principle",
+      "sourceIds": [
+        "note-singularities-corollary-3-4-global-maximum-principle"
+      ],
       "title": "Global maximum principle",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5311,6 +5575,9 @@
     {
       "id": "note-singularities-corollary-3-4-global-maximum-principle--proof",
       "sourceId": "note-singularities-corollary-3-4-global-maximum-principle",
+      "sourceIds": [
+        "note-singularities-corollary-3-4-global-maximum-principle"
+      ],
       "title": "Global maximum principle",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5373,6 +5640,9 @@
     {
       "id": "note-singularities-definition-3-5-analytic-continuation--recall",
       "sourceId": "note-singularities-definition-3-5-analytic-continuation",
+      "sourceIds": [
+        "note-singularities-definition-3-5-analytic-continuation"
+      ],
       "title": "Analytic continuation",
       "kind": "Definition",
       "cardType": "statement",
@@ -5433,6 +5703,9 @@
     {
       "id": "note-singularities-definition-3-6-lacunary-function--recall",
       "sourceId": "note-singularities-definition-3-6-lacunary-function",
+      "sourceIds": [
+        "note-singularities-definition-3-6-lacunary-function"
+      ],
       "title": "Lacunary function",
       "kind": "Definition",
       "cardType": "statement",
@@ -5493,6 +5766,9 @@
     {
       "id": "note-singularities-proposition-3-7-removal-of-singularities--recall",
       "sourceId": "note-singularities-proposition-3-7-removal-of-singularities",
+      "sourceIds": [
+        "note-singularities-proposition-3-7-removal-of-singularities"
+      ],
       "title": "Removal of singularities",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5554,6 +5830,9 @@
     {
       "id": "note-singularities-proposition-3-7-removal-of-singularities--proof",
       "sourceId": "note-singularities-proposition-3-7-removal-of-singularities",
+      "sourceIds": [
+        "note-singularities-proposition-3-7-removal-of-singularities"
+      ],
       "title": "Removal of singularities",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5616,6 +5895,9 @@
     {
       "id": "note-singularities-proposition-3-8-zeroes-of-holomorphic-functions--recall",
       "sourceId": "note-singularities-proposition-3-8-zeroes-of-holomorphic-functions",
+      "sourceIds": [
+        "note-singularities-proposition-3-8-zeroes-of-holomorphic-functions"
+      ],
       "title": "Proposition about Zeroes of holomorphic functions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5677,6 +5959,9 @@
     {
       "id": "note-singularities-proposition-3-8-zeroes-of-holomorphic-functions--proof",
       "sourceId": "note-singularities-proposition-3-8-zeroes-of-holomorphic-functions",
+      "sourceIds": [
+        "note-singularities-proposition-3-8-zeroes-of-holomorphic-functions"
+      ],
       "title": "Proposition about Zeroes of holomorphic functions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5739,6 +6024,9 @@
     {
       "id": "note-singularities-definition-3-9-zeroes-of-holomorphic-functions--recall",
       "sourceId": "note-singularities-definition-3-9-zeroes-of-holomorphic-functions",
+      "sourceIds": [
+        "note-singularities-definition-3-9-zeroes-of-holomorphic-functions"
+      ],
       "title": "Definition about Zeroes of holomorphic functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -5799,6 +6087,9 @@
     {
       "id": "note-singularities-theorem-3-10-casorati-weierstrass--recall",
       "sourceId": "note-singularities-theorem-3-10-casorati-weierstrass",
+      "sourceIds": [
+        "note-singularities-theorem-3-10-casorati-weierstrass"
+      ],
       "title": "Casorati–Weierstrass",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5860,6 +6151,9 @@
     {
       "id": "note-singularities-theorem-3-10-casorati-weierstrass--proof",
       "sourceId": "note-singularities-theorem-3-10-casorati-weierstrass",
+      "sourceIds": [
+        "note-singularities-theorem-3-10-casorati-weierstrass"
+      ],
       "title": "Casorati–Weierstrass",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5922,6 +6216,9 @@
     {
       "id": "note-singularities-remark-13-laurent-series--recall",
       "sourceId": "note-singularities-remark-13-laurent-series",
+      "sourceIds": [
+        "note-singularities-remark-13-laurent-series"
+      ],
       "title": "Remark about Laurent series",
       "kind": "Remark",
       "cardType": "statement",
@@ -5983,6 +6280,9 @@
     {
       "id": "note-singularities-remark-14-laurent-series--recall",
       "sourceId": "note-singularities-remark-14-laurent-series",
+      "sourceIds": [
+        "note-singularities-remark-14-laurent-series"
+      ],
       "title": "Remark about Laurent series",
       "kind": "Remark",
       "cardType": "statement",
@@ -6044,6 +6344,9 @@
     {
       "id": "note-singularities-theorem-3-11-laurent-s-theorem--recall",
       "sourceId": "note-singularities-theorem-3-11-laurent-s-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-11-laurent-s-theorem"
+      ],
       "title": "Laurent’s theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6105,6 +6408,9 @@
     {
       "id": "note-singularities-theorem-3-11-laurent-s-theorem--proof",
       "sourceId": "note-singularities-theorem-3-11-laurent-s-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-11-laurent-s-theorem"
+      ],
       "title": "Laurent’s theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6167,6 +6473,9 @@
     {
       "id": "note-singularities-corollary-3-12-laurent-series--recall",
       "sourceId": "note-singularities-corollary-3-12-laurent-series",
+      "sourceIds": [
+        "note-singularities-corollary-3-12-laurent-series"
+      ],
       "title": "Corollary about Laurent series",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6228,6 +6537,9 @@
     {
       "id": "note-singularities-corollary-3-12-laurent-series--proof",
       "sourceId": "note-singularities-corollary-3-12-laurent-series",
+      "sourceIds": [
+        "note-singularities-corollary-3-12-laurent-series"
+      ],
       "title": "Corollary about Laurent series",
       "kind": "Corollary",
       "cardType": "proof",
@@ -6290,6 +6602,9 @@
     {
       "id": "note-singularities-definition-3-13-laurent-series--recall",
       "sourceId": "note-singularities-definition-3-13-laurent-series",
+      "sourceIds": [
+        "note-singularities-definition-3-13-laurent-series"
+      ],
       "title": "Laurent series",
       "kind": "Definition",
       "cardType": "statement",
@@ -6350,6 +6665,9 @@
     {
       "id": "note-singularities-definition-3-14-laurent-series--recall",
       "sourceId": "note-singularities-definition-3-14-laurent-series",
+      "sourceIds": [
+        "note-singularities-definition-3-14-laurent-series"
+      ],
       "title": "Definition about Laurent series",
       "kind": "Definition",
       "cardType": "statement",
@@ -6410,6 +6728,9 @@
     {
       "id": "note-singularities-lemma-3-15-winding-numbers--recall",
       "sourceId": "note-singularities-lemma-3-15-winding-numbers",
+      "sourceIds": [
+        "note-singularities-lemma-3-15-winding-numbers"
+      ],
       "title": "Lemma about Winding numbers",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6471,6 +6792,9 @@
     {
       "id": "note-singularities-lemma-3-15-winding-numbers--proof",
       "sourceId": "note-singularities-lemma-3-15-winding-numbers",
+      "sourceIds": [
+        "note-singularities-lemma-3-15-winding-numbers"
+      ],
       "title": "Lemma about Winding numbers",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6533,6 +6857,9 @@
     {
       "id": "note-singularities-definition-3-16-winding-numbers--recall",
       "sourceId": "note-singularities-definition-3-16-winding-numbers",
+      "sourceIds": [
+        "note-singularities-definition-3-16-winding-numbers"
+      ],
       "title": "Definition about Winding numbers",
       "kind": "Definition",
       "cardType": "statement",
@@ -6593,6 +6920,9 @@
     {
       "id": "note-singularities-lemma-3-17-winding-numbers--recall",
       "sourceId": "note-singularities-lemma-3-17-winding-numbers",
+      "sourceIds": [
+        "note-singularities-lemma-3-17-winding-numbers"
+      ],
       "title": "Lemma about Winding numbers",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6654,6 +6984,9 @@
     {
       "id": "note-singularities-lemma-3-17-winding-numbers--proof",
       "sourceId": "note-singularities-lemma-3-17-winding-numbers",
+      "sourceIds": [
+        "note-singularities-lemma-3-17-winding-numbers"
+      ],
       "title": "Lemma about Winding numbers",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6716,6 +7049,9 @@
     {
       "id": "note-singularities-proposition-3-18-residues--recall",
       "sourceId": "note-singularities-proposition-3-18-residues",
+      "sourceIds": [
+        "note-singularities-proposition-3-18-residues"
+      ],
       "title": "Proposition about Residues",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6777,6 +7113,9 @@
     {
       "id": "note-singularities-proposition-3-18-residues--proof",
       "sourceId": "note-singularities-proposition-3-18-residues",
+      "sourceIds": [
+        "note-singularities-proposition-3-18-residues"
+      ],
       "title": "Proposition about Residues",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6839,6 +7178,9 @@
     {
       "id": "note-singularities-definition-3-19-residue--recall",
       "sourceId": "note-singularities-definition-3-19-residue",
+      "sourceIds": [
+        "note-singularities-definition-3-19-residue"
+      ],
       "title": "Residue",
       "kind": "Definition",
       "cardType": "statement",
@@ -6899,6 +7241,9 @@
     {
       "id": "note-singularities-theorem-3-20-cauchy-s-residue-theorem--recall",
       "sourceId": "note-singularities-theorem-3-20-cauchy-s-residue-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-20-cauchy-s-residue-theorem"
+      ],
       "title": "Cauchy’s residue theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6960,6 +7305,9 @@
     {
       "id": "note-singularities-theorem-3-20-cauchy-s-residue-theorem--proof",
       "sourceId": "note-singularities-theorem-3-20-cauchy-s-residue-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-20-cauchy-s-residue-theorem"
+      ],
       "title": "Cauchy’s residue theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7022,6 +7370,9 @@
     {
       "id": "note-singularities-remark-15-residues--recall",
       "sourceId": "note-singularities-remark-15-residues",
+      "sourceIds": [
+        "note-singularities-remark-15-residues"
+      ],
       "title": "Remark about Residues",
       "kind": "Remark",
       "cardType": "statement",
@@ -7083,6 +7434,9 @@
     {
       "id": "note-singularities-lemma-3-21-residues--recall",
       "sourceId": "note-singularities-lemma-3-21-residues",
+      "sourceIds": [
+        "note-singularities-lemma-3-21-residues"
+      ],
       "title": "Lemma about Residues",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7144,6 +7498,9 @@
     {
       "id": "note-singularities-lemma-3-21-residues--proof",
       "sourceId": "note-singularities-lemma-3-21-residues",
+      "sourceIds": [
+        "note-singularities-lemma-3-21-residues"
+      ],
       "title": "Lemma about Residues",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7206,6 +7563,9 @@
     {
       "id": "note-singularities-lemma-3-22-residues--recall",
       "sourceId": "note-singularities-lemma-3-22-residues",
+      "sourceIds": [
+        "note-singularities-lemma-3-22-residues"
+      ],
       "title": "Lemma about Residues",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7267,6 +7627,9 @@
     {
       "id": "note-singularities-lemma-3-22-residues--proof",
       "sourceId": "note-singularities-lemma-3-22-residues",
+      "sourceIds": [
+        "note-singularities-lemma-3-22-residues"
+      ],
       "title": "Lemma about Residues",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7329,6 +7692,9 @@
     {
       "id": "note-singularities-lemma-3-23-jordan-s-lemma--recall",
       "sourceId": "note-singularities-lemma-3-23-jordan-s-lemma",
+      "sourceIds": [
+        "note-singularities-lemma-3-23-jordan-s-lemma"
+      ],
       "title": "Jordan’s lemma",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7390,6 +7756,9 @@
     {
       "id": "note-singularities-lemma-3-23-jordan-s-lemma--proof",
       "sourceId": "note-singularities-lemma-3-23-jordan-s-lemma",
+      "sourceIds": [
+        "note-singularities-lemma-3-23-jordan-s-lemma"
+      ],
       "title": "Jordan’s lemma",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7452,6 +7821,9 @@
     {
       "id": "note-singularities-definition-3-24-the-argument-principle--recall",
       "sourceId": "note-singularities-definition-3-24-the-argument-principle",
+      "sourceIds": [
+        "note-singularities-definition-3-24-the-argument-principle"
+      ],
       "title": "Definition about The argument principle",
       "kind": "Definition",
       "cardType": "statement",
@@ -7512,6 +7884,9 @@
     {
       "id": "note-singularities-lemma-3-25-the-argument-principle--recall",
       "sourceId": "note-singularities-lemma-3-25-the-argument-principle",
+      "sourceIds": [
+        "note-singularities-lemma-3-25-the-argument-principle"
+      ],
       "title": "Lemma about The argument principle",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7573,6 +7948,9 @@
     {
       "id": "note-singularities-lemma-3-25-the-argument-principle--proof",
       "sourceId": "note-singularities-lemma-3-25-the-argument-principle",
+      "sourceIds": [
+        "note-singularities-lemma-3-25-the-argument-principle"
+      ],
       "title": "Lemma about The argument principle",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7635,6 +8013,9 @@
     {
       "id": "note-singularities-definition-3-26-the-argument-principle--recall",
       "sourceId": "note-singularities-definition-3-26-the-argument-principle",
+      "sourceIds": [
+        "note-singularities-definition-3-26-the-argument-principle"
+      ],
       "title": "Definition about The argument principle",
       "kind": "Definition",
       "cardType": "statement",
@@ -7695,6 +8076,9 @@
     {
       "id": "note-singularities-remark-16-the-argument-principle--recall",
       "sourceId": "note-singularities-remark-16-the-argument-principle",
+      "sourceIds": [
+        "note-singularities-remark-16-the-argument-principle"
+      ],
       "title": "Remark about The argument principle",
       "kind": "Remark",
       "cardType": "statement",
@@ -7756,6 +8140,9 @@
     {
       "id": "note-singularities-theorem-3-27-the-argument-principle--recall",
       "sourceId": "note-singularities-theorem-3-27-the-argument-principle",
+      "sourceIds": [
+        "note-singularities-theorem-3-27-the-argument-principle"
+      ],
       "title": "The argument principle",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7817,6 +8204,9 @@
     {
       "id": "note-singularities-theorem-3-27-the-argument-principle--proof",
       "sourceId": "note-singularities-theorem-3-27-the-argument-principle",
+      "sourceIds": [
+        "note-singularities-theorem-3-27-the-argument-principle"
+      ],
       "title": "The argument principle",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7879,6 +8269,9 @@
     {
       "id": "note-singularities-remark-17-local-degree--recall",
       "sourceId": "note-singularities-remark-17-local-degree",
+      "sourceIds": [
+        "note-singularities-remark-17-local-degree"
+      ],
       "title": "Remark about Local degree",
       "kind": "Remark",
       "cardType": "statement",
@@ -7940,6 +8333,9 @@
     {
       "id": "note-singularities-theorem-3-28-rouch-e-s-theorem--recall",
       "sourceId": "note-singularities-theorem-3-28-rouch-e-s-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-28-rouch-e-s-theorem"
+      ],
       "title": "Rouch´e’s theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8001,6 +8397,9 @@
     {
       "id": "note-singularities-theorem-3-28-rouch-e-s-theorem--proof",
       "sourceId": "note-singularities-theorem-3-28-rouch-e-s-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-28-rouch-e-s-theorem"
+      ],
       "title": "Rouch´e’s theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8063,6 +8462,9 @@
     {
       "id": "note-singularities-theorem-105-local-degree--recall",
       "sourceId": "note-singularities-theorem-105-local-degree",
+      "sourceIds": [
+        "note-singularities-theorem-105-local-degree"
+      ],
       "title": "Theorem about Local degree",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8124,6 +8526,9 @@
     {
       "id": "note-singularities-theorem-105-local-degree--proof",
       "sourceId": "note-singularities-theorem-105-local-degree",
+      "sourceIds": [
+        "note-singularities-theorem-105-local-degree"
+      ],
       "title": "Theorem about Local degree",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8186,6 +8591,9 @@
     {
       "id": "note-singularities-definition-3-29-local-degree--recall",
       "sourceId": "note-singularities-definition-3-29-local-degree",
+      "sourceIds": [
+        "note-singularities-definition-3-29-local-degree"
+      ],
       "title": "Local degree",
       "kind": "Definition",
       "cardType": "statement",
@@ -8246,6 +8654,9 @@
     {
       "id": "note-singularities-lemma-3-30-local-degree--recall",
       "sourceId": "note-singularities-lemma-3-30-local-degree",
+      "sourceIds": [
+        "note-singularities-lemma-3-30-local-degree"
+      ],
       "title": "Lemma about Local degree",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8307,6 +8718,9 @@
     {
       "id": "note-singularities-lemma-3-30-local-degree--proof",
       "sourceId": "note-singularities-lemma-3-30-local-degree",
+      "sourceIds": [
+        "note-singularities-lemma-3-30-local-degree"
+      ],
       "title": "Lemma about Local degree",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8369,6 +8783,9 @@
     {
       "id": "note-singularities-theorem-3-31-local-mapping-degree--recall",
       "sourceId": "note-singularities-theorem-3-31-local-mapping-degree",
+      "sourceIds": [
+        "note-singularities-theorem-3-31-local-mapping-degree"
+      ],
       "title": "Local mapping degree",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8430,6 +8847,9 @@
     {
       "id": "note-singularities-theorem-3-31-local-mapping-degree--proof",
       "sourceId": "note-singularities-theorem-3-31-local-mapping-degree",
+      "sourceIds": [
+        "note-singularities-theorem-3-31-local-mapping-degree"
+      ],
       "title": "Local mapping degree",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8492,6 +8912,9 @@
     {
       "id": "note-singularities-corollary-3-32-open-mapping-theorem--recall",
       "sourceId": "note-singularities-corollary-3-32-open-mapping-theorem",
+      "sourceIds": [
+        "note-singularities-corollary-3-32-open-mapping-theorem"
+      ],
       "title": "Open mapping theorem",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8553,6 +8976,9 @@
     {
       "id": "note-singularities-corollary-3-32-open-mapping-theorem--proof",
       "sourceId": "note-singularities-corollary-3-32-open-mapping-theorem",
+      "sourceIds": [
+        "note-singularities-corollary-3-32-open-mapping-theorem"
+      ],
       "title": "Open mapping theorem",
       "kind": "Corollary",
       "cardType": "proof",
@@ -8615,6 +9041,9 @@
     {
       "id": "note-singularities-corollary-3-33-local-degree--recall",
       "sourceId": "note-singularities-corollary-3-33-local-degree",
+      "sourceIds": [
+        "note-singularities-corollary-3-33-local-degree"
+      ],
       "title": "Corollary about Local degree",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8676,6 +9105,9 @@
     {
       "id": "note-singularities-corollary-3-33-local-degree--proof",
       "sourceId": "note-singularities-corollary-3-33-local-degree",
+      "sourceIds": [
+        "note-singularities-corollary-3-33-local-degree"
+      ],
       "title": "Corollary about Local degree",
       "kind": "Corollary",
       "cardType": "proof",
@@ -8738,6 +9170,9 @@
     {
       "id": "note-singularities-theorem-113-local-degree--recall",
       "sourceId": "note-singularities-theorem-113-local-degree",
+      "sourceIds": [
+        "note-singularities-theorem-113-local-degree"
+      ],
       "title": "Theorem about Local degree",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8799,6 +9234,9 @@
     {
       "id": "note-singularities-theorem-113-local-degree--proof",
       "sourceId": "note-singularities-theorem-113-local-degree",
+      "sourceIds": [
+        "note-singularities-theorem-113-local-degree"
+      ],
       "title": "Theorem about Local degree",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8861,6 +9299,9 @@
     {
       "id": "note-singularities-theorem-114-local-degree--recall",
       "sourceId": "note-singularities-theorem-114-local-degree",
+      "sourceIds": [
+        "note-singularities-theorem-114-local-degree"
+      ],
       "title": "Theorem about Local degree",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8922,6 +9363,9 @@
     {
       "id": "note-singularities-theorem-114-local-degree--proof",
       "sourceId": "note-singularities-theorem-114-local-degree",
+      "sourceIds": [
+        "note-singularities-theorem-114-local-degree"
+      ],
       "title": "Theorem about Local degree",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8984,6 +9428,9 @@
     {
       "id": "note-singularities-definition-3-34-locally-uniform-convergence--recall",
       "sourceId": "note-singularities-definition-3-34-locally-uniform-convergence",
+      "sourceIds": [
+        "note-singularities-definition-3-34-locally-uniform-convergence"
+      ],
       "title": "Locally uniform convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -9044,6 +9491,9 @@
     {
       "id": "note-singularities-proposition-3-35-local-degree--recall",
       "sourceId": "note-singularities-proposition-3-35-local-degree",
+      "sourceIds": [
+        "note-singularities-proposition-3-35-local-degree"
+      ],
       "title": "Proposition about Local degree",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9105,6 +9555,9 @@
     {
       "id": "note-singularities-proposition-3-35-local-degree--proof",
       "sourceId": "note-singularities-proposition-3-35-local-degree",
+      "sourceIds": [
+        "note-singularities-proposition-3-35-local-degree"
+      ],
       "title": "Proposition about Local degree",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9167,6 +9620,9 @@
     {
       "id": "note-singularities-theorem-3-36-montel-s-theorem--recall",
       "sourceId": "note-singularities-theorem-3-36-montel-s-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-36-montel-s-theorem"
+      ],
       "title": "Montel’s theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9228,6 +9684,9 @@
     {
       "id": "note-singularities-theorem-3-36-montel-s-theorem--proof",
       "sourceId": "note-singularities-theorem-3-36-montel-s-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-36-montel-s-theorem"
+      ],
       "title": "Montel’s theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9290,6 +9749,9 @@
     {
       "id": "note-singularities-remark-18-local-degree--recall",
       "sourceId": "note-singularities-remark-18-local-degree",
+      "sourceIds": [
+        "note-singularities-remark-18-local-degree"
+      ],
       "title": "Remark about Local degree",
       "kind": "Remark",
       "cardType": "statement",
@@ -9351,6 +9813,9 @@
     {
       "id": "note-singularities-theorem-3-37-riemann-mapping-theorem--recall",
       "sourceId": "note-singularities-theorem-3-37-riemann-mapping-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-37-riemann-mapping-theorem"
+      ],
       "title": "Riemann mapping theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9412,6 +9877,9 @@
     {
       "id": "note-singularities-theorem-3-37-riemann-mapping-theorem--proof",
       "sourceId": "note-singularities-theorem-3-37-riemann-mapping-theorem",
+      "sourceIds": [
+        "note-singularities-theorem-3-37-riemann-mapping-theorem"
+      ],
       "title": "Riemann mapping theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9474,6 +9942,9 @@
     {
       "id": "note-singularities-remark-19-local-degree--recall",
       "sourceId": "note-singularities-remark-19-local-degree",
+      "sourceIds": [
+        "note-singularities-remark-19-local-degree"
+      ],
       "title": "Remark about Local degree",
       "kind": "Remark",
       "cardType": "statement",
@@ -9535,6 +10006,9 @@
     {
       "id": "note-complex-differentiation-example-1-the-cauchy-riemann-equations--recall",
       "sourceId": "note-complex-differentiation-example-1-the-cauchy-riemann-equations",
+      "sourceIds": [
+        "note-complex-differentiation-example-1-the-cauchy-riemann-equations"
+      ],
       "title": "Example about The Cauchy–Riemann equations",
       "kind": "Example",
       "cardType": "statement",
@@ -9594,6 +10068,9 @@
     {
       "id": "note-complex-differentiation-example-1-the-cauchy-riemann-equations--counterexample",
       "sourceId": "note-complex-differentiation-example-1-the-cauchy-riemann-equations",
+      "sourceIds": [
+        "note-complex-differentiation-example-1-the-cauchy-riemann-equations"
+      ],
       "title": "Example about The Cauchy–Riemann equations",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9653,6 +10130,9 @@
     {
       "id": "note-complex-differentiation-example-2-conformal-maps--recall",
       "sourceId": "note-complex-differentiation-example-2-conformal-maps",
+      "sourceIds": [
+        "note-complex-differentiation-example-2-conformal-maps"
+      ],
       "title": "Example about Conformal maps",
       "kind": "Example",
       "cardType": "statement",
@@ -9712,6 +10192,9 @@
     {
       "id": "note-complex-differentiation-example-3-exponentials-and-branch-cuts--recall",
       "sourceId": "note-complex-differentiation-example-3-exponentials-and-branch-cuts",
+      "sourceIds": [
+        "note-complex-differentiation-example-3-exponentials-and-branch-cuts"
+      ],
       "title": "Example about Exponentials and branch cuts",
       "kind": "Example",
       "cardType": "statement",
@@ -9771,6 +10254,9 @@
     {
       "id": "note-contour-integration-example-4-basic-definitions--recall",
       "sourceId": "note-contour-integration-example-4-basic-definitions",
+      "sourceIds": [
+        "note-contour-integration-example-4-basic-definitions"
+      ],
       "title": "Example about Basic definitions",
       "kind": "Example",
       "cardType": "statement",
@@ -9832,6 +10318,9 @@
     {
       "id": "note-contour-integration-example-5-fundamental-theorem-of-calculus--recall",
       "sourceId": "note-contour-integration-example-5-fundamental-theorem-of-calculus",
+      "sourceIds": [
+        "note-contour-integration-example-5-fundamental-theorem-of-calculus"
+      ],
       "title": "Example about Fundamental theorem of calculus",
       "kind": "Example",
       "cardType": "statement",
@@ -9893,6 +10382,9 @@
     {
       "id": "note-contour-integration-example-6-cauchy-s-theorem--recall",
       "sourceId": "note-contour-integration-example-6-cauchy-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-example-6-cauchy-s-theorem"
+      ],
       "title": "Example about Cauchy's theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -9954,6 +10446,9 @@
     {
       "id": "note-contour-integration-example-7-cauchy-s-theorem--recall",
       "sourceId": "note-contour-integration-example-7-cauchy-s-theorem",
+      "sourceIds": [
+        "note-contour-integration-example-7-cauchy-s-theorem"
+      ],
       "title": "Example about Cauchy's theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -10015,6 +10510,9 @@
     {
       "id": "note-singularities-example-8-zeroes-of-holomorphic-functions--recall",
       "sourceId": "note-singularities-example-8-zeroes-of-holomorphic-functions",
+      "sourceIds": [
+        "note-singularities-example-8-zeroes-of-holomorphic-functions"
+      ],
       "title": "Example about Zeroes of holomorphic functions",
       "kind": "Example",
       "cardType": "statement",
@@ -10076,6 +10574,9 @@
     {
       "id": "note-singularities-example-9-laurent-series--recall",
       "sourceId": "note-singularities-example-9-laurent-series",
+      "sourceIds": [
+        "note-singularities-example-9-laurent-series"
+      ],
       "title": "Example about Laurent series",
       "kind": "Example",
       "cardType": "statement",
@@ -10137,6 +10638,9 @@
     {
       "id": "note-singularities-example-10-laurent-series--recall",
       "sourceId": "note-singularities-example-10-laurent-series",
+      "sourceIds": [
+        "note-singularities-example-10-laurent-series"
+      ],
       "title": "Example about Laurent series",
       "kind": "Example",
       "cardType": "statement",
@@ -10198,6 +10702,9 @@
     {
       "id": "note-singularities-example-11-laurent-series--recall",
       "sourceId": "note-singularities-example-11-laurent-series",
+      "sourceIds": [
+        "note-singularities-example-11-laurent-series"
+      ],
       "title": "Example about Laurent series",
       "kind": "Example",
       "cardType": "statement",
@@ -10259,6 +10766,9 @@
     {
       "id": "note-singularities-example-12-residues--recall",
       "sourceId": "note-singularities-example-12-residues",
+      "sourceIds": [
+        "note-singularities-example-12-residues"
+      ],
       "title": "Example about Residues",
       "kind": "Example",
       "cardType": "statement",
@@ -10320,6 +10830,9 @@
     {
       "id": "note-singularities-example-13-residues--recall",
       "sourceId": "note-singularities-example-13-residues",
+      "sourceIds": [
+        "note-singularities-example-13-residues"
+      ],
       "title": "Example about Residues",
       "kind": "Example",
       "cardType": "statement",
@@ -10381,6 +10894,9 @@
     {
       "id": "note-singularities-example-13-residues--counterexample",
       "sourceId": "note-singularities-example-13-residues",
+      "sourceIds": [
+        "note-singularities-example-13-residues"
+      ],
       "title": "Example about Residues",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10442,6 +10958,9 @@
     {
       "id": "note-singularities-example-14-residues--recall",
       "sourceId": "note-singularities-example-14-residues",
+      "sourceIds": [
+        "note-singularities-example-14-residues"
+      ],
       "title": "Example about Residues",
       "kind": "Example",
       "cardType": "statement",
@@ -10503,6 +11022,9 @@
     {
       "id": "note-singularities-example-15-residues--recall",
       "sourceId": "note-singularities-example-15-residues",
+      "sourceIds": [
+        "note-singularities-example-15-residues"
+      ],
       "title": "Example about Residues",
       "kind": "Example",
       "cardType": "statement",
@@ -10564,6 +11086,9 @@
     {
       "id": "note-singularities-example-16-residues--recall",
       "sourceId": "note-singularities-example-16-residues",
+      "sourceIds": [
+        "note-singularities-example-16-residues"
+      ],
       "title": "Example about Residues",
       "kind": "Example",
       "cardType": "statement",
@@ -10625,6 +11150,9 @@
     {
       "id": "note-singularities-example-17-local-degree--recall",
       "sourceId": "note-singularities-example-17-local-degree",
+      "sourceIds": [
+        "note-singularities-example-17-local-degree"
+      ],
       "title": "Example about Local degree",
       "kind": "Example",
       "cardType": "statement",
@@ -10686,6 +11214,9 @@
     {
       "id": "note-singularities-example-18-local-degree--recall",
       "sourceId": "note-singularities-example-18-local-degree",
+      "sourceIds": [
+        "note-singularities-example-18-local-degree"
+      ],
       "title": "Example about Local degree",
       "kind": "Example",
       "cardType": "statement",
@@ -10747,6 +11278,9 @@
     {
       "id": "note-singularities-example-19-local-degree--recall",
       "sourceId": "note-singularities-example-19-local-degree",
+      "sourceIds": [
+        "note-singularities-example-19-local-degree"
+      ],
       "title": "Example about Local degree",
       "kind": "Example",
       "cardType": "statement",
@@ -10808,6 +11342,9 @@
     {
       "id": "note-singularities-example-20-local-degree--recall",
       "sourceId": "note-singularities-example-20-local-degree",
+      "sourceIds": [
+        "note-singularities-example-20-local-degree"
+      ],
       "title": "Example about Local degree",
       "kind": "Example",
       "cardType": "statement",
@@ -10869,6 +11406,9 @@
     {
       "id": "section-complex-differentiation-complex-differentiation-1--recall",
       "sourceId": "section-complex-differentiation-complex-differentiation-1",
+      "sourceIds": [
+        "section-complex-differentiation-complex-differentiation-1"
+      ],
       "title": "Complex differentiation",
       "kind": "Example",
       "cardType": "statement",
@@ -10928,6 +11468,9 @@
     {
       "id": "section-contour-integration-contour-integration-7--recall",
       "sourceId": "section-contour-integration-contour-integration-7",
+      "sourceIds": [
+        "section-contour-integration-contour-integration-7"
+      ],
       "title": "Contour integration",
       "kind": "Example",
       "cardType": "statement",
@@ -10989,6 +11532,9 @@
     {
       "id": "section-contour-integration-contour-integration-7--counterexample",
       "sourceId": "section-contour-integration-contour-integration-7",
+      "sourceIds": [
+        "section-contour-integration-contour-integration-7"
+      ],
       "title": "Contour integration",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11050,6 +11596,9 @@
     {
       "id": "section-contour-integration-taylor-series-12--recall",
       "sourceId": "section-contour-integration-taylor-series-12",
+      "sourceIds": [
+        "section-contour-integration-taylor-series-12"
+      ],
       "title": "Taylor series",
       "kind": "Example",
       "cardType": "statement",
@@ -11111,6 +11660,9 @@
     {
       "id": "section-singularities-singularities-13--recall",
       "sourceId": "section-singularities-singularities-13",
+      "sourceIds": [
+        "section-singularities-singularities-13"
+      ],
       "title": "Singularities",
       "kind": "Example",
       "cardType": "statement",

@@ -24,6 +24,7 @@ const errorsByRole = {
 
 function terms(value = '') { return String(value).toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(word => word.length > 3 && !stopWords.has(word)); }
 function unique(values) { return [...new Set(values.filter(Boolean))]; }
+function entryKey(item) { return `${item.kind}|${String(item.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()}|${String(item.statement || item.text || '').replace(/\s+/g, ' ').trim()}`; }
 function formalRole(item) { return item.kind === 'Definition' ? 'definition' : 'theorem-use'; }
 function responseType(role) { return role === 'proof' ? 'proof-outline' : ['method', 'derivation', 'worked-example', 'counterexample', 'exam-application'].includes(role) ? 'worked-method' : 'short-answer'; }
 function rubric(role) {
@@ -44,11 +45,27 @@ function examLinks(item, rows) {
 }
 function isCounterexample(item) { return item.kind === 'Example' && /counterexample|not preserved|does not|fails to|cannot|false|not hold|failure|patholog/i.test(`${item.title || ''} ${item.recallCue || ''} ${item.text || ''}`); }
 function answerBlocks(item, role) {
-  if (role === 'proof') return item.proofBlocks?.length ? item.proofBlocks : item.blocks?.length ? item.blocks : item.statementBlocks || [];
-  if (['method', 'derivation', 'worked-example', 'counterexample'].includes(role)) return item.blocks || [];
-  return item.statementBlocks?.length ? item.statementBlocks : item.blocks || [];
+  const sourceBlocks = item.statementBlocks?.length ? item.statementBlocks : item.blocks || [];
+  const blockSize = JSON.stringify(sourceBlocks).length;
+  const hasMath = sourceBlocks.some(block => block.kind === 'math' || (block.parts || []).some(part => part.kind === 'math'));
+  const paragraph = text => text ? [{kind: 'paragraph', parts: [{kind: 'text', text}]}] : [];
+  if (role === 'proof') {
+    if (item.proofBlocks?.length) return item.proofBlocks;
+    const sourceText = String(item.text || '');
+    const proofStart = sourceText.search(/\bproof\s*\.?/i);
+    if (proofStart >= 0) {
+      const proofText = sourceText.slice(proofStart);
+      const proofEnd = proofText.search(/[□∎]/);
+      return paragraph(proofEnd >= 0 ? proofText.slice(0, proofEnd + 1).trim() : proofText.trim());
+    }
+    return sourceBlocks;
+  }
+  if (formalKinds.has(item.kind) && item.statement && (blockSize > 4200 || !hasMath)) return paragraph(String(item.statement).trim());
+  if (item.statement && blockSize > 4200 && String(item.statement).length + 200 < blockSize) return paragraph(String(item.statement).trim());
+  if (['method', 'derivation', 'worked-example', 'counterexample'].includes(role)) return item.blocks || sourceBlocks;
+  return sourceBlocks;
 }
-function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suffix = 'recall') {
+function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suffix = 'recall', sourceIds = [item.id]) {
   const title = item.title || item.number || 'this topic';
   const editorialAnswer = suffix === 'proof' ? editorialProofs[course.id]?.[item.id] : null;
   let prompt;
@@ -65,6 +82,7 @@ function cardBase(item, course, chapters, chapter, chapterIndex, rows, role, suf
   return {
     id: `${item.id}--${suffix}`,
     sourceId: item.id,
+    sourceIds: unique(sourceIds),
     title,
     kind: item.kind,
     cardType: suffix === 'proof' ? 'proof' : role === 'counterexample' ? 'counterexample' : 'statement',
@@ -91,15 +109,24 @@ for (const course of courses) {
   const data = JSON.parse(fs.readFileSync(path.join(root, course.data), 'utf8'));
   const rows = pastQuestions[course.id] || [];
   const all = [...(data.items || []), ...(data.examples || []), ...(data.methods || []), ...(data.derivations || [])];
-  const uniqueEntries = [...new Map(all.map(item => [item.id, item])).values()];
+  const uniqueEntries = [];
+  const sourceAliases = new Map();
+  const seenContent = new Map();
+  const distinctIds = [...new Map(all.map(item => [item.id, item])).values()];
+  for (const item of distinctIds) {
+    const existing = seenContent.get(entryKey(item));
+    if (existing) sourceAliases.get(existing.id).push(item.id);
+    else { seenContent.set(entryKey(item), item); sourceAliases.set(item.id, [item.id]); uniqueEntries.push(item); }
+  }
   const cards = [];
   for (const item of uniqueEntries) {
     const chapterIndex = (data.chapters || []).findIndex(chapter => item.page >= chapter.range[0] && item.page <= chapter.range[1]);
     const chapter = data.chapters[Math.max(0, chapterIndex)];
     const role = formalKinds.has(item.kind) ? formalRole(item) : item.kind === 'Method' ? 'method' : item.kind === 'Derivation' ? 'derivation' : item.kind === 'Example' ? 'worked-example' : 'exam-application';
-    cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, role));
-    if (proofKinds.has(item.kind)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'proof', 'proof'));
-    if (isCounterexample(item)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'counterexample', 'counterexample'));
+    const sourceIds = sourceAliases.get(item.id) || [item.id];
+    cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, role, 'recall', sourceIds));
+    if (proofKinds.has(item.kind)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'proof', 'proof', sourceIds));
+    if (isCounterexample(item)) cards.push(cardBase(item, course, data.chapters, chapter, Math.max(0, chapterIndex), rows, 'counterexample', 'counterexample', sourceIds));
   }
   fs.mkdirSync(outputDir, {recursive: true});
   fs.writeFileSync(path.join(outputDir, `${course.id}.json`), JSON.stringify({version: 3, source: 'explicit-static', courseId: course.id, cards}, null, 2) + '\n');

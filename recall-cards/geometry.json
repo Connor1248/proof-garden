@@ -6,6 +6,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-1-surfaces-7-8-lectures--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-1-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-1-surfaces-7-8-lectures"
+      ],
       "title": "Definition about Surfaces (7-8 lectures)",
       "kind": "Definition",
       "cardType": "statement",
@@ -64,6 +67,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-2-real-projective-plane--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-2-real-projective-plane",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-2-real-projective-plane"
+      ],
       "title": "Real projective plane",
       "kind": "Definition",
       "cardType": "statement",
@@ -122,6 +128,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-1-surfaces-7-8-lectures--recall",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-1-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-1-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "statement",
@@ -181,6 +190,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-1-surfaces-7-8-lectures--proof",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-1-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-1-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "proof",
@@ -241,6 +253,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-2-surfaces-7-8-lectures--recall",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-2-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-2-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "statement",
@@ -300,6 +315,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-2-surfaces-7-8-lectures--proof",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-2-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-2-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "proof",
@@ -360,6 +378,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-3-surfaces-7-8-lectures--recall",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-3-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-3-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "statement",
@@ -419,6 +440,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-3-surfaces-7-8-lectures--proof",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-3-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-3-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "proof",
@@ -479,6 +503,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-4-surfaces-7-8-lectures--recall",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-4-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-4-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "statement",
@@ -538,6 +565,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-4-surfaces-7-8-lectures--proof",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-4-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-4-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "proof",
@@ -598,6 +628,9 @@
     {
       "id": "note-surfaces-7-8-lectures-exercise-7-surfaces-7-8-lectures--recall",
       "sourceId": "note-surfaces-7-8-lectures-exercise-7-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-exercise-7-surfaces-7-8-lectures"
+      ],
       "title": "Exercise about Surfaces (7-8 lectures)",
       "kind": "Exercise",
       "cardType": "statement",
@@ -657,6 +690,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-5-surfaces-7-8-lectures--recall",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-5-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-5-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "statement",
@@ -716,6 +752,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-5-surfaces-7-8-lectures--proof",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-5-surfaces-7-8-lectures",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-5-surfaces-7-8-lectures"
+      ],
       "title": "Lemma about Surfaces (7-8 lectures)",
       "kind": "Lemma",
       "cardType": "proof",
@@ -728,7 +767,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The connected sum Σ1#Σ2 is a topological surface (no proof in this course). If you want to learn more:  Introduction to topological manifolds by Jack Lee.  Introduction to smooth manifolds by Jack Lee. Start of lecture 4 More Examples (1) Octagon P: Cut in half: So P/ ∼looks like: (2) Now projective plane example: RP2 = S2/ ± 1 = (closed upper hemisphere)/(θ ∼−θ). 1.1 Triangulations and Euler Characteristic"
+              "text": "proof in this course). If you want to learn more:  Introduction to topological manifolds by Jack Lee.  Introduction to smooth manifolds by Jack Lee. Start of lecture 4 More Examples (1) Octagon P: Cut in half: So P/ ∼looks like: (2) Now projective plane example: RP2 = S2/ ± 1 = (closed upper hemisphere)/(θ ∼−θ). 1.1 Triangulations and Euler Characteristic"
             }
           ]
         }
@@ -776,6 +815,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-9-triangulations-and-euler-characteristic--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-9-triangulations-and-euler-characteristic",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-9-triangulations-and-euler-characteristic"
+      ],
       "title": "Definition about Triangulations and Euler Characteristic",
       "kind": "Definition",
       "cardType": "statement",
@@ -834,6 +876,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-10-triangulations-and-euler-characteristic--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-10-triangulations-and-euler-characteristic",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-10-triangulations-and-euler-characteristic"
+      ],
       "title": "Definition about Triangulations and Euler Characteristic",
       "kind": "Definition",
       "cardType": "statement",
@@ -892,6 +937,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-1-6-triangulations-and-euler-characteristic--recall",
       "sourceId": "note-surfaces-7-8-lectures-theorem-1-6-triangulations-and-euler-characteristic",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-1-6-triangulations-and-euler-characteristic"
+      ],
       "title": "Theorem about Triangulations and Euler Characteristic",
       "kind": "Theorem",
       "cardType": "statement",
@@ -951,6 +999,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-1-6-triangulations-and-euler-characteristic--proof",
       "sourceId": "note-surfaces-7-8-lectures-theorem-1-6-triangulations-and-euler-characteristic",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-1-6-triangulations-and-euler-characteristic"
+      ],
       "title": "Theorem about Triangulations and Euler Characteristic",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1011,6 +1062,9 @@
     {
       "id": "note-surfaces-7-8-lectures-remark-12-triangulations-and-euler-characteristic--recall",
       "sourceId": "note-surfaces-7-8-lectures-remark-12-triangulations-and-euler-characteristic",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-remark-12-triangulations-and-euler-characteristic"
+      ],
       "title": "Remark about Triangulations and Euler Characteristic",
       "kind": "Remark",
       "cardType": "statement",
@@ -1070,6 +1124,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-13-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-13-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-13-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1128,6 +1185,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-14-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-14-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-14-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1186,6 +1246,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-15-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-15-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-15-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1244,6 +1307,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-16-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-16-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-16-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1302,6 +1368,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-17-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-17-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-17-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1360,6 +1429,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-18-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-18-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-18-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1418,6 +1490,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-19-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-19-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-19-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1476,6 +1551,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-20-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-20-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-20-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1534,6 +1612,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-21-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-21-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-21-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1592,6 +1673,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-22-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-22-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-22-abstract-smooth-surfaces"
+      ],
       "title": "Definition about Abstract Smooth Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1650,6 +1734,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-1-7-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-theorem-1-7-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-1-7-abstract-smooth-surfaces"
+      ],
       "title": "Theorem about Abstract Smooth Surfaces",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1709,6 +1796,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-1-7-abstract-smooth-surfaces--proof",
       "sourceId": "note-surfaces-7-8-lectures-theorem-1-7-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-1-7-abstract-smooth-surfaces"
+      ],
       "title": "Theorem about Abstract Smooth Surfaces",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1769,6 +1859,9 @@
     {
       "id": "note-surfaces-7-8-lectures-remark-24-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-remark-24-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-remark-24-abstract-smooth-surfaces"
+      ],
       "title": "Remark about Abstract Smooth Surfaces",
       "kind": "Remark",
       "cardType": "statement",
@@ -1828,6 +1921,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-25-inverse-function-theorem--recall",
       "sourceId": "note-surfaces-7-8-lectures-theorem-25-inverse-function-theorem",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-25-inverse-function-theorem"
+      ],
       "title": "Inverse function theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1887,6 +1983,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-25-inverse-function-theorem--proof",
       "sourceId": "note-surfaces-7-8-lectures-theorem-25-inverse-function-theorem",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-25-inverse-function-theorem"
+      ],
       "title": "Inverse function theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1947,6 +2046,9 @@
     {
       "id": "note-surfaces-7-8-lectures-remark-26-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-remark-26-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-remark-26-abstract-smooth-surfaces"
+      ],
       "title": "Remark about Abstract Smooth Surfaces",
       "kind": "Remark",
       "cardType": "statement",
@@ -2006,6 +2108,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-27-implicit-function-theorem--recall",
       "sourceId": "note-surfaces-7-8-lectures-theorem-27-implicit-function-theorem",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-27-implicit-function-theorem"
+      ],
       "title": "Implicit function theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2065,6 +2170,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-27-implicit-function-theorem--proof",
       "sourceId": "note-surfaces-7-8-lectures-theorem-27-implicit-function-theorem",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-27-implicit-function-theorem"
+      ],
       "title": "Implicit function theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2125,6 +2233,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-28-abstract-smooth-surfaces--recall",
       "sourceId": "note-surfaces-7-8-lectures-theorem-28-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-28-abstract-smooth-surfaces"
+      ],
       "title": "Theorem about Abstract Smooth Surfaces",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2184,6 +2295,9 @@
     {
       "id": "note-surfaces-7-8-lectures-theorem-28-abstract-smooth-surfaces--proof",
       "sourceId": "note-surfaces-7-8-lectures-theorem-28-abstract-smooth-surfaces",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-theorem-28-abstract-smooth-surfaces"
+      ],
       "title": "Theorem about Abstract Smooth Surfaces",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2244,6 +2358,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-29-orientability--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-29-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-29-orientability"
+      ],
       "title": "Definition about Orientability",
       "kind": "Definition",
       "cardType": "statement",
@@ -2283,6 +2400,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-30-orientability--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-30-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-30-orientability"
+      ],
       "title": "Definition about Orientability",
       "kind": "Definition",
       "cardType": "statement",
@@ -2322,6 +2442,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-8-orientability--recall",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-8-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-8-orientability"
+      ],
       "title": "Lemma about Orientability",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2362,6 +2485,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-8-orientability--proof",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-8-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-8-orientability"
+      ],
       "title": "Lemma about Orientability",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2403,6 +2529,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-32-orientability--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-32-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-32-orientability"
+      ],
       "title": "Definition about Orientability",
       "kind": "Definition",
       "cardType": "statement",
@@ -2442,6 +2571,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-9-orientability--recall",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-9-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-9-orientability"
+      ],
       "title": "Lemma about Orientability",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2482,6 +2614,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-9-orientability--proof",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-9-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-9-orientability"
+      ],
       "title": "Lemma about Orientability",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2523,6 +2658,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-34-orientability--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-34-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-34-orientability"
+      ],
       "title": "Definition about Orientability",
       "kind": "Definition",
       "cardType": "statement",
@@ -2562,6 +2700,9 @@
     {
       "id": "note-surfaces-7-8-lectures-definition-35-orientability--recall",
       "sourceId": "note-surfaces-7-8-lectures-definition-35-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-definition-35-orientability"
+      ],
       "title": "Definition about Orientability",
       "kind": "Definition",
       "cardType": "statement",
@@ -2601,6 +2742,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-10-orientability--recall",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-10-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-10-orientability"
+      ],
       "title": "Lemma about Orientability",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2641,6 +2785,9 @@
     {
       "id": "note-surfaces-7-8-lectures-lemma-1-10-orientability--proof",
       "sourceId": "note-surfaces-7-8-lectures-lemma-1-10-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-lemma-1-10-orientability"
+      ],
       "title": "Lemma about Orientability",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2682,6 +2829,9 @@
     {
       "id": "note-surfaces-7-8-lectures-remark-37-orientability--recall",
       "sourceId": "note-surfaces-7-8-lectures-remark-37-orientability",
+      "sourceIds": [
+        "note-surfaces-7-8-lectures-remark-37-orientability"
+      ],
       "title": "Remark about Orientability",
       "kind": "Remark",
       "cardType": "statement",
@@ -2741,6 +2891,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-1-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-lemma-2-1-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-1-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2802,6 +2955,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-1-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-lemma-2-1-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-1-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2864,6 +3020,9 @@
     {
       "id": "note-surfaces-in-3-space-definition-39-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-definition-39-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-definition-39-surfaces-in-3-space"
+      ],
       "title": "Definition about Surfaces in 3-space",
       "kind": "Definition",
       "cardType": "statement",
@@ -2924,6 +3083,9 @@
     {
       "id": "note-surfaces-in-3-space-remark-40-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-remark-40-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-remark-40-surfaces-in-3-space"
+      ],
       "title": "Remark about Surfaces in 3-space",
       "kind": "Remark",
       "cardType": "statement",
@@ -2985,6 +3147,9 @@
     {
       "id": "note-surfaces-in-3-space-definition-41-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-definition-41-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-definition-41-surfaces-in-3-space"
+      ],
       "title": "Definition about Surfaces in 3-space",
       "kind": "Definition",
       "cardType": "statement",
@@ -3045,6 +3210,9 @@
     {
       "id": "note-surfaces-in-3-space-definition-43-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-definition-43-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-definition-43-surfaces-in-3-space"
+      ],
       "title": "Definition about Surfaces in 3-space",
       "kind": "Definition",
       "cardType": "statement",
@@ -3105,6 +3273,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-2-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-lemma-2-2-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-2-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3166,6 +3337,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-2-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-lemma-2-2-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-2-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3228,6 +3402,9 @@
     {
       "id": "note-surfaces-in-3-space-remark-46-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-remark-46-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-remark-46-surfaces-in-3-space"
+      ],
       "title": "Remark about Surfaces in 3-space",
       "kind": "Remark",
       "cardType": "statement",
@@ -3289,6 +3466,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-3-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-lemma-2-3-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-3-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3350,6 +3530,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-3-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-lemma-2-3-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-3-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3412,6 +3595,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-4-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-lemma-2-4-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-4-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3473,6 +3659,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-4-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-lemma-2-4-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-4-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3535,6 +3724,9 @@
     {
       "id": "note-surfaces-in-3-space-definition-49-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-definition-49-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-definition-49-surfaces-in-3-space"
+      ],
       "title": "Definition about Surfaces in 3-space",
       "kind": "Definition",
       "cardType": "statement",
@@ -3595,6 +3787,9 @@
     {
       "id": "note-surfaces-in-3-space-definition-52-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-definition-52-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-definition-52-surfaces-in-3-space"
+      ],
       "title": "Definition about Surfaces in 3-space",
       "kind": "Definition",
       "cardType": "statement",
@@ -3655,6 +3850,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-5-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-lemma-2-5-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-5-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3716,6 +3914,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-5-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-lemma-2-5-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-5-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3778,6 +3979,9 @@
     {
       "id": "note-surfaces-in-3-space-remark-54-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-remark-54-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-remark-54-surfaces-in-3-space"
+      ],
       "title": "Remark about Surfaces in 3-space",
       "kind": "Remark",
       "cardType": "statement",
@@ -3839,6 +4043,9 @@
     {
       "id": "note-surfaces-in-3-space-definition-56-the-gauss-map--recall",
       "sourceId": "note-surfaces-in-3-space-definition-56-the-gauss-map",
+      "sourceIds": [
+        "note-surfaces-in-3-space-definition-56-the-gauss-map"
+      ],
       "title": "The gauss map",
       "kind": "Definition",
       "cardType": "statement",
@@ -3899,6 +4106,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-6-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-lemma-2-6-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-6-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3960,6 +4170,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-6-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-lemma-2-6-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-6-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4022,6 +4235,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-7-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-lemma-2-7-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-7-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4083,6 +4299,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-7-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-lemma-2-7-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-7-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4145,6 +4364,9 @@
     {
       "id": "note-surfaces-in-3-space-definition-59-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-definition-59-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-definition-59-surfaces-in-3-space"
+      ],
       "title": "Definition about Surfaces in 3-space",
       "kind": "Definition",
       "cardType": "statement",
@@ -4205,6 +4427,9 @@
     {
       "id": "note-surfaces-in-3-space-remark-60-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-remark-60-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-remark-60-surfaces-in-3-space"
+      ],
       "title": "Remark about Surfaces in 3-space",
       "kind": "Remark",
       "cardType": "statement",
@@ -4266,6 +4491,9 @@
     {
       "id": "note-surfaces-in-3-space-definition-62-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-definition-62-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-definition-62-surfaces-in-3-space"
+      ],
       "title": "Definition about Surfaces in 3-space",
       "kind": "Definition",
       "cardType": "statement",
@@ -4326,6 +4554,9 @@
     {
       "id": "note-surfaces-in-3-space-definition-64-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-definition-64-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-definition-64-surfaces-in-3-space"
+      ],
       "title": "Definition about Surfaces in 3-space",
       "kind": "Definition",
       "cardType": "statement",
@@ -4386,6 +4617,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-8-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-lemma-2-8-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-8-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4447,6 +4681,9 @@
     {
       "id": "note-surfaces-in-3-space-lemma-2-8-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-lemma-2-8-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-lemma-2-8-surfaces-in-3-space"
+      ],
       "title": "Lemma about Surfaces in 3-space",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4509,6 +4746,9 @@
     {
       "id": "note-surfaces-in-3-space-remark-66-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-remark-66-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-remark-66-surfaces-in-3-space"
+      ],
       "title": "Remark about Surfaces in 3-space",
       "kind": "Remark",
       "cardType": "statement",
@@ -4570,6 +4810,9 @@
     {
       "id": "note-surfaces-in-3-space-proposition-2-9-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-proposition-2-9-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-proposition-2-9-surfaces-in-3-space"
+      ],
       "title": "Proposition about Surfaces in 3-space",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4631,6 +4874,9 @@
     {
       "id": "note-surfaces-in-3-space-proposition-2-9-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-proposition-2-9-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-proposition-2-9-surfaces-in-3-space"
+      ],
       "title": "Proposition about Surfaces in 3-space",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4693,6 +4939,9 @@
     {
       "id": "note-surfaces-in-3-space-theorem-2-10-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-theorem-2-10-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-theorem-2-10-surfaces-in-3-space"
+      ],
       "title": "Theorem about Surfaces in 3-space",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4754,6 +5003,9 @@
     {
       "id": "note-surfaces-in-3-space-theorem-2-10-surfaces-in-3-space--proof",
       "sourceId": "note-surfaces-in-3-space-theorem-2-10-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-theorem-2-10-surfaces-in-3-space"
+      ],
       "title": "Theorem about Surfaces in 3-space",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4816,6 +5068,9 @@
     {
       "id": "note-surfaces-in-3-space-theorem-69-theorema-egregium--recall",
       "sourceId": "note-surfaces-in-3-space-theorem-69-theorema-egregium",
+      "sourceIds": [
+        "note-surfaces-in-3-space-theorem-69-theorema-egregium"
+      ],
       "title": "Theorema Egregium",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4877,6 +5132,9 @@
     {
       "id": "note-surfaces-in-3-space-theorem-69-theorema-egregium--proof",
       "sourceId": "note-surfaces-in-3-space-theorem-69-theorema-egregium",
+      "sourceIds": [
+        "note-surfaces-in-3-space-theorem-69-theorema-egregium"
+      ],
       "title": "Theorema Egregium",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4939,6 +5197,9 @@
     {
       "id": "note-surfaces-in-3-space-theorem-70-gauss-bonnet-theorem--recall",
       "sourceId": "note-surfaces-in-3-space-theorem-70-gauss-bonnet-theorem",
+      "sourceIds": [
+        "note-surfaces-in-3-space-theorem-70-gauss-bonnet-theorem"
+      ],
       "title": "Gauss-Bonnet Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5000,6 +5261,9 @@
     {
       "id": "note-surfaces-in-3-space-theorem-70-gauss-bonnet-theorem--proof",
       "sourceId": "note-surfaces-in-3-space-theorem-70-gauss-bonnet-theorem",
+      "sourceIds": [
+        "note-surfaces-in-3-space-theorem-70-gauss-bonnet-theorem"
+      ],
       "title": "Gauss-Bonnet Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5012,7 +5276,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If Σ is a compact smooth surface in R3, then Z Σ κdAΣ = 2πχ(Σ) This is an amazing result because the left side of this equation is a quantity involving a lot of complicated geometric notions, but the right hand side is purely a topological property! The proofs of these theorems will be in Part II Differential Geometry. 3 Geodesics Recall, if γ : [a, b] →R3 is smooth then length(γ) = L(γ) = Z b a |γ′(0)|dt"
+              "text": "proofs of these theorems will be in Part II Differential Geometry. 3 Geodesics Recall, if γ : [a, b] →R3 is smooth then length(γ) = L(γ) = Z b a |γ′(0)|dt"
             }
           ]
         }
@@ -5062,6 +5326,9 @@
     {
       "id": "note-geodesics-definition-71-geodesics--recall",
       "sourceId": "note-geodesics-definition-71-geodesics",
+      "sourceIds": [
+        "note-geodesics-definition-71-geodesics"
+      ],
       "title": "Definition about Geodesics",
       "kind": "Definition",
       "cardType": "statement",
@@ -5122,6 +5389,9 @@
     {
       "id": "note-geodesics-definition-72-geodesics--recall",
       "sourceId": "note-geodesics-definition-72-geodesics",
+      "sourceIds": [
+        "note-geodesics-definition-72-geodesics"
+      ],
       "title": "Definition about Geodesics",
       "kind": "Definition",
       "cardType": "statement",
@@ -5182,6 +5452,9 @@
     {
       "id": "note-geodesics-definition-73-geodesics--recall",
       "sourceId": "note-geodesics-definition-73-geodesics",
+      "sourceIds": [
+        "note-geodesics-definition-73-geodesics"
+      ],
       "title": "Definition about Geodesics",
       "kind": "Definition",
       "cardType": "statement",
@@ -5242,6 +5515,9 @@
     {
       "id": "note-geodesics-proposition-3-1-geodesics--recall",
       "sourceId": "note-geodesics-proposition-3-1-geodesics",
+      "sourceIds": [
+        "note-geodesics-proposition-3-1-geodesics"
+      ],
       "title": "Proposition about Geodesics",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5303,6 +5579,9 @@
     {
       "id": "note-geodesics-proposition-3-1-geodesics--proof",
       "sourceId": "note-geodesics-proposition-3-1-geodesics",
+      "sourceIds": [
+        "note-geodesics-proposition-3-1-geodesics"
+      ],
       "title": "Proposition about Geodesics",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5365,6 +5644,9 @@
     {
       "id": "note-geodesics-corollary-3-2-geodesics--recall",
       "sourceId": "note-geodesics-corollary-3-2-geodesics",
+      "sourceIds": [
+        "note-geodesics-corollary-3-2-geodesics"
+      ],
       "title": "Corollary about Geodesics",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5426,6 +5708,9 @@
     {
       "id": "note-geodesics-corollary-3-2-geodesics--proof",
       "sourceId": "note-geodesics-corollary-3-2-geodesics",
+      "sourceIds": [
+        "note-geodesics-corollary-3-2-geodesics"
+      ],
       "title": "Corollary about Geodesics",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5488,6 +5773,9 @@
     {
       "id": "note-geodesics-corollary-3-3-geodesics--recall",
       "sourceId": "note-geodesics-corollary-3-3-geodesics",
+      "sourceIds": [
+        "note-geodesics-corollary-3-3-geodesics"
+      ],
       "title": "Corollary about Geodesics",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5549,6 +5837,9 @@
     {
       "id": "note-geodesics-corollary-3-3-geodesics--proof",
       "sourceId": "note-geodesics-corollary-3-3-geodesics",
+      "sourceIds": [
+        "note-geodesics-corollary-3-3-geodesics"
+      ],
       "title": "Corollary about Geodesics",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5611,6 +5902,9 @@
     {
       "id": "note-geodesics-corollary-3-4-geodesics--recall",
       "sourceId": "note-geodesics-corollary-3-4-geodesics",
+      "sourceIds": [
+        "note-geodesics-corollary-3-4-geodesics"
+      ],
       "title": "Corollary about Geodesics",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5672,6 +5966,9 @@
     {
       "id": "note-geodesics-corollary-3-4-geodesics--proof",
       "sourceId": "note-geodesics-corollary-3-4-geodesics",
+      "sourceIds": [
+        "note-geodesics-corollary-3-4-geodesics"
+      ],
       "title": "Corollary about Geodesics",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5734,6 +6031,9 @@
     {
       "id": "note-geodesics-lemma-3-5-geodesics--recall",
       "sourceId": "note-geodesics-lemma-3-5-geodesics",
+      "sourceIds": [
+        "note-geodesics-lemma-3-5-geodesics"
+      ],
       "title": "Lemma about Geodesics",
       "kind": "Lemma",
       "cardType": "statement",
@@ -5795,6 +6095,9 @@
     {
       "id": "note-geodesics-lemma-3-5-geodesics--proof",
       "sourceId": "note-geodesics-lemma-3-5-geodesics",
+      "sourceIds": [
+        "note-geodesics-lemma-3-5-geodesics"
+      ],
       "title": "Lemma about Geodesics",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5857,6 +6160,9 @@
     {
       "id": "note-geodesics-proposition-3-6-geodesics--recall",
       "sourceId": "note-geodesics-proposition-3-6-geodesics",
+      "sourceIds": [
+        "note-geodesics-proposition-3-6-geodesics"
+      ],
       "title": "Proposition about Geodesics",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5918,6 +6224,9 @@
     {
       "id": "note-geodesics-proposition-3-6-geodesics--proof",
       "sourceId": "note-geodesics-proposition-3-6-geodesics",
+      "sourceIds": [
+        "note-geodesics-proposition-3-6-geodesics"
+      ],
       "title": "Proposition about Geodesics",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5980,6 +6289,9 @@
     {
       "id": "note-geodesics-proposition-3-7-geodesics--recall",
       "sourceId": "note-geodesics-proposition-3-7-geodesics",
+      "sourceIds": [
+        "note-geodesics-proposition-3-7-geodesics"
+      ],
       "title": "Proposition about Geodesics",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6041,6 +6353,9 @@
     {
       "id": "note-geodesics-proposition-3-7-geodesics--proof",
       "sourceId": "note-geodesics-proposition-3-7-geodesics",
+      "sourceIds": [
+        "note-geodesics-proposition-3-7-geodesics"
+      ],
       "title": "Proposition about Geodesics",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6103,6 +6418,9 @@
     {
       "id": "note-geodesics-remark-83-geodesics--recall",
       "sourceId": "note-geodesics-remark-83-geodesics",
+      "sourceIds": [
+        "note-geodesics-remark-83-geodesics"
+      ],
       "title": "Remark about Geodesics",
       "kind": "Remark",
       "cardType": "statement",
@@ -6164,6 +6482,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-84-riemannian-metric--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-84-riemannian-metric",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-84-riemannian-metric"
+      ],
       "title": "Riemannian metric",
       "kind": "Definition",
       "cardType": "statement",
@@ -6224,6 +6545,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-85-hyperbolic-surfaces--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-85-hyperbolic-surfaces",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-85-hyperbolic-surfaces"
+      ],
       "title": "Definition about Hyperbolic Surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -6284,6 +6608,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-86-riemannian-metric-on-a-surface--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-86-riemannian-metric-on-a-surface",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-86-riemannian-metric-on-a-surface"
+      ],
       "title": "Riemannian metric on a surface",
       "kind": "Definition",
       "cardType": "statement",
@@ -6344,6 +6671,9 @@
     {
       "id": "note-hyperbolic-surfaces-exercise-87-hyperbolic-surfaces--recall",
       "sourceId": "note-hyperbolic-surfaces-exercise-87-hyperbolic-surfaces",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-exercise-87-hyperbolic-surfaces"
+      ],
       "title": "Exercise about Hyperbolic Surfaces",
       "kind": "Exercise",
       "cardType": "statement",
@@ -6405,6 +6735,9 @@
     {
       "id": "note-hyperbolic-surfaces-exercise-88-hyperbolic-surfaces--recall",
       "sourceId": "note-hyperbolic-surfaces-exercise-88-hyperbolic-surfaces",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-exercise-88-hyperbolic-surfaces"
+      ],
       "title": "Exercise about Hyperbolic Surfaces",
       "kind": "Exercise",
       "cardType": "statement",
@@ -6466,6 +6799,9 @@
     {
       "id": "note-hyperbolic-surfaces-proposition-4-1-hyperbolic-surfaces--recall",
       "sourceId": "note-hyperbolic-surfaces-proposition-4-1-hyperbolic-surfaces",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-proposition-4-1-hyperbolic-surfaces"
+      ],
       "title": "Proposition about Hyperbolic Surfaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6527,6 +6863,9 @@
     {
       "id": "note-hyperbolic-surfaces-proposition-4-1-hyperbolic-surfaces--proof",
       "sourceId": "note-hyperbolic-surfaces-proposition-4-1-hyperbolic-surfaces",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-proposition-4-1-hyperbolic-surfaces"
+      ],
       "title": "Proposition about Hyperbolic Surfaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6539,7 +6878,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Given a Riemannian metric g on a connected open set V ⊂R2, define the length metric dg(p, q) = inf γ L(γ) where γ varies over all piece-wise smooth paths in V from p to q and L(γ) is com- puted using g. Then dg is a metric in V (in the sence of metric spaces!) Remarks / Examples (1) Given p, q ∈V , there is always a piece-wise smooth path connecting p to q. (2) dg(p, q) ≥0. Also dg(p, q) = dg(q, p) and dg(p, r) ≤dg(p, q) + dg(q, r) The only non-trivial claim is that dg(p, q) = 0 implies p = q (proof next lecture). (3) All this works on any abstract smooth connected surface (Σ, g) equipped with a Riemmanian metric g. Start of lecture 19"
+              "text": "proof next lecture). (3) All this works on any abstract smooth connected surface (Σ, g) equipped with a Riemmanian metric g. Start of lecture 19"
             }
           ]
         }
@@ -6589,6 +6928,9 @@
     {
       "id": "note-hyperbolic-surfaces-proposition-4-2-hyperbolic-surfaces--recall",
       "sourceId": "note-hyperbolic-surfaces-proposition-4-2-hyperbolic-surfaces",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-proposition-4-2-hyperbolic-surfaces"
+      ],
       "title": "Proposition about Hyperbolic Surfaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6650,6 +6992,9 @@
     {
       "id": "note-hyperbolic-surfaces-proposition-4-2-hyperbolic-surfaces--proof",
       "sourceId": "note-hyperbolic-surfaces-proposition-4-2-hyperbolic-surfaces",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-proposition-4-2-hyperbolic-surfaces"
+      ],
       "title": "Proposition about Hyperbolic Surfaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6712,6 +7057,9 @@
     {
       "id": "note-hyperbolic-surfaces-remark-91-hyperbolic-surfaces--recall",
       "sourceId": "note-hyperbolic-surfaces-remark-91-hyperbolic-surfaces",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-remark-91-hyperbolic-surfaces"
+      ],
       "title": "Remark about Hyperbolic Surfaces",
       "kind": "Remark",
       "cardType": "statement",
@@ -6773,6 +7121,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-92-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-92-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-92-hyperbolic-geometry"
+      ],
       "title": "Definition about Hyperbolic Geometry",
       "kind": "Definition",
       "cardType": "statement",
@@ -6833,6 +7184,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-3-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-3-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-3-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6894,6 +7248,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-3-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-3-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-3-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6956,6 +7313,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-4-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-4-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-4-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7017,6 +7377,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-4-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-4-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-4-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7079,6 +7442,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-5-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-5-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-5-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7140,6 +7506,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-5-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-5-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-5-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7202,6 +7571,9 @@
     {
       "id": "note-hyperbolic-surfaces-corollary-4-6-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-corollary-4-6-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-corollary-4-6-hyperbolic-geometry"
+      ],
       "title": "Corollary about Hyperbolic Geometry",
       "kind": "Corollary",
       "cardType": "statement",
@@ -7263,6 +7635,9 @@
     {
       "id": "note-hyperbolic-surfaces-corollary-4-6-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-corollary-4-6-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-corollary-4-6-hyperbolic-geometry"
+      ],
       "title": "Corollary about Hyperbolic Geometry",
       "kind": "Corollary",
       "cardType": "proof",
@@ -7325,6 +7700,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-97-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-97-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-97-hyperbolic-geometry"
+      ],
       "title": "Definition about Hyperbolic Geometry",
       "kind": "Definition",
       "cardType": "statement",
@@ -7385,6 +7763,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-7-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-7-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-7-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7446,6 +7827,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-7-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-7-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-7-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7508,6 +7892,9 @@
     {
       "id": "note-hyperbolic-surfaces-corollary-4-8-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-corollary-4-8-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-corollary-4-8-hyperbolic-geometry"
+      ],
       "title": "Corollary about Hyperbolic Geometry",
       "kind": "Corollary",
       "cardType": "statement",
@@ -7569,6 +7956,9 @@
     {
       "id": "note-hyperbolic-surfaces-corollary-4-8-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-corollary-4-8-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-corollary-4-8-hyperbolic-geometry"
+      ],
       "title": "Corollary about Hyperbolic Geometry",
       "kind": "Corollary",
       "cardType": "proof",
@@ -7631,6 +8021,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-100-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-100-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-100-hyperbolic-geometry"
+      ],
       "title": "Definition about Hyperbolic Geometry",
       "kind": "Definition",
       "cardType": "statement",
@@ -7691,6 +8084,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-9-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-9-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-9-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7752,6 +8148,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-9-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-9-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-9-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7814,6 +8213,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-102-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-102-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-102-hyperbolic-geometry"
+      ],
       "title": "Definition about Hyperbolic Geometry",
       "kind": "Definition",
       "cardType": "statement",
@@ -7874,6 +8276,9 @@
     {
       "id": "note-hyperbolic-surfaces-remark-103-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-remark-103-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-remark-103-hyperbolic-geometry"
+      ],
       "title": "Remark about Hyperbolic Geometry",
       "kind": "Remark",
       "cardType": "statement",
@@ -7935,6 +8340,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-10-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-10-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-10-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7996,6 +8404,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-10-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-10-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-10-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8058,6 +8469,9 @@
     {
       "id": "note-hyperbolic-surfaces-remark-105-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-remark-105-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-remark-105-hyperbolic-geometry"
+      ],
       "title": "Remark about Hyperbolic Geometry",
       "kind": "Remark",
       "cardType": "statement",
@@ -8119,6 +8533,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-106-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-106-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-106-hyperbolic-geometry"
+      ],
       "title": "Definition about Hyperbolic Geometry",
       "kind": "Definition",
       "cardType": "statement",
@@ -8179,6 +8596,9 @@
     {
       "id": "note-hyperbolic-surfaces-exercise-107-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-exercise-107-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-exercise-107-hyperbolic-geometry"
+      ],
       "title": "Exercise about Hyperbolic Geometry",
       "kind": "Exercise",
       "cardType": "statement",
@@ -8240,6 +8660,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-108-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-108-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-108-hyperbolic-geometry"
+      ],
       "title": "Definition about Hyperbolic Geometry",
       "kind": "Definition",
       "cardType": "statement",
@@ -8300,6 +8723,9 @@
     {
       "id": "note-hyperbolic-surfaces-definition-109-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-definition-109-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-definition-109-hyperbolic-geometry"
+      ],
       "title": "Definition about Hyperbolic Geometry",
       "kind": "Definition",
       "cardType": "statement",
@@ -8360,6 +8786,9 @@
     {
       "id": "note-hyperbolic-surfaces-corollary-4-11-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-corollary-4-11-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-corollary-4-11-hyperbolic-geometry"
+      ],
       "title": "Corollary about Hyperbolic Geometry",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8421,6 +8850,9 @@
     {
       "id": "note-hyperbolic-surfaces-corollary-4-11-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-corollary-4-11-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-corollary-4-11-hyperbolic-geometry"
+      ],
       "title": "Corollary about Hyperbolic Geometry",
       "kind": "Corollary",
       "cardType": "proof",
@@ -8483,6 +8915,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-12-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-12-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-12-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8544,6 +8979,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-12-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-12-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-12-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8606,6 +9044,9 @@
     {
       "id": "note-hyperbolic-surfaces-theorem-4-13-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-theorem-4-13-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-theorem-4-13-hyperbolic-geometry"
+      ],
       "title": "Theorem about Hyperbolic Geometry",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8667,6 +9108,9 @@
     {
       "id": "note-hyperbolic-surfaces-theorem-4-13-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-theorem-4-13-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-theorem-4-13-hyperbolic-geometry"
+      ],
       "title": "Theorem about Hyperbolic Geometry",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8679,7 +9123,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For each g ≥2, there exists an abstract Riemannian metric on the compact orientable surface of genus g with curvature κ ≡−1 (locally isometric to H). Recall g is the number of holes, χ = 2 −2g. g = 0, round sphere, κ = 1. g = 1, torus, R2/Z2 curvature κ ≡0. Sketch proof. This will be an outline of the key points. Recall that: Analogously, a 4g-gon with side labels a1b1a−1 1 b−1 1 a2b2a−1 2 b−1 . . . agbga−1 g b−1 g would give (after gluing) an orientable surface Σg of genus g."
+              "text": "proof. This will be an outline of the key points. Recall that: Analogously, a 4g-gon with side labels a1b1a−1 1 b−1 1 a2b2a−1 2 b−1 . . . agbga−1 g b−1 g would give (after gluing) an orientable surface Σg of genus g."
             }
           ]
         }
@@ -8729,6 +9173,9 @@
     {
       "id": "note-hyperbolic-surfaces-observation-113-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-observation-113-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-observation-113-hyperbolic-geometry"
+      ],
       "title": "Observation about Hyperbolic Geometry",
       "kind": "Observation",
       "cardType": "statement",
@@ -8790,6 +9237,9 @@
     {
       "id": "note-hyperbolic-surfaces-remark-114-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-remark-114-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-remark-114-hyperbolic-geometry"
+      ],
       "title": "Remark about Hyperbolic Geometry",
       "kind": "Remark",
       "cardType": "statement",
@@ -8851,6 +9301,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-14-hyperbolic-geometry--recall",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-14-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-14-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8912,6 +9365,9 @@
     {
       "id": "note-hyperbolic-surfaces-lemma-4-14-hyperbolic-geometry--proof",
       "sourceId": "note-hyperbolic-surfaces-lemma-4-14-hyperbolic-geometry",
+      "sourceIds": [
+        "note-hyperbolic-surfaces-lemma-4-14-hyperbolic-geometry"
+      ],
       "title": "Lemma about Hyperbolic Geometry",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8974,6 +9430,9 @@
     {
       "id": "note-further-topics-theorem-5-1-local-gauss-bonnet--recall",
       "sourceId": "note-further-topics-theorem-5-1-local-gauss-bonnet",
+      "sourceIds": [
+        "note-further-topics-theorem-5-1-local-gauss-bonnet"
+      ],
       "title": "Local Gauss-Bonnet",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9035,6 +9494,9 @@
     {
       "id": "note-further-topics-theorem-5-1-local-gauss-bonnet--proof",
       "sourceId": "note-further-topics-theorem-5-1-local-gauss-bonnet",
+      "sourceIds": [
+        "note-further-topics-theorem-5-1-local-gauss-bonnet"
+      ],
       "title": "Local Gauss-Bonnet",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9097,6 +9559,9 @@
     {
       "id": "note-further-topics-theorem-5-2-global-gauss-bonnet--recall",
       "sourceId": "note-further-topics-theorem-5-2-global-gauss-bonnet",
+      "sourceIds": [
+        "note-further-topics-theorem-5-2-global-gauss-bonnet"
+      ],
       "title": "Global Gauss-Bonnet",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9158,6 +9623,9 @@
     {
       "id": "note-further-topics-theorem-5-2-global-gauss-bonnet--proof",
       "sourceId": "note-further-topics-theorem-5-2-global-gauss-bonnet",
+      "sourceIds": [
+        "note-further-topics-theorem-5-2-global-gauss-bonnet"
+      ],
       "title": "Global Gauss-Bonnet",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9220,6 +9688,9 @@
     {
       "id": "note-further-topics-remark-118-further-topics--recall",
       "sourceId": "note-further-topics-remark-118-further-topics",
+      "sourceIds": [
+        "note-further-topics-remark-118-further-topics"
+      ],
       "title": "Remark about Further Topics",
       "kind": "Remark",
       "cardType": "statement",
@@ -9281,6 +9752,9 @@
     {
       "id": "note-further-topics-observation-119-further-topics--recall",
       "sourceId": "note-further-topics-observation-119-further-topics",
+      "sourceIds": [
+        "note-further-topics-observation-119-further-topics"
+      ],
       "title": "Observation about Further Topics",
       "kind": "Observation",
       "cardType": "statement",
@@ -9342,6 +9816,9 @@
     {
       "id": "note-further-topics-theorem-5-3-further-topics--recall",
       "sourceId": "note-further-topics-theorem-5-3-further-topics",
+      "sourceIds": [
+        "note-further-topics-theorem-5-3-further-topics"
+      ],
       "title": "Theorem about Further Topics",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9403,6 +9880,9 @@
     {
       "id": "note-further-topics-theorem-5-3-further-topics--proof",
       "sourceId": "note-further-topics-theorem-5-3-further-topics",
+      "sourceIds": [
+        "note-further-topics-theorem-5-3-further-topics"
+      ],
       "title": "Theorem about Further Topics",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9465,6 +9945,9 @@
     {
       "id": "note-surfaces-in-3-space-example-42-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-example-42-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-example-42-surfaces-in-3-space"
+      ],
       "title": "Example about Surfaces in 3-space",
       "kind": "Example",
       "cardType": "statement",
@@ -9526,6 +10009,9 @@
     {
       "id": "note-surfaces-in-3-space-example-45-cone--recall",
       "sourceId": "note-surfaces-in-3-space-example-45-cone",
+      "sourceIds": [
+        "note-surfaces-in-3-space-example-45-cone"
+      ],
       "title": "Cone",
       "kind": "Example",
       "cardType": "statement",
@@ -9587,6 +10073,9 @@
     {
       "id": "note-surfaces-in-3-space-example-50-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-example-50-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-example-50-surfaces-in-3-space"
+      ],
       "title": "Example about Surfaces in 3-space",
       "kind": "Example",
       "cardType": "statement",
@@ -9648,6 +10137,9 @@
     {
       "id": "note-surfaces-in-3-space-example-51-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-example-51-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-example-51-surfaces-in-3-space"
+      ],
       "title": "Example about Surfaces in 3-space",
       "kind": "Example",
       "cardType": "statement",
@@ -9709,6 +10201,9 @@
     {
       "id": "note-surfaces-in-3-space-example-55-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-example-55-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-example-55-surfaces-in-3-space"
+      ],
       "title": "Example about Surfaces in 3-space",
       "kind": "Example",
       "cardType": "statement",
@@ -9770,6 +10265,9 @@
     {
       "id": "note-surfaces-in-3-space-example-61-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-example-61-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-example-61-surfaces-in-3-space"
+      ],
       "title": "Example about Surfaces in 3-space",
       "kind": "Example",
       "cardType": "statement",
@@ -9831,6 +10329,9 @@
     {
       "id": "note-surfaces-in-3-space-example-63-surfaces-in-3-space--recall",
       "sourceId": "note-surfaces-in-3-space-example-63-surfaces-in-3-space",
+      "sourceIds": [
+        "note-surfaces-in-3-space-example-63-surfaces-in-3-space"
+      ],
       "title": "Example about Surfaces in 3-space",
       "kind": "Example",
       "cardType": "statement",
@@ -9892,6 +10393,9 @@
     {
       "id": "note-geodesics-example-77-completely-integrable--recall",
       "sourceId": "note-geodesics-example-77-completely-integrable",
+      "sourceIds": [
+        "note-geodesics-example-77-completely-integrable"
+      ],
       "title": "“completely integrable”",
       "kind": "Example",
       "cardType": "statement",
@@ -9953,6 +10457,9 @@
     {
       "id": "note-geodesics-example-78-geodesics--recall",
       "sourceId": "note-geodesics-example-78-geodesics",
+      "sourceIds": [
+        "note-geodesics-example-78-geodesics"
+      ],
       "title": "Example about Geodesics",
       "kind": "Example",
       "cardType": "statement",
@@ -10014,6 +10521,9 @@
     {
       "id": "section-further-topics-further-topics-9--recall",
       "sourceId": "section-further-topics-further-topics-9",
+      "sourceIds": [
+        "section-further-topics-further-topics-9"
+      ],
       "title": "Further Topics",
       "kind": "Example",
       "cardType": "statement",

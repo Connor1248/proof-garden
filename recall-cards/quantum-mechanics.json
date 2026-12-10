@@ -6,6 +6,9 @@
     {
       "id": "proposition-1-1--recall",
       "sourceId": "proposition-1-1",
+      "sourceIds": [
+        "proposition-1-1"
+      ],
       "title": "Proposition 1.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -18,7 +21,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If the angular momentum L is quantised, then so are the radius r, velocity v, and energy E."
+              "text": "If the angular momentum L is quantised, then so are the radius r, velocity v, and\n  energy E."
             }
           ]
         }
@@ -65,6 +68,9 @@
     {
       "id": "proposition-1-1--proof",
       "sourceId": "proposition-1-1",
+      "sourceIds": [
+        "proposition-1-1"
+      ],
       "title": "Proposition 1.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -381,6 +387,9 @@
     {
       "id": "definition-2-1--recall",
       "sourceId": "definition-2-1",
+      "sourceIds": [
+        "definition-2-1"
+      ],
       "title": "Square Integrable",
       "kind": "Definition",
       "cardType": "statement",
@@ -465,6 +474,9 @@
     {
       "id": "definition-2-2--recall",
       "sourceId": "definition-2-2",
+      "sourceIds": [
+        "definition-2-2"
+      ],
       "title": "State",
       "kind": "Definition",
       "cardType": "statement",
@@ -477,7 +489,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The state of a particle is an infinite dimensional vector ψ which mathematically de- scribes the particle."
+              "text": "The state of a particle is an infinite dimensional vector ψ which mathematically de-\n  scribes the particle."
             }
           ]
         }
@@ -506,6 +518,9 @@
     {
       "id": "definition-2-3--recall",
       "sourceId": "definition-2-3",
+      "sourceIds": [
+        "definition-2-3"
+      ],
       "title": "Wavefunction",
       "kind": "Definition",
       "cardType": "statement",
@@ -518,142 +533,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The wavefunction of a state ψ is a function which returns the complex coefficient of ψ in the continuous basis x at a given time t:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ψ(x, t) : R_{3} \\to \\mathbb{C} \\forall t \\in \\mathbb{R}",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>:</mo><msub><mi>R</mi><mn>3</mn></msub><mo>→</mo><mi mathvariant=\"double-struck\">C</mi><mi mathvariant=\"normal\">∀</mi><mi>t</mi><mo>∈</mo><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">ψ(x, t) : R_{3} \\to \\mathbb{C} \\forall t \\in \\mathbb{R}</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "We impose that ψ satisfies the mathematical properties dictated by its physical interpreta- tion. This physical interpretation is the first postulate of quantum mechanics and is known as Born’s rule. It tells us that the probability density function ρ(x, t) for a particle described by ψ to be at a point "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in R_{3}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><msub><mi>R</mi><mn>3</mn></msub></mrow><annotation encoding=\"application/x-tex\">x \\in R_{3}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " at some fixed time t satisfies:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ρ(x, t) ∝|ψ(x, t)|2 = ψ(x, t)∗ψ(x, t) (2.1)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>ρ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>∝</mo><mi mathvariant=\"normal\">∣</mi><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mn>2</mn><mo>=</mo><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>∗</mo><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>2.1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">ρ(x, t) ∝|ψ(x, t)|2 = ψ(x, t)∗ψ(x, t) (2.1)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "where ψ∗is the complex conjugate of ψ. So if dV is a volume element centered at the point x, then ρ(x, t) dV is the probability that the particle is in the volume element dV at time t. This leads us to the following properties: i. The particle represented by ψ has to be somewhere in space and so ψ must be integ- rable over R3: ˆ ˆ"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ψ(x, t)ψ(x, t) dV = |ψ(x, t)|2 dV = N(t) < \\in fty\\forall t > 0 (2.2)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi>d</mi><mi>V</mi><mo>=</mo><mi mathvariant=\"normal\">∣</mi><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mn>2</mn><mi>d</mi><mi>V</mi><mo>=</mo><mi>N</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mi mathvariant=\"normal\">∀</mi><mi>t</mi><mo>&gt;</mo><mn>0</mn><mo stretchy=\"false\">(</mo><mn>2.2</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">ψ(x, t)ψ(x, t) dV = |ψ(x, t)|2 dV = N(t) &lt; \\in fty\\forall t &gt; 0 (2.2)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "R3 R3 We also note that N(t) ̸= 0 else the particle would be nowhere. ii. For ρ to be a valid probability density function over R3, its integral over R3 must be 1. Since ρ(x, t) ∝"
-            },
-            {
-              "kind": "math",
-              "latex": "|ψ(x, t)|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|ψ(x, t)|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "2 for each t, ρ = k(t)2"
-            },
-            {
-              "kind": "math",
-              "latex": "|ψ|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>ψ</mi><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|ψ|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "2 for some k(t), thus: ˆ"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ρ(x, t) dV = 1 \\iff k(t) =",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>ρ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi>d</mi><mi>V</mi><mo>=</mo><mn>1</mn><mtext>  </mtext><mo>⟺</mo><mtext>  </mtext><mi>k</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo></mrow><annotation encoding=\"application/x-tex\">ρ(x, t) dV = 1 \\iff k(t) =</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "R3 √︁N(t) We therefore define the normalised wavefunction as: ψ(x, t) = ψ(x, t)"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\sqrt︁ N(t)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msqrt><mtext>︁</mtext></msqrt><mi>N</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\sqrt︁ N(t)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "so that we can write ρ(x, t) = "
-            },
-            {
-              "kind": "math",
-              "latex": "|ψ(x, t)|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|ψ(x, t)|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "2. iii. For normalised wavefunctions ˜︁ψ and ψ, if ˜︁ψ(x, t) = eiαψ(x, t) for a constant α ∈R, or equivalently "
-            },
-            {
-              "kind": "math",
-              "latex": "|˜︁ψ(x, t)|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mtext>˜︁</mtext><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|˜︁ψ(x, t)|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "2 = "
-            },
-            {
-              "kind": "math",
-              "latex": "|ψ(x, t)|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|ψ(x, t)|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "2, then both states share the same probability density. In fact we will see later, that in such cases, all observable/physical quantities repres- ented in ψ will be identical to those in ˜︁ψ. We therefore consider such states to be physically equivalent."
+              "text": "The wavefunction of a state ψ is a function which returns the complex coefficient of ψ\n  in the continuous basis x at a given time t:\n\n                              ψ(x, t) : R3 →C ∀t ∈R\n\n\nWe impose that ψ satisfies the mathematical properties dictated by its physical interpreta-\ntion. This physical interpretation is the first postulate of quantum mechanics and is known\nas Born’s rule. It tells us that the probability density function ρ(x, t) for a particle described\nby ψ to be at a point x ∈R3 at some fixed time t satisfies:\n\n                           ρ(x, t) ∝|ψ(x, t)|2 = ψ(x, t)∗ψ(x, t)                        (2.1)\n\nwhere ψ∗is the complex conjugate of ψ.\n\nSo if dV  is a volume element centered at the point x, then ρ(x, t) dV  is the probability that\nthe particle is in the volume element dV at time t.\n\nThis leads us to the following properties:\n\n    i. The particle represented by ψ has to be somewhere in space and so ψ must be integ-\n      rable over R3:\n              ˆ                  ˆ\n                   ψ(x, t)ψ(x, t) dV =    |ψ(x, t)|2 dV = N(t) < ∞∀t > 0        (2.2)\n                    R3                      R3\n\n    We also note that N(t) ̸= 0 else the particle would be nowhere.\n   ii. For ρ to be a valid probability density function over R3, its integral over R3 must be\n      1. Since ρ(x, t) ∝|ψ(x, t)|2 for each t, ρ = k(t)2|ψ|2 for some k(t), thus:\n                      ˆ\n                                                       1\n                               ρ(x, t) dV = 1 ⇐⇒k(t) =\n                               R3                         √︁N(t)\n\n    We therefore define the normalised wavefunction as:\n\n                                           1\n                                ψ(x, t) =       ψ(x, t)\n                                        √︁ N(t)\n\n      so that we can write ρ(x, t) = |ψ(x, t)|2.\n  iii. For normalised wavefunctions ˜︁ψ and ψ, if ˜︁ψ(x, t) = eiαψ(x, t) for a constant α ∈R,\n      or equivalently  |˜︁ψ(x, t)|2 = |ψ(x, t)|2, then both states share the same probability\n      density.\n\n     In fact we will see later, that in such cases, all observable/physical quantities repres-\n     ented in ψ will be identical to those in  ˜︁ψ. We therefore consider such states to be\n      physically equivalent."
             }
           ]
         }
@@ -701,6 +581,9 @@
     {
       "id": "definition-2-4--recall",
       "sourceId": "definition-2-4",
+      "sourceIds": [
+        "definition-2-4"
+      ],
       "title": "Hilbert Space",
       "kind": "Definition",
       "cardType": "statement",
@@ -713,7 +596,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The set of all square-integrable functions in R3 is called the Hilbert space H or equival- ently L2(R3)."
+              "text": "The set of all square-integrable functions in R3 is called the Hilbert space H or equival-\n  ently L2(R3)."
             }
           ]
         }
@@ -761,6 +644,9 @@
     {
       "id": "proposition-2-1--recall",
       "sourceId": "proposition-2-1",
+      "sourceIds": [
+        "proposition-2-1"
+      ],
       "title": "Superposition principle for wavefunctions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -842,6 +728,9 @@
     {
       "id": "proposition-2-1--proof",
       "sourceId": "proposition-2-1",
+      "sourceIds": [
+        "proposition-2-1"
+      ],
       "title": "Superposition principle for wavefunctions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1098,6 +987,9 @@
     {
       "id": "definition-2-5--recall",
       "sourceId": "definition-2-5",
+      "sourceIds": [
+        "definition-2-5"
+      ],
       "title": "Inner Product on H",
       "kind": "Definition",
       "cardType": "statement",
@@ -1110,7 +1002,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We define the inner product on the Hilbert space H as: ˆ (ψ, ϕ) = ψ(x, t)∗ϕ(x, t) dV R3 for ψ, ϕ ∈H. We need to check that this is well defined for square integrable ψ and ϕ."
+              "text": "We define the inner product on the Hilbert space H as:\n                               ˆ\n                             (ψ, ϕ) =    ψ(x, t)∗ϕ(x, t) dV\n                                          R3\n\n  for ψ, ϕ ∈H.\n\nWe need to check that this is well defined for square integrable ψ and ϕ."
             }
           ]
         }
@@ -1146,6 +1038,9 @@
     {
       "id": "proposition-2-2--recall",
       "sourceId": "proposition-2-2",
+      "sourceIds": [
+        "proposition-2-2"
+      ],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1201,6 +1096,9 @@
     {
       "id": "proposition-2-2--proof",
       "sourceId": "proposition-2-2",
+      "sourceIds": [
+        "proposition-2-2"
+      ],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1342,6 +1240,9 @@
     {
       "id": "definition-2-6--recall",
       "sourceId": "definition-2-6",
+      "sourceIds": [
+        "definition-2-6"
+      ],
       "title": "Norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -1408,6 +1309,9 @@
     {
       "id": "definition-2-7--recall",
       "sourceId": "definition-2-7",
+      "sourceIds": [
+        "definition-2-7"
+      ],
       "title": "Normalised",
       "kind": "Definition",
       "cardType": "statement",
@@ -1468,6 +1372,9 @@
     {
       "id": "definition-2-8--recall",
       "sourceId": "definition-2-8",
+      "sourceIds": [
+        "definition-2-8"
+      ],
       "title": "Orthogonality",
       "kind": "Definition",
       "cardType": "statement",
@@ -1509,6 +1416,9 @@
     {
       "id": "definition-2-9--recall",
       "sourceId": "definition-2-9",
+      "sourceIds": [
+        "definition-2-9"
+      ],
       "title": "Othonormal",
       "kind": "Definition",
       "cardType": "statement",
@@ -1565,6 +1475,9 @@
     {
       "id": "definition-2-10--recall",
       "sourceId": "definition-2-10",
+      "sourceIds": [
+        "definition-2-10"
+      ],
       "title": "Complete",
       "kind": "Definition",
       "cardType": "statement",
@@ -1656,6 +1569,9 @@
     {
       "id": "lemma-2-3--recall",
       "sourceId": "lemma-2-3",
+      "sourceIds": [
+        "lemma-2-3"
+      ],
       "title": "Lemma 2.3",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1738,6 +1654,9 @@
     {
       "id": "lemma-2-3--proof",
       "sourceId": "lemma-2-3",
+      "sourceIds": [
+        "lemma-2-3"
+      ],
       "title": "Lemma 2.3",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1863,6 +1782,9 @@
     {
       "id": "proposition-2-4--recall",
       "sourceId": "proposition-2-4",
+      "sourceIds": [
+        "proposition-2-4"
+      ],
       "title": "Proposition 2.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1944,6 +1866,9 @@
     {
       "id": "proposition-2-4--proof",
       "sourceId": "proposition-2-4",
+      "sourceIds": [
+        "proposition-2-4"
+      ],
       "title": "Proposition 2.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2171,6 +2096,9 @@
     {
       "id": "definition-2-11--recall",
       "sourceId": "definition-2-11",
+      "sourceIds": [
+        "definition-2-11"
+      ],
       "title": "Observable",
       "kind": "Definition",
       "cardType": "statement",
@@ -2183,7 +2111,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that a property of particle is observable if it can be measured. Observables are represented using operators ˆO acting on ψ and their measurements are the expectation value of the operator ⟨ˆO⟩."
+              "text": "We say that a property of particle is observable if it can be measured.\n\nObservables are represented using operators ˆO acting on ψ and their measurements are the\nexpectation value of the operator ⟨ˆO⟩.\n\n\n                                       14"
             }
           ]
         }
@@ -2231,6 +2159,9 @@
     {
       "id": "definition-2-12--recall",
       "sourceId": "definition-2-12",
+      "sourceIds": [
+        "definition-2-12"
+      ],
       "title": "Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -2341,6 +2272,9 @@
     {
       "id": "definition-2-13--recall",
       "sourceId": "definition-2-13",
+      "sourceIds": [
+        "definition-2-13"
+      ],
       "title": "Hermitian conjugate",
       "kind": "Definition",
       "cardType": "statement",
@@ -2353,7 +2287,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The hermitian conjugateof an operator ˆO is the operator ˆO† such that: (ˆO†ψ1, ψ2) = (ψ1, ˆOψ2) for all ψ1, ψ2 ∈H."
+              "text": "The hermitian conjugateof an operator ˆO is the operator ˆO† such that:\n\n                                      (ˆO†ψ1, ψ2) = (ψ1, ˆOψ2)\n\n  for all ψ1, ψ2 ∈H."
             }
           ]
         }
@@ -2401,6 +2335,9 @@
     {
       "id": "proposition-2-5--recall",
       "sourceId": "proposition-2-5",
+      "sourceIds": [
+        "proposition-2-5"
+      ],
       "title": "Properties of hermitian conjugate",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2512,6 +2449,9 @@
     {
       "id": "proposition-2-5--proof",
       "sourceId": "proposition-2-5",
+      "sourceIds": [
+        "proposition-2-5"
+      ],
       "title": "Properties of hermitian conjugate",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2641,6 +2581,9 @@
     {
       "id": "definition-2-14--recall",
       "sourceId": "definition-2-14",
+      "sourceIds": [
+        "definition-2-14"
+      ],
       "title": "Hermitian Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -2653,7 +2596,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that an operator ˆO is hermitian if ˆO† = ˆO, or equivalently: (ˆOψ1, ψ2) = (ψ1, ˆOψ2) for all ψ1, ψ2 ∈H."
+              "text": "We say that an operator ˆO is hermitian if ˆO† = ˆO, or equivalently:\n\n                                      (ˆOψ1, ψ2) = (ψ1, ˆOψ2)\n\n  for all ψ1, ψ2 ∈H."
             }
           ]
         }
@@ -2701,6 +2644,9 @@
     {
       "id": "proposition-2-6--recall",
       "sourceId": "proposition-2-6",
+      "sourceIds": [
+        "proposition-2-6"
+      ],
       "title": "Proposition 2.6",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2833,6 +2779,9 @@
     {
       "id": "proposition-2-6--proof",
       "sourceId": "proposition-2-6",
+      "sourceIds": [
+        "proposition-2-6"
+      ],
       "title": "Proposition 2.6",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2955,6 +2904,9 @@
     {
       "id": "definition-2-15--recall",
       "sourceId": "definition-2-15",
+      "sourceIds": [
+        "definition-2-15"
+      ],
       "title": "Projection Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -3021,6 +2973,9 @@
     {
       "id": "definition-2-16--recall",
       "sourceId": "definition-2-16",
+      "sourceIds": [
+        "definition-2-16"
+      ],
       "title": "Expectation of value",
       "kind": "Definition",
       "cardType": "statement",
@@ -3033,117 +2988,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For a state ψ and observable O corresponding to an operator ˆO, we define the expect- ation value of O on ψ to be: ⟨ˆO⟩ψ = (ψ, ˆOψ) Using this, we see that expectation is linear, that is, for "
-            },
-            {
-              "kind": "math",
-              "latex": "a_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", "
-            },
-            {
-              "kind": "math",
-              "latex": "a_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ∈C and hermitian operators ˆA and ˆB then: ⟨"
-            },
-            {
-              "kind": "math",
-              "latex": "a_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ˆA + "
-            },
-            {
-              "kind": "math",
-              "latex": "a_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ˆB⟩ψ = (ψ, "
-            },
-            {
-              "kind": "math",
-              "latex": "a_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ˆAψ + "
-            },
-            {
-              "kind": "math",
-              "latex": "a_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ˆBψ) = "
-            },
-            {
-              "kind": "math",
-              "latex": "a_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(ψ, ˆAψ) + "
-            },
-            {
-              "kind": "math",
-              "latex": "a_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(ψ, ˆBψ) using linearity of the second argument = "
-            },
-            {
-              "kind": "math",
-              "latex": "a_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "⟨ˆA⟩ψ + "
-            },
-            {
-              "kind": "math",
-              "latex": "a_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">a_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "⟨ˆB⟩ψ Generalisation of Born’s Rule If ϕ is any state that gives a desired outcome of a measurement on a particle described by ψ, then the probability that a measurement on ψ (of not necessarily the same quantity) gives such a desired outcome is: ˆ 2 "
-            },
-            {
-              "kind": "math",
-              "latex": "|(ϕ, ψ)|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mo stretchy=\"false\">(</mo><mi>ϕ</mi><mo separator=\"true\">,</mo><mi>ψ</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|(ϕ, ψ)|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "2 = ϕ∗(x, t)ψ(x, t) dV R3 ⃓⃓⃓⃓ ⃓⃓⃓⃓ This quantity is called the probability amplitude of ϕ to be found in ψ at time t, thus it can be thought to measure the “overlap” of two wavefunctions in a similar way to how the dot product between two vectors measures how much they point in the same direction."
+              "text": "For a state ψ and observable O corresponding to an operator ˆO, we define the expect- ation value of O on ψ to be: ⟨ˆO⟩ψ = (ψ, ˆOψ) Using this, we see that expectation is linear, that is, for a1, a2 ∈C and hermitian operators ˆA and ˆB then: ⟨a1 ˆA + a2 ˆB⟩ψ = (ψ, a1 ˆAψ + a2 ˆBψ) = a1(ψ, ˆAψ) + a2(ψ, ˆBψ) using linearity of the second argument = a1⟨ˆA⟩ψ + a2⟨ˆB⟩ψ Generalisation of Born’s Rule If ϕ is any state that gives a desired outcome of a measurement on a particle described by ψ, then the probability that a measurement on ψ (of not necessarily the same quantity) gives such a desired outcome is: ˆ 2 |(ϕ, ψ)|2 = ϕ∗(x, t)ψ(x, t) dV R3 ⃓⃓⃓⃓ ⃓⃓⃓⃓ This quantity is called the probability amplitude of ϕ to be found in ψ at time t, thus it can be thought to measure the “overlap” of two wavefunctions in a similar way to how the dot product between two vectors measures how much they point in the same direction."
             }
           ]
         }
@@ -3191,6 +3036,9 @@
     {
       "id": "definition-2-17--recall",
       "sourceId": "definition-2-17",
+      "sourceIds": [
+        "definition-2-17"
+      ],
       "title": "Stationary State",
       "kind": "Definition",
       "cardType": "statement",
@@ -3266,6 +3114,9 @@
     {
       "id": "theorem-2-7--recall",
       "sourceId": "theorem-2-7",
+      "sourceIds": [
+        "theorem-2-7"
+      ],
       "title": "Theorem 2.7",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3278,7 +3129,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Every solution to the TDSE can be written as a linear combination of stationary states."
+              "text": "Every solution to the TDSE can be written as a linear combination of stationary\n  states."
             }
           ]
         }
@@ -3327,6 +3178,9 @@
     {
       "id": "theorem-2-7--proof",
       "sourceId": "theorem-2-7",
+      "sourceIds": [
+        "theorem-2-7"
+      ],
       "title": "Theorem 2.7",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3389,6 +3243,9 @@
     {
       "id": "lemma-3-1--recall",
       "sourceId": "lemma-3-1",
+      "sourceIds": [
+        "lemma-3-1"
+      ],
       "title": "Lemma 3.1",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3450,6 +3307,9 @@
     {
       "id": "lemma-3-1--proof",
       "sourceId": "lemma-3-1",
+      "sourceIds": [
+        "lemma-3-1"
+      ],
       "title": "Lemma 3.1",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3542,6 +3402,9 @@
     {
       "id": "proposition-3-2--recall",
       "sourceId": "proposition-3-2",
+      "sourceIds": [
+        "proposition-3-2"
+      ],
       "title": "Proposition 3.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3603,6 +3466,9 @@
     {
       "id": "proposition-3-2--proof",
       "sourceId": "proposition-3-2",
+      "sourceIds": [
+        "proposition-3-2"
+      ],
       "title": "Proposition 3.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3791,6 +3657,9 @@
     {
       "id": "definition-4-1--recall",
       "sourceId": "definition-4-1",
+      "sourceIds": [
+        "definition-4-1"
+      ],
       "title": "Commutator",
       "kind": "Definition",
       "cardType": "statement",
@@ -3803,63 +3672,9 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The commutator of the operators ˆA and ˆB is defined as:"
+              "text": "The commutator of the operators ˆA and ˆB is defined as:\n\n                                                        [ ˆA, ˆB] = ˆAˆB −ˆB ˆA\n\n\n\nThis has the following properties:\n    i.  [ ˆA, ˆB] = −(ˆB ˆA −ˆAˆB) = −[ ˆB, ˆA]\n   ii.  [ ˆA, ˆA] = ˆA2 −ˆA2 = 0\n  iii. For ˆA, ˆB and ˆC\n\n                                            [ ˆA, ˆB ˆC] = ˆAˆB ˆC −ˆB ˆC ˆA\n                    = (ˆAˆB −ˆB ˆA)ˆC + ˆB(ˆAˆC −ˆC ˆA)\n                    = [ ˆA, ˆB]ˆC + ˆB[ ˆA, ˆC]\n\n\n\n                                       37"
             }
           ]
-        },
-        {
-          "kind": "math",
-          "latex": "[ ˆA, ˆB] = ˆAˆB -ˆB ˆA",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>A</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>B</mi><mo stretchy=\"false\">]</mo><mo>=</mo><mtext>ˆ</mtext><mi>A</mi><mtext>ˆ</mtext><mi>B</mi><mo>−</mo><mtext>ˆ</mtext><mi>B</mi><mtext>ˆ</mtext><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">[ ˆA, ˆB] = ˆAˆB -ˆB ˆA</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "This has the following properties:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "[ ˆA, ˆB] = -(ˆB ˆA -ˆAˆB) = -[ ˆB, ˆA]",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>A</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>B</mi><mo stretchy=\"false\">]</mo><mo>=</mo><mo>−</mo><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>B</mi><mtext>ˆ</mtext><mi>A</mi><mo>−</mo><mtext>ˆ</mtext><mi>A</mi><mtext>ˆ</mtext><mi>B</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>−</mo><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>B</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">[ ˆA, ˆB] = -(ˆB ˆA -ˆAˆB) = -[ ˆB, ˆA]</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "[ ˆA, ˆA] = ˆA2 -ˆA2 = 0",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>A</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">]</mo><mo>=</mo><mtext>ˆ</mtext><mi>A</mi><mn>2</mn><mo>−</mo><mtext>ˆ</mtext><mi>A</mi><mn>2</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">[ ˆA, ˆA] = ˆA2 -ˆA2 = 0</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "iii. For ˆA, ˆB and ˆC"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "[ ˆA, ˆB ˆC] = ˆAˆB ˆC -ˆB ˆC ˆA",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>A</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>B</mi><mtext>ˆ</mtext><mi>C</mi><mo stretchy=\"false\">]</mo><mo>=</mo><mtext>ˆ</mtext><mi>A</mi><mtext>ˆ</mtext><mi>B</mi><mtext>ˆ</mtext><mi>C</mi><mo>−</mo><mtext>ˆ</mtext><mi>B</mi><mtext>ˆ</mtext><mi>C</mi><mtext>ˆ</mtext><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">[ ˆA, ˆB ˆC] = ˆAˆB ˆC -ˆB ˆC ˆA</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= (ˆAˆB -ˆB ˆA)ˆC + ˆB(ˆAˆC -ˆC ˆA)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>A</mi><mtext>ˆ</mtext><mi>B</mi><mo>−</mo><mtext>ˆ</mtext><mi>B</mi><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">)</mo><mtext>ˆ</mtext><mi>C</mi><mo>+</mo><mtext>ˆ</mtext><mi>B</mi><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>A</mi><mtext>ˆ</mtext><mi>C</mi><mo>−</mo><mtext>ˆ</mtext><mi>C</mi><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= (ˆAˆB -ˆB ˆA)ˆC + ˆB(ˆAˆC -ˆC ˆA)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= [ ˆA, ˆB]ˆC + ˆB[ ˆA, ˆC]",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>A</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>B</mi><mo stretchy=\"false\">]</mo><mtext>ˆ</mtext><mi>C</mi><mo>+</mo><mtext>ˆ</mtext><mi>B</mi><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>A</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>C</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">= [ ˆA, ˆB]ˆC + ˆB[ ˆA, ˆC]</annotation></semantics></math></span>"
         }
       ],
       "answerFormat": "latex-mixed",
@@ -3905,6 +3720,9 @@
     {
       "id": "definition-4-2--recall",
       "sourceId": "definition-4-2",
+      "sourceIds": [
+        "definition-4-2"
+      ],
       "title": "Simultanously diagonalisable",
       "kind": "Definition",
       "cardType": "statement",
@@ -3973,6 +3791,9 @@
     {
       "id": "theorem-4-1--recall",
       "sourceId": "theorem-4-1",
+      "sourceIds": [
+        "theorem-4-1"
+      ],
       "title": "Theorem 4.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3985,7 +3806,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If ˆA and ˆB are hermitian operators, then they are simultaneously diagonalisable if and only if [ ˆA, ˆB] = 0."
+              "text": "If ˆA and ˆB are hermitian operators, then they are simultaneously diagonalisable if and\n  only if [ ˆA, ˆB] = 0."
             }
           ]
         }
@@ -4034,6 +3855,9 @@
     {
       "id": "theorem-4-1--proof",
       "sourceId": "theorem-4-1",
+      "sourceIds": [
+        "theorem-4-1"
+      ],
       "title": "Theorem 4.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4245,6 +4069,9 @@
     {
       "id": "definition-4-3--recall",
       "sourceId": "definition-4-3",
+      "sourceIds": [
+        "definition-4-3"
+      ],
       "title": "Uncertainty",
       "kind": "Definition",
       "cardType": "statement",
@@ -4257,109 +4084,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The uncertainty in the measurement of an observable A on a state ψ is defined as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\sqrt ∆ψA = (∆ψA)2",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msqrt><mtext>∆</mtext></msqrt><mi>ψ</mi><mi>A</mi><mo>=</mo><mo stretchy=\"false\">(</mo><mtext>∆</mtext><mi>ψ</mi><mi>A</mi><mo stretchy=\"false\">)</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\sqrt ∆ψA = (∆ψA)2</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "where we define:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "(∆ψA)2 = ⟨(ˆA -⟨ˆA⟩ψ ˆI)2⟩ψ",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">(</mo><mtext>∆</mtext><mi>ψ</mi><mi>A</mi><mo stretchy=\"false\">)</mo><mn>2</mn><mo>=</mo><mo stretchy=\"false\">⟨</mo><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>A</mi><mo>−</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mi>ψ</mi><mtext>ˆ</mtext><mi>I</mi><mo stretchy=\"false\">)</mo><mn>2</mn><mo stretchy=\"false\">⟩</mo><mi>ψ</mi></mrow><annotation encoding=\"application/x-tex\">(∆ψA)2 = ⟨(ˆA -⟨ˆA⟩ψ ˆI)2⟩ψ</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "We can equivalently define:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "(∆ψA)2 = ⟨ˆA2⟩ψ -⟨ˆA⟩2ψ",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">(</mo><mtext>∆</mtext><mi>ψ</mi><mi>A</mi><mo stretchy=\"false\">)</mo><mn>2</mn><mo>=</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mn>2</mn><mo stretchy=\"false\">⟩</mo><mi>ψ</mi><mo>−</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mn>2</mn><mi>ψ</mi></mrow><annotation encoding=\"application/x-tex\">(∆ψA)2 = ⟨ˆA2⟩ψ -⟨ˆA⟩2ψ</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "To check this is indeed equivalent:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "⟨(ˆA -⟨ˆA⟩ψ ˆI)2⟩ψ = (ψ, ( ˆA -⟨ˆA⟩ψ ˆI)2ψ)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">⟨</mo><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>A</mi><mo>−</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mi>ψ</mi><mtext>ˆ</mtext><mi>I</mi><mo stretchy=\"false\">)</mo><mn>2</mn><mo stretchy=\"false\">⟩</mo><mi>ψ</mi><mo>=</mo><mo stretchy=\"false\">(</mo><mi>ψ</mi><mo separator=\"true\">,</mo><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>A</mi><mo>−</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mi>ψ</mi><mtext>ˆ</mtext><mi>I</mi><mo stretchy=\"false\">)</mo><mn>2</mn><mi>ψ</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">⟨(ˆA -⟨ˆA⟩ψ ˆI)2⟩ψ = (ψ, ( ˆA -⟨ˆA⟩ψ ˆI)2ψ)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= (ψ, [ ˆA2 -2⟨ˆA⟩ψ ˆA + ⟨ˆA⟩2ψ ˆI]ψ) by linearity in the 2nd argument",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mo stretchy=\"false\">(</mo><mi>ψ</mi><mo separator=\"true\">,</mo><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>A</mi><mn>2</mn><mo>−</mo><mn>2</mn><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mi>ψ</mi><mtext>ˆ</mtext><mi>A</mi><mo>+</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mn>2</mn><mi>ψ</mi><mtext>ˆ</mtext><mi>I</mi><mo stretchy=\"false\">]</mo><mi>ψ</mi><mo stretchy=\"false\">)</mo><mi>b</mi><mi>y</mi><mi>l</mi><mi>i</mi><mi>n</mi><mi>e</mi><mi>a</mi><mi>r</mi><mi>i</mi><mi>t</mi><mi>y</mi><mi>i</mi><mi>n</mi><mi>t</mi><mi>h</mi><mi>e</mi><mn>2</mn><mi>n</mi><mi>d</mi><mi>a</mi><mi>r</mi><mi>g</mi><mi>u</mi><mi>m</mi><mi>e</mi><mi>n</mi><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">= (ψ, [ ˆA2 -2⟨ˆA⟩ψ ˆA + ⟨ˆA⟩2ψ ˆI]ψ) by linearity in the 2nd argument</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= (ψ, ˆA2ψ) -2⟨ˆA⟩ψ(ψ, ˆAψ) + ⟨ˆA⟩2ψ(ψ, ψ)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mo stretchy=\"false\">(</mo><mi>ψ</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>A</mi><mn>2</mn><mi>ψ</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mn>2</mn><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>ψ</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>A</mi><mi>ψ</mi><mo stretchy=\"false\">)</mo><mo>+</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mn>2</mn><mi>ψ</mi><mo stretchy=\"false\">(</mo><mi>ψ</mi><mo separator=\"true\">,</mo><mi>ψ</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= (ψ, ˆA2ψ) -2⟨ˆA⟩ψ(ψ, ˆAψ) + ⟨ˆA⟩2ψ(ψ, ψ)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "= ⟨ˆA2⟩ψ −2⟨ˆA⟩2ψ + ⟨ˆA⟩2ψ as ∥ψ∥2 = 1"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= ⟨ˆA2⟩ψ -⟨ˆA⟩2ψ",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mn>2</mn><mo stretchy=\"false\">⟩</mo><mi>ψ</mi><mo>−</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mn>2</mn><mi>ψ</mi></mrow><annotation encoding=\"application/x-tex\">= ⟨ˆA2⟩ψ -⟨ˆA⟩2ψ</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "Thus we we can also write the uncertainty as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\sqrt ∆ψA = ⟨ˆA2⟩ψ -⟨ˆA⟩2ψ",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msqrt><mtext>∆</mtext></msqrt><mi>ψ</mi><mi>A</mi><mo>=</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mn>2</mn><mo stretchy=\"false\">⟩</mo><mi>ψ</mi><mo>−</mo><mo stretchy=\"false\">⟨</mo><mtext>ˆ</mtext><mi>A</mi><mo stretchy=\"false\">⟩</mo><mn>2</mn><mi>ψ</mi></mrow><annotation encoding=\"application/x-tex\">\\sqrt ∆ψA = ⟨ˆA2⟩ψ -⟨ˆA⟩2ψ</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "We would like to check that ∆ψA is always real."
+              "text": "The uncertainty in the measurement of an observable A on a state ψ is defined as:\n\n                                       √︂                      ∆ψA =  (∆ψA)2\n\n  where we define:\n                         (∆ψA)2 = ⟨(ˆA −⟨ˆA⟩ψ ˆI)2⟩ψ\n\n\nWe can equivalently define:\n                          (∆ψA)2 = ⟨ˆA2⟩ψ −⟨ˆA⟩2ψ\nTo check this is indeed equivalent:\n\n    ⟨(ˆA −⟨ˆA⟩ψ ˆI)2⟩ψ = (ψ, ( ˆA −⟨ˆA⟩ψ ˆI)2ψ)\n            = (ψ, [ ˆA2 −2⟨ˆA⟩ψ ˆA + ⟨ˆA⟩2ψ ˆI]ψ) by linearity in the 2nd argument\n            = (ψ, ˆA2ψ) −2⟨ˆA⟩ψ(ψ, ˆAψ) + ⟨ˆA⟩2ψ(ψ, ψ)\n            = ⟨ˆA2⟩ψ −2⟨ˆA⟩2ψ + ⟨ˆA⟩2ψ as ∥ψ∥2 = 1\n            = ⟨ˆA2⟩ψ −⟨ˆA⟩2ψ\n\nThus we we can also write the uncertainty as:\n\n                                    √︂                    ∆ψA =   ⟨ˆA2⟩ψ −⟨ˆA⟩2ψ\n\nWe would like to check that ∆ψA is always real."
             }
           ]
         }
@@ -4407,6 +4132,9 @@
     {
       "id": "lemma-4-2--recall",
       "sourceId": "lemma-4-2",
+      "sourceIds": [
+        "lemma-4-2"
+      ],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4419,7 +4147,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For an observable A and state ψ: i. (∆ψA)2 ≥0. ii. (∆ψA)2 = 0 if and only if ψ is an eigenstate of A."
+              "text": "For an observable A and state ψ:\n       i. (∆ψA)2 ≥0.\n      ii. (∆ψA)2 = 0 if and only if ψ is an eigenstate of A.\n\n\n\n\n                                       39"
             }
           ]
         }
@@ -4468,6 +4196,9 @@
     {
       "id": "lemma-4-2--proof",
       "sourceId": "lemma-4-2",
+      "sourceIds": [
+        "lemma-4-2"
+      ],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4560,6 +4291,9 @@
     {
       "id": "lemma-4-3--recall",
       "sourceId": "lemma-4-3",
+      "sourceIds": [
+        "lemma-4-3"
+      ],
       "title": "Lemma 4.3",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4631,6 +4365,9 @@
     {
       "id": "lemma-4-3--proof",
       "sourceId": "lemma-4-3",
+      "sourceIds": [
+        "lemma-4-3"
+      ],
       "title": "Lemma 4.3",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4771,6 +4508,9 @@
     {
       "id": "definition-4-4--recall",
       "sourceId": "definition-4-4",
+      "sourceIds": [
+        "definition-4-4"
+      ],
       "title": "Anti-Commutator",
       "kind": "Definition",
       "cardType": "statement",
@@ -4783,7 +4523,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The anti-commutator of the operators ˆA and ˆB is defined as: {ˆA, ˆB} = ˆAˆB + ˆB ˆA"
+              "text": "The anti-commutator of the operators ˆA and ˆB is defined as:\n                               {ˆA, ˆB} = ˆAˆB + ˆB ˆA\n\n\n\n\n                                       40"
             }
           ]
         }
@@ -4831,6 +4571,9 @@
     {
       "id": "lemma-4-4--recall",
       "sourceId": "lemma-4-4",
+      "sourceIds": [
+        "lemma-4-4"
+      ],
       "title": "Hermitian conjugates of commutators",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4907,6 +4650,9 @@
     {
       "id": "lemma-4-4--proof",
       "sourceId": "lemma-4-4",
+      "sourceIds": [
+        "lemma-4-4"
+      ],
       "title": "Hermitian conjugates of commutators",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5008,6 +4754,9 @@
     {
       "id": "theorem-4-5--recall",
       "sourceId": "theorem-4-5",
+      "sourceIds": [
+        "theorem-4-5"
+      ],
       "title": "Generalised uncertainty theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5075,6 +4824,9 @@
     {
       "id": "theorem-4-5--proof",
       "sourceId": "theorem-4-5",
+      "sourceIds": [
+        "theorem-4-5"
+      ],
       "title": "Generalised uncertainty theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5317,6 +5069,9 @@
     {
       "id": "theorem-4-6--recall",
       "sourceId": "theorem-4-6",
+      "sourceIds": [
+        "theorem-4-6"
+      ],
       "title": "Ehrenfest",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5329,7 +5084,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The expectation value of ˆA on a state ψ evolves according to: d i ⟨︄ ∂ˆA ⟩︄ dt ⟨ˆA⟩ψ = ℏ⟨[ ˆH, ˆA]⟩ψ + ∂t ψ"
+              "text": "The expectation value of ˆA on a state ψ evolves according to:\n\n                       d            i              ⟨︄ ∂ˆA ⟩︄\n                            dt                                 ⟨ˆA⟩ψ = ℏ⟨[ ˆH, ˆA]⟩ψ +   ∂t\n                                                  ψ"
             }
           ]
         }
@@ -5372,6 +5127,9 @@
     {
       "id": "theorem-4-6--proof",
       "sourceId": "theorem-4-6",
+      "sourceIds": [
+        "theorem-4-6"
+      ],
       "title": "Ehrenfest",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5575,6 +5333,9 @@
     {
       "id": "definition-4-5--recall",
       "sourceId": "definition-4-5",
+      "sourceIds": [
+        "definition-4-5"
+      ],
       "title": "Harmonic oscillator ladder operators",
       "kind": "Definition",
       "cardType": "statement",
@@ -5647,6 +5408,9 @@
     {
       "id": "definition-5-1--recall",
       "sourceId": "definition-5-1",
+      "sourceIds": [
+        "definition-5-1"
+      ],
       "title": "Angular momentum operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -5659,133 +5423,9 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We define the angular momentum operator as:"
+              "text": "We define the angular momentum operator as:\n\n                                           ˆL = ˆx × ˆp = −iℏx × ∇\n\n\n\nIn Cartesian coordinates, the components of this are:\n\n                                                ˆLi = [ˆx × ˆp]i\n                      = εijkˆxj ˆpk\n                                           ∂\n                      = −iℏεijkxj\n                                          ∂xk\n\nProperties\n    i. Since ˆLi = εijkˆxj ˆpk and the operators ˆxj = xj and ˆpk = −iℏ ∂xk∂  are both Hermitian,\n      for any state ψ ∈H we have:\n\n                         (ˆLi)†ψ = εijk(ˆxj ˆpk)†ψ\n                 = εijk ˆp†kˆx†jψ by proposition 2.5 (ii)\n                 = εijk ˆpkˆxjψ as ˆxj and ˆpk are Hermitian\n                                            (︃          )︃                 = εijk −iℏ∂   (xjψ)\n                                    ∂xk\n                                               (︃          )︃                 = εijkxj −iℏ∂  ψ as εijk = 0 if j = k\n                                     ∂xk\n                 = εijkˆxj ˆpkψ\n                 = ˆLiψ\n\n     Thus (ˆLi)† = ˆLi, so ˆLi is Hermitian, as expected of an operator associated with a\n      physical observable.\n\n   ii. The components of the angular momentum operator do not commute with each other,\n     that is, [ˆLi, ˆLj] ̸= 0 for i ̸= j.\n\n                 [ˆLi, ˆLj] = εipqεjrs[ˆxpˆpq, ˆxr ˆps]\n           = εipqεjrs(ˆxp[ˆpq, ˆxr ˆps] + [ˆxp, ˆxr, ˆps]ˆpq)\n           = εipqεjrs(ˆxp([ˆpq, ˆxr]ˆps + ˆxr[ˆpq, ˆps]) + ([ˆxp, ˆxr]ˆps + ˆxr[ˆxp, ˆps])ˆpq)\n\n\n\n\n                                       48"
             }
           ]
-        },
-        {
-          "kind": "math",
-          "latex": "ˆL = ˆx \\times ˆp = -iℏx \\times ∇",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>ˆ</mtext><mi>L</mi><mo>=</mo><mtext>ˆ</mtext><mi>x</mi><mo>×</mo><mtext>ˆ</mtext><mi>p</mi><mo>=</mo><mo>−</mo><mi>i</mi><mi mathvariant=\"normal\">ℏ</mi><mi>x</mi><mo>×</mo><mi mathvariant=\"normal\">∇</mi></mrow><annotation encoding=\"application/x-tex\">ˆL = ˆx \\times ˆp = -iℏx \\times ∇</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "In Cartesian coordinates, the components of this are:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ˆLi = [ˆx \\times ˆp]i",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>ˆ</mtext><mi>L</mi><mi>i</mi><mo>=</mo><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>x</mi><mo>×</mo><mtext>ˆ</mtext><mi>p</mi><mo stretchy=\"false\">]</mo><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">ˆLi = [ˆx \\times ˆp]i</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= \\varepsilon ijkˆxj ˆpk",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>ε</mi><mi>i</mi><mi>j</mi><mi>k</mi><mtext>ˆ</mtext><mi>x</mi><mi>j</mi><mtext>ˆ</mtext><mi>p</mi><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">= \\varepsilon ijkˆxj ˆpk</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "∂"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= -iℏ\\varepsilon ijkxj",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mo>−</mo><mi>i</mi><mi mathvariant=\"normal\">ℏ</mi><mi>ε</mi><mi>i</mi><mi>j</mi><mi>k</mi><mi>x</mi><mi>j</mi></mrow><annotation encoding=\"application/x-tex\">= -iℏ\\varepsilon ijkxj</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "∂xk Properties i. Since ˆLi = εijkˆxj ˆpk and the operators ˆxj = xj and ˆpk = −iℏ ∂xk∂ are both Hermitian, for any state ψ ∈H we have: (ˆLi)†ψ = εijk(ˆxj ˆpk)†ψ"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= \\varepsilon ijk ˆp†kˆx†jψ by proposition 2.5 (ii)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>ε</mi><mi>i</mi><mi>j</mi><mi>k</mi><mtext>ˆ</mtext><mi>p</mi><mtext>†</mtext><mi>k</mi><mtext>ˆ</mtext><mi>x</mi><mtext>†</mtext><mi>j</mi><mi>ψ</mi><mi>b</mi><mi>y</mi><mi>p</mi><mi>r</mi><mi>o</mi><mi>p</mi><mi>o</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi><mn>2.5</mn><mo stretchy=\"false\">(</mo><mi>i</mi><mi>i</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= \\varepsilon ijk ˆp†kˆx†jψ by proposition 2.5 (ii)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "= εijk ˆpkˆxjψ as ˆxj and ˆpk are Hermitian"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "(︃ )︃ = \\varepsilon ijk -iℏ∂ (xjψ)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">(</mo><mtext>︃</mtext><mo stretchy=\"false\">)</mo><mtext>︃</mtext><mo>=</mo><mi>ε</mi><mi>i</mi><mi>j</mi><mi>k</mi><mo>−</mo><mi>i</mi><mi mathvariant=\"normal\">ℏ</mi><mi mathvariant=\"normal\">∂</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mi>j</mi><mi>ψ</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">(︃ )︃ = \\varepsilon ijk -iℏ∂ (xjψ)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "∂xk (︃ )︃ = εijkxj −iℏ∂ ψ as εijk = 0 if "
-            },
-            {
-              "kind": "math",
-              "latex": "j = k",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>j</mi><mo>=</mo><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">j = k</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ∂xk"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= \\varepsilon ijkˆxj ˆpkψ",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>ε</mi><mi>i</mi><mi>j</mi><mi>k</mi><mtext>ˆ</mtext><mi>x</mi><mi>j</mi><mtext>ˆ</mtext><mi>p</mi><mi>k</mi><mi>ψ</mi></mrow><annotation encoding=\"application/x-tex\">= \\varepsilon ijkˆxj ˆpkψ</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= ˆLiψ",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mtext>ˆ</mtext><mi>L</mi><mi>i</mi><mi>ψ</mi></mrow><annotation encoding=\"application/x-tex\">= ˆLiψ</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "Thus (ˆLi)† = ˆLi, so ˆLi is Hermitian, as expected of an operator associated with a physical observable. ii. The components of the angular momentum operator do not commute with each other, that is, [ˆLi, ˆLj] ̸= 0 for i ̸= j. [ˆLi, ˆLj] = εipqεjrs[ˆxpˆpq, ˆxr ˆps]"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= \\varepsilon ipq\\varepsilon jrs(ˆxp[ˆpq, ˆxr ˆps] + [ˆxp, ˆxr, ˆps]ˆpq)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>ε</mi><mi>i</mi><mi>p</mi><mi>q</mi><mi>ε</mi><mi>j</mi><mi>r</mi><mi>s</mi><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>x</mi><mi>p</mi><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>p</mi><mi>q</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>x</mi><mi>r</mi><mtext>ˆ</mtext><mi>p</mi><mi>s</mi><mo stretchy=\"false\">]</mo><mo>+</mo><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>x</mi><mi>p</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>x</mi><mi>r</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>p</mi><mi>s</mi><mo stretchy=\"false\">]</mo><mtext>ˆ</mtext><mi>p</mi><mi>q</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= \\varepsilon ipq\\varepsilon jrs(ˆxp[ˆpq, ˆxr ˆps] + [ˆxp, ˆxr, ˆps]ˆpq)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= \\varepsilon ipq\\varepsilon jrs(ˆxp([ˆpq, ˆxr]ˆps + ˆxr[ˆpq, ˆps]) + ([ˆxp, ˆxr]ˆps + ˆxr[ˆxp, ˆps])ˆpq)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>ε</mi><mi>i</mi><mi>p</mi><mi>q</mi><mi>ε</mi><mi>j</mi><mi>r</mi><mi>s</mi><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>x</mi><mi>p</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>p</mi><mi>q</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>x</mi><mi>r</mi><mo stretchy=\"false\">]</mo><mtext>ˆ</mtext><mi>p</mi><mi>s</mi><mo>+</mo><mtext>ˆ</mtext><mi>x</mi><mi>r</mi><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>p</mi><mi>q</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>p</mi><mi>s</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">)</mo><mo>+</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>x</mi><mi>p</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>x</mi><mi>r</mi><mo stretchy=\"false\">]</mo><mtext>ˆ</mtext><mi>p</mi><mi>s</mi><mo>+</mo><mtext>ˆ</mtext><mi>x</mi><mi>r</mi><mo stretchy=\"false\">[</mo><mtext>ˆ</mtext><mi>x</mi><mi>p</mi><mo separator=\"true\">,</mo><mtext>ˆ</mtext><mi>p</mi><mi>s</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">)</mo><mtext>ˆ</mtext><mi>p</mi><mi>q</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= \\varepsilon ipq\\varepsilon jrs(ˆxp([ˆpq, ˆxr]ˆps + ˆxr[ˆpq, ˆps]) + ([ˆxp, ˆxr]ˆps + ˆxr[ˆxp, ˆps])ˆpq)</annotation></semantics></math></span>"
         }
       ],
       "answerFormat": "latex-mixed",
@@ -5831,6 +5471,9 @@
     {
       "id": "definition-5-2--recall",
       "sourceId": "definition-5-2",
+      "sourceIds": [
+        "definition-5-2"
+      ],
       "title": "Total angular momentum operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -5891,6 +5534,9 @@
     {
       "id": "proposition-5-1--recall",
       "sourceId": "proposition-5-1",
+      "sourceIds": [
+        "proposition-5-1"
+      ],
       "title": "Proposition 5.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5952,6 +5598,9 @@
     {
       "id": "proposition-5-1--proof",
       "sourceId": "proposition-5-1",
+      "sourceIds": [
+        "proposition-5-1"
+      ],
       "title": "Proposition 5.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6081,6 +5730,9 @@
     {
       "id": "example-2-1--recall",
       "sourceId": "example-2-1",
+      "sourceIds": [
+        "example-2-1"
+      ],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -6194,6 +5846,9 @@
     {
       "id": "example-2-2--recall",
       "sourceId": "example-2-2",
+      "sourceIds": [
+        "example-2-2"
+      ],
       "title": "Examples of operators and observables",
       "kind": "Example",
       "cardType": "statement",
@@ -6524,6 +6179,9 @@
     {
       "id": "example-2-3--recall",
       "sourceId": "example-2-3",
+      "sourceIds": [
+        "example-2-3"
+      ],
       "title": "System with two eigenvalues",
       "kind": "Example",
       "cardType": "statement",
@@ -6813,6 +6471,9 @@
     {
       "id": "example-4-1--recall",
       "sourceId": "example-4-1",
+      "sourceIds": [
+        "example-4-1"
+      ],
       "title": "Example 4.1",
       "kind": "Example",
       "cardType": "statement",
@@ -6927,6 +6588,9 @@
     {
       "id": "example-4-2--recall",
       "sourceId": "example-4-2",
+      "sourceIds": [
+        "example-4-2"
+      ],
       "title": "Comparison to classical mechanics",
       "kind": "Example",
       "cardType": "statement",
@@ -7037,6 +6701,9 @@
     {
       "id": "example-5-1--recall",
       "sourceId": "example-5-1",
+      "sourceIds": [
+        "example-5-1"
+      ],
       "title": "Example 5.1",
       "kind": "Example",
       "cardType": "statement",
@@ -7175,6 +6842,9 @@
     {
       "id": "method-1--recall",
       "sourceId": "method-1",
+      "sourceIds": [
+        "method-1"
+      ],
       "title": "Core methods in Introduction",
       "kind": "Method",
       "cardType": "statement",
@@ -7247,6 +6917,9 @@
     {
       "id": "method-2--recall",
       "sourceId": "method-2",
+      "sourceIds": [
+        "method-2"
+      ],
       "title": "Core methods in Foundations of Quantum Mechanics",
       "kind": "Method",
       "cardType": "statement",
@@ -7327,6 +7000,9 @@
     {
       "id": "method-3--recall",
       "sourceId": "method-3",
+      "sourceIds": [
+        "method-3"
+      ],
       "title": "Core methods in 1D Solutions of the Schrödinger Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -7417,6 +7093,9 @@
     {
       "id": "method-4--recall",
       "sourceId": "method-4",
+      "sourceIds": [
+        "method-4"
+      ],
       "title": "Core methods in Simultaneous Measurements in Quantum Mechanics",
       "kind": "Method",
       "cardType": "statement",
@@ -7533,6 +7212,9 @@
     {
       "id": "method-5--recall",
       "sourceId": "method-5",
+      "sourceIds": [
+        "method-5"
+      ],
       "title": "Core methods in 3D Solutions to the Schrödinger Equation",
       "kind": "Method",
       "cardType": "statement",
@@ -7603,6 +7285,9 @@
     {
       "id": "curated-method-1--recall",
       "sourceId": "curated-method-1",
+      "sourceIds": [
+        "curated-method-1"
+      ],
       "title": "Normalize a wavefunction and compute probabilities",
       "kind": "Method",
       "cardType": "statement",
@@ -7703,6 +7388,9 @@
     {
       "id": "curated-method-2--recall",
       "sourceId": "curated-method-2",
+      "sourceIds": [
+        "curated-method-2"
+      ],
       "title": "Find expectation and uncertainty of an observable",
       "kind": "Method",
       "cardType": "statement",
@@ -7763,6 +7451,9 @@
     {
       "id": "curated-method-3--recall",
       "sourceId": "curated-method-3",
+      "sourceIds": [
+        "curated-method-3"
+      ],
       "title": "Solve a one-dimensional time-independent Schrödinger equation",
       "kind": "Method",
       "cardType": "statement",
@@ -7823,6 +7514,9 @@
     {
       "id": "curated-method-4--recall",
       "sourceId": "curated-method-4",
+      "sourceIds": [
+        "curated-method-4"
+      ],
       "title": "Determine allowed bound states in a potential well",
       "kind": "Method",
       "cardType": "statement",
@@ -7903,6 +7597,9 @@
     {
       "id": "curated-method-5--recall",
       "sourceId": "curated-method-5",
+      "sourceIds": [
+        "curated-method-5"
+      ],
       "title": "Compute reflection and transmission for a step or barrier",
       "kind": "Method",
       "cardType": "statement",
@@ -7963,6 +7660,9 @@
     {
       "id": "curated-method-6--recall",
       "sourceId": "curated-method-6",
+      "sourceIds": [
+        "curated-method-6"
+      ],
       "title": "Use a commutator to test simultaneous observability",
       "kind": "Method",
       "cardType": "statement",
@@ -8033,6 +7733,9 @@
     {
       "id": "curated-method-7--recall",
       "sourceId": "curated-method-7",
+      "sourceIds": [
+        "curated-method-7"
+      ],
       "title": "Solve the harmonic oscillator with ladder operators",
       "kind": "Method",
       "cardType": "statement",
@@ -8103,6 +7806,9 @@
     {
       "id": "curated-method-8--recall",
       "sourceId": "curated-method-8",
+      "sourceIds": [
+        "curated-method-8"
+      ],
       "title": "Separate the Schrödinger equation in a central potential",
       "kind": "Method",
       "cardType": "statement",
@@ -8163,6 +7869,9 @@
     {
       "id": "curated-method-9--recall",
       "sourceId": "curated-method-9",
+      "sourceIds": [
+        "curated-method-9"
+      ],
       "title": "Use angular momentum quantum numbers",
       "kind": "Method",
       "cardType": "statement",
@@ -8223,6 +7932,9 @@
     {
       "id": "derivation-1--recall",
       "sourceId": "derivation-1",
+      "sourceIds": [
+        "derivation-1"
+      ],
       "title": "Derive: Recall the proposition concerning If the angular momentum L is quantised, then so are the radius r, velocity v, and energy E.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -8537,6 +8249,9 @@
     {
       "id": "derivation-6--recall",
       "sourceId": "derivation-6",
+      "sourceIds": [
+        "derivation-6"
+      ],
       "title": "Derive: Superposition principle for wavefunctions",
       "kind": "Derivation",
       "cardType": "statement",
@@ -8791,6 +8506,9 @@
     {
       "id": "derivation-8--recall",
       "sourceId": "derivation-8",
+      "sourceIds": [
+        "derivation-8"
+      ],
       "title": "Derive: Recall the proposition concerning 10",
       "kind": "Derivation",
       "cardType": "statement",
@@ -8936,6 +8654,9 @@
     {
       "id": "derivation-14--recall",
       "sourceId": "derivation-14",
+      "sourceIds": [
+        "derivation-14"
+      ],
       "title": "Derive: Recall the lemma concerning If {ψn} forms a complete and orthonormal, then we can write any ϕ ∈H as: ∞ ϕ = ∑︂ cnψn n=0 where the coefficients are given by cn = (ψn, ϕ).",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9059,6 +8780,9 @@
     {
       "id": "derivation-15--recall",
       "sourceId": "derivation-15",
+      "sourceIds": [
+        "derivation-15"
+      ],
       "title": "Derive: Recall the proposition concerning If ψ obeys the TDSE and |ψ| →0 as |x| →∞, then its normalisation factor N(t) is constant in time.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9284,6 +9008,9 @@
     {
       "id": "derivation-19--recall",
       "sourceId": "derivation-19",
+      "sourceIds": [
+        "derivation-19"
+      ],
       "title": "Derive: Properties of hermitian conjugate",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9411,6 +9138,9 @@
     {
       "id": "derivation-21--recall",
       "sourceId": "derivation-21",
+      "sourceIds": [
+        "derivation-21"
+      ],
       "title": "Derive: Recall the proposition about For a hermitian operator ˆA we have the following: i. The eigenvalues of a hermitian operator ˆA are all real. ii. Eigenstates ψ1 and…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9531,6 +9261,9 @@
     {
       "id": "derivation-25--recall",
       "sourceId": "derivation-25",
+      "sourceIds": [
+        "derivation-25"
+      ],
       "title": "Derive: Recall the theorem concerning Every solution to the TDSE can be written as a linear combination of stationary states.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9591,6 +9324,9 @@
     {
       "id": "derivation-26--recall",
       "sourceId": "derivation-26",
+      "sourceIds": [
+        "derivation-26"
+      ],
       "title": "Derive: Recall the lemma concerning 25",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9681,6 +9417,9 @@
     {
       "id": "derivation-27--recall",
       "sourceId": "derivation-27",
+      "sourceIds": [
+        "derivation-27"
+      ],
       "title": "Derive: Recall the proposition concerning 28",
       "kind": "Derivation",
       "cardType": "statement",
@@ -9867,6 +9606,9 @@
     {
       "id": "derivation-30--recall",
       "sourceId": "derivation-30",
+      "sourceIds": [
+        "derivation-30"
+      ],
       "title": "Derive: Recall the theorem concerning If ˆA and ˆB are hermitian operators, then they are simultaneously diagonalisable if and only if [ ˆA, ˆB] = 0.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10076,6 +9818,9 @@
     {
       "id": "derivation-32--recall",
       "sourceId": "derivation-32",
+      "sourceIds": [
+        "derivation-32"
+      ],
       "title": "Derive: Recall the lemma concerning For an observable A and state ψ: i. (∆ψA)2 ≥0. ii. (∆ψA)2 = 0 if and only if ψ is an eigenstate of A. 39",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10166,6 +9911,9 @@
     {
       "id": "derivation-33--recall",
       "sourceId": "derivation-33",
+      "sourceIds": [
+        "derivation-33"
+      ],
       "title": "Derive: Recall the lemma concerning If ψ, ϕ ∈H, then |(ϕ, ψ)|2 ≤(ϕ, ϕ)(ψ, ψ) with equality if and only if ψ = eiαϕ for some α ∈R.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10304,6 +10052,9 @@
     {
       "id": "derivation-35--recall",
       "sourceId": "derivation-35",
+      "sourceIds": [
+        "derivation-35"
+      ],
       "title": "Derive: Hermitian conjugates of commutators",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10403,6 +10154,9 @@
     {
       "id": "derivation-36--recall",
       "sourceId": "derivation-36",
+      "sourceIds": [
+        "derivation-36"
+      ],
       "title": "Derive: Generalised uncertainty theorem",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10643,6 +10397,9 @@
     {
       "id": "derivation-37--recall",
       "sourceId": "derivation-37",
+      "sourceIds": [
+        "derivation-37"
+      ],
       "title": "Derive: Ehrenfest",
       "kind": "Derivation",
       "cardType": "statement",
@@ -10850,6 +10607,9 @@
     {
       "id": "derivation-41--recall",
       "sourceId": "derivation-41",
+      "sourceIds": [
+        "derivation-41"
+      ],
       "title": "Derive: Recall the proposition concerning If f(r) does not terminate, then R(r) is not be normalisable.",
       "kind": "Derivation",
       "cardType": "statement",

@@ -6,6 +6,9 @@
     {
       "id": "note-kinematics-definition-1-streamlines--recall",
       "sourceId": "note-kinematics-definition-1-streamlines",
+      "sourceIds": [
+        "note-kinematics-definition-1-streamlines"
+      ],
       "title": "Streamlines",
       "kind": "Definition",
       "cardType": "statement",
@@ -66,6 +69,9 @@
     {
       "id": "note-kinematics-definition-2-pathline--recall",
       "sourceId": "note-kinematics-definition-2-pathline",
+      "sourceIds": [
+        "note-kinematics-definition-2-pathline"
+      ],
       "title": "Pathline",
       "kind": "Definition",
       "cardType": "statement",
@@ -126,6 +132,9 @@
     {
       "id": "note-dynamics-of-inviscid-flow-remark-5-non-examinable--recall",
       "sourceId": "note-dynamics-of-inviscid-flow-remark-5-non-examinable",
+      "sourceIds": [
+        "note-dynamics-of-inviscid-flow-remark-5-non-examinable"
+      ],
       "title": "Non-Examinable",
       "kind": "Remark",
       "cardType": "statement",
@@ -187,6 +196,9 @@
     {
       "id": "note-dynamics-of-inviscid-flow-exercise-6-bernoulli-s-equation-for-steady-flow-with-potential-forces--recall",
       "sourceId": "note-dynamics-of-inviscid-flow-exercise-6-bernoulli-s-equation-for-steady-flow-with-potential-forces",
+      "sourceIds": [
+        "note-dynamics-of-inviscid-flow-exercise-6-bernoulli-s-equation-for-steady-flow-with-potential-forces"
+      ],
       "title": "Exercise about Bernoulli's Equation for Steady Flow with Potential Forces",
       "kind": "Exercise",
       "cardType": "statement",
@@ -248,6 +260,9 @@
     {
       "id": "note-dynamics-of-inviscid-flow-exercise-13-vortex-stretching-and-the-ballerina-effect--recall",
       "sourceId": "note-dynamics-of-inviscid-flow-exercise-13-vortex-stretching-and-the-ballerina-effect",
+      "sourceIds": [
+        "note-dynamics-of-inviscid-flow-exercise-13-vortex-stretching-and-the-ballerina-effect"
+      ],
       "title": "Exercise about Vortex stretching and the ``ballerina effect''",
       "kind": "Exercise",
       "cardType": "statement",
@@ -309,6 +324,9 @@
     {
       "id": "note-kinematics-example-3-conservation-of-mass--recall",
       "sourceId": "note-kinematics-example-3-conservation-of-mass",
+      "sourceIds": [
+        "note-kinematics-example-3-conservation-of-mass"
+      ],
       "title": "Example about Conservation of Mass",
       "kind": "Example",
       "cardType": "statement",
@@ -370,6 +388,9 @@
     {
       "id": "note-kinematics-example-4-stream-function-for-2d-incompressible-flow--recall",
       "sourceId": "note-kinematics-example-4-stream-function-for-2d-incompressible-flow",
+      "sourceIds": [
+        "note-kinematics-example-4-stream-function-for-2d-incompressible-flow"
+      ],
       "title": "Example about Stream Function for 2D Incompressible Flow",
       "kind": "Example",
       "cardType": "statement",
@@ -431,6 +452,9 @@
     {
       "id": "note-dynamics-of-inviscid-flow-example-7-vorticity--recall",
       "sourceId": "note-dynamics-of-inviscid-flow-example-7-vorticity",
+      "sourceIds": [
+        "note-dynamics-of-inviscid-flow-example-7-vorticity"
+      ],
       "title": "Example about Vorticity",
       "kind": "Example",
       "cardType": "statement",
@@ -492,6 +516,9 @@
     {
       "id": "note-dynamics-of-inviscid-flow-example-8-interpretation-of-as-2-average-location-rate--recall",
       "sourceId": "note-dynamics-of-inviscid-flow-example-8-interpretation-of-as-2-average-location-rate",
+      "sourceIds": [
+        "note-dynamics-of-inviscid-flow-example-8-interpretation-of-as-2-average-location-rate"
+      ],
       "title": "Example about Interpretation of as 2 average location rate",
       "kind": "Example",
       "cardType": "statement",
@@ -553,6 +580,9 @@
     {
       "id": "note-dynamics-of-inviscid-flow-example-9-interpretation-of-as-2-average-location-rate--recall",
       "sourceId": "note-dynamics-of-inviscid-flow-example-9-interpretation-of-as-2-average-location-rate",
+      "sourceIds": [
+        "note-dynamics-of-inviscid-flow-example-9-interpretation-of-as-2-average-location-rate"
+      ],
       "title": "Example about Interpretation of as 2 average location rate",
       "kind": "Example",
       "cardType": "statement",
@@ -614,6 +644,9 @@
     {
       "id": "note-dynamics-of-inviscid-flow-example-10-vortex-stretching-and-the-ballerina-effect--recall",
       "sourceId": "note-dynamics-of-inviscid-flow-example-10-vortex-stretching-and-the-ballerina-effect",
+      "sourceIds": [
+        "note-dynamics-of-inviscid-flow-example-10-vortex-stretching-and-the-ballerina-effect"
+      ],
       "title": "Example about Vortex stretching and the ``ballerina effect''",
       "kind": "Example",
       "cardType": "statement",
@@ -675,6 +708,9 @@
     {
       "id": "note-dynamics-of-inviscid-flow-example-11-vortex-stretching-and-the-ballerina-effect--recall",
       "sourceId": "note-dynamics-of-inviscid-flow-example-11-vortex-stretching-and-the-ballerina-effect",
+      "sourceIds": [
+        "note-dynamics-of-inviscid-flow-example-11-vortex-stretching-and-the-ballerina-effect"
+      ],
       "title": "Example about Vortex stretching and the ``ballerina effect''",
       "kind": "Example",
       "cardType": "statement",
@@ -736,6 +772,9 @@
     {
       "id": "note-dynamics-of-inviscid-flow-example-12-vortex-stretching-and-the-ballerina-effect--recall",
       "sourceId": "note-dynamics-of-inviscid-flow-example-12-vortex-stretching-and-the-ballerina-effect",
+      "sourceIds": [
+        "note-dynamics-of-inviscid-flow-example-12-vortex-stretching-and-the-ballerina-effect"
+      ],
       "title": "Example about Vortex stretching and the ``ballerina effect''",
       "kind": "Example",
       "cardType": "statement",
@@ -797,6 +836,9 @@
     {
       "id": "note-introduction-to-viscous-flow-example-14-poiseuille-flow-in-a-channel--recall",
       "sourceId": "note-introduction-to-viscous-flow-example-14-poiseuille-flow-in-a-channel",
+      "sourceIds": [
+        "note-introduction-to-viscous-flow-example-14-poiseuille-flow-in-a-channel"
+      ],
       "title": "Poiseuille Flow in a Channel",
       "kind": "Example",
       "cardType": "statement",
@@ -858,6 +900,9 @@
     {
       "id": "note-introduction-to-viscous-flow-example-15-2d-parallel-viscous-flow--recall",
       "sourceId": "note-introduction-to-viscous-flow-example-15-2d-parallel-viscous-flow",
+      "sourceIds": [
+        "note-introduction-to-viscous-flow-example-15-2d-parallel-viscous-flow"
+      ],
       "title": "Example about 2D Parallel Viscous Flow",
       "kind": "Example",
       "cardType": "statement",
@@ -919,6 +964,9 @@
     {
       "id": "note-introduction-to-viscous-flow-example-16-impulsively-started-flat-plate--recall",
       "sourceId": "note-introduction-to-viscous-flow-example-16-impulsively-started-flat-plate",
+      "sourceIds": [
+        "note-introduction-to-viscous-flow-example-16-impulsively-started-flat-plate"
+      ],
       "title": "Impulsively started flat plate",
       "kind": "Example",
       "cardType": "statement",
@@ -980,6 +1028,9 @@
     {
       "id": "note-inviscid-irrotational-flow-example-17-examples--recall",
       "sourceId": "note-inviscid-irrotational-flow-example-17-examples",
+      "sourceIds": [
+        "note-inviscid-irrotational-flow-example-17-examples"
+      ],
       "title": "Example about Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -1041,6 +1092,9 @@
     {
       "id": "note-inviscid-irrotational-flow-example-18-examples--recall",
       "sourceId": "note-inviscid-irrotational-flow-example-18-examples",
+      "sourceIds": [
+        "note-inviscid-irrotational-flow-example-18-examples"
+      ],
       "title": "Example about Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -1102,6 +1156,9 @@
     {
       "id": "note-geophysical-flows-example-19-euler-equations-in-a-rotating-frame--recall",
       "sourceId": "note-geophysical-flows-example-19-euler-equations-in-a-rotating-frame",
+      "sourceIds": [
+        "note-geophysical-flows-example-19-euler-equations-in-a-rotating-frame"
+      ],
       "title": "Example about Euler Equations in a Rotating Frame",
       "kind": "Example",
       "cardType": "statement",
@@ -1163,6 +1220,9 @@
     {
       "id": "section-preliminary-introduction-preliminary-introduction-1--recall",
       "sourceId": "section-preliminary-introduction-preliminary-introduction-1",
+      "sourceIds": [
+        "section-preliminary-introduction-preliminary-introduction-1"
+      ],
       "title": "Preliminary Introduction",
       "kind": "Example",
       "cardType": "statement",
@@ -1222,6 +1282,9 @@
     {
       "id": "section-kinematics-kinematics-2--recall",
       "sourceId": "section-kinematics-kinematics-2",
+      "sourceIds": [
+        "section-kinematics-kinematics-2"
+      ],
       "title": "Kinematics",
       "kind": "Example",
       "cardType": "statement",
@@ -1283,6 +1346,9 @@
     {
       "id": "section-kinematics-the-material-derivative-4--recall",
       "sourceId": "section-kinematics-the-material-derivative-4",
+      "sourceIds": [
+        "section-kinematics-the-material-derivative-4"
+      ],
       "title": "The Material Derivative",
       "kind": "Example",
       "cardType": "statement",
@@ -1344,6 +1410,9 @@
     {
       "id": "section-kinematics-kinematic-boundary-condition-6--recall",
       "sourceId": "section-kinematics-kinematic-boundary-condition-6",
+      "sourceIds": [
+        "section-kinematics-kinematic-boundary-condition-6"
+      ],
       "title": "Kinematic Boundary Condition",
       "kind": "Example",
       "cardType": "statement",
@@ -1405,6 +1474,9 @@
     {
       "id": "section-kinematics-stream-function-for-2d-incompressible-flow-7--recall",
       "sourceId": "section-kinematics-stream-function-for-2d-incompressible-flow-7",
+      "sourceIds": [
+        "section-kinematics-stream-function-for-2d-incompressible-flow-7"
+      ],
       "title": "Stream Function for 2D Incompressible Flow",
       "kind": "Example",
       "cardType": "statement",
@@ -1466,6 +1538,9 @@
     {
       "id": "section-dynamics-of-inviscid-flow-dynamics-of-inviscid-flow-8--recall",
       "sourceId": "section-dynamics-of-inviscid-flow-dynamics-of-inviscid-flow-8",
+      "sourceIds": [
+        "section-dynamics-of-inviscid-flow-dynamics-of-inviscid-flow-8"
+      ],
       "title": "Dynamics of Inviscid Flow",
       "kind": "Example",
       "cardType": "statement",
@@ -1527,6 +1602,9 @@
     {
       "id": "section-dynamics-of-inviscid-flow-surface-and-volume-forces-9--recall",
       "sourceId": "section-dynamics-of-inviscid-flow-surface-and-volume-forces-9",
+      "sourceIds": [
+        "section-dynamics-of-inviscid-flow-surface-and-volume-forces-9"
+      ],
       "title": "Surface and Volume Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -1588,6 +1666,9 @@
     {
       "id": "section-dynamics-of-inviscid-flow-the-euler-momentum-equation-10--recall",
       "sourceId": "section-dynamics-of-inviscid-flow-the-euler-momentum-equation-10",
+      "sourceIds": [
+        "section-dynamics-of-inviscid-flow-the-euler-momentum-equation-10"
+      ],
       "title": "The Euler Momentum Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -1649,6 +1730,9 @@
     {
       "id": "section-dynamics-of-inviscid-flow-bernoulli-s-equation-for-steady-flow-with-potential-forces-11--recall",
       "sourceId": "section-dynamics-of-inviscid-flow-bernoulli-s-equation-for-steady-flow-with-potential-forces-11",
+      "sourceIds": [
+        "section-dynamics-of-inviscid-flow-bernoulli-s-equation-for-steady-flow-with-potential-forces-11"
+      ],
       "title": "Bernoulli's Equation for Steady Flow with Potential Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -1710,6 +1794,9 @@
     {
       "id": "section-dynamics-of-inviscid-flow-hydrostatic-pressure-and-archimedes-principle-12--recall",
       "sourceId": "section-dynamics-of-inviscid-flow-hydrostatic-pressure-and-archimedes-principle-12",
+      "sourceIds": [
+        "section-dynamics-of-inviscid-flow-hydrostatic-pressure-and-archimedes-principle-12"
+      ],
       "title": "Hydrostatic Pressure and Archimedes Principle",
       "kind": "Example",
       "cardType": "statement",
@@ -1771,6 +1858,9 @@
     {
       "id": "section-dynamics-of-inviscid-flow-the-vorticity-equation-15--recall",
       "sourceId": "section-dynamics-of-inviscid-flow-the-vorticity-equation-15",
+      "sourceIds": [
+        "section-dynamics-of-inviscid-flow-the-vorticity-equation-15"
+      ],
       "title": "The vorticity equation",
       "kind": "Example",
       "cardType": "statement",
@@ -1832,6 +1922,9 @@
     {
       "id": "section-introduction-to-viscous-flow-introduction-to-viscous-flow-17--recall",
       "sourceId": "section-introduction-to-viscous-flow-introduction-to-viscous-flow-17",
+      "sourceIds": [
+        "section-introduction-to-viscous-flow-introduction-to-viscous-flow-17"
+      ],
       "title": "Introduction to Viscous Flow",
       "kind": "Example",
       "cardType": "statement",
@@ -1893,6 +1986,9 @@
     {
       "id": "section-introduction-to-viscous-flow-plane-couette-flow-and-viscosity-18--recall",
       "sourceId": "section-introduction-to-viscous-flow-plane-couette-flow-and-viscosity-18",
+      "sourceIds": [
+        "section-introduction-to-viscous-flow-plane-couette-flow-and-viscosity-18"
+      ],
       "title": "Plane Couette Flow and Viscosity",
       "kind": "Example",
       "cardType": "statement",
@@ -1954,6 +2050,9 @@
     {
       "id": "section-introduction-to-viscous-flow-2d-parallel-viscous-flow-19--recall",
       "sourceId": "section-introduction-to-viscous-flow-2d-parallel-viscous-flow-19",
+      "sourceIds": [
+        "section-introduction-to-viscous-flow-2d-parallel-viscous-flow-19"
+      ],
       "title": "2D Parallel Viscous Flow",
       "kind": "Example",
       "cardType": "statement",
@@ -2015,6 +2114,9 @@
     {
       "id": "section-introduction-to-viscous-flow-unsteady-parallel-viscous-flow-and-viscous-diffusion-20--recall",
       "sourceId": "section-introduction-to-viscous-flow-unsteady-parallel-viscous-flow-and-viscous-diffusion-20",
+      "sourceIds": [
+        "section-introduction-to-viscous-flow-unsteady-parallel-viscous-flow-and-viscous-diffusion-20"
+      ],
       "title": "Unsteady Parallel Viscous Flow and Viscous Diffusion",
       "kind": "Example",
       "cardType": "statement",
@@ -2076,6 +2178,9 @@
     {
       "id": "section-introduction-to-viscous-flow-the-navier-stokes-equation-21--recall",
       "sourceId": "section-introduction-to-viscous-flow-the-navier-stokes-equation-21",
+      "sourceIds": [
+        "section-introduction-to-viscous-flow-the-navier-stokes-equation-21"
+      ],
       "title": "The Navier-Stokes Equation",
       "kind": "Example",
       "cardType": "statement",
@@ -2137,6 +2242,9 @@
     {
       "id": "section-introduction-to-viscous-flow-stagnation-point-flow-an-illustrative-example-22--recall",
       "sourceId": "section-introduction-to-viscous-flow-stagnation-point-flow-an-illustrative-example-22",
+      "sourceIds": [
+        "section-introduction-to-viscous-flow-stagnation-point-flow-an-illustrative-example-22"
+      ],
       "title": "Stagnation Point Flow: An Illustrative Example",
       "kind": "Example",
       "cardType": "statement",
@@ -2198,6 +2306,9 @@
     {
       "id": "section-introduction-to-viscous-flow-the-vorticity-equation-for-viscous-flow-23--recall",
       "sourceId": "section-introduction-to-viscous-flow-the-vorticity-equation-for-viscous-flow-23",
+      "sourceIds": [
+        "section-introduction-to-viscous-flow-the-vorticity-equation-for-viscous-flow-23"
+      ],
       "title": "The Vorticity Equation for Viscous Flow",
       "kind": "Example",
       "cardType": "statement",
@@ -2259,6 +2370,9 @@
     {
       "id": "section-inviscid-irrotational-flow-inviscid-irrotational-flow-24--recall",
       "sourceId": "section-inviscid-irrotational-flow-inviscid-irrotational-flow-24",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-inviscid-irrotational-flow-24"
+      ],
       "title": "Inviscid Irrotational Flow",
       "kind": "Example",
       "cardType": "statement",
@@ -2320,6 +2434,9 @@
     {
       "id": "section-inviscid-irrotational-flow-the-velocity-potential-25--recall",
       "sourceId": "section-inviscid-irrotational-flow-the-velocity-potential-25",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-the-velocity-potential-25"
+      ],
       "title": "The Velocity Potential",
       "kind": "Example",
       "cardType": "statement",
@@ -2381,6 +2498,9 @@
     {
       "id": "section-inviscid-irrotational-flow-examples-26--recall",
       "sourceId": "section-inviscid-irrotational-flow-examples-26",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-examples-26"
+      ],
       "title": "Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -2442,6 +2562,9 @@
     {
       "id": "section-inviscid-irrotational-flow-pressure-in-potential-flow-with-potential-forces-27--recall",
       "sourceId": "section-inviscid-irrotational-flow-pressure-in-potential-flow-with-potential-forces-27",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-pressure-in-potential-flow-with-potential-forces-27"
+      ],
       "title": "Pressure in Potential Flow with Potential Forces",
       "kind": "Example",
       "cardType": "statement",
@@ -2503,6 +2626,9 @@
     {
       "id": "section-inviscid-irrotational-flow-force-on-translating-sphere-and-cylinder-28--recall",
       "sourceId": "section-inviscid-irrotational-flow-force-on-translating-sphere-and-cylinder-28",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-force-on-translating-sphere-and-cylinder-28"
+      ],
       "title": "Force on Translating Sphere and Cylinder",
       "kind": "Example",
       "cardType": "statement",
@@ -2564,6 +2690,9 @@
     {
       "id": "section-inviscid-irrotational-flow-steadym-translating-sphere-29--recall",
       "sourceId": "section-inviscid-irrotational-flow-steadym-translating-sphere-29",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-steadym-translating-sphere-29"
+      ],
       "title": "Steadym Translating Sphere",
       "kind": "Example",
       "cardType": "statement",
@@ -2625,6 +2754,9 @@
     {
       "id": "section-inviscid-irrotational-flow-steady-translation-of-a-cylinder-with-circulation-30--recall",
       "sourceId": "section-inviscid-irrotational-flow-steady-translation-of-a-cylinder-with-circulation-30",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-steady-translation-of-a-cylinder-with-circulation-30"
+      ],
       "title": "Steady Translation of a Cylinder with Circulation",
       "kind": "Example",
       "cardType": "statement",
@@ -2686,6 +2818,9 @@
     {
       "id": "section-inviscid-irrotational-flow-some-unsteady-potential-flows-31--recall",
       "sourceId": "section-inviscid-irrotational-flow-some-unsteady-potential-flows-31",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-some-unsteady-potential-flows-31"
+      ],
       "title": "Some Unsteady Potential Flows",
       "kind": "Example",
       "cardType": "statement",
@@ -2747,6 +2882,9 @@
     {
       "id": "section-inviscid-irrotational-flow-free-oscillations-in-a-u-tube-manometer-32--recall",
       "sourceId": "section-inviscid-irrotational-flow-free-oscillations-in-a-u-tube-manometer-32",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-free-oscillations-in-a-u-tube-manometer-32"
+      ],
       "title": "Free Oscillations in a U-tube Manometer",
       "kind": "Example",
       "cardType": "statement",
@@ -2808,6 +2946,9 @@
     {
       "id": "section-inviscid-irrotational-flow-oscillation-expansion-collapse-of-a-bubble-33--recall",
       "sourceId": "section-inviscid-irrotational-flow-oscillation-expansion-collapse-of-a-bubble-33",
+      "sourceIds": [
+        "section-inviscid-irrotational-flow-oscillation-expansion-collapse-of-a-bubble-33"
+      ],
       "title": "Oscillation / Expansion / Collapse of a Bubble",
       "kind": "Example",
       "cardType": "statement",
@@ -2869,6 +3010,9 @@
     {
       "id": "section-geophysical-flows-geophysical-flows-34--recall",
       "sourceId": "section-geophysical-flows-geophysical-flows-34",
+      "sourceIds": [
+        "section-geophysical-flows-geophysical-flows-34"
+      ],
       "title": "Geophysical Flows",
       "kind": "Example",
       "cardType": "statement",
@@ -2930,6 +3074,9 @@
     {
       "id": "section-geophysical-flows-water-waves-35--recall",
       "sourceId": "section-geophysical-flows-water-waves-35",
+      "sourceIds": [
+        "section-geophysical-flows-water-waves-35"
+      ],
       "title": "Water Waves",
       "kind": "Example",
       "cardType": "statement",
@@ -2991,6 +3138,9 @@
     {
       "id": "section-geophysical-flows-governing-equations-36--recall",
       "sourceId": "section-geophysical-flows-governing-equations-36",
+      "sourceIds": [
+        "section-geophysical-flows-governing-equations-36"
+      ],
       "title": "Governing Equations",
       "kind": "Example",
       "cardType": "statement",
@@ -3052,6 +3202,9 @@
     {
       "id": "section-geophysical-flows-linear-water-waves-37--recall",
       "sourceId": "section-geophysical-flows-linear-water-waves-37",
+      "sourceIds": [
+        "section-geophysical-flows-linear-water-waves-37"
+      ],
       "title": "Linear Water Waves",
       "kind": "Example",
       "cardType": "statement",
@@ -3113,6 +3266,9 @@
     {
       "id": "section-geophysical-flows-standing-waves-in-a-container-38--recall",
       "sourceId": "section-geophysical-flows-standing-waves-in-a-container-38",
+      "sourceIds": [
+        "section-geophysical-flows-standing-waves-in-a-container-38"
+      ],
       "title": "Standing Waves in a Container",
       "kind": "Example",
       "cardType": "statement",
@@ -3174,6 +3330,9 @@
     {
       "id": "section-geophysical-flows-rotating-fluid-dynamics-39--recall",
       "sourceId": "section-geophysical-flows-rotating-fluid-dynamics-39",
+      "sourceIds": [
+        "section-geophysical-flows-rotating-fluid-dynamics-39"
+      ],
       "title": "Rotating Fluid Dynamics",
       "kind": "Example",
       "cardType": "statement",
@@ -3235,6 +3394,9 @@
     {
       "id": "section-geophysical-flows-euler-equations-in-a-rotating-frame-40--recall",
       "sourceId": "section-geophysical-flows-euler-equations-in-a-rotating-frame-40",
+      "sourceIds": [
+        "section-geophysical-flows-euler-equations-in-a-rotating-frame-40"
+      ],
       "title": "Euler Equations in a Rotating Frame",
       "kind": "Example",
       "cardType": "statement",

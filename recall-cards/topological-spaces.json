@@ -6,6 +6,9 @@
     {
       "id": "note-topological-spaces-definition-1-language--recall",
       "sourceId": "note-topological-spaces-definition-1-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-1-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -45,6 +48,9 @@
     {
       "id": "note-topological-spaces-definition-2-language--recall",
       "sourceId": "note-topological-spaces-definition-2-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-2-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -84,6 +90,9 @@
     {
       "id": "note-topological-spaces-definition-3-language--recall",
       "sourceId": "note-topological-spaces-definition-3-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-3-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -123,6 +132,9 @@
     {
       "id": "note-topological-spaces-definition-4-language--recall",
       "sourceId": "note-topological-spaces-definition-4-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-4-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -162,6 +174,9 @@
     {
       "id": "note-topological-spaces-proposition-5-language--recall",
       "sourceId": "note-topological-spaces-proposition-5-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-5-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "statement",
@@ -202,6 +217,9 @@
     {
       "id": "note-topological-spaces-proposition-5-language--proof",
       "sourceId": "note-topological-spaces-proposition-5-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-5-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "proof",
@@ -243,6 +261,9 @@
     {
       "id": "note-topological-spaces-definition-6-language--recall",
       "sourceId": "note-topological-spaces-definition-6-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-6-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -282,6 +303,9 @@
     {
       "id": "note-topological-spaces-proposition-8-language--recall",
       "sourceId": "note-topological-spaces-proposition-8-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-8-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "statement",
@@ -322,6 +346,9 @@
     {
       "id": "note-topological-spaces-proposition-8-language--proof",
       "sourceId": "note-topological-spaces-proposition-8-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-8-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "proof",
@@ -363,6 +390,9 @@
     {
       "id": "note-topological-spaces-definition-9-language--recall",
       "sourceId": "note-topological-spaces-definition-9-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-9-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -402,6 +432,9 @@
     {
       "id": "note-topological-spaces-proposition-10-language--recall",
       "sourceId": "note-topological-spaces-proposition-10-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-10-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "statement",
@@ -442,6 +475,9 @@
     {
       "id": "note-topological-spaces-proposition-10-language--proof",
       "sourceId": "note-topological-spaces-proposition-10-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-10-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "proof",
@@ -483,6 +519,9 @@
     {
       "id": "note-topological-spaces-definition-17-language--recall",
       "sourceId": "note-topological-spaces-definition-17-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-17-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -522,6 +561,9 @@
     {
       "id": "note-topological-spaces-lemma-18-language--recall",
       "sourceId": "note-topological-spaces-lemma-18-language",
+      "sourceIds": [
+        "note-topological-spaces-lemma-18-language"
+      ],
       "title": "Lemma about Language",
       "kind": "Lemma",
       "cardType": "statement",
@@ -562,6 +604,9 @@
     {
       "id": "note-topological-spaces-lemma-18-language--proof",
       "sourceId": "note-topological-spaces-lemma-18-language",
+      "sourceIds": [
+        "note-topological-spaces-lemma-18-language"
+      ],
       "title": "Lemma about Language",
       "kind": "Lemma",
       "cardType": "proof",
@@ -603,6 +648,9 @@
     {
       "id": "note-topological-spaces-definition-20-language--recall",
       "sourceId": "note-topological-spaces-definition-20-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-20-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -642,6 +690,9 @@
     {
       "id": "note-topological-spaces-proposition-21-language--recall",
       "sourceId": "note-topological-spaces-proposition-21-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-21-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "statement",
@@ -682,6 +733,9 @@
     {
       "id": "note-topological-spaces-proposition-21-language--proof",
       "sourceId": "note-topological-spaces-proposition-21-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-21-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "proof",
@@ -723,6 +777,9 @@
     {
       "id": "note-topological-spaces-proposition-22-language--recall",
       "sourceId": "note-topological-spaces-proposition-22-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-22-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "statement",
@@ -763,6 +820,9 @@
     {
       "id": "note-topological-spaces-proposition-22-language--proof",
       "sourceId": "note-topological-spaces-proposition-22-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-22-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "proof",
@@ -804,6 +864,9 @@
     {
       "id": "note-topological-spaces-definition-23-language--recall",
       "sourceId": "note-topological-spaces-definition-23-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-23-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -843,6 +906,9 @@
     {
       "id": "note-topological-spaces-definition-24-language--recall",
       "sourceId": "note-topological-spaces-definition-24-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-24-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -882,6 +948,9 @@
     {
       "id": "note-topological-spaces-proposition-25-language--recall",
       "sourceId": "note-topological-spaces-proposition-25-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-25-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "statement",
@@ -922,6 +991,9 @@
     {
       "id": "note-topological-spaces-proposition-25-language--proof",
       "sourceId": "note-topological-spaces-proposition-25-language",
+      "sourceIds": [
+        "note-topological-spaces-proposition-25-language"
+      ],
       "title": "Proposition about Language",
       "kind": "Proposition",
       "cardType": "proof",
@@ -963,6 +1035,9 @@
     {
       "id": "note-topological-spaces-definition-29-language--recall",
       "sourceId": "note-topological-spaces-definition-29-language",
+      "sourceIds": [
+        "note-topological-spaces-definition-29-language"
+      ],
       "title": "Definition about Language",
       "kind": "Definition",
       "cardType": "statement",
@@ -1002,6 +1077,9 @@
     {
       "id": "note-topological-spaces-proposition-30-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-proposition-30-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-30-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1061,6 +1139,9 @@
     {
       "id": "note-topological-spaces-proposition-30-generating-new-topological-spaces--proof",
       "sourceId": "note-topological-spaces-proposition-30-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-30-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1121,6 +1202,9 @@
     {
       "id": "note-topological-spaces-proposition-31-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-proposition-31-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-31-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1180,6 +1264,9 @@
     {
       "id": "note-topological-spaces-proposition-31-generating-new-topological-spaces--proof",
       "sourceId": "note-topological-spaces-proposition-31-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-31-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1240,6 +1327,9 @@
     {
       "id": "note-topological-spaces-proposition-32-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-proposition-32-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-32-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1299,6 +1389,9 @@
     {
       "id": "note-topological-spaces-proposition-32-generating-new-topological-spaces--proof",
       "sourceId": "note-topological-spaces-proposition-32-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-32-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1359,6 +1452,9 @@
     {
       "id": "note-topological-spaces-definition-34-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-definition-34-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-definition-34-generating-new-topological-spaces"
+      ],
       "title": "Definition about Generating new topological spaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1417,6 +1513,10 @@
     {
       "id": "note-topological-spaces-proposition-35-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-proposition-35-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-35-generating-new-topological-spaces",
+        "note-topological-spaces-proposition-41-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1476,6 +1576,10 @@
     {
       "id": "note-topological-spaces-proposition-35-generating-new-topological-spaces--proof",
       "sourceId": "note-topological-spaces-proposition-35-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-35-generating-new-topological-spaces",
+        "note-topological-spaces-proposition-41-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1536,6 +1640,9 @@
     {
       "id": "note-topological-spaces-proposition-36-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-proposition-36-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-36-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1595,6 +1702,9 @@
     {
       "id": "note-topological-spaces-proposition-36-generating-new-topological-spaces--proof",
       "sourceId": "note-topological-spaces-proposition-36-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-36-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1655,6 +1765,9 @@
     {
       "id": "note-topological-spaces-definition-37-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-definition-37-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-definition-37-generating-new-topological-spaces"
+      ],
       "title": "Definition about Generating new topological spaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1713,6 +1826,9 @@
     {
       "id": "note-topological-spaces-lemma-38-gluing-lemma--recall",
       "sourceId": "note-topological-spaces-lemma-38-gluing-lemma",
+      "sourceIds": [
+        "note-topological-spaces-lemma-38-gluing-lemma"
+      ],
       "title": "Gluing Lemma",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1772,6 +1888,9 @@
     {
       "id": "note-topological-spaces-lemma-38-gluing-lemma--proof",
       "sourceId": "note-topological-spaces-lemma-38-gluing-lemma",
+      "sourceIds": [
+        "note-topological-spaces-lemma-38-gluing-lemma"
+      ],
       "title": "Gluing Lemma",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1832,6 +1951,9 @@
     {
       "id": "note-topological-spaces-definition-40-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-definition-40-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-definition-40-generating-new-topological-spaces"
+      ],
       "title": "Definition about Generating new topological spaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1888,127 +2010,11 @@
       "sourcePage": 12
     },
     {
-      "id": "note-topological-spaces-proposition-41-generating-new-topological-spaces--recall",
-      "sourceId": "note-topological-spaces-proposition-41-generating-new-topological-spaces",
-      "title": "Proposition about Generating new topological spaces",
-      "kind": "Proposition",
-      "cardType": "statement",
-      "recallRole": "theorem-use",
-      "responseType": "short-answer",
-      "prompt": "State “Proposition about Generating new topological spaces”, list its hypotheses, and explain the idea or exam situation in which it is useful.",
-      "answerBlocks": [
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "This is indeed a topology."
-            }
-          ]
-        }
-      ],
-      "answerFormat": "latex-mixed",
-      "proofNote": "Source proof extracted from the notes.",
-      "rubric": [
-        "The statement and conclusion are accurate",
-        "All hypotheses are identified",
-        "The result’s use or consequence is explained"
-      ],
-      "commonErrorTags": [
-        "hypothesis",
-        "method",
-        "justification"
-      ],
-      "difficulty": 3,
-      "expectedSeconds": 120,
-      "outcomeId": "topological-spaces:topological-spaces",
-      "outcomeLabel": "Topological spaces",
-      "prerequisiteIds": [],
-      "examQuestionLinks": [
-        {
-          "year": "2026",
-          "number": "2F",
-          "page": 2,
-          "key": "2026:2F:2"
-        },
-        {
-          "year": "2026",
-          "number": "11F",
-          "page": 3,
-          "key": "2026:11F:3"
-        },
-        {
-          "year": "2026",
-          "number": "2F",
-          "page": 4,
-          "key": "2026:2F:4"
-        }
-      ],
-      "sourcePage": 12
-    },
-    {
-      "id": "note-topological-spaces-proposition-41-generating-new-topological-spaces--proof",
-      "sourceId": "note-topological-spaces-proposition-41-generating-new-topological-spaces",
-      "title": "Proposition about Generating new topological spaces",
-      "kind": "Proposition",
-      "cardType": "proof",
-      "recallRole": "proof",
-      "responseType": "proof-outline",
-      "prompt": "Prove “Proposition about Generating new topological spaces” from memory. State the starting definitions or known results, the decisive intermediate claim, and where each hypothesis is used.",
-      "answerBlocks": [
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "As π−1(∅) = ∅∈TX and π−1(X/∼) = X ∈TX, TX/∼contains ∅and X/∼. If {Uα} is a collection of elements of TX/∼, then π−1 [ α∈I Uα ! = [ α∈I π−1(Uα) is a union of elements in TX so is in TX, and hence S α∈I Uα ∈TX/∼. If {Uα} is a finite collection of elements of TX/∼, then π−1 \\ α∈I Uα ! = \\ α∈I π−1(Uα) is a finite intersection of elements in TX so is in TX, and hence T α∈I Uα ∈TX/∼."
-            }
-          ]
-        }
-      ],
-      "answerFormat": "latex-mixed",
-      "proofNote": "Source proof extracted from the notes.",
-      "rubric": [
-        "The starting definitions or known results are correct",
-        "The decisive intermediate argument is present",
-        "The conclusion and hypotheses are justified"
-      ],
-      "commonErrorTags": [
-        "definition",
-        "hypothesis",
-        "justification"
-      ],
-      "difficulty": 4,
-      "expectedSeconds": 180,
-      "outcomeId": "topological-spaces:topological-spaces",
-      "outcomeLabel": "Topological spaces",
-      "prerequisiteIds": [],
-      "examQuestionLinks": [
-        {
-          "year": "2026",
-          "number": "2F",
-          "page": 2,
-          "key": "2026:2F:2"
-        },
-        {
-          "year": "2026",
-          "number": "11F",
-          "page": 3,
-          "key": "2026:11F:3"
-        },
-        {
-          "year": "2026",
-          "number": "2F",
-          "page": 4,
-          "key": "2026:2F:4"
-        }
-      ],
-      "sourcePage": 12,
-      "proofStatus": "source-proof-available"
-    },
-    {
       "id": "note-topological-spaces-proposition-42-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-proposition-42-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-42-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2068,6 +2074,9 @@
     {
       "id": "note-topological-spaces-proposition-42-generating-new-topological-spaces--proof",
       "sourceId": "note-topological-spaces-proposition-42-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-42-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2128,6 +2137,9 @@
     {
       "id": "note-topological-spaces-definition-43-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-definition-43-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-definition-43-generating-new-topological-spaces"
+      ],
       "title": "Definition about Generating new topological spaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -2186,6 +2198,9 @@
     {
       "id": "note-topological-spaces-definition-46-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-definition-46-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-definition-46-generating-new-topological-spaces"
+      ],
       "title": "Definition about Generating new topological spaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -2244,6 +2259,9 @@
     {
       "id": "note-topological-spaces-proposition-47-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-proposition-47-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-47-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2303,6 +2321,9 @@
     {
       "id": "note-topological-spaces-proposition-47-generating-new-topological-spaces--proof",
       "sourceId": "note-topological-spaces-proposition-47-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-47-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2363,6 +2384,9 @@
     {
       "id": "note-topological-spaces-proposition-48-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-proposition-48-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-48-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2422,6 +2446,9 @@
     {
       "id": "note-topological-spaces-proposition-48-generating-new-topological-spaces--proof",
       "sourceId": "note-topological-spaces-proposition-48-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-proposition-48-generating-new-topological-spaces"
+      ],
       "title": "Proposition about Generating new topological spaces",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2482,6 +2509,9 @@
     {
       "id": "note-connectedness-and-components-definition-50-connectedness--recall",
       "sourceId": "note-connectedness-and-components-definition-50-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-definition-50-connectedness"
+      ],
       "title": "Definition about Connectedness",
       "kind": "Definition",
       "cardType": "statement",
@@ -2523,6 +2553,9 @@
     {
       "id": "note-connectedness-and-components-proposition-54-connectedness--recall",
       "sourceId": "note-connectedness-and-components-proposition-54-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-54-connectedness"
+      ],
       "title": "Proposition about Connectedness",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2565,6 +2598,9 @@
     {
       "id": "note-connectedness-and-components-proposition-54-connectedness--proof",
       "sourceId": "note-connectedness-and-components-proposition-54-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-54-connectedness"
+      ],
       "title": "Proposition about Connectedness",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2608,6 +2644,9 @@
     {
       "id": "note-connectedness-and-components-theorem-55-connectedness--recall",
       "sourceId": "note-connectedness-and-components-theorem-55-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-theorem-55-connectedness"
+      ],
       "title": "Theorem about Connectedness",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2657,6 +2696,9 @@
     {
       "id": "note-connectedness-and-components-theorem-55-connectedness--proof",
       "sourceId": "note-connectedness-and-components-theorem-55-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-theorem-55-connectedness"
+      ],
       "title": "Theorem about Connectedness",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2707,6 +2749,9 @@
     {
       "id": "note-connectedness-and-components-theorem-56-intermediate-value-theorem--recall",
       "sourceId": "note-connectedness-and-components-theorem-56-intermediate-value-theorem",
+      "sourceIds": [
+        "note-connectedness-and-components-theorem-56-intermediate-value-theorem"
+      ],
       "title": "Intermediate Value Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2756,6 +2801,9 @@
     {
       "id": "note-connectedness-and-components-theorem-56-intermediate-value-theorem--proof",
       "sourceId": "note-connectedness-and-components-theorem-56-intermediate-value-theorem",
+      "sourceIds": [
+        "note-connectedness-and-components-theorem-56-intermediate-value-theorem"
+      ],
       "title": "Intermediate Value Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2806,6 +2854,9 @@
     {
       "id": "note-connectedness-and-components-proposition-57-connectedness--recall",
       "sourceId": "note-connectedness-and-components-proposition-57-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-57-connectedness"
+      ],
       "title": "Proposition about Connectedness",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2848,6 +2899,9 @@
     {
       "id": "note-connectedness-and-components-proposition-57-connectedness--proof",
       "sourceId": "note-connectedness-and-components-proposition-57-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-57-connectedness"
+      ],
       "title": "Proposition about Connectedness",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2891,6 +2945,9 @@
     {
       "id": "note-connectedness-and-components-corollary-58-connectedness--recall",
       "sourceId": "note-connectedness-and-components-corollary-58-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-corollary-58-connectedness"
+      ],
       "title": "Corollary about Connectedness",
       "kind": "Corollary",
       "cardType": "statement",
@@ -2933,6 +2990,9 @@
     {
       "id": "note-connectedness-and-components-corollary-58-connectedness--proof",
       "sourceId": "note-connectedness-and-components-corollary-58-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-corollary-58-connectedness"
+      ],
       "title": "Corollary about Connectedness",
       "kind": "Corollary",
       "cardType": "proof",
@@ -2976,6 +3036,9 @@
     {
       "id": "note-connectedness-and-components-lemma-59-connectedness--recall",
       "sourceId": "note-connectedness-and-components-lemma-59-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-lemma-59-connectedness"
+      ],
       "title": "Lemma about Connectedness",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3018,6 +3081,9 @@
     {
       "id": "note-connectedness-and-components-lemma-59-connectedness--proof",
       "sourceId": "note-connectedness-and-components-lemma-59-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-lemma-59-connectedness"
+      ],
       "title": "Lemma about Connectedness",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3061,6 +3127,9 @@
     {
       "id": "note-connectedness-and-components-proposition-62-connectedness--recall",
       "sourceId": "note-connectedness-and-components-proposition-62-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-62-connectedness"
+      ],
       "title": "Proposition about Connectedness",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3103,6 +3172,9 @@
     {
       "id": "note-connectedness-and-components-proposition-62-connectedness--proof",
       "sourceId": "note-connectedness-and-components-proposition-62-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-62-connectedness"
+      ],
       "title": "Proposition about Connectedness",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3146,6 +3218,9 @@
     {
       "id": "note-connectedness-and-components-corollary-63-components--recall",
       "sourceId": "note-connectedness-and-components-corollary-63-components",
+      "sourceIds": [
+        "note-connectedness-and-components-corollary-63-components"
+      ],
       "title": "Corollary about Components",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3195,6 +3270,9 @@
     {
       "id": "note-connectedness-and-components-corollary-63-components--proof",
       "sourceId": "note-connectedness-and-components-corollary-63-components",
+      "sourceIds": [
+        "note-connectedness-and-components-corollary-63-components"
+      ],
       "title": "Corollary about Components",
       "kind": "Corollary",
       "cardType": "proof",
@@ -3245,6 +3323,9 @@
     {
       "id": "note-connectedness-and-components-definition-64-components--recall",
       "sourceId": "note-connectedness-and-components-definition-64-components",
+      "sourceIds": [
+        "note-connectedness-and-components-definition-64-components"
+      ],
       "title": "Definition about Components",
       "kind": "Definition",
       "cardType": "statement",
@@ -3293,6 +3374,9 @@
     {
       "id": "note-connectedness-and-components-definition-65-components--recall",
       "sourceId": "note-connectedness-and-components-definition-65-components",
+      "sourceIds": [
+        "note-connectedness-and-components-definition-65-components"
+      ],
       "title": "Definition about Components",
       "kind": "Definition",
       "cardType": "statement",
@@ -3341,6 +3425,9 @@
     {
       "id": "note-connectedness-and-components-proposition-68-components--recall",
       "sourceId": "note-connectedness-and-components-proposition-68-components",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-68-components"
+      ],
       "title": "Proposition about Components",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3390,6 +3477,9 @@
     {
       "id": "note-connectedness-and-components-proposition-68-components--proof",
       "sourceId": "note-connectedness-and-components-proposition-68-components",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-68-components"
+      ],
       "title": "Proposition about Components",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3440,6 +3530,9 @@
     {
       "id": "note-connectedness-and-components-lemma-70-components--recall",
       "sourceId": "note-connectedness-and-components-lemma-70-components",
+      "sourceIds": [
+        "note-connectedness-and-components-lemma-70-components"
+      ],
       "title": "Lemma about Components",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3489,6 +3582,9 @@
     {
       "id": "note-connectedness-and-components-lemma-70-components--proof",
       "sourceId": "note-connectedness-and-components-lemma-70-components",
+      "sourceIds": [
+        "note-connectedness-and-components-lemma-70-components"
+      ],
       "title": "Lemma about Components",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3539,6 +3635,9 @@
     {
       "id": "note-connectedness-and-components-definition-71-components--recall",
       "sourceId": "note-connectedness-and-components-definition-71-components",
+      "sourceIds": [
+        "note-connectedness-and-components-definition-71-components"
+      ],
       "title": "Definition about Components",
       "kind": "Definition",
       "cardType": "statement",
@@ -3587,6 +3686,9 @@
     {
       "id": "note-connectedness-and-components-definition-72-components--recall",
       "sourceId": "note-connectedness-and-components-definition-72-components",
+      "sourceIds": [
+        "note-connectedness-and-components-definition-72-components"
+      ],
       "title": "Definition about Components",
       "kind": "Definition",
       "cardType": "statement",
@@ -3635,6 +3737,9 @@
     {
       "id": "note-connectedness-and-components-lemma-73-components--recall",
       "sourceId": "note-connectedness-and-components-lemma-73-components",
+      "sourceIds": [
+        "note-connectedness-and-components-lemma-73-components"
+      ],
       "title": "Lemma about Components",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3684,6 +3789,9 @@
     {
       "id": "note-connectedness-and-components-lemma-73-components--proof",
       "sourceId": "note-connectedness-and-components-lemma-73-components",
+      "sourceIds": [
+        "note-connectedness-and-components-lemma-73-components"
+      ],
       "title": "Lemma about Components",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3734,6 +3842,9 @@
     {
       "id": "note-connectedness-and-components-definition-74-components--recall",
       "sourceId": "note-connectedness-and-components-definition-74-components",
+      "sourceIds": [
+        "note-connectedness-and-components-definition-74-components"
+      ],
       "title": "Definition about Components",
       "kind": "Definition",
       "cardType": "statement",
@@ -3782,6 +3893,9 @@
     {
       "id": "note-connectedness-and-components-proposition-75-components--recall",
       "sourceId": "note-connectedness-and-components-proposition-75-components",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-75-components"
+      ],
       "title": "Proposition about Components",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3831,6 +3945,9 @@
     {
       "id": "note-connectedness-and-components-proposition-75-components--proof",
       "sourceId": "note-connectedness-and-components-proposition-75-components",
+      "sourceIds": [
+        "note-connectedness-and-components-proposition-75-components"
+      ],
       "title": "Proposition about Components",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3881,6 +3998,9 @@
     {
       "id": "note-compactness-lemma-79-compactness--recall",
       "sourceId": "note-compactness-lemma-79-compactness",
+      "sourceIds": [
+        "note-compactness-lemma-79-compactness"
+      ],
       "title": "Lemma about Compactness",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3923,6 +4043,9 @@
     {
       "id": "note-compactness-lemma-79-compactness--proof",
       "sourceId": "note-compactness-lemma-79-compactness",
+      "sourceIds": [
+        "note-compactness-lemma-79-compactness"
+      ],
       "title": "Lemma about Compactness",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3966,6 +4089,9 @@
     {
       "id": "note-compactness-lemma-80-compactness--recall",
       "sourceId": "note-compactness-lemma-80-compactness",
+      "sourceIds": [
+        "note-compactness-lemma-80-compactness"
+      ],
       "title": "Lemma about Compactness",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4008,6 +4134,9 @@
     {
       "id": "note-compactness-lemma-80-compactness--proof",
       "sourceId": "note-compactness-lemma-80-compactness",
+      "sourceIds": [
+        "note-compactness-lemma-80-compactness"
+      ],
       "title": "Lemma about Compactness",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4051,6 +4180,9 @@
     {
       "id": "note-compactness-definition-81-compactness--recall",
       "sourceId": "note-compactness-definition-81-compactness",
+      "sourceIds": [
+        "note-compactness-definition-81-compactness"
+      ],
       "title": "Definition about Compactness",
       "kind": "Definition",
       "cardType": "statement",
@@ -4092,6 +4224,9 @@
     {
       "id": "note-compactness-definition-82-compactness--recall",
       "sourceId": "note-compactness-definition-82-compactness",
+      "sourceIds": [
+        "note-compactness-definition-82-compactness"
+      ],
       "title": "Definition about Compactness",
       "kind": "Definition",
       "cardType": "statement",
@@ -4133,6 +4268,9 @@
     {
       "id": "note-compactness-theorem-86-compactness--recall",
       "sourceId": "note-compactness-theorem-86-compactness",
+      "sourceIds": [
+        "note-compactness-theorem-86-compactness"
+      ],
       "title": "Theorem about Compactness",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4182,6 +4320,9 @@
     {
       "id": "note-compactness-theorem-86-compactness--proof",
       "sourceId": "note-compactness-theorem-86-compactness",
+      "sourceIds": [
+        "note-compactness-theorem-86-compactness"
+      ],
       "title": "Theorem about Compactness",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4232,6 +4373,9 @@
     {
       "id": "note-compactness-proposition-87-elementary-properties-of-compactness--recall",
       "sourceId": "note-compactness-proposition-87-elementary-properties-of-compactness",
+      "sourceIds": [
+        "note-compactness-proposition-87-elementary-properties-of-compactness"
+      ],
       "title": "Proposition about Elementary properties of compactness",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4274,6 +4418,9 @@
     {
       "id": "note-compactness-proposition-87-elementary-properties-of-compactness--proof",
       "sourceId": "note-compactness-proposition-87-elementary-properties-of-compactness",
+      "sourceIds": [
+        "note-compactness-proposition-87-elementary-properties-of-compactness"
+      ],
       "title": "Proposition about Elementary properties of compactness",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4317,6 +4464,9 @@
     {
       "id": "note-compactness-proposition-88-elementary-properties-of-compactness--recall",
       "sourceId": "note-compactness-proposition-88-elementary-properties-of-compactness",
+      "sourceIds": [
+        "note-compactness-proposition-88-elementary-properties-of-compactness"
+      ],
       "title": "Proposition about Elementary properties of compactness",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4359,6 +4509,9 @@
     {
       "id": "note-compactness-proposition-88-elementary-properties-of-compactness--proof",
       "sourceId": "note-compactness-proposition-88-elementary-properties-of-compactness",
+      "sourceIds": [
+        "note-compactness-proposition-88-elementary-properties-of-compactness"
+      ],
       "title": "Proposition about Elementary properties of compactness",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4402,6 +4555,9 @@
     {
       "id": "note-compactness-proposition-89-compactness-sequential-compactness-and-the-compact-subsets-of-rd--recall",
       "sourceId": "note-compactness-proposition-89-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
+      "sourceIds": [
+        "note-compactness-proposition-89-compactness-sequential-compactness-and-the-compact-subsets-of-rd"
+      ],
       "title": "Proposition about Compactness, sequential compactness, and the compact subsets of Rd",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4451,6 +4607,9 @@
     {
       "id": "note-compactness-proposition-89-compactness-sequential-compactness-and-the-compact-subsets-of-rd--proof",
       "sourceId": "note-compactness-proposition-89-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
+      "sourceIds": [
+        "note-compactness-proposition-89-compactness-sequential-compactness-and-the-compact-subsets-of-rd"
+      ],
       "title": "Proposition about Compactness, sequential compactness, and the compact subsets of Rd",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4501,6 +4660,9 @@
     {
       "id": "note-compactness-corollary-90-compactness-sequential-compactness-and-the-compact-subsets-of-rd--recall",
       "sourceId": "note-compactness-corollary-90-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
+      "sourceIds": [
+        "note-compactness-corollary-90-compactness-sequential-compactness-and-the-compact-subsets-of-rd"
+      ],
       "title": "Corollary about Compactness, sequential compactness, and the compact subsets of Rd",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4550,6 +4712,9 @@
     {
       "id": "note-compactness-corollary-90-compactness-sequential-compactness-and-the-compact-subsets-of-rd--proof",
       "sourceId": "note-compactness-corollary-90-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
+      "sourceIds": [
+        "note-compactness-corollary-90-compactness-sequential-compactness-and-the-compact-subsets-of-rd"
+      ],
       "title": "Corollary about Compactness, sequential compactness, and the compact subsets of Rd",
       "kind": "Corollary",
       "cardType": "proof",
@@ -4600,6 +4765,9 @@
     {
       "id": "note-compactness-lemma-91-lebesgue-number-lemma--recall",
       "sourceId": "note-compactness-lemma-91-lebesgue-number-lemma",
+      "sourceIds": [
+        "note-compactness-lemma-91-lebesgue-number-lemma"
+      ],
       "title": "Lebesgue Number Lemma",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4649,6 +4817,9 @@
     {
       "id": "note-compactness-lemma-91-lebesgue-number-lemma--proof",
       "sourceId": "note-compactness-lemma-91-lebesgue-number-lemma",
+      "sourceIds": [
+        "note-compactness-lemma-91-lebesgue-number-lemma"
+      ],
       "title": "Lebesgue Number Lemma",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4699,6 +4870,9 @@
     {
       "id": "note-compactness-theorem-92-compactness-sequential-compactness-and-the-compact-subsets-of-rd--recall",
       "sourceId": "note-compactness-theorem-92-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
+      "sourceIds": [
+        "note-compactness-theorem-92-compactness-sequential-compactness-and-the-compact-subsets-of-rd"
+      ],
       "title": "Theorem about Compactness, sequential compactness, and the compact subsets of Rd",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4748,6 +4922,9 @@
     {
       "id": "note-compactness-theorem-92-compactness-sequential-compactness-and-the-compact-subsets-of-rd--proof",
       "sourceId": "note-compactness-theorem-92-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
+      "sourceIds": [
+        "note-compactness-theorem-92-compactness-sequential-compactness-and-the-compact-subsets-of-rd"
+      ],
       "title": "Theorem about Compactness, sequential compactness, and the compact subsets of Rd",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4798,6 +4975,9 @@
     {
       "id": "note-compactness-lemma-93-compactness-sequential-compactness-and-the-compact-subsets-of-rd--recall",
       "sourceId": "note-compactness-lemma-93-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
+      "sourceIds": [
+        "note-compactness-lemma-93-compactness-sequential-compactness-and-the-compact-subsets-of-rd"
+      ],
       "title": "Lemma about Compactness, sequential compactness, and the compact subsets of Rd",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4847,6 +5027,9 @@
     {
       "id": "note-compactness-lemma-93-compactness-sequential-compactness-and-the-compact-subsets-of-rd--proof",
       "sourceId": "note-compactness-lemma-93-compactness-sequential-compactness-and-the-compact-subsets-of-rd",
+      "sourceIds": [
+        "note-compactness-lemma-93-compactness-sequential-compactness-and-the-compact-subsets-of-rd"
+      ],
       "title": "Lemma about Compactness, sequential compactness, and the compact subsets of Rd",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4897,6 +5080,9 @@
     {
       "id": "note-compactness-corollary-94-heine-borel-bolzano-weierstrass--recall",
       "sourceId": "note-compactness-corollary-94-heine-borel-bolzano-weierstrass",
+      "sourceIds": [
+        "note-compactness-corollary-94-heine-borel-bolzano-weierstrass"
+      ],
       "title": "Heine–Borel(=Bolzano–Weierstrass",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4946,6 +5132,9 @@
     {
       "id": "note-compactness-corollary-94-heine-borel-bolzano-weierstrass--proof",
       "sourceId": "note-compactness-corollary-94-heine-borel-bolzano-weierstrass",
+      "sourceIds": [
+        "note-compactness-corollary-94-heine-borel-bolzano-weierstrass"
+      ],
       "title": "Heine–Borel(=Bolzano–Weierstrass",
       "kind": "Corollary",
       "cardType": "proof",
@@ -4996,6 +5185,9 @@
     {
       "id": "note-compactness-corollary-95-extreme-value-theorem--recall",
       "sourceId": "note-compactness-corollary-95-extreme-value-theorem",
+      "sourceIds": [
+        "note-compactness-corollary-95-extreme-value-theorem"
+      ],
       "title": "Extreme Value Theorem",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5045,6 +5237,9 @@
     {
       "id": "note-compactness-corollary-95-extreme-value-theorem--proof",
       "sourceId": "note-compactness-corollary-95-extreme-value-theorem",
+      "sourceIds": [
+        "note-compactness-corollary-95-extreme-value-theorem"
+      ],
       "title": "Extreme Value Theorem",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5095,6 +5290,9 @@
     {
       "id": "note-compactness-theorem-96-compactness-of-products--recall",
       "sourceId": "note-compactness-theorem-96-compactness-of-products",
+      "sourceIds": [
+        "note-compactness-theorem-96-compactness-of-products"
+      ],
       "title": "Theorem about Compactness of products",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5144,6 +5342,9 @@
     {
       "id": "note-compactness-theorem-96-compactness-of-products--proof",
       "sourceId": "note-compactness-theorem-96-compactness-of-products",
+      "sourceIds": [
+        "note-compactness-theorem-96-compactness-of-products"
+      ],
       "title": "Theorem about Compactness of products",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5194,6 +5395,9 @@
     {
       "id": "note-compactness-claim-97-tube-lemma--recall",
       "sourceId": "note-compactness-claim-97-tube-lemma",
+      "sourceIds": [
+        "note-compactness-claim-97-tube-lemma"
+      ],
       "title": "Tube Lemma",
       "kind": "Claim",
       "cardType": "statement",
@@ -5249,6 +5453,9 @@
     {
       "id": "note-compactness-claim-97-tube-lemma--proof",
       "sourceId": "note-compactness-claim-97-tube-lemma",
+      "sourceIds": [
+        "note-compactness-claim-97-tube-lemma"
+      ],
       "title": "Tube Lemma",
       "kind": "Claim",
       "cardType": "proof",
@@ -5305,6 +5512,9 @@
     {
       "id": "note-compactness-corollary-98-compactness-of-products--recall",
       "sourceId": "note-compactness-corollary-98-compactness-of-products",
+      "sourceIds": [
+        "note-compactness-corollary-98-compactness-of-products"
+      ],
       "title": "Corollary about Compactness of products",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5347,6 +5557,9 @@
     {
       "id": "note-compactness-corollary-98-compactness-of-products--proof",
       "sourceId": "note-compactness-corollary-98-compactness-of-products",
+      "sourceIds": [
+        "note-compactness-corollary-98-compactness-of-products"
+      ],
       "title": "Corollary about Compactness of products",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5390,6 +5603,9 @@
     {
       "id": "note-compactness-corollary-99-heine-borel-again-topologically--recall",
       "sourceId": "note-compactness-corollary-99-heine-borel-again-topologically",
+      "sourceIds": [
+        "note-compactness-corollary-99-heine-borel-again-topologically"
+      ],
       "title": "Heine–Borel again, topologically",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5432,6 +5648,9 @@
     {
       "id": "note-compactness-corollary-99-heine-borel-again-topologically--proof",
       "sourceId": "note-compactness-corollary-99-heine-borel-again-topologically",
+      "sourceIds": [
+        "note-compactness-corollary-99-heine-borel-again-topologically"
+      ],
       "title": "Heine–Borel again, topologically",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5475,6 +5694,9 @@
     {
       "id": "note-compactness-theorem-100-the-finite-intersection-property--recall",
       "sourceId": "note-compactness-theorem-100-the-finite-intersection-property",
+      "sourceIds": [
+        "note-compactness-theorem-100-the-finite-intersection-property"
+      ],
       "title": "Theorem about The Finite Intersection Property",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5536,6 +5758,9 @@
     {
       "id": "note-compactness-theorem-100-the-finite-intersection-property--proof",
       "sourceId": "note-compactness-theorem-100-the-finite-intersection-property",
+      "sourceIds": [
+        "note-compactness-theorem-100-the-finite-intersection-property"
+      ],
       "title": "Theorem about The Finite Intersection Property",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5598,6 +5823,9 @@
     {
       "id": "note-compactness-proposition-101-the-finite-intersection-property--recall",
       "sourceId": "note-compactness-proposition-101-the-finite-intersection-property",
+      "sourceIds": [
+        "note-compactness-proposition-101-the-finite-intersection-property"
+      ],
       "title": "Proposition about The Finite Intersection Property",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5653,6 +5881,9 @@
     {
       "id": "note-compactness-proposition-101-the-finite-intersection-property--proof",
       "sourceId": "note-compactness-proposition-101-the-finite-intersection-property",
+      "sourceIds": [
+        "note-compactness-proposition-101-the-finite-intersection-property"
+      ],
       "title": "Proposition about The Finite Intersection Property",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5709,6 +5940,9 @@
     {
       "id": "note-compactness-proposition-102-the-finite-intersection-property--recall",
       "sourceId": "note-compactness-proposition-102-the-finite-intersection-property",
+      "sourceIds": [
+        "note-compactness-proposition-102-the-finite-intersection-property"
+      ],
       "title": "Proposition about The Finite Intersection Property",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5764,6 +5998,9 @@
     {
       "id": "note-compactness-proposition-102-the-finite-intersection-property--proof",
       "sourceId": "note-compactness-proposition-102-the-finite-intersection-property",
+      "sourceIds": [
+        "note-compactness-proposition-102-the-finite-intersection-property"
+      ],
       "title": "Proposition about The Finite Intersection Property",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5820,6 +6057,9 @@
     {
       "id": "note-compactness-theorem-103-the-finite-intersection-property--recall",
       "sourceId": "note-compactness-theorem-103-the-finite-intersection-property",
+      "sourceIds": [
+        "note-compactness-theorem-103-the-finite-intersection-property"
+      ],
       "title": "Theorem about The Finite Intersection Property",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5881,6 +6121,9 @@
     {
       "id": "note-compactness-theorem-103-the-finite-intersection-property--proof",
       "sourceId": "note-compactness-theorem-103-the-finite-intersection-property",
+      "sourceIds": [
+        "note-compactness-theorem-103-the-finite-intersection-property"
+      ],
       "title": "Theorem about The Finite Intersection Property",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5943,6 +6186,9 @@
     {
       "id": "note-topology-of-manifolds-definition-104-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-definition-104-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-definition-104-what-is-a-manifold"
+      ],
       "title": "Definition about What is a manifold?",
       "kind": "Definition",
       "cardType": "statement",
@@ -5991,6 +6237,9 @@
     {
       "id": "note-topology-of-manifolds-remark-105-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-remark-105-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-remark-105-what-is-a-manifold"
+      ],
       "title": "Remark about What is a manifold?",
       "kind": "Remark",
       "cardType": "statement",
@@ -6046,6 +6295,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-116-connected-manifolds-are-homogeneous--recall",
       "sourceId": "note-topology-of-manifolds-theorem-116-connected-manifolds-are-homogeneous",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-116-connected-manifolds-are-homogeneous"
+      ],
       "title": "Theorem about Connected manifolds are homogeneous",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6101,6 +6353,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-116-connected-manifolds-are-homogeneous--proof",
       "sourceId": "note-topology-of-manifolds-theorem-116-connected-manifolds-are-homogeneous",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-116-connected-manifolds-are-homogeneous"
+      ],
       "title": "Theorem about Connected manifolds are homogeneous",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6157,6 +6412,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-117-connected-manifolds-are-homogeneous--recall",
       "sourceId": "note-topology-of-manifolds-theorem-117-connected-manifolds-are-homogeneous",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-117-connected-manifolds-are-homogeneous"
+      ],
       "title": "Theorem about Connected manifolds are homogeneous",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6212,6 +6470,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-117-connected-manifolds-are-homogeneous--proof",
       "sourceId": "note-topology-of-manifolds-theorem-117-connected-manifolds-are-homogeneous",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-117-connected-manifolds-are-homogeneous"
+      ],
       "title": "Theorem about Connected manifolds are homogeneous",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6268,6 +6529,9 @@
     {
       "id": "note-topology-of-manifolds-lemma-119-connected-manifolds-are-homogeneous--recall",
       "sourceId": "note-topology-of-manifolds-lemma-119-connected-manifolds-are-homogeneous",
+      "sourceIds": [
+        "note-topology-of-manifolds-lemma-119-connected-manifolds-are-homogeneous"
+      ],
       "title": "Lemma about Connected manifolds are homogeneous",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6323,6 +6587,9 @@
     {
       "id": "note-topology-of-manifolds-lemma-119-connected-manifolds-are-homogeneous--proof",
       "sourceId": "note-topology-of-manifolds-lemma-119-connected-manifolds-are-homogeneous",
+      "sourceIds": [
+        "note-topology-of-manifolds-lemma-119-connected-manifolds-are-homogeneous"
+      ],
       "title": "Lemma about Connected manifolds are homogeneous",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6379,6 +6646,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-120-compact-manifolds-embed-into-euclidean-space--recall",
       "sourceId": "note-topology-of-manifolds-theorem-120-compact-manifolds-embed-into-euclidean-space",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-120-compact-manifolds-embed-into-euclidean-space"
+      ],
       "title": "Theorem about Compact manifolds embed into Euclidean space",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6440,6 +6710,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-120-compact-manifolds-embed-into-euclidean-space--proof",
       "sourceId": "note-topology-of-manifolds-theorem-120-compact-manifolds-embed-into-euclidean-space",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-120-compact-manifolds-embed-into-euclidean-space"
+      ],
       "title": "Theorem about Compact manifolds embed into Euclidean space",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6502,6 +6775,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-123-surfaces-by-gluing-polygons--recall",
       "sourceId": "note-topology-of-manifolds-theorem-123-surfaces-by-gluing-polygons",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-123-surfaces-by-gluing-polygons"
+      ],
       "title": "Theorem about Surfaces by gluing polygons",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6551,6 +6827,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-123-surfaces-by-gluing-polygons--proof",
       "sourceId": "note-topology-of-manifolds-theorem-123-surfaces-by-gluing-polygons",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-123-surfaces-by-gluing-polygons"
+      ],
       "title": "Theorem about Surfaces by gluing polygons",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6601,6 +6880,9 @@
     {
       "id": "note-topology-of-manifolds-definition-125-triangulable-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-definition-125-triangulable-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-definition-125-triangulable-surfaces"
+      ],
       "title": "Definition about Triangulable surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -6649,6 +6931,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-126-rad-o--recall",
       "sourceId": "note-topology-of-manifolds-theorem-126-rad-o",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-126-rad-o"
+      ],
       "title": "Rad´o",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6698,6 +6983,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-126-rad-o--proof",
       "sourceId": "note-topology-of-manifolds-theorem-126-rad-o",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-126-rad-o"
+      ],
       "title": "Rad´o",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6748,6 +7036,9 @@
     {
       "id": "note-topology-of-manifolds-definition-127-triangulable-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-definition-127-triangulable-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-definition-127-triangulable-surfaces"
+      ],
       "title": "Definition about Triangulable surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -6796,6 +7087,9 @@
     {
       "id": "note-topology-of-manifolds-definition-131-triangulable-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-definition-131-triangulable-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-definition-131-triangulable-surfaces"
+      ],
       "title": "Definition about Triangulable surfaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -6844,6 +7138,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-135-classification-of-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-theorem-135-classification-of-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-135-classification-of-surfaces"
+      ],
       "title": "Classification of surfaces",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6893,6 +7190,9 @@
     {
       "id": "note-topology-of-manifolds-theorem-135-classification-of-surfaces--proof",
       "sourceId": "note-topology-of-manifolds-theorem-135-classification-of-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-theorem-135-classification-of-surfaces"
+      ],
       "title": "Classification of surfaces",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6943,6 +7243,9 @@
     {
       "id": "note-topology-of-manifolds-corollary-136-when-are-two-surfaces-homeomorphic--recall",
       "sourceId": "note-topology-of-manifolds-corollary-136-when-are-two-surfaces-homeomorphic",
+      "sourceIds": [
+        "note-topology-of-manifolds-corollary-136-when-are-two-surfaces-homeomorphic"
+      ],
       "title": "When are two surfaces homeomorphic?",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6998,6 +7301,9 @@
     {
       "id": "note-topology-of-manifolds-corollary-136-when-are-two-surfaces-homeomorphic--proof",
       "sourceId": "note-topology-of-manifolds-corollary-136-when-are-two-surfaces-homeomorphic",
+      "sourceIds": [
+        "note-topology-of-manifolds-corollary-136-when-are-two-surfaces-homeomorphic"
+      ],
       "title": "When are two surfaces homeomorphic?",
       "kind": "Corollary",
       "cardType": "proof",
@@ -7054,6 +7360,9 @@
     {
       "id": "note-topological-spaces-example-7-language--recall",
       "sourceId": "note-topological-spaces-example-7-language",
+      "sourceIds": [
+        "note-topological-spaces-example-7-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7107,6 +7416,9 @@
     {
       "id": "note-topological-spaces-example-11-language--recall",
       "sourceId": "note-topological-spaces-example-11-language",
+      "sourceIds": [
+        "note-topological-spaces-example-11-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7160,6 +7472,9 @@
     {
       "id": "note-topological-spaces-example-11-language--counterexample",
       "sourceId": "note-topological-spaces-example-11-language",
+      "sourceIds": [
+        "note-topological-spaces-example-11-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7213,6 +7528,9 @@
     {
       "id": "note-topological-spaces-example-12-language--recall",
       "sourceId": "note-topological-spaces-example-12-language",
+      "sourceIds": [
+        "note-topological-spaces-example-12-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7266,6 +7584,9 @@
     {
       "id": "note-topological-spaces-example-13-language--recall",
       "sourceId": "note-topological-spaces-example-13-language",
+      "sourceIds": [
+        "note-topological-spaces-example-13-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7319,6 +7640,9 @@
     {
       "id": "note-topological-spaces-example-14-language--recall",
       "sourceId": "note-topological-spaces-example-14-language",
+      "sourceIds": [
+        "note-topological-spaces-example-14-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7372,6 +7696,9 @@
     {
       "id": "note-topological-spaces-example-15-language--recall",
       "sourceId": "note-topological-spaces-example-15-language",
+      "sourceIds": [
+        "note-topological-spaces-example-15-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7425,6 +7752,9 @@
     {
       "id": "note-topological-spaces-example-16-language--recall",
       "sourceId": "note-topological-spaces-example-16-language",
+      "sourceIds": [
+        "note-topological-spaces-example-16-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7478,6 +7808,9 @@
     {
       "id": "note-topological-spaces-example-19-language--recall",
       "sourceId": "note-topological-spaces-example-19-language",
+      "sourceIds": [
+        "note-topological-spaces-example-19-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7531,6 +7864,9 @@
     {
       "id": "note-topological-spaces-example-26-language--recall",
       "sourceId": "note-topological-spaces-example-26-language",
+      "sourceIds": [
+        "note-topological-spaces-example-26-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7584,6 +7920,9 @@
     {
       "id": "note-topological-spaces-example-27-language--recall",
       "sourceId": "note-topological-spaces-example-27-language",
+      "sourceIds": [
+        "note-topological-spaces-example-27-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7637,6 +7976,9 @@
     {
       "id": "note-topological-spaces-example-28-language--recall",
       "sourceId": "note-topological-spaces-example-28-language",
+      "sourceIds": [
+        "note-topological-spaces-example-28-language"
+      ],
       "title": "Example about Language",
       "kind": "Example",
       "cardType": "statement",
@@ -7690,6 +8032,9 @@
     {
       "id": "note-topological-spaces-example-33-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-example-33-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-example-33-generating-new-topological-spaces"
+      ],
       "title": "Example about Generating new topological spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -7749,6 +8094,9 @@
     {
       "id": "note-topological-spaces-example-39-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-example-39-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-example-39-generating-new-topological-spaces"
+      ],
       "title": "Example about Generating new topological spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -7808,6 +8156,9 @@
     {
       "id": "note-topological-spaces-example-44-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-example-44-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-example-44-generating-new-topological-spaces"
+      ],
       "title": "Example about Generating new topological spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -7867,6 +8218,9 @@
     {
       "id": "note-topological-spaces-example-45-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-example-45-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-example-45-generating-new-topological-spaces"
+      ],
       "title": "Example about Generating new topological spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -7926,6 +8280,9 @@
     {
       "id": "note-topological-spaces-example-45-generating-new-topological-spaces--counterexample",
       "sourceId": "note-topological-spaces-example-45-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-example-45-generating-new-topological-spaces"
+      ],
       "title": "Example about Generating new topological spaces",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7985,6 +8342,9 @@
     {
       "id": "note-topological-spaces-example-49-generating-new-topological-spaces--recall",
       "sourceId": "note-topological-spaces-example-49-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-example-49-generating-new-topological-spaces"
+      ],
       "title": "Example about Generating new topological spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -8044,6 +8404,9 @@
     {
       "id": "note-topological-spaces-example-49-generating-new-topological-spaces--counterexample",
       "sourceId": "note-topological-spaces-example-49-generating-new-topological-spaces",
+      "sourceIds": [
+        "note-topological-spaces-example-49-generating-new-topological-spaces"
+      ],
       "title": "Example about Generating new topological spaces",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8103,6 +8466,9 @@
     {
       "id": "note-connectedness-and-components-example-51-connectedness--recall",
       "sourceId": "note-connectedness-and-components-example-51-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-example-51-connectedness"
+      ],
       "title": "Example about Connectedness",
       "kind": "Example",
       "cardType": "statement",
@@ -8158,6 +8524,9 @@
     {
       "id": "note-connectedness-and-components-example-52-connectedness--recall",
       "sourceId": "note-connectedness-and-components-example-52-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-example-52-connectedness"
+      ],
       "title": "Example about Connectedness",
       "kind": "Example",
       "cardType": "statement",
@@ -8213,6 +8582,9 @@
     {
       "id": "note-connectedness-and-components-example-53-connectedness--recall",
       "sourceId": "note-connectedness-and-components-example-53-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-example-53-connectedness"
+      ],
       "title": "Example about Connectedness",
       "kind": "Example",
       "cardType": "statement",
@@ -8268,6 +8640,9 @@
     {
       "id": "note-connectedness-and-components-example-60-connectedness--recall",
       "sourceId": "note-connectedness-and-components-example-60-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-example-60-connectedness"
+      ],
       "title": "Example about Connectedness",
       "kind": "Example",
       "cardType": "statement",
@@ -8323,6 +8698,9 @@
     {
       "id": "note-connectedness-and-components-example-61-connectedness--recall",
       "sourceId": "note-connectedness-and-components-example-61-connectedness",
+      "sourceIds": [
+        "note-connectedness-and-components-example-61-connectedness"
+      ],
       "title": "Example about Connectedness",
       "kind": "Example",
       "cardType": "statement",
@@ -8378,6 +8756,9 @@
     {
       "id": "note-connectedness-and-components-example-66-components--recall",
       "sourceId": "note-connectedness-and-components-example-66-components",
+      "sourceIds": [
+        "note-connectedness-and-components-example-66-components"
+      ],
       "title": "Example about Components",
       "kind": "Example",
       "cardType": "statement",
@@ -8433,6 +8814,9 @@
     {
       "id": "note-connectedness-and-components-example-67-components--recall",
       "sourceId": "note-connectedness-and-components-example-67-components",
+      "sourceIds": [
+        "note-connectedness-and-components-example-67-components"
+      ],
       "title": "Example about Components",
       "kind": "Example",
       "cardType": "statement",
@@ -8488,6 +8872,9 @@
     {
       "id": "note-connectedness-and-components-example-67-components--counterexample",
       "sourceId": "note-connectedness-and-components-example-67-components",
+      "sourceIds": [
+        "note-connectedness-and-components-example-67-components"
+      ],
       "title": "Example about Components",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8543,6 +8930,9 @@
     {
       "id": "note-connectedness-and-components-example-69-components--recall",
       "sourceId": "note-connectedness-and-components-example-69-components",
+      "sourceIds": [
+        "note-connectedness-and-components-example-69-components"
+      ],
       "title": "Example about Components",
       "kind": "Example",
       "cardType": "statement",
@@ -8598,6 +8988,9 @@
     {
       "id": "note-compactness-example-76-compactness--recall",
       "sourceId": "note-compactness-example-76-compactness",
+      "sourceIds": [
+        "note-compactness-example-76-compactness"
+      ],
       "title": "Example about Compactness",
       "kind": "Example",
       "cardType": "statement",
@@ -8653,6 +9046,9 @@
     {
       "id": "note-compactness-example-77-compactness--recall",
       "sourceId": "note-compactness-example-77-compactness",
+      "sourceIds": [
+        "note-compactness-example-77-compactness"
+      ],
       "title": "Example about Compactness",
       "kind": "Example",
       "cardType": "statement",
@@ -8708,6 +9104,9 @@
     {
       "id": "note-compactness-example-78-topologists-sine-curve--recall",
       "sourceId": "note-compactness-example-78-topologists-sine-curve",
+      "sourceIds": [
+        "note-compactness-example-78-topologists-sine-curve"
+      ],
       "title": "Topologists’ sine curve",
       "kind": "Example",
       "cardType": "statement",
@@ -8763,6 +9162,9 @@
     {
       "id": "note-compactness-example-83-compactness--recall",
       "sourceId": "note-compactness-example-83-compactness",
+      "sourceIds": [
+        "note-compactness-example-83-compactness"
+      ],
       "title": "Example about Compactness",
       "kind": "Example",
       "cardType": "statement",
@@ -8818,6 +9220,9 @@
     {
       "id": "note-compactness-example-84-compactness--recall",
       "sourceId": "note-compactness-example-84-compactness",
+      "sourceIds": [
+        "note-compactness-example-84-compactness"
+      ],
       "title": "Example about Compactness",
       "kind": "Example",
       "cardType": "statement",
@@ -8873,6 +9278,9 @@
     {
       "id": "note-compactness-example-85-compactness--recall",
       "sourceId": "note-compactness-example-85-compactness",
+      "sourceIds": [
+        "note-compactness-example-85-compactness"
+      ],
       "title": "Example about Compactness",
       "kind": "Example",
       "cardType": "statement",
@@ -8928,6 +9336,9 @@
     {
       "id": "note-topology-of-manifolds-example-106-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-106-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-106-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -8983,6 +9394,9 @@
     {
       "id": "note-topology-of-manifolds-example-107-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-107-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-107-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -9038,6 +9452,9 @@
     {
       "id": "note-topology-of-manifolds-example-108-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-108-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-108-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -9093,6 +9510,9 @@
     {
       "id": "note-topology-of-manifolds-example-109-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-109-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-109-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -9148,6 +9568,9 @@
     {
       "id": "note-topology-of-manifolds-example-110-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-110-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-110-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -9203,6 +9626,9 @@
     {
       "id": "note-topology-of-manifolds-example-111-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-111-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-111-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -9258,6 +9684,9 @@
     {
       "id": "note-topology-of-manifolds-example-112-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-112-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-112-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -9313,6 +9742,9 @@
     {
       "id": "note-topology-of-manifolds-example-113-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-113-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-113-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -9368,6 +9800,9 @@
     {
       "id": "note-topology-of-manifolds-example-114-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-114-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-114-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -9423,6 +9858,9 @@
     {
       "id": "note-topology-of-manifolds-example-115-what-is-a-manifold--recall",
       "sourceId": "note-topology-of-manifolds-example-115-what-is-a-manifold",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-115-what-is-a-manifold"
+      ],
       "title": "Example about What is a manifold?",
       "kind": "Example",
       "cardType": "statement",
@@ -9478,6 +9916,9 @@
     {
       "id": "note-topology-of-manifolds-example-118-connected-manifolds-are-homogeneous--recall",
       "sourceId": "note-topology-of-manifolds-example-118-connected-manifolds-are-homogeneous",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-118-connected-manifolds-are-homogeneous"
+      ],
       "title": "Example about Connected manifolds are homogeneous",
       "kind": "Example",
       "cardType": "statement",
@@ -9533,6 +9974,9 @@
     {
       "id": "note-topology-of-manifolds-example-121-surfaces-by-gluing-polygons--recall",
       "sourceId": "note-topology-of-manifolds-example-121-surfaces-by-gluing-polygons",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-121-surfaces-by-gluing-polygons"
+      ],
       "title": "Example about Surfaces by gluing polygons",
       "kind": "Example",
       "cardType": "statement",
@@ -9588,6 +10032,9 @@
     {
       "id": "note-topology-of-manifolds-example-122-surfaces-by-gluing-polygons--recall",
       "sourceId": "note-topology-of-manifolds-example-122-surfaces-by-gluing-polygons",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-122-surfaces-by-gluing-polygons"
+      ],
       "title": "Example about Surfaces by gluing polygons",
       "kind": "Example",
       "cardType": "statement",
@@ -9643,6 +10090,9 @@
     {
       "id": "note-topology-of-manifolds-example-124-surfaces-by-gluing-polygons--recall",
       "sourceId": "note-topology-of-manifolds-example-124-surfaces-by-gluing-polygons",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-124-surfaces-by-gluing-polygons"
+      ],
       "title": "Example about Surfaces by gluing polygons",
       "kind": "Example",
       "cardType": "statement",
@@ -9698,6 +10148,9 @@
     {
       "id": "note-topology-of-manifolds-example-128-triangulable-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-example-128-triangulable-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-128-triangulable-surfaces"
+      ],
       "title": "Example about Triangulable surfaces",
       "kind": "Example",
       "cardType": "statement",
@@ -9753,6 +10206,9 @@
     {
       "id": "note-topology-of-manifolds-example-129-triangulable-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-example-129-triangulable-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-129-triangulable-surfaces"
+      ],
       "title": "Example about Triangulable surfaces",
       "kind": "Example",
       "cardType": "statement",
@@ -9808,6 +10264,9 @@
     {
       "id": "note-topology-of-manifolds-example-130-triangulable-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-example-130-triangulable-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-130-triangulable-surfaces"
+      ],
       "title": "Example about Triangulable surfaces",
       "kind": "Example",
       "cardType": "statement",
@@ -9863,6 +10322,9 @@
     {
       "id": "note-topology-of-manifolds-example-132-triangulable-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-example-132-triangulable-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-132-triangulable-surfaces"
+      ],
       "title": "Example about Triangulable surfaces",
       "kind": "Example",
       "cardType": "statement",
@@ -9918,6 +10380,9 @@
     {
       "id": "note-topology-of-manifolds-example-133-triangulable-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-example-133-triangulable-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-133-triangulable-surfaces"
+      ],
       "title": "Example about Triangulable surfaces",
       "kind": "Example",
       "cardType": "statement",
@@ -9973,6 +10438,9 @@
     {
       "id": "note-topology-of-manifolds-example-134-triangulable-surfaces--recall",
       "sourceId": "note-topology-of-manifolds-example-134-triangulable-surfaces",
+      "sourceIds": [
+        "note-topology-of-manifolds-example-134-triangulable-surfaces"
+      ],
       "title": "Example about Triangulable surfaces",
       "kind": "Example",
       "cardType": "statement",
@@ -10028,6 +10496,9 @@
     {
       "id": "section-topological-spaces-topological-spaces-1--recall",
       "sourceId": "section-topological-spaces-topological-spaces-1",
+      "sourceIds": [
+        "section-topological-spaces-topological-spaces-1"
+      ],
       "title": "Topological spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -10087,6 +10558,9 @@
     {
       "id": "section-topological-spaces-topological-spaces-1--counterexample",
       "sourceId": "section-topological-spaces-topological-spaces-1",
+      "sourceIds": [
+        "section-topological-spaces-topological-spaces-1"
+      ],
       "title": "Topological spaces",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10146,6 +10620,9 @@
     {
       "id": "section-connectedness-and-components-connectedness-and-components-4--recall",
       "sourceId": "section-connectedness-and-components-connectedness-and-components-4",
+      "sourceIds": [
+        "section-connectedness-and-components-connectedness-and-components-4"
+      ],
       "title": "Connectedness and components",
       "kind": "Example",
       "cardType": "statement",
@@ -10195,6 +10672,9 @@
     {
       "id": "section-connectedness-and-components-connectedness-and-components-4--counterexample",
       "sourceId": "section-connectedness-and-components-connectedness-and-components-4",
+      "sourceIds": [
+        "section-connectedness-and-components-connectedness-and-components-4"
+      ],
       "title": "Connectedness and components",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10244,6 +10724,9 @@
     {
       "id": "section-connectedness-and-components-path-connectedness-6--recall",
       "sourceId": "section-connectedness-and-components-path-connectedness-6",
+      "sourceIds": [
+        "section-connectedness-and-components-path-connectedness-6"
+      ],
       "title": "Path-connectedness",
       "kind": "Example",
       "cardType": "statement",
@@ -10293,6 +10776,9 @@
     {
       "id": "section-topology-of-manifolds-topology-of-manifolds-13--recall",
       "sourceId": "section-topology-of-manifolds-topology-of-manifolds-13",
+      "sourceIds": [
+        "section-topology-of-manifolds-topology-of-manifolds-13"
+      ],
       "title": "Topology of manifolds",
       "kind": "Example",
       "cardType": "statement",

@@ -6,6 +6,9 @@
     {
       "id": "definition-1-1--recall",
       "sourceId": "definition-1-1",
+      "sourceIds": [
+        "definition-1-1"
+      ],
       "title": "Field",
       "kind": "Definition",
       "cardType": "statement",
@@ -94,6 +97,9 @@
     {
       "id": "lemma-1-1--recall",
       "sourceId": "lemma-1-1",
+      "sourceIds": [
+        "lemma-1-1"
+      ],
       "title": "Lemma 1.1",
       "kind": "Lemma",
       "cardType": "statement",
@@ -150,6 +156,9 @@
     {
       "id": "lemma-1-1--proof",
       "sourceId": "lemma-1-1",
+      "sourceIds": [
+        "lemma-1-1"
+      ],
       "title": "Lemma 1.1",
       "kind": "Lemma",
       "cardType": "proof",
@@ -235,6 +244,9 @@
     {
       "id": "definition-1-2--recall",
       "sourceId": "definition-1-2",
+      "sourceIds": [
+        "definition-1-2"
+      ],
       "title": "Algebraically Closed",
       "kind": "Definition",
       "cardType": "statement",
@@ -247,7 +259,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that a field F is algebraically closed if any polynomial f(X) = 0 with coefficients in F has a solution in F."
+              "text": "We say that a field F is algebraically closed if any polynomial f(X) = 0 with coefficients\n  in F has a solution in F."
             }
           ]
         }
@@ -281,6 +293,9 @@
     {
       "id": "definition-1-3--recall",
       "sourceId": "definition-1-3",
+      "sourceIds": [
+        "definition-1-3"
+      ],
       "title": "Vector Space",
       "kind": "Definition",
       "cardType": "statement",
@@ -369,6 +384,9 @@
     {
       "id": "proposition-1-2--recall",
       "sourceId": "proposition-1-2",
+      "sourceIds": [
+        "proposition-1-2"
+      ],
       "title": "Proposition 1.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -448,6 +466,9 @@
     {
       "id": "proposition-1-2--proof",
       "sourceId": "proposition-1-2",
+      "sourceIds": [
+        "proposition-1-2"
+      ],
       "title": "Proposition 1.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -541,6 +562,9 @@
     {
       "id": "definition-1-4--recall",
       "sourceId": "definition-1-4",
+      "sourceIds": [
+        "definition-1-4"
+      ],
       "title": "Subspace",
       "kind": "Definition",
       "cardType": "statement",
@@ -553,142 +577,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For a subset "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\subset eq V",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>⊂</mo><mi>e</mi><mi>q</mi><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">U \\subset eq V</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " , we say that U is a subspace of V if U is an F-vector space under the same operation as V . We then write "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\le V",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>≤</mo><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">U \\le V</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " . Equivalently, "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\le V",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>≤</mo><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">U \\le V</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " if and only if (U, +, 0) is a subgroup under + of (V, +, 0) and for all λ ∈F and "
-            },
-            {
-              "kind": "math",
-              "latex": "u \\in U",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>u</mi><mo>∈</mo><mi>U</mi></mrow><annotation encoding=\"application/x-tex\">u \\in U</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", we have λu ∈U. This is because the properties of the vector space carry over but we have to ensure that the subgroup is closed under scalar multiplication so that we can restrict the scalar multiplication operation to F × "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\to U",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>→</mo><mi>U</mi></mrow><annotation encoding=\"application/x-tex\">U \\to U</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". Subgroup Test: For a group G and a non-empty "
-            },
-            {
-              "kind": "math",
-              "latex": "H \\subset eq G",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>H</mi><mo>⊂</mo><mi>e</mi><mi>q</mi><mi>G</mi></mrow><annotation encoding=\"application/x-tex\">H \\subset eq G</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", we have that "
-            },
-            {
-              "kind": "math",
-              "latex": "H \\le G",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>H</mi><mo>≤</mo><mi>G</mi></mrow><annotation encoding=\"application/x-tex\">H \\le G</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " if and only if:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "a, b \\in H =\\implies ab-1 \\in H \\forall a, b \\in H",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mo separator=\"true\">,</mo><mi>b</mi><mo>∈</mo><mi>H</mi><mo>=</mo><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><mi>a</mi><mi>b</mi><mo>−</mo><mn>1</mn><mo>∈</mo><mi>H</mi><mi mathvariant=\"normal\">∀</mi><mi>a</mi><mo separator=\"true\">,</mo><mi>b</mi><mo>∈</mo><mi>H</mi></mrow><annotation encoding=\"application/x-tex\">a, b \\in H =\\implies ab-1 \\in H \\forall a, b \\in H</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "The forward direction is trivial by closure of subgroups. The converse also follows easily: i. Since H ̸= ∅, can take some "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in H",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>H</mi></mrow><annotation encoding=\"application/x-tex\">x \\in H</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and so "
-            },
-            {
-              "kind": "math",
-              "latex": "e = x",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">e = x</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " · x−1 ∈H. ii. For any x, "
-            },
-            {
-              "kind": "math",
-              "latex": "y \\in H",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>∈</mo><mi>H</mi></mrow><annotation encoding=\"application/x-tex\">y \\in H</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", y−1 ∈H and so x · "
-            },
-            {
-              "kind": "math",
-              "latex": "y \\in H",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>∈</mo><mi>H</mi></mrow><annotation encoding=\"application/x-tex\">y \\in H</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". So "
-            },
-            {
-              "kind": "math",
-              "latex": "H \\le G",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>H</mi><mo>≤</mo><mi>G</mi></mrow><annotation encoding=\"application/x-tex\">H \\le G</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "."
+              "text": "For a subset U ⊆V , we say that U is a subspace of V  if U is an F-vector space under\n  the same operation as V . We then write U ≤V .\n\nEquivalently, U ≤V  if and only if (U, +, 0) is a subgroup under + of (V, +, 0) and for all\nλ ∈F and u ∈U, we have λu ∈U. This is because the properties of the vector space carry\nover but we have to ensure that the subgroup is closed under scalar multiplication so that\nwe can restrict the scalar multiplication operation to F × U →U.\n  Subgroup Test: For a group G and a non-empty H ⊆G, we have that H ≤G if and\n   only if:\n                                a, b ∈H =⇒ab−1 ∈H ∀a, b ∈H\n\n  The forward direction is trivial by closure of subgroups. The converse also follows easily:\n        i. Since H ̸= ∅, can take some x ∈H and so e = x · x−1 ∈H.\n       ii. For any x, y ∈H, y−1 ∈H and so x · y ∈H.\n\n  So H ≤G."
             }
           ]
         }
@@ -734,6 +623,9 @@
     {
       "id": "proposition-1-3--recall",
       "sourceId": "proposition-1-3",
+      "sourceIds": [
+        "proposition-1-3"
+      ],
       "title": "Subspace Test",
       "kind": "Proposition",
       "cardType": "statement",
@@ -823,6 +715,9 @@
     {
       "id": "proposition-1-3--proof",
       "sourceId": "proposition-1-3",
+      "sourceIds": [
+        "proposition-1-3"
+      ],
       "title": "Subspace Test",
       "kind": "Proposition",
       "cardType": "proof",
@@ -953,6 +848,9 @@
     {
       "id": "proposition-1-4--recall",
       "sourceId": "proposition-1-4",
+      "sourceIds": [
+        "proposition-1-4"
+      ],
       "title": "Proposition 1.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1009,6 +907,9 @@
     {
       "id": "proposition-1-4--proof",
       "sourceId": "proposition-1-4",
+      "sourceIds": [
+        "proposition-1-4"
+      ],
       "title": "Proposition 1.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1129,6 +1030,9 @@
     {
       "id": "definition-1-5--recall",
       "sourceId": "definition-1-5",
+      "sourceIds": [
+        "definition-1-5"
+      ],
       "title": "Subspace Sum",
       "kind": "Definition",
       "cardType": "statement",
@@ -1203,6 +1107,9 @@
     {
       "id": "lemma-1-5--recall",
       "sourceId": "lemma-1-5",
+      "sourceIds": [
+        "lemma-1-5"
+      ],
       "title": "Lemma 1.5",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1259,6 +1166,9 @@
     {
       "id": "lemma-1-5--proof",
       "sourceId": "lemma-1-5",
+      "sourceIds": [
+        "lemma-1-5"
+      ],
       "title": "Lemma 1.5",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1364,6 +1274,9 @@
     {
       "id": "definition-1-6--recall",
       "sourceId": "definition-1-6",
+      "sourceIds": [
+        "definition-1-6"
+      ],
       "title": "Linear Map",
       "kind": "Definition",
       "cardType": "statement",
@@ -1452,6 +1365,9 @@
     {
       "id": "definition-1-7--recall",
       "sourceId": "definition-1-7",
+      "sourceIds": [
+        "definition-1-7"
+      ],
       "title": "Isomorphism of Vector Spaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -1520,6 +1436,9 @@
     {
       "id": "proposition-1-6--recall",
       "sourceId": "proposition-1-6",
+      "sourceIds": [
+        "proposition-1-6"
+      ],
       "title": "Proposition 1.6",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1599,6 +1518,9 @@
     {
       "id": "proposition-1-6--proof",
       "sourceId": "proposition-1-6",
+      "sourceIds": [
+        "proposition-1-6"
+      ],
       "title": "Proposition 1.6",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1712,6 +1634,9 @@
     {
       "id": "corollary-1-6-1--recall",
       "sourceId": "corollary-1-6-1",
+      "sourceIds": [
+        "corollary-1-6-1"
+      ],
       "title": "Corollary 1.6.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1771,6 +1696,9 @@
     {
       "id": "corollary-1-6-1--proof",
       "sourceId": "corollary-1-6-1",
+      "sourceIds": [
+        "corollary-1-6-1"
+      ],
       "title": "Corollary 1.6.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1831,6 +1759,9 @@
     {
       "id": "definition-1-8--recall",
       "sourceId": "definition-1-8",
+      "sourceIds": [
+        "definition-1-8"
+      ],
       "title": "Kernel and Image",
       "kind": "Definition",
       "cardType": "statement",
@@ -1920,6 +1851,9 @@
     {
       "id": "lemma-1-7--recall",
       "sourceId": "lemma-1-7",
+      "sourceIds": [
+        "lemma-1-7"
+      ],
       "title": "Lemma 1.7",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1989,6 +1923,9 @@
     {
       "id": "lemma-1-7--proof",
       "sourceId": "lemma-1-7",
+      "sourceIds": [
+        "lemma-1-7"
+      ],
       "title": "Lemma 1.7",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2089,6 +2026,9 @@
     {
       "id": "definition-1-9--recall",
       "sourceId": "definition-1-9",
+      "sourceIds": [
+        "definition-1-9"
+      ],
       "title": "Quotient",
       "kind": "Definition",
       "cardType": "statement",
@@ -2172,6 +2112,9 @@
     {
       "id": "proposition-1-8--recall",
       "sourceId": "proposition-1-8",
+      "sourceIds": [
+        "proposition-1-8"
+      ],
       "title": "Quotient Space",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2241,6 +2184,9 @@
     {
       "id": "proposition-1-8--proof",
       "sourceId": "proposition-1-8",
+      "sourceIds": [
+        "proposition-1-8"
+      ],
       "title": "Quotient Space",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2351,6 +2297,9 @@
     {
       "id": "definition-1-10--recall",
       "sourceId": "definition-1-10",
+      "sourceIds": [
+        "definition-1-10"
+      ],
       "title": "Quotient Map",
       "kind": "Definition",
       "cardType": "statement",
@@ -2425,6 +2374,9 @@
     {
       "id": "proposition-1-9--recall",
       "sourceId": "proposition-1-9",
+      "sourceIds": [
+        "proposition-1-9"
+      ],
       "title": "Proposition 1.9",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2494,6 +2446,9 @@
     {
       "id": "proposition-1-9--proof",
       "sourceId": "proposition-1-9",
+      "sourceIds": [
+        "proposition-1-9"
+      ],
       "title": "Proposition 1.9",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2591,6 +2546,9 @@
     {
       "id": "theorem-1-10--recall",
       "sourceId": "theorem-1-10",
+      "sourceIds": [
+        "theorem-1-10"
+      ],
       "title": "First Isomorphism Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2675,6 +2633,9 @@
     {
       "id": "theorem-1-10--proof",
       "sourceId": "theorem-1-10",
+      "sourceIds": [
+        "theorem-1-10"
+      ],
       "title": "First Isomorphism Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2860,6 +2821,9 @@
     {
       "id": "definition-2-1--recall",
       "sourceId": "definition-2-1",
+      "sourceIds": [
+        "definition-2-1"
+      ],
       "title": "Span",
       "kind": "Definition",
       "cardType": "statement",
@@ -2936,6 +2900,9 @@
     {
       "id": "definition-2-2--recall",
       "sourceId": "definition-2-2",
+      "sourceIds": [
+        "definition-2-2"
+      ],
       "title": "Definition 2.2",
       "kind": "Definition",
       "cardType": "statement",
@@ -3027,6 +2994,9 @@
     {
       "id": "lemma-2-1--recall",
       "sourceId": "lemma-2-1",
+      "sourceIds": [
+        "lemma-2-1"
+      ],
       "title": "Lemma 2.1",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3098,6 +3068,9 @@
     {
       "id": "lemma-2-1--proof",
       "sourceId": "lemma-2-1",
+      "sourceIds": [
+        "lemma-2-1"
+      ],
       "title": "Lemma 2.1",
       "kind": "Lemma",
       "cardType": "proof",
@@ -3170,6 +3143,9 @@
     {
       "id": "definition-2-3--recall",
       "sourceId": "definition-2-3",
+      "sourceIds": [
+        "definition-2-3"
+      ],
       "title": "Linear Independence",
       "kind": "Definition",
       "cardType": "statement",
@@ -3261,6 +3237,9 @@
     {
       "id": "definition-2-4--recall",
       "sourceId": "definition-2-4",
+      "sourceIds": [
+        "definition-2-4"
+      ],
       "title": "Basis",
       "kind": "Definition",
       "cardType": "statement",
@@ -3331,6 +3310,9 @@
     {
       "id": "proposition-2-2--recall",
       "sourceId": "proposition-2-2",
+      "sourceIds": [
+        "proposition-2-2"
+      ],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3402,6 +3384,9 @@
     {
       "id": "proposition-2-2--proof",
       "sourceId": "proposition-2-2",
+      "sourceIds": [
+        "proposition-2-2"
+      ],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3510,6 +3495,9 @@
     {
       "id": "corollary-2-2-1--recall",
       "sourceId": "corollary-2-2-1",
+      "sourceIds": [
+        "corollary-2-2-1"
+      ],
       "title": "Corollary 2.2.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3522,7 +3510,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A vector space V is finite dimensional if and only if it has a finite basis."
+              "text": "A vector space V  is finite dimensional if and only if it has a finite basis."
             }
           ]
         }
@@ -3571,6 +3559,9 @@
     {
       "id": "corollary-2-2-1--proof",
       "sourceId": "corollary-2-2-1",
+      "sourceIds": [
+        "corollary-2-2-1"
+      ],
       "title": "Corollary 2.2.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -3633,6 +3624,9 @@
     {
       "id": "theorem-2-3--recall",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Steinitz Exchange Lemma",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3698,6 +3692,9 @@
     {
       "id": "theorem-2-3--proof",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Steinitz Exchange Lemma",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3937,6 +3934,9 @@
     {
       "id": "corollary-2-3-1--recall",
       "sourceId": "corollary-2-3-1",
+      "sourceIds": [
+        "corollary-2-3-1"
+      ],
       "title": "Corollary 2.3.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4014,6 +4014,9 @@
     {
       "id": "corollary-2-3-1--proof",
       "sourceId": "corollary-2-3-1",
+      "sourceIds": [
+        "corollary-2-3-1"
+      ],
       "title": "Corollary 2.3.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -4166,6 +4169,9 @@
     {
       "id": "definition-2-5--recall",
       "sourceId": "definition-2-5",
+      "sourceIds": [
+        "definition-2-5"
+      ],
       "title": "Dimension",
       "kind": "Definition",
       "cardType": "statement",
@@ -4178,7 +4184,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The dimension, denoted dim(V ), of a finite dimensional vector space V is the common size of any basis for V ."
+              "text": "The dimension, denoted dim(V ), of a finite dimensional vector space V  is the common\n  size of any basis for V ."
             }
           ]
         }
@@ -4226,6 +4232,9 @@
     {
       "id": "corollary-2-3-2--recall",
       "sourceId": "corollary-2-3-2",
+      "sourceIds": [
+        "corollary-2-3-2"
+      ],
       "title": "Corollary 2.3.2",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4332,6 +4341,9 @@
     {
       "id": "corollary-2-3-2--proof",
       "sourceId": "corollary-2-3-2",
+      "sourceIds": [
+        "corollary-2-3-2"
+      ],
       "title": "Corollary 2.3.2",
       "kind": "Corollary",
       "cardType": "proof",
@@ -4409,6 +4421,9 @@
     {
       "id": "proposition-2-4--recall",
       "sourceId": "proposition-2-4",
+      "sourceIds": [
+        "proposition-2-4"
+      ],
       "title": "Proposition 2.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4490,6 +4505,9 @@
     {
       "id": "proposition-2-4--proof",
       "sourceId": "proposition-2-4",
+      "sourceIds": [
+        "proposition-2-4"
+      ],
       "title": "Proposition 2.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4658,6 +4676,9 @@
     {
       "id": "proposition-2-5--recall",
       "sourceId": "proposition-2-5",
+      "sourceIds": [
+        "proposition-2-5"
+      ],
       "title": "Extending a Basis",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4739,6 +4760,9 @@
     {
       "id": "proposition-2-5--proof",
       "sourceId": "proposition-2-5",
+      "sourceIds": [
+        "proposition-2-5"
+      ],
       "title": "Extending a Basis",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4886,6 +4910,9 @@
     {
       "id": "definition-2-6--recall",
       "sourceId": "definition-2-6",
+      "sourceIds": [
+        "definition-2-6"
+      ],
       "title": "Rank and Nullity",
       "kind": "Definition",
       "cardType": "statement",
@@ -4956,6 +4983,9 @@
     {
       "id": "theorem-2-6--recall",
       "sourceId": "theorem-2-6",
+      "sourceIds": [
+        "theorem-2-6"
+      ],
       "title": "Rank-Nullity Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5027,6 +5057,9 @@
     {
       "id": "theorem-2-6--proof",
       "sourceId": "theorem-2-6",
+      "sourceIds": [
+        "theorem-2-6"
+      ],
       "title": "Rank-Nullity Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5265,6 +5298,9 @@
     {
       "id": "corollary-2-6-1--recall",
       "sourceId": "corollary-2-6-1",
+      "sourceIds": [
+        "corollary-2-6-1"
+      ],
       "title": "Corollary 2.6.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5342,6 +5378,9 @@
     {
       "id": "corollary-2-6-1--proof",
       "sourceId": "corollary-2-6-1",
+      "sourceIds": [
+        "corollary-2-6-1"
+      ],
       "title": "Corollary 2.6.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5419,6 +5458,9 @@
     {
       "id": "corollary-2-6-2--recall",
       "sourceId": "corollary-2-6-2",
+      "sourceIds": [
+        "corollary-2-6-2"
+      ],
       "title": "Linear pidgeonhole principle",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5490,6 +5532,9 @@
     {
       "id": "corollary-2-6-2--proof",
       "sourceId": "corollary-2-6-2",
+      "sourceIds": [
+        "corollary-2-6-2"
+      ],
       "title": "Linear pidgeonhole principle",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5612,6 +5657,9 @@
     {
       "id": "proposition-2-7--recall",
       "sourceId": "proposition-2-7",
+      "sourceIds": [
+        "proposition-2-7"
+      ],
       "title": "Proposition 2.7",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5719,6 +5767,9 @@
     {
       "id": "proposition-2-7--proof",
       "sourceId": "proposition-2-7",
+      "sourceIds": [
+        "proposition-2-7"
+      ],
       "title": "Proposition 2.7",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6040,6 +6091,9 @@
     {
       "id": "corollary-2-7-1--recall",
       "sourceId": "corollary-2-7-1",
+      "sourceIds": [
+        "corollary-2-7-1"
+      ],
       "title": "Corollary 2.7.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6121,6 +6175,9 @@
     {
       "id": "corollary-2-7-1--proof",
       "sourceId": "corollary-2-7-1",
+      "sourceIds": [
+        "corollary-2-7-1"
+      ],
       "title": "Corollary 2.7.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -6263,6 +6320,9 @@
     {
       "id": "definition-2-7--recall",
       "sourceId": "definition-2-7",
+      "sourceIds": [
+        "definition-2-7"
+      ],
       "title": "Coordinate Vector",
       "kind": "Definition",
       "cardType": "statement",
@@ -6343,6 +6403,9 @@
     {
       "id": "corollary-2-7-2--recall",
       "sourceId": "corollary-2-7-2",
+      "sourceIds": [
+        "corollary-2-7-2"
+      ],
       "title": "Corollary 2.7.2",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6410,6 +6473,9 @@
     {
       "id": "corollary-2-7-2--proof",
       "sourceId": "corollary-2-7-2",
+      "sourceIds": [
+        "corollary-2-7-2"
+      ],
       "title": "Corollary 2.7.2",
       "kind": "Corollary",
       "cardType": "proof",
@@ -6482,6 +6548,9 @@
     {
       "id": "lemma-2-8--recall",
       "sourceId": "lemma-2-8",
+      "sourceIds": [
+        "lemma-2-8"
+      ],
       "title": "Lemma 2.8",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6553,6 +6622,9 @@
     {
       "id": "lemma-2-8--proof",
       "sourceId": "lemma-2-8",
+      "sourceIds": [
+        "lemma-2-8"
+      ],
       "title": "Lemma 2.8",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6712,6 +6784,9 @@
     {
       "id": "definition-2-8--recall",
       "sourceId": "definition-2-8",
+      "sourceIds": [
+        "definition-2-8"
+      ],
       "title": "External Direct Sum",
       "kind": "Definition",
       "cardType": "statement",
@@ -6724,7 +6799,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The external direct sum of two F-vector spaces V and W, denoted V ⊕W, has underlying group V × W and operations: • (v1, w1) + (v2, w2) = (v1 + v2, w1 + w2) • λ(v, w) = (λv, λw) which satisfy the axioms of a vector space because the operations of both V and W do. We can iterate this a finite number of times to define the external direct sum V1 ⊕· · · ⊕Vn which is a vector space on the group V1 × · · · × Vn."
+              "text": "The external direct sum of two F-vector spaces V and W, denoted V ⊕W, has underlying\n  group V × W and operations:\n   • (v1, w1) + (v2, w2) = (v1 + v2, w1 + w2)\n   • λ(v, w) = (λv, λw)\n\n  which satisfy the axioms of a vector space because the operations of both V and W\n  do.\n\nWe can iterate this a finite number of times to define the external direct sum V1 ⊕· · · ⊕Vn\nwhich is a vector space on the group V1 × · · · × Vn."
             }
           ]
         }
@@ -6772,6 +6847,9 @@
     {
       "id": "lemma-2-9--recall",
       "sourceId": "lemma-2-9",
+      "sourceIds": [
+        "lemma-2-9"
+      ],
       "title": "Dimension of external direct sum",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6784,7 +6862,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V and W are finite dimensional F-vector spaces, then V ⊕W is finite dimensional with: dim(V ⊕W) = dim(V ) + dim(W) We provide two proofs of this."
+              "text": "If V and W are finite dimensional F-vector spaces, then V ⊕W  is finite dimensional\n  with:\n                       dim(V ⊕W) = dim(V ) + dim(W)\n\n\nWe provide two proofs of this."
             }
           ]
         }
@@ -6833,6 +6911,9 @@
     {
       "id": "lemma-2-9--proof",
       "sourceId": "lemma-2-9",
+      "sourceIds": [
+        "lemma-2-9"
+      ],
       "title": "Dimension of external direct sum",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6910,6 +6991,9 @@
     {
       "id": "proposition-2-10--recall",
       "sourceId": "proposition-2-10",
+      "sourceIds": [
+        "proposition-2-10"
+      ],
       "title": "Proposition 2.10",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6996,6 +7080,9 @@
     {
       "id": "proposition-2-10--proof",
       "sourceId": "proposition-2-10",
+      "sourceIds": [
+        "proposition-2-10"
+      ],
       "title": "Proposition 2.10",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7099,6 +7186,9 @@
     {
       "id": "corollary-2-10-1--recall",
       "sourceId": "corollary-2-10-1",
+      "sourceIds": [
+        "corollary-2-10-1"
+      ],
       "title": "Sum-intersection formula",
       "kind": "Corollary",
       "cardType": "statement",
@@ -7176,6 +7266,9 @@
     {
       "id": "corollary-2-10-1--proof",
       "sourceId": "corollary-2-10-1",
+      "sourceIds": [
+        "corollary-2-10-1"
+      ],
       "title": "Sum-intersection formula",
       "kind": "Corollary",
       "cardType": "proof",
@@ -7248,6 +7341,9 @@
     {
       "id": "definition-2-9--recall",
       "sourceId": "definition-2-9",
+      "sourceIds": [
+        "definition-2-9"
+      ],
       "title": "Internal direct sum",
       "kind": "Definition",
       "cardType": "statement",
@@ -7328,6 +7424,9 @@
     {
       "id": "definition-2-10--recall",
       "sourceId": "definition-2-10",
+      "sourceIds": [
+        "definition-2-10"
+      ],
       "title": "Direct Complement",
       "kind": "Definition",
       "cardType": "statement",
@@ -7408,6 +7507,9 @@
     {
       "id": "proposition-2-11--recall",
       "sourceId": "proposition-2-11",
+      "sourceIds": [
+        "proposition-2-11"
+      ],
       "title": "Proposition 2.11",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7479,6 +7581,9 @@
     {
       "id": "proposition-2-11--proof",
       "sourceId": "proposition-2-11",
+      "sourceIds": [
+        "proposition-2-11"
+      ],
       "title": "Proposition 2.11",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7578,6 +7683,9 @@
     {
       "id": "theorem-3-1--recall",
       "sourceId": "theorem-3-1",
+      "sourceIds": [
+        "theorem-3-1"
+      ],
       "title": "Theorem 3.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7590,7 +7698,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V and W are finite dimensional vector spaces with dim(V ) = n and dim(W) = m, then L(V, W) ∼= Mm×n(F) and so L(V, W) is finite dimensional with dim(L(V, W)) = nm."
+              "text": "If V and W are finite dimensional vector spaces with dim(V ) = n and dim(W) = m,\n  then L(V, W) ∼= Mm×n(F) and so L(V, W) is finite dimensional with dim(L(V, W)) =\n  nm."
             }
           ]
         }
@@ -7639,6 +7747,9 @@
     {
       "id": "theorem-3-1--proof",
       "sourceId": "theorem-3-1",
+      "sourceIds": [
+        "theorem-3-1"
+      ],
       "title": "Theorem 3.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7701,6 +7812,9 @@
     {
       "id": "definition-3-1--recall",
       "sourceId": "definition-3-1",
+      "sourceIds": [
+        "definition-3-1"
+      ],
       "title": "Matrix of a linear map",
       "kind": "Definition",
       "cardType": "statement",
@@ -7776,6 +7890,9 @@
     {
       "id": "theorem-3-2--recall",
       "sourceId": "theorem-3-2",
+      "sourceIds": [
+        "theorem-3-2"
+      ],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7912,6 +8029,9 @@
     {
       "id": "theorem-3-2--proof",
       "sourceId": "theorem-3-2",
+      "sourceIds": [
+        "theorem-3-2"
+      ],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8073,6 +8193,9 @@
     {
       "id": "proposition-3-3--recall",
       "sourceId": "proposition-3-3",
+      "sourceIds": [
+        "proposition-3-3"
+      ],
       "title": "Proposition 3.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8085,7 +8208,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V, W and X are finite dimensional vector spaces with bases B, C and D respectively,"
+              "text": "If V, W and X are finite dimensional vector spaces with bases B, C and D respectively,\n\n\n\n\n                                       33"
             }
           ]
         }
@@ -8134,6 +8257,9 @@
     {
       "id": "proposition-3-3--proof",
       "sourceId": "proposition-3-3",
+      "sourceIds": [
+        "proposition-3-3"
+      ],
       "title": "Proposition 3.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8243,6 +8369,9 @@
     {
       "id": "definition-3-2--recall",
       "sourceId": "definition-3-2",
+      "sourceIds": [
+        "definition-3-2"
+      ],
       "title": "Base change matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -8349,6 +8478,9 @@
     {
       "id": "proposition-3-4--recall",
       "sourceId": "proposition-3-4",
+      "sourceIds": [
+        "proposition-3-4"
+      ],
       "title": "Properties of basis change matrices",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8361,7 +8493,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is finite dimension vector space V with bases B and B′, then: i. The base-change matrix [idV ]BB′ is always invertible with inverse [idV ]B′B ii. For α ∈L(V, W) and bases B, B′ for V and bases C, C′ for W: [α]B′C′ = [idV ]CC′[α]BC[idV ]B′B"
+              "text": "If V  is finite dimension vector space V with bases B and B′, then:\n       i. The base-change matrix [idV ]BB′ is always invertible with inverse [idV ]B′B\n      ii. For α ∈L(V, W) and bases B, B′ for V and bases C, C′ for W:\n\n                                     [α]B′C′ = [idV ]CC′[α]BC[idV ]B′B\n\n\n\n\n\n                                       34"
             }
           ]
         }
@@ -8410,6 +8542,9 @@
     {
       "id": "proposition-3-4--proof",
       "sourceId": "proposition-3-4",
+      "sourceIds": [
+        "proposition-3-4"
+      ],
       "title": "Properties of basis change matrices",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8482,6 +8617,9 @@
     {
       "id": "theorem-3-5--recall",
       "sourceId": "theorem-3-5",
+      "sourceIds": [
+        "theorem-3-5"
+      ],
       "title": "Theorem 3.5",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8610,6 +8748,9 @@
     {
       "id": "theorem-3-5--proof",
       "sourceId": "theorem-3-5",
+      "sourceIds": [
+        "theorem-3-5"
+      ],
       "title": "Theorem 3.5",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8757,6 +8898,9 @@
     {
       "id": "definition-3-3--recall",
       "sourceId": "definition-3-3",
+      "sourceIds": [
+        "definition-3-3"
+      ],
       "title": "Equivalence of matrices",
       "kind": "Definition",
       "cardType": "statement",
@@ -8837,6 +8981,9 @@
     {
       "id": "proposition-3-6--recall",
       "sourceId": "proposition-3-6",
+      "sourceIds": [
+        "proposition-3-6"
+      ],
       "title": "Proposition 3.6",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8898,6 +9045,9 @@
     {
       "id": "proposition-3-6--proof",
       "sourceId": "proposition-3-6",
+      "sourceIds": [
+        "proposition-3-6"
+      ],
       "title": "Proposition 3.6",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9090,6 +9240,9 @@
     {
       "id": "definition-3-4--recall",
       "sourceId": "definition-3-4",
+      "sourceIds": [
+        "definition-3-4"
+      ],
       "title": "Column Space",
       "kind": "Definition",
       "cardType": "statement",
@@ -9170,6 +9323,9 @@
     {
       "id": "definition-3-5--recall",
       "sourceId": "definition-3-5",
+      "sourceIds": [
+        "definition-3-5"
+      ],
       "title": "Row Space",
       "kind": "Definition",
       "cardType": "statement",
@@ -9290,6 +9446,9 @@
     {
       "id": "lemma-3-7--recall",
       "sourceId": "lemma-3-7",
+      "sourceIds": [
+        "lemma-3-7"
+      ],
       "title": "Lemma 3.7",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9371,6 +9530,9 @@
     {
       "id": "lemma-3-7--proof",
       "sourceId": "lemma-3-7",
+      "sourceIds": [
+        "lemma-3-7"
+      ],
       "title": "Lemma 3.7",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9513,6 +9675,9 @@
     {
       "id": "theorem-3-8--recall",
       "sourceId": "theorem-3-8",
+      "sourceIds": [
+        "theorem-3-8"
+      ],
       "title": "Theorem 3.8",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9615,6 +9780,9 @@
     {
       "id": "theorem-3-8--proof",
       "sourceId": "theorem-3-8",
+      "sourceIds": [
+        "theorem-3-8"
+      ],
       "title": "Theorem 3.8",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9713,6 +9881,9 @@
     {
       "id": "lemma-3-9--recall",
       "sourceId": "lemma-3-9",
+      "sourceIds": [
+        "lemma-3-9"
+      ],
       "title": "Properties of transposition",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9824,6 +9995,9 @@
     {
       "id": "lemma-3-9--proof",
       "sourceId": "lemma-3-9",
+      "sourceIds": [
+        "lemma-3-9"
+      ],
       "title": "Properties of transposition",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9969,6 +10143,9 @@
     {
       "id": "theorem-3-10--recall",
       "sourceId": "theorem-3-10",
+      "sourceIds": [
+        "theorem-3-10"
+      ],
       "title": "Equality of row and column rank",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10050,6 +10227,9 @@
     {
       "id": "theorem-3-10--proof",
       "sourceId": "theorem-3-10",
+      "sourceIds": [
+        "theorem-3-10"
+      ],
       "title": "Equality of row and column rank",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10222,6 +10402,9 @@
     {
       "id": "definition-3-6--recall",
       "sourceId": "definition-3-6",
+      "sourceIds": [
+        "definition-3-6"
+      ],
       "title": "Similar matrices",
       "kind": "Definition",
       "cardType": "statement",
@@ -10292,6 +10475,9 @@
     {
       "id": "lemma-3-11--recall",
       "sourceId": "lemma-3-11",
+      "sourceIds": [
+        "lemma-3-11"
+      ],
       "title": "Lemma 3.11",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10383,6 +10569,9 @@
     {
       "id": "lemma-3-11--proof",
       "sourceId": "lemma-3-11",
+      "sourceIds": [
+        "lemma-3-11"
+      ],
       "title": "Lemma 3.11",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10445,6 +10634,9 @@
     {
       "id": "definition-3-7--recall",
       "sourceId": "definition-3-7",
+      "sourceIds": [
+        "definition-3-7"
+      ],
       "title": "Row-reduced echelon form",
       "kind": "Definition",
       "cardType": "statement",
@@ -10525,6 +10717,9 @@
     {
       "id": "definition-3-8--recall",
       "sourceId": "definition-3-8",
+      "sourceIds": [
+        "definition-3-8"
+      ],
       "title": "Column-reduced echelon form",
       "kind": "Definition",
       "cardType": "statement",
@@ -10585,6 +10780,9 @@
     {
       "id": "lemma-3-12--recall",
       "sourceId": "lemma-3-12",
+      "sourceIds": [
+        "lemma-3-12"
+      ],
       "title": "Lemma 3.12",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10646,6 +10844,9 @@
     {
       "id": "lemma-3-12--proof",
       "sourceId": "lemma-3-12",
+      "sourceIds": [
+        "lemma-3-12"
+      ],
       "title": "Lemma 3.12",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10759,6 +10960,9 @@
     {
       "id": "proposition-3-13--recall",
       "sourceId": "proposition-3-13",
+      "sourceIds": [
+        "proposition-3-13"
+      ],
       "title": "Proposition 3.13",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10830,6 +11034,9 @@
     {
       "id": "proposition-3-13--proof",
       "sourceId": "proposition-3-13",
+      "sourceIds": [
+        "proposition-3-13"
+      ],
       "title": "Proposition 3.13",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11132,6 +11339,9 @@
     {
       "id": "theorem-3-14--recall",
       "sourceId": "theorem-3-14",
+      "sourceIds": [
+        "theorem-3-14"
+      ],
       "title": "Theorem 3.14",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11213,6 +11423,9 @@
     {
       "id": "theorem-3-14--proof",
       "sourceId": "theorem-3-14",
+      "sourceIds": [
+        "theorem-3-14"
+      ],
       "title": "Theorem 3.14",
       "kind": "Theorem",
       "cardType": "proof",
@@ -11440,6 +11653,9 @@
     {
       "id": "theorem-4-1--recall",
       "sourceId": "theorem-4-1",
+      "sourceIds": [
+        "theorem-4-1"
+      ],
       "title": "Uniqueness of the determinant",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11603,6 +11819,9 @@
     {
       "id": "theorem-4-1--proof",
       "sourceId": "theorem-4-1",
+      "sourceIds": [
+        "theorem-4-1"
+      ],
       "title": "Uniqueness of the determinant",
       "kind": "Theorem",
       "cardType": "proof",
@@ -11665,6 +11884,9 @@
     {
       "id": "definition-4-1--recall",
       "sourceId": "definition-4-1",
+      "sourceIds": [
+        "definition-4-1"
+      ],
       "title": "Determinant",
       "kind": "Definition",
       "cardType": "statement",
@@ -11735,6 +11957,9 @@
     {
       "id": "lemma-4-2--recall",
       "sourceId": "lemma-4-2",
+      "sourceIds": [
+        "lemma-4-2"
+      ],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11806,6 +12031,9 @@
     {
       "id": "lemma-4-2--proof",
       "sourceId": "lemma-4-2",
+      "sourceIds": [
+        "lemma-4-2"
+      ],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12101,6 +12329,9 @@
     {
       "id": "corollary-4-2-1--recall",
       "sourceId": "corollary-4-2-1",
+      "sourceIds": [
+        "corollary-4-2-1"
+      ],
       "title": "Corollary 4.2.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -12188,6 +12419,9 @@
     {
       "id": "corollary-4-2-1--proof",
       "sourceId": "corollary-4-2-1",
+      "sourceIds": [
+        "corollary-4-2-1"
+      ],
       "title": "Corollary 4.2.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -12290,6 +12524,9 @@
     {
       "id": "lemma-4-3--recall",
       "sourceId": "lemma-4-3",
+      "sourceIds": [
+        "lemma-4-3"
+      ],
       "title": "Determinant of transpose",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12367,6 +12604,9 @@
     {
       "id": "lemma-4-3--proof",
       "sourceId": "lemma-4-3",
+      "sourceIds": [
+        "lemma-4-3"
+      ],
       "title": "Determinant of transpose",
       "kind": "Lemma",
       "cardType": "proof",
@@ -12507,6 +12747,9 @@
     {
       "id": "proposition-4-4--recall",
       "sourceId": "proposition-4-4",
+      "sourceIds": [
+        "proposition-4-4"
+      ],
       "title": "Multiplicity of the determinant",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12574,6 +12817,9 @@
     {
       "id": "proposition-4-4--proof",
       "sourceId": "proposition-4-4",
+      "sourceIds": [
+        "proposition-4-4"
+      ],
       "title": "Multiplicity of the determinant",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12731,6 +12977,9 @@
     {
       "id": "corollary-4-4-1--recall",
       "sourceId": "corollary-4-4-1",
+      "sourceIds": [
+        "corollary-4-4-1"
+      ],
       "title": "Corollary 4.4.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -12743,7 +12992,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "det : GLn(F) →(F \\ {0}, ·) defines a homomorphism between the groups GLn(F) and (F \\ {0}, ·)."
+              "text": "det : GLn(F) →(F \\ {0}, ·) defines a homomorphism between the groups GLn(F) and\n  (F \\ {0}, ·).\n\n\n\n\n                                       48"
             }
           ]
         }
@@ -12786,6 +13035,9 @@
     {
       "id": "corollary-4-4-1--proof",
       "sourceId": "corollary-4-4-1",
+      "sourceIds": [
+        "corollary-4-4-1"
+      ],
       "title": "Corollary 4.4.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -12842,6 +13094,9 @@
     {
       "id": "corollary-4-4-2--recall",
       "sourceId": "corollary-4-4-2",
+      "sourceIds": [
+        "corollary-4-4-2"
+      ],
       "title": "Corollary 4.4.2",
       "kind": "Corollary",
       "cardType": "statement",
@@ -12903,6 +13158,9 @@
     {
       "id": "corollary-4-4-2--proof",
       "sourceId": "corollary-4-4-2",
+      "sourceIds": [
+        "corollary-4-4-2"
+      ],
       "title": "Corollary 4.4.2",
       "kind": "Corollary",
       "cardType": "proof",
@@ -12965,6 +13223,9 @@
     {
       "id": "corollary-4-4-3--recall",
       "sourceId": "corollary-4-4-3",
+      "sourceIds": [
+        "corollary-4-4-3"
+      ],
       "title": "Corollary 4.4.3",
       "kind": "Corollary",
       "cardType": "statement",
@@ -13026,6 +13287,9 @@
     {
       "id": "corollary-4-4-3--proof",
       "sourceId": "corollary-4-4-3",
+      "sourceIds": [
+        "corollary-4-4-3"
+      ],
       "title": "Corollary 4.4.3",
       "kind": "Corollary",
       "cardType": "proof",
@@ -13098,6 +13362,9 @@
     {
       "id": "definition-4-2--recall",
       "sourceId": "definition-4-2",
+      "sourceIds": [
+        "definition-4-2"
+      ],
       "title": "Determinant of a linear map",
       "kind": "Definition",
       "cardType": "statement",
@@ -13110,7 +13377,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let V be a finite dimensional F-vector space and α ∈L(V, V ). Then for any basis B of V , we define the determinant of the linear map α as: det α = det([α]BB)"
+              "text": "Let V be a finite dimensional F-vector space and α ∈L(V, V ). Then for any basis B\n  of V , we define the determinant of the linear map α as:\n\n                                  det α = det([α]BB)"
             }
           ]
         }
@@ -13158,6 +13425,9 @@
     {
       "id": "proposition-4-5--recall",
       "sourceId": "proposition-4-5",
+      "sourceIds": [
+        "proposition-4-5"
+      ],
       "title": "Proposition 4.5",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13219,6 +13489,9 @@
     {
       "id": "proposition-4-5--proof",
       "sourceId": "proposition-4-5",
+      "sourceIds": [
+        "proposition-4-5"
+      ],
       "title": "Proposition 4.5",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13281,6 +13554,9 @@
     {
       "id": "definition-4-3--recall",
       "sourceId": "definition-4-3",
+      "sourceIds": [
+        "definition-4-3"
+      ],
       "title": "Singular",
       "kind": "Definition",
       "cardType": "statement",
@@ -13341,6 +13617,9 @@
     {
       "id": "corollary-4-5-1--recall",
       "sourceId": "corollary-4-5-1",
+      "sourceIds": [
+        "corollary-4-5-1"
+      ],
       "title": "Corollary 4.5.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -13353,7 +13632,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For an endomorphism α ∈L(V, V ), the following are equivalent: i. rank α = dim V ii. α is invertible iii. α is non-singular"
+              "text": "For an endomorphism α ∈L(V, V ), the following are equivalent:\n\n       i. rank α = dim V\n\n      ii. α is invertible\n\n     iii. α is non-singular\n\n\n\n\n                                       49"
             }
           ]
         }
@@ -13402,6 +13681,9 @@
     {
       "id": "corollary-4-5-1--proof",
       "sourceId": "corollary-4-5-1",
+      "sourceIds": [
+        "corollary-4-5-1"
+      ],
       "title": "Corollary 4.5.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -13521,6 +13803,9 @@
     {
       "id": "proposition-4-6--recall",
       "sourceId": "proposition-4-6",
+      "sourceIds": [
+        "proposition-4-6"
+      ],
       "title": "Determinant of block-triangular matrices",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13612,6 +13897,9 @@
     {
       "id": "proposition-4-6--proof",
       "sourceId": "proposition-4-6",
+      "sourceIds": [
+        "proposition-4-6"
+      ],
       "title": "Determinant of block-triangular matrices",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13866,6 +14154,9 @@
     {
       "id": "corollary-4-6-1--recall",
       "sourceId": "corollary-4-6-1",
+      "sourceIds": [
+        "corollary-4-6-1"
+      ],
       "title": "Corollary 4.6.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -13933,6 +14224,9 @@
     {
       "id": "corollary-4-6-1--proof",
       "sourceId": "corollary-4-6-1",
+      "sourceIds": [
+        "corollary-4-6-1"
+      ],
       "title": "Corollary 4.6.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -13995,6 +14289,9 @@
     {
       "id": "definition-4-4--recall",
       "sourceId": "definition-4-4",
+      "sourceIds": [
+        "definition-4-4"
+      ],
       "title": "Definition 4.4",
       "kind": "Definition",
       "cardType": "statement",
@@ -14075,6 +14372,9 @@
     {
       "id": "lemma-4-7--recall",
       "sourceId": "lemma-4-7",
+      "sourceIds": [
+        "lemma-4-7"
+      ],
       "title": "Laplace Expansion along a column or row",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14162,6 +14462,9 @@
     {
       "id": "lemma-4-7--proof",
       "sourceId": "lemma-4-7",
+      "sourceIds": [
+        "lemma-4-7"
+      ],
       "title": "Laplace Expansion along a column or row",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14360,6 +14663,9 @@
     {
       "id": "definition-4-5--recall",
       "sourceId": "definition-4-5",
+      "sourceIds": [
+        "definition-4-5"
+      ],
       "title": "Adjugate matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -14436,6 +14742,9 @@
     {
       "id": "theorem-4-8--recall",
       "sourceId": "theorem-4-8",
+      "sourceIds": [
+        "theorem-4-8"
+      ],
       "title": "Cramer’s rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14481,6 +14790,9 @@
     {
       "id": "theorem-4-8--proof",
       "sourceId": "theorem-4-8",
+      "sourceIds": [
+        "theorem-4-8"
+      ],
       "title": "Cramer’s rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14603,6 +14915,9 @@
     {
       "id": "definition-4-6--recall",
       "sourceId": "definition-4-6",
+      "sourceIds": [
+        "definition-4-6"
+      ],
       "title": "Trace",
       "kind": "Definition",
       "cardType": "statement",
@@ -14704,6 +15019,9 @@
     {
       "id": "lemma-4-9--recall",
       "sourceId": "lemma-4-9",
+      "sourceIds": [
+        "lemma-4-9"
+      ],
       "title": "Lemma 4.9",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14775,6 +15093,9 @@
     {
       "id": "lemma-4-9--proof",
       "sourceId": "lemma-4-9",
+      "sourceIds": [
+        "lemma-4-9"
+      ],
       "title": "Lemma 4.9",
       "kind": "Lemma",
       "cardType": "proof",
@@ -14952,6 +15273,9 @@
     {
       "id": "corollary-4-9-1--recall",
       "sourceId": "corollary-4-9-1",
+      "sourceIds": [
+        "corollary-4-9-1"
+      ],
       "title": "Trace of similar matrices",
       "kind": "Corollary",
       "cardType": "statement",
@@ -15013,6 +15337,9 @@
     {
       "id": "corollary-4-9-1--proof",
       "sourceId": "corollary-4-9-1",
+      "sourceIds": [
+        "corollary-4-9-1"
+      ],
       "title": "Trace of similar matrices",
       "kind": "Corollary",
       "cardType": "proof",
@@ -15112,6 +15439,9 @@
     {
       "id": "definition-4-7--recall",
       "sourceId": "definition-4-7",
+      "sourceIds": [
+        "definition-4-7"
+      ],
       "title": "Trace of a linear map",
       "kind": "Definition",
       "cardType": "statement",
@@ -15124,7 +15454,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let V be a finite dimensional F-vector space and α ∈L(V, V ). Then for any basis B of V , we define the trace of the linear map α as: tr α = tr([α]BB)"
+              "text": "Let V be a finite dimensional F-vector space and α ∈L(V, V ). Then for any basis B\n  of V , we define the trace of the linear map α as:\n\n                                          tr α = tr([α]BB)"
             }
           ]
         }
@@ -15172,6 +15502,9 @@
     {
       "id": "proposition-4-10--recall",
       "sourceId": "proposition-4-10",
+      "sourceIds": [
+        "proposition-4-10"
+      ],
       "title": "Proposition 4.10",
       "kind": "Proposition",
       "cardType": "statement",
@@ -15233,6 +15566,9 @@
     {
       "id": "proposition-4-10--proof",
       "sourceId": "proposition-4-10",
+      "sourceIds": [
+        "proposition-4-10"
+      ],
       "title": "Proposition 4.10",
       "kind": "Proposition",
       "cardType": "proof",
@@ -15295,6 +15631,9 @@
     {
       "id": "definition-5-1--recall",
       "sourceId": "definition-5-1",
+      "sourceIds": [
+        "definition-5-1"
+      ],
       "title": "Dual Space",
       "kind": "Definition",
       "cardType": "statement",
@@ -15370,6 +15709,9 @@
     {
       "id": "lemma-5-1--recall",
       "sourceId": "lemma-5-1",
+      "sourceIds": [
+        "lemma-5-1"
+      ],
       "title": "Lemma 5.1",
       "kind": "Lemma",
       "cardType": "statement",
@@ -15382,7 +15724,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a finite dimensional F-vector space, then V ∗is also finite dimensional with dim(V ∗) = dim(V )."
+              "text": "If V  is a finite dimensional F-vector space, then V ∗is also finite dimensional with\n  dim(V ∗) = dim(V )."
             }
           ]
         }
@@ -15431,6 +15773,9 @@
     {
       "id": "lemma-5-1--proof",
       "sourceId": "lemma-5-1",
+      "sourceIds": [
+        "lemma-5-1"
+      ],
       "title": "Lemma 5.1",
       "kind": "Lemma",
       "cardType": "proof",
@@ -15493,6 +15838,9 @@
     {
       "id": "definition-5-2--recall",
       "sourceId": "definition-5-2",
+      "sourceIds": [
+        "definition-5-2"
+      ],
       "title": "Dual Basis",
       "kind": "Definition",
       "cardType": "statement",
@@ -15593,6 +15941,9 @@
     {
       "id": "proposition-5-2--recall",
       "sourceId": "proposition-5-2",
+      "sourceIds": [
+        "proposition-5-2"
+      ],
       "title": "Properties of the dual basis",
       "kind": "Proposition",
       "cardType": "statement",
@@ -15605,7 +15956,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If B is a basis for an F-vector space V , then its dual basis B∗satisfies: i. B∗is linearly independent ii. If V is finite dimensional then B∗is a basis for V ∗."
+              "text": "If B is a basis for an F-vector space V , then its dual basis B∗satisfies:\n       i. B∗is linearly independent\n      ii. If V  is finite dimensional then B∗is a basis for V ∗."
             }
           ]
         }
@@ -15654,6 +16005,9 @@
     {
       "id": "proposition-5-2--proof",
       "sourceId": "proposition-5-2",
+      "sourceIds": [
+        "proposition-5-2"
+      ],
       "title": "Properties of the dual basis",
       "kind": "Proposition",
       "cardType": "proof",
@@ -15762,6 +16116,9 @@
     {
       "id": "corollary-5-2-1--recall",
       "sourceId": "corollary-5-2-1",
+      "sourceIds": [
+        "corollary-5-2-1"
+      ],
       "title": "Corollary 5.2.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -15774,7 +16131,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a finite dimensional F-vector space, then V ∼= V ∗."
+              "text": "If V  is a finite dimensional F-vector space, then V ∼= V ∗.\n\n\n\n\n\n                                       56"
             }
           ]
         }
@@ -15823,6 +16180,9 @@
     {
       "id": "corollary-5-2-1--proof",
       "sourceId": "corollary-5-2-1",
+      "sourceIds": [
+        "corollary-5-2-1"
+      ],
       "title": "Corollary 5.2.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -15885,6 +16245,9 @@
     {
       "id": "definition-5-3--recall",
       "sourceId": "definition-5-3",
+      "sourceIds": [
+        "definition-5-3"
+      ],
       "title": "Annihilator",
       "kind": "Definition",
       "cardType": "statement",
@@ -15961,6 +16324,9 @@
     {
       "id": "lemma-5-3--recall",
       "sourceId": "lemma-5-3",
+      "sourceIds": [
+        "lemma-5-3"
+      ],
       "title": "Properties of annahilators",
       "kind": "Lemma",
       "cardType": "statement",
@@ -16052,6 +16418,9 @@
     {
       "id": "lemma-5-3--proof",
       "sourceId": "lemma-5-3",
+      "sourceIds": [
+        "lemma-5-3"
+      ],
       "title": "Properties of annahilators",
       "kind": "Lemma",
       "cardType": "proof",
@@ -16149,6 +16518,9 @@
     {
       "id": "proposition-5-4--recall",
       "sourceId": "proposition-5-4",
+      "sourceIds": [
+        "proposition-5-4"
+      ],
       "title": "Dimensions of annahilators",
       "kind": "Proposition",
       "cardType": "statement",
@@ -16220,6 +16592,9 @@
     {
       "id": "proposition-5-4--proof",
       "sourceId": "proposition-5-4",
+      "sourceIds": [
+        "proposition-5-4"
+      ],
       "title": "Dimensions of annahilators",
       "kind": "Proposition",
       "cardType": "proof",
@@ -16404,6 +16779,9 @@
     {
       "id": "proposition-5-5--recall",
       "sourceId": "proposition-5-5",
+      "sourceIds": [
+        "proposition-5-5"
+      ],
       "title": "Annahilators of subspace sums",
       "kind": "Proposition",
       "cardType": "statement",
@@ -16475,6 +16853,9 @@
     {
       "id": "proposition-5-5--proof",
       "sourceId": "proposition-5-5",
+      "sourceIds": [
+        "proposition-5-5"
+      ],
       "title": "Annahilators of subspace sums",
       "kind": "Proposition",
       "cardType": "proof",
@@ -16593,6 +16974,9 @@
     {
       "id": "definition-5-4--recall",
       "sourceId": "definition-5-4",
+      "sourceIds": [
+        "definition-5-4"
+      ],
       "title": "Dual map",
       "kind": "Definition",
       "cardType": "statement",
@@ -16653,6 +17037,9 @@
     {
       "id": "lemma-5-6--recall",
       "sourceId": "lemma-5-6",
+      "sourceIds": [
+        "lemma-5-6"
+      ],
       "title": "Properties of dual maps",
       "kind": "Lemma",
       "cardType": "statement",
@@ -16665,7 +17052,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If U, V, W are F-vector spaces, α, β ∈L(V, W), γ ∈L(U, V ), and λ ∈F then: i. α∗∈L(W ∗, V ∗) ii. (α + λβ)∗= α∗+ λβ∗ iii. (α ◦γ)∗= γ∗◦α∗ iv. If β is an isomorphism, then so is β∗with (β∗)−1 = (β−1)∗"
+              "text": "If U, V, W are F-vector spaces, α, β ∈L(V, W), γ ∈L(U, V ), and λ ∈F then:\n       i. α∗∈L(W ∗, V ∗)\n      ii. (α + λβ)∗= α∗+ λβ∗\n     iii. (α ◦γ)∗= γ∗◦α∗\n    iv. If β is an isomorphism, then so is β∗with (β∗)−1 = (β−1)∗"
             }
           ]
         }
@@ -16714,6 +17101,9 @@
     {
       "id": "lemma-5-6--proof",
       "sourceId": "lemma-5-6",
+      "sourceIds": [
+        "lemma-5-6"
+      ],
       "title": "Properties of dual maps",
       "kind": "Lemma",
       "cardType": "proof",
@@ -16823,6 +17213,9 @@
     {
       "id": "proposition-5-7--recall",
       "sourceId": "proposition-5-7",
+      "sourceIds": [
+        "proposition-5-7"
+      ],
       "title": "Proposition 5.7",
       "kind": "Proposition",
       "cardType": "statement",
@@ -16835,7 +17228,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V and W are finite dimensional with bases B and C respectively and α ∈L(V, W), then: [α∗]C∗B∗= ([α]BC)T"
+              "text": "If V and W are finite dimensional with bases B and C respectively and α ∈L(V, W),\n  then:\n                                    [α∗]C∗B∗= ([α]BC)T"
             }
           ]
         }
@@ -16884,6 +17277,9 @@
     {
       "id": "proposition-5-7--proof",
       "sourceId": "proposition-5-7",
+      "sourceIds": [
+        "proposition-5-7"
+      ],
       "title": "Proposition 5.7",
       "kind": "Proposition",
       "cardType": "proof",
@@ -17135,6 +17531,9 @@
     {
       "id": "proposition-5-8--recall",
       "sourceId": "proposition-5-8",
+      "sourceIds": [
+        "proposition-5-8"
+      ],
       "title": "Annahilators of kernels and images",
       "kind": "Proposition",
       "cardType": "statement",
@@ -17147,7 +17546,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V and W are (not necessarily finite dimensional) F-vector spaces with α ∈L(V, W), then: i. ker(α∗) = (im α)0 ii. im(α∗) ≤(ker α)0 iii. If V and W are finite dimensional, then rank(α∗) = rank(α) and we have equality in (ii)"
+              "text": "If V and W are (not necessarily finite dimensional) F-vector spaces with α ∈L(V, W),\n  then:\n\n       i. ker(α∗) = (im α)0\n      ii. im(α∗) ≤(ker α)0\n     iii. If V and W are finite dimensional, then rank(α∗) = rank(α) and we have equality\n        in (ii)"
             }
           ]
         }
@@ -17190,6 +17589,9 @@
     {
       "id": "proposition-5-8--proof",
       "sourceId": "proposition-5-8",
+      "sourceIds": [
+        "proposition-5-8"
+      ],
       "title": "Annahilators of kernels and images",
       "kind": "Proposition",
       "cardType": "proof",
@@ -17273,6 +17675,9 @@
     {
       "id": "definition-5-5--recall",
       "sourceId": "definition-5-5",
+      "sourceIds": [
+        "definition-5-5"
+      ],
       "title": "Double dual",
       "kind": "Definition",
       "cardType": "statement",
@@ -17339,6 +17744,9 @@
     {
       "id": "theorem-5-9--recall",
       "sourceId": "theorem-5-9",
+      "sourceIds": [
+        "theorem-5-9"
+      ],
       "title": "Evaluation map",
       "kind": "Theorem",
       "cardType": "statement",
@@ -17406,6 +17814,9 @@
     {
       "id": "theorem-5-9--proof",
       "sourceId": "theorem-5-9",
+      "sourceIds": [
+        "theorem-5-9"
+      ],
       "title": "Evaluation map",
       "kind": "Theorem",
       "cardType": "proof",
@@ -17515,6 +17926,9 @@
     {
       "id": "proposition-5-10--recall",
       "sourceId": "proposition-5-10",
+      "sourceIds": [
+        "proposition-5-10"
+      ],
       "title": "Proposition 5.10",
       "kind": "Proposition",
       "cardType": "statement",
@@ -17527,7 +17941,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is finite dimensional with dim(V ) = n, then every basis C of V ∗is dual to some basis for V ."
+              "text": "If V  is finite dimensional with dim(V ) = n, then every basis C of V ∗is dual to some\n  basis for V ."
             }
           ]
         }
@@ -17576,6 +17990,9 @@
     {
       "id": "proposition-5-10--proof",
       "sourceId": "proposition-5-10",
+      "sourceIds": [
+        "proposition-5-10"
+      ],
       "title": "Proposition 5.10",
       "kind": "Proposition",
       "cardType": "proof",
@@ -17675,6 +18092,9 @@
     {
       "id": "proposition-5-11--recall",
       "sourceId": "proposition-5-11",
+      "sourceIds": [
+        "proposition-5-11"
+      ],
       "title": "Proposition 5.11",
       "kind": "Proposition",
       "cardType": "statement",
@@ -17746,6 +18166,9 @@
     {
       "id": "proposition-5-11--proof",
       "sourceId": "proposition-5-11",
+      "sourceIds": [
+        "proposition-5-11"
+      ],
       "title": "Proposition 5.11",
       "kind": "Proposition",
       "cardType": "proof",
@@ -17864,6 +18287,9 @@
     {
       "id": "definition-6-1--recall",
       "sourceId": "definition-6-1",
+      "sourceIds": [
+        "definition-6-1"
+      ],
       "title": "Polynomial expression",
       "kind": "Definition",
       "cardType": "statement",
@@ -17959,6 +18385,9 @@
     {
       "id": "definition-6-2--recall",
       "sourceId": "definition-6-2",
+      "sourceIds": [
+        "definition-6-2"
+      ],
       "title": "Degree",
       "kind": "Definition",
       "cardType": "statement",
@@ -17971,7 +18400,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The degree of f(t) ∈F[t], denoted deg(f), is the largest m such that am ̸= 0. We call this am the leading coefficient of f."
+              "text": "The degree of f(t) ∈F[t], denoted deg(f), is the largest m such that am ̸= 0. We call\n  this am the leading coefficient of f."
             }
           ]
         }
@@ -18019,6 +18448,9 @@
     {
       "id": "definition-6-3--recall",
       "sourceId": "definition-6-3",
+      "sourceIds": [
+        "definition-6-3"
+      ],
       "title": "Monic",
       "kind": "Definition",
       "cardType": "statement",
@@ -18102,6 +18534,9 @@
     {
       "id": "definition-6-4--recall",
       "sourceId": "definition-6-4",
+      "sourceIds": [
+        "definition-6-4"
+      ],
       "title": "Divisible",
       "kind": "Definition",
       "cardType": "statement",
@@ -18222,6 +18657,9 @@
     {
       "id": "proposition-6-1--recall",
       "sourceId": "proposition-6-1",
+      "sourceIds": [
+        "proposition-6-1"
+      ],
       "title": "Euclidian algorithm for polynomials",
       "kind": "Proposition",
       "cardType": "statement",
@@ -18318,6 +18756,9 @@
     {
       "id": "proposition-6-1--proof",
       "sourceId": "proposition-6-1",
+      "sourceIds": [
+        "proposition-6-1"
+      ],
       "title": "Euclidian algorithm for polynomials",
       "kind": "Proposition",
       "cardType": "proof",
@@ -18475,6 +18916,9 @@
     {
       "id": "corollary-6-1-1--recall",
       "sourceId": "corollary-6-1-1",
+      "sourceIds": [
+        "corollary-6-1-1"
+      ],
       "title": "Bezout’s Lemma",
       "kind": "Corollary",
       "cardType": "statement",
@@ -18587,6 +19031,9 @@
     {
       "id": "corollary-6-1-1--proof",
       "sourceId": "corollary-6-1-1",
+      "sourceIds": [
+        "corollary-6-1-1"
+      ],
       "title": "Bezout’s Lemma",
       "kind": "Corollary",
       "cardType": "proof",
@@ -18643,6 +19090,9 @@
     {
       "id": "lemma-6-2--recall",
       "sourceId": "lemma-6-2",
+      "sourceIds": [
+        "lemma-6-2"
+      ],
       "title": "Lemma 6.2",
       "kind": "Lemma",
       "cardType": "statement",
@@ -18704,6 +19154,9 @@
     {
       "id": "lemma-6-2--proof",
       "sourceId": "lemma-6-2",
+      "sourceIds": [
+        "lemma-6-2"
+      ],
       "title": "Lemma 6.2",
       "kind": "Lemma",
       "cardType": "proof",
@@ -18857,6 +19310,9 @@
     {
       "id": "definition-6-5--recall",
       "sourceId": "definition-6-5",
+      "sourceIds": [
+        "definition-6-5"
+      ],
       "title": "Root",
       "kind": "Definition",
       "cardType": "statement",
@@ -18946,6 +19402,9 @@
     {
       "id": "corollary-6-2-1--recall",
       "sourceId": "corollary-6-2-1",
+      "sourceIds": [
+        "corollary-6-2-1"
+      ],
       "title": "Corollary 6.2.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -19017,6 +19476,9 @@
     {
       "id": "corollary-6-2-1--proof",
       "sourceId": "corollary-6-2-1",
+      "sourceIds": [
+        "corollary-6-2-1"
+      ],
       "title": "Corollary 6.2.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -19134,6 +19596,9 @@
     {
       "id": "corollary-6-2-2--recall",
       "sourceId": "corollary-6-2-2",
+      "sourceIds": [
+        "corollary-6-2-2"
+      ],
       "title": "Corollary 6.2.2",
       "kind": "Corollary",
       "cardType": "statement",
@@ -19220,6 +19685,9 @@
     {
       "id": "corollary-6-2-2--proof",
       "sourceId": "corollary-6-2-2",
+      "sourceIds": [
+        "corollary-6-2-2"
+      ],
       "title": "Corollary 6.2.2",
       "kind": "Corollary",
       "cardType": "proof",
@@ -19288,6 +19756,9 @@
     {
       "id": "theorem-6-3--recall",
       "sourceId": "theorem-6-3",
+      "sourceIds": [
+        "theorem-6-3"
+      ],
       "title": "Fundemental Theorem of Algebra",
       "kind": "Theorem",
       "cardType": "statement",
@@ -19369,6 +19840,9 @@
     {
       "id": "theorem-6-3--proof",
       "sourceId": "theorem-6-3",
+      "sourceIds": [
+        "theorem-6-3"
+      ],
       "title": "Fundemental Theorem of Algebra",
       "kind": "Theorem",
       "cardType": "proof",
@@ -19431,6 +19905,9 @@
     {
       "id": "definition-6-6--recall",
       "sourceId": "definition-6-6",
+      "sourceIds": [
+        "definition-6-6"
+      ],
       "title": "Diagonalisable and triangularisable linear map",
       "kind": "Definition",
       "cardType": "statement",
@@ -19443,7 +19920,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let V be an F-vector space and α ∈L(V, V ). • We say that α is triangularisable if there exists a basis B for V such that: ⎛λ1 ? ? ⎞ [α]BB = ⎜ O ... ? ⎟ ⎝ ⎠ O O λn i.e. [α]BB only has non zero entries on or above the leading diagonal. • We say that α is diagonalisable if there exists a basis B for V such that: ⎛ λ1 O O ⎞ . . . , λn) [α]BB = ⎜ O ... O ⎟ diag(λ1, ⎝ ⎠= O O λn i.e. [α]BB only has non zero entries on the leading diagonal."
+              "text": "Let V be an F-vector space and α ∈L(V, V ).\n\n   • We say that α is triangularisable if there exists a basis B for V such that:\n\n                      ⎛λ1   ?    ? ⎞\n                                   [α]BB = ⎜ O   ...   ? ⎟                      ⎝      ⎠\n                          O  O  λn\n\n           i.e. [α]BB only has non zero entries on or above the leading diagonal.\n   • We say that α is diagonalisable if there exists a basis B for V such that:\n\n                 ⎛ λ1  O  O ⎞\n                                                                                                 . . . , λn)                          [α]BB = ⎜ O   ...  O ⎟   diag(λ1,                 ⎝      ⎠=\n                     O  O  λn\n\n           i.e. [α]BB only has non zero entries on the leading diagonal."
             }
           ]
         }
@@ -19491,6 +19968,9 @@
     {
       "id": "definition-6-7--recall",
       "sourceId": "definition-6-7",
+      "sourceIds": [
+        "definition-6-7"
+      ],
       "title": "Diagonalisable and triangularisable linear matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -19571,6 +20051,9 @@
     {
       "id": "definition-6-8--recall",
       "sourceId": "definition-6-8",
+      "sourceIds": [
+        "definition-6-8"
+      ],
       "title": "Eigenvectors and eigenvalues",
       "kind": "Definition",
       "cardType": "statement",
@@ -19641,6 +20124,9 @@
     {
       "id": "definition-6-9--recall",
       "sourceId": "definition-6-9",
+      "sourceIds": [
+        "definition-6-9"
+      ],
       "title": "λ-eigenspace",
       "kind": "Definition",
       "cardType": "statement",
@@ -19716,6 +20202,9 @@
     {
       "id": "lemma-6-4--recall",
       "sourceId": "lemma-6-4",
+      "sourceIds": [
+        "lemma-6-4"
+      ],
       "title": "Diagonal eigenbasis",
       "kind": "Lemma",
       "cardType": "statement",
@@ -19728,7 +20217,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is finite dimensional, then α ∈L(V, V ) is diagonalisable if and only if V has a basis consisting only of eigenvectors of α."
+              "text": "If V  is finite dimensional, then α ∈L(V, V ) is diagonalisable if and only if V has a\n  basis consisting only of eigenvectors of α."
             }
           ]
         }
@@ -19777,6 +20266,9 @@
     {
       "id": "lemma-6-4--proof",
       "sourceId": "lemma-6-4",
+      "sourceIds": [
+        "lemma-6-4"
+      ],
       "title": "Diagonal eigenbasis",
       "kind": "Lemma",
       "cardType": "proof",
@@ -19859,6 +20351,9 @@
     {
       "id": "lemma-6-5--recall",
       "sourceId": "lemma-6-5",
+      "sourceIds": [
+        "lemma-6-5"
+      ],
       "title": "Lemma 6.5",
       "kind": "Lemma",
       "cardType": "statement",
@@ -19871,7 +20366,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If λ1, . . . , λn ∈F are distinct eigenvalues with corresponding eigenvectors v1, . . . , vn, then {v1, . . . , vn} is a linearly independent set."
+              "text": "If λ1, . . . , λn ∈F are distinct eigenvalues with corresponding eigenvectors v1, . . . , vn,\n  then {v1, . . . , vn} is a linearly independent set.\n\n\n\n\n\n                                       71"
             }
           ]
         }
@@ -19920,6 +20415,9 @@
     {
       "id": "lemma-6-5--proof",
       "sourceId": "lemma-6-5",
+      "sourceIds": [
+        "lemma-6-5"
+      ],
       "title": "Lemma 6.5",
       "kind": "Lemma",
       "cardType": "proof",
@@ -20129,6 +20627,9 @@
     {
       "id": "corollary-6-5-1--recall",
       "sourceId": "corollary-6-5-1",
+      "sourceIds": [
+        "corollary-6-5-1"
+      ],
       "title": "Corollary 6.5.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -20141,7 +20642,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a finite dimensional F-vector space and α ∈L(V, V ), then α only has finitely many eigenvalues."
+              "text": "If V  is a finite dimensional F-vector space and α ∈L(V, V ), then α only has finitely\n  many eigenvalues."
             }
           ]
         }
@@ -20190,6 +20691,9 @@
     {
       "id": "corollary-6-5-1--proof",
       "sourceId": "corollary-6-5-1",
+      "sourceIds": [
+        "corollary-6-5-1"
+      ],
       "title": "Corollary 6.5.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -20252,6 +20756,9 @@
     {
       "id": "proposition-6-6--recall",
       "sourceId": "proposition-6-6",
+      "sourceIds": [
+        "proposition-6-6"
+      ],
       "title": "Proposition 6.6",
       "kind": "Proposition",
       "cardType": "statement",
@@ -20323,6 +20830,9 @@
     {
       "id": "proposition-6-6--proof",
       "sourceId": "proposition-6-6",
+      "sourceIds": [
+        "proposition-6-6"
+      ],
       "title": "Proposition 6.6",
       "kind": "Proposition",
       "cardType": "proof",
@@ -20426,6 +20936,9 @@
     {
       "id": "definition-6-10--recall",
       "sourceId": "definition-6-10",
+      "sourceIds": [
+        "definition-6-10"
+      ],
       "title": "Characteristic polynomial",
       "kind": "Definition",
       "cardType": "statement",
@@ -20438,181 +20951,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For a matrix "
-            },
-            {
-              "kind": "math",
-              "latex": "A \\in M_{n\\times n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>∈</mo><msub><mi>M</mi><mrow><mi>n</mi><mo>×</mo><mi>n</mi></mrow></msub></mrow><annotation encoding=\"application/x-tex\">A \\in M_{n\\times n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(F), we define its characteristic polynomial as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "χA(t) = det(tIn -A) \\in F[t]",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>χ</mi><mi>A</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>d</mi><mi>e</mi><mi>t</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mi>I</mi><mi>n</mi><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>F</mi><mo stretchy=\"false\">[</mo><mi>t</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">χA(t) = det(tIn -A) \\in F[t]</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "Similarly, for α ∈L(V, V ), we can define its characteristic polynomial as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "χ\\alpha (t) = χ[\\alpha ]BB(t) \\in F[t]",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>χ</mi><mi>α</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>χ</mi><mo stretchy=\"false\">[</mo><mi>α</mi><mo stretchy=\"false\">]</mo><mi>B</mi><mi>B</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>F</mi><mo stretchy=\"false\">[</mo><mi>t</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">χ\\alpha (t) = χ[\\alpha ]BB(t) \\in F[t]</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "for some basis B of V . Remarks: i. Using the Leibniz rule, the characteristic polynomial of "
-            },
-            {
-              "kind": "math",
-              "latex": "A \\in M_{n\\times n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>∈</mo><msub><mi>M</mi><mrow><mi>n</mi><mo>×</mo><mi>n</mi></mrow></msub></mrow><annotation encoding=\"application/x-tex\">A \\in M_{n\\times n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(F) can be expressed as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "χA(t) = det(tIn -A)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>χ</mi><mi>A</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>d</mi><mi>e</mi><mi>t</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mi>I</mi><mi>n</mi><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">χA(t) = det(tIn -A)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= Cntn + Cn-1tn-1 + \\cdot \\cdot \\cdot + C1t + C_{0}",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>C</mi><mi>n</mi><mi>t</mi><mi>n</mi><mo>+</mo><mi>C</mi><mi>n</mi><mo>−</mo><mn>1</mn><mi>t</mi><mi>n</mi><mo>−</mo><mn>1</mn><mo>+</mo><mo>⋅</mo><mo>⋅</mo><mo>⋅</mo><mo>+</mo><mi>C</mi><mn>1</mn><mi>t</mi><mo>+</mo><msub><mi>C</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">= Cntn + Cn-1tn-1 + \\cdot \\cdot \\cdot + C1t + C_{0}</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "n"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= \\sum  sign(\\sigma ) \\prod  (t\\delta \\sigma (i)i -a\\sigma (i)i)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mo>∑</mo><mi>s</mi><mi>i</mi><mi>g</mi><mi>n</mi><mo stretchy=\"false\">(</mo><mi>σ</mi><mo stretchy=\"false\">)</mo><mo>∏</mo><mo stretchy=\"false\">(</mo><mi>t</mi><mi>δ</mi><mi>σ</mi><mo stretchy=\"false\">(</mo><mi>i</mi><mo stretchy=\"false\">)</mo><mi>i</mi><mo>−</mo><mi>a</mi><mi>σ</mi><mo stretchy=\"false\">(</mo><mi>i</mi><mo stretchy=\"false\">)</mo><mi>i</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= \\sum  sign(\\sigma ) \\prod  (t\\delta \\sigma (i)i -a\\sigma (i)i)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "\\sigma \\in Sn i=1",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>σ</mi><mo>∈</mo><mi>S</mi><mi>n</mi><mi>i</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\sigma \\in Sn i=1</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "The leading coefficient of this occurs only when σ(i) = i for all i ∈{1, . . . , n}, which has sign 1, and so χA(t) is a monic polynomial of degree n with leading coefficient "
-            },
-            {
-              "kind": "math",
-              "latex": "Cn = 1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>C</mi><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">Cn = 1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". ii. Moreover, to find Cn−1, we note that we can only obtain tn−1 from terms where exactly n −1 or n of the δσ(i)i are 1. Since σ is a permutation, there cannot be exactly n −1 that are 1, and so again σ = id. Thus tn−1 can only be obtained from the term: n"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\prod  (t -aii) = tn -(a_{11} + \\cdot \\cdot \\cdot + ann)tn-1 + \\cdot \\cdot \\cdot",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>∏</mo><mo stretchy=\"false\">(</mo><mi>t</mi><mo>−</mo><mi>a</mi><mi>i</mi><mi>i</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>t</mi><mi>n</mi><mo>−</mo><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mn>11</mn></msub><mo>+</mo><mo>⋅</mo><mo>⋅</mo><mo>⋅</mo><mo>+</mo><mi>a</mi><mi>n</mi><mi>n</mi><mo stretchy=\"false\">)</mo><mi>t</mi><mi>n</mi><mo>−</mo><mn>1</mn><mo>+</mo><mo>⋅</mo><mo>⋅</mo><mo>⋅</mo></mrow><annotation encoding=\"application/x-tex\">\\prod  (t -aii) = tn -(a_{11} + \\cdot \\cdot \\cdot + ann)tn-1 + \\cdot \\cdot \\cdot</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "i=1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">i=1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " Thus Cn−1 = −tr α. iii. Finally, to find C0, we see that:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "C_{0} = χA(0) = det(-A) = (-1)n det A",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>C</mi><mn>0</mn></msub><mo>=</mo><mi>χ</mi><mi>A</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mi>d</mi><mi>e</mi><mi>t</mi><mo stretchy=\"false\">(</mo><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo stretchy=\"false\">(</mo><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>n</mi><mi>d</mi><mi>e</mi><mi>t</mi><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">C_{0} = χA(0) = det(-A) = (-1)n det A</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "iv. Similar matrices have the same characteristic polynomial as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "χP AP -1(t) = det(t \\cdot In -PAP -1)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>χ</mi><mi>P</mi><mi>A</mi><mi>P</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mi>d</mi><mi>e</mi><mi>t</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo>⋅</mo><mi>I</mi><mi>n</mi><mo>−</mo><mi>P</mi><mi>A</mi><mi>P</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">χP AP -1(t) = det(t \\cdot In -PAP -1)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= det(P(t \\cdot In -A)P -1)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>d</mi><mi>e</mi><mi>t</mi><mo stretchy=\"false\">(</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo>⋅</mo><mi>I</mi><mi>n</mi><mo>−</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mi>P</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= det(P(t \\cdot In -A)P -1)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "= det(t · In −A) as similar matrices have the same determinant"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= χA(t)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>χ</mi><mi>A</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= χA(t)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "In particular, since matrices representing the same linear map with respect to different bases are similar, the characteristic polynomial of α does not depend on the choice of basis B for V ."
+              "text": "For a matrix A ∈Mn×n(F), we define its characteristic polynomial as:\n\n                            χA(t) = det(tIn −A) ∈F[t]\n\n  Similarly, for α ∈L(V, V ), we can define its characteristic polynomial as:\n\n                                χα(t) = χ[α]BB(t) ∈F[t]\n\n  for some basis B of V .\n\n  Remarks:\n        i. Using the Leibniz rule, the characteristic polynomial of A ∈Mn×n(F) can be\n        expressed as:\n\n                         χA(t) = det(tIn −A)\n                   = Cntn + Cn−1tn−1 + · · · + C1t + C0\n                                            n\n                   = ∑︂ sign(σ) ∏︂ (tδσ(i)i −aσ(i)i)\n                                 σ∈Sn        i=1\n\n       The leading coefficient of this occurs only when σ(i) = i for all i ∈{1, . . . , n},\n        which has sign 1, and so χA(t) is a monic polynomial of degree n with leading\n          coefficient Cn = 1.\n       ii. Moreover, to find Cn−1, we note that we can only obtain tn−1 from terms where\n         exactly n −1 or n of the δσ(i)i are 1. Since σ is a permutation, there cannot be\n         exactly n −1 that are 1, and so again σ = id. Thus tn−1 can only be obtained\n       from the term:\n\n                        n\n                  ∏︂ (t −aii) = tn −(a11 + · · · + ann)tn−1 + · · ·\n                           i=1\n\n       Thus Cn−1 = −tr α.\n      iii. Finally, to find C0, we see that:\n\n                        C0 = χA(0) = det(−A) = (−1)n det A\n\n     iv. Similar matrices have the same characteristic polynomial as:\n\n         χP AP −1(t) = det(t · In −PAP −1)\n             = det(P(t · In −A)P −1)\n             = det(t · In −A) as similar matrices have the same determinant\n             = χA(t)\n\n        In particular, since matrices representing the same linear map with respect to\n         different bases are similar, the characteristic polynomial of α does not depend on\n        the choice of basis B for V ."
             }
           ]
         }
@@ -20660,6 +20999,9 @@
     {
       "id": "lemma-6-7--recall",
       "sourceId": "lemma-6-7",
+      "sourceIds": [
+        "lemma-6-7"
+      ],
       "title": "Lemma 6.7",
       "kind": "Lemma",
       "cardType": "statement",
@@ -20721,6 +21063,9 @@
     {
       "id": "lemma-6-7--proof",
       "sourceId": "lemma-6-7",
+      "sourceIds": [
+        "lemma-6-7"
+      ],
       "title": "Lemma 6.7",
       "kind": "Lemma",
       "cardType": "proof",
@@ -20830,6 +21175,9 @@
     {
       "id": "proposition-6-8--recall",
       "sourceId": "proposition-6-8",
+      "sourceIds": [
+        "proposition-6-8"
+      ],
       "title": "Proposition 6.8",
       "kind": "Proposition",
       "cardType": "statement",
@@ -20901,6 +21249,9 @@
     {
       "id": "proposition-6-8--proof",
       "sourceId": "proposition-6-8",
+      "sourceIds": [
+        "proposition-6-8"
+      ],
       "title": "Proposition 6.8",
       "kind": "Proposition",
       "cardType": "proof",
@@ -21059,6 +21410,9 @@
     {
       "id": "theorem-6-9--recall",
       "sourceId": "theorem-6-9",
+      "sourceIds": [
+        "theorem-6-9"
+      ],
       "title": "Theorem 6.9",
       "kind": "Theorem",
       "cardType": "statement",
@@ -21117,6 +21471,9 @@
     {
       "id": "theorem-6-9--proof",
       "sourceId": "theorem-6-9",
+      "sourceIds": [
+        "theorem-6-9"
+      ],
       "title": "Theorem 6.9",
       "kind": "Theorem",
       "cardType": "proof",
@@ -21179,6 +21536,9 @@
     {
       "id": "definition-6-11--recall",
       "sourceId": "definition-6-11",
+      "sourceIds": [
+        "definition-6-11"
+      ],
       "title": "Applying polynomials to linear maps and matrices",
       "kind": "Definition",
       "cardType": "statement",
@@ -21322,6 +21682,9 @@
     {
       "id": "proposition-6-10--recall",
       "sourceId": "proposition-6-10",
+      "sourceIds": [
+        "proposition-6-10"
+      ],
       "title": "Uniquness of mα",
       "kind": "Proposition",
       "cardType": "statement",
@@ -21334,7 +21697,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The minimal polynomial of α, mα as obtained above, is unique. To prove this, we first need the following lemma."
+              "text": "The minimal polynomial of α, mα as obtained above, is unique.\n\n\nTo prove this, we first need the following lemma."
             }
           ]
         }
@@ -21364,6 +21727,9 @@
     {
       "id": "proposition-6-10--proof",
       "sourceId": "proposition-6-10",
+      "sourceIds": [
+        "proposition-6-10"
+      ],
       "title": "Uniquness of mα",
       "kind": "Proposition",
       "cardType": "proof",
@@ -21407,6 +21773,9 @@
     {
       "id": "lemma-6-11--recall",
       "sourceId": "lemma-6-11",
+      "sourceIds": [
+        "lemma-6-11"
+      ],
       "title": "Lemma 6.11",
       "kind": "Lemma",
       "cardType": "statement",
@@ -21465,6 +21834,9 @@
     {
       "id": "lemma-6-11--proof",
       "sourceId": "lemma-6-11",
+      "sourceIds": [
+        "lemma-6-11"
+      ],
       "title": "Lemma 6.11",
       "kind": "Lemma",
       "cardType": "proof",
@@ -21587,6 +21959,9 @@
     {
       "id": "theorem-6-12--recall",
       "sourceId": "theorem-6-12",
+      "sourceIds": [
+        "theorem-6-12"
+      ],
       "title": "Cayley-Hamilton",
       "kind": "Theorem",
       "cardType": "statement",
@@ -21658,6 +22033,9 @@
     {
       "id": "theorem-6-12--proof",
       "sourceId": "theorem-6-12",
+      "sourceIds": [
+        "theorem-6-12"
+      ],
       "title": "Cayley-Hamilton",
       "kind": "Theorem",
       "cardType": "proof",
@@ -21845,6 +22223,9 @@
     {
       "id": "corollary-6-12-1--recall",
       "sourceId": "corollary-6-12-1",
+      "sourceIds": [
+        "corollary-6-12-1"
+      ],
       "title": "Corollary 6.12.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -21857,7 +22238,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a finite dimensional F-vector space and α ∈L(V, V ), then mα | χα."
+              "text": "If V  is a finite dimensional F-vector space and α ∈L(V, V ), then mα | χα."
             }
           ]
         }
@@ -21906,6 +22287,9 @@
     {
       "id": "corollary-6-12-1--proof",
       "sourceId": "corollary-6-12-1",
+      "sourceIds": [
+        "corollary-6-12-1"
+      ],
       "title": "Corollary 6.12.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -21968,6 +22352,9 @@
     {
       "id": "definition-6-12--recall",
       "sourceId": "definition-6-12",
+      "sourceIds": [
+        "definition-6-12"
+      ],
       "title": "Algebraic and geometric multiplicity",
       "kind": "Definition",
       "cardType": "statement",
@@ -21980,7 +22367,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For an eigenvalue λ ∈F of a linear map α, we define its algebraic multiplicity, de- noted aλ, to be the multiplicity of λ as a root of χα(t). We also define its geometric multiplicity, denoted gλ, to be gλ = dim(Vλ)."
+              "text": "For an eigenvalue λ ∈F of a linear map α, we define its algebraic multiplicity, de-\n  noted aλ, to be the multiplicity of λ as a root of χα(t). We also define its geometric\n  multiplicity, denoted gλ, to be gλ = dim(Vλ)."
             }
           ]
         }
@@ -22028,6 +22415,9 @@
     {
       "id": "proposition-6-13--recall",
       "sourceId": "proposition-6-13",
+      "sourceIds": [
+        "proposition-6-13"
+      ],
       "title": "The “other” AM-GM inequality",
       "kind": "Proposition",
       "cardType": "statement",
@@ -22040,7 +22430,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For a finite vector space V and linear map α ∈L(V, V ), for any eigenvalue λ, we have gλ ≤aλ."
+              "text": "For a finite vector space V and linear map α ∈L(V, V ), for any eigenvalue λ, we have\n  gλ ≤aλ."
             }
           ]
         }
@@ -22089,6 +22479,9 @@
     {
       "id": "proposition-6-13--proof",
       "sourceId": "proposition-6-13",
+      "sourceIds": [
+        "proposition-6-13"
+      ],
       "title": "The “other” AM-GM inequality",
       "kind": "Proposition",
       "cardType": "proof",
@@ -22171,6 +22564,9 @@
     {
       "id": "lemma-6-14--recall",
       "sourceId": "lemma-6-14",
+      "sourceIds": [
+        "lemma-6-14"
+      ],
       "title": "Lemma 6.14",
       "kind": "Lemma",
       "cardType": "statement",
@@ -22252,6 +22648,9 @@
     {
       "id": "lemma-6-14--proof",
       "sourceId": "lemma-6-14",
+      "sourceIds": [
+        "lemma-6-14"
+      ],
       "title": "Lemma 6.14",
       "kind": "Lemma",
       "cardType": "proof",
@@ -22392,6 +22791,9 @@
     {
       "id": "proposition-6-15--recall",
       "sourceId": "proposition-6-15",
+      "sourceIds": [
+        "proposition-6-15"
+      ],
       "title": "Proposition 6.15",
       "kind": "Proposition",
       "cardType": "statement",
@@ -22463,6 +22865,9 @@
     {
       "id": "proposition-6-15--proof",
       "sourceId": "proposition-6-15",
+      "sourceIds": [
+        "proposition-6-15"
+      ],
       "title": "Proposition 6.15",
       "kind": "Proposition",
       "cardType": "proof",
@@ -22567,6 +22972,9 @@
     {
       "id": "lemma-6-16--recall",
       "sourceId": "lemma-6-16",
+      "sourceIds": [
+        "lemma-6-16"
+      ],
       "title": "Roots of mα",
       "kind": "Lemma",
       "cardType": "statement",
@@ -22628,6 +23036,9 @@
     {
       "id": "lemma-6-16--proof",
       "sourceId": "lemma-6-16",
+      "sourceIds": [
+        "lemma-6-16"
+      ],
       "title": "Roots of mα",
       "kind": "Lemma",
       "cardType": "proof",
@@ -22720,6 +23131,9 @@
     {
       "id": "theorem-6-17--recall",
       "sourceId": "theorem-6-17",
+      "sourceIds": [
+        "theorem-6-17"
+      ],
       "title": "Theorem 6.17",
       "kind": "Theorem",
       "cardType": "statement",
@@ -22732,7 +23146,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If p(α) = 0 for some p(t) ∈F[t] \\ {0} which can be written a product of distinct linear factors, then α is diagonalisable."
+              "text": "If p(α) = 0 for some p(t) ∈F[t] \\ {0} which can be written a product of distinct linear\n  factors, then α is diagonalisable."
             }
           ]
         }
@@ -22781,6 +23195,9 @@
     {
       "id": "theorem-6-17--proof",
       "sourceId": "theorem-6-17",
+      "sourceIds": [
+        "theorem-6-17"
+      ],
       "title": "Theorem 6.17",
       "kind": "Theorem",
       "cardType": "proof",
@@ -23004,6 +23421,9 @@
     {
       "id": "theorem-6-18--recall",
       "sourceId": "theorem-6-18",
+      "sourceIds": [
+        "theorem-6-18"
+      ],
       "title": "Conditions for diagonalisablity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -23069,6 +23489,9 @@
     {
       "id": "theorem-6-18--proof",
       "sourceId": "theorem-6-18",
+      "sourceIds": [
+        "theorem-6-18"
+      ],
       "title": "Conditions for diagonalisablity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -23221,6 +23644,9 @@
     {
       "id": "definition-6-13--recall",
       "sourceId": "definition-6-13",
+      "sourceIds": [
+        "definition-6-13"
+      ],
       "title": "Simultaneously Diagonalisable",
       "kind": "Definition",
       "cardType": "statement",
@@ -23233,7 +23659,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that α, β ∈L(V, V ) are simultaneously diagonalisable if there exists a basis for B of V such that [α]BB and [β]BB are both diagonal."
+              "text": "We say that α, β ∈L(V, V ) are simultaneously diagonalisable if there exists a basis for\n B of V such that [α]BB and [β]BB are both diagonal."
             }
           ]
         }
@@ -23281,6 +23707,9 @@
     {
       "id": "lemma-6-19--recall",
       "sourceId": "lemma-6-19",
+      "sourceIds": [
+        "lemma-6-19"
+      ],
       "title": "Lemma 6.19",
       "kind": "Lemma",
       "cardType": "statement",
@@ -23342,6 +23771,9 @@
     {
       "id": "lemma-6-19--proof",
       "sourceId": "lemma-6-19",
+      "sourceIds": [
+        "lemma-6-19"
+      ],
       "title": "Lemma 6.19",
       "kind": "Lemma",
       "cardType": "proof",
@@ -23445,6 +23877,9 @@
     {
       "id": "theorem-6-20--recall",
       "sourceId": "theorem-6-20",
+      "sourceIds": [
+        "theorem-6-20"
+      ],
       "title": "Theorem 6.20",
       "kind": "Theorem",
       "cardType": "statement",
@@ -23457,7 +23892,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If α and β are diagonalisable, then they are simultaneously diagonalisable if and only if they commute (i.e. α ◦β = β ◦α)"
+              "text": "If α and β are diagonalisable, then they are simultaneously diagonalisable if and only\n   if they commute (i.e. α ◦β = β ◦α)\n\n\n\n\n\n                                       84"
             }
           ]
         }
@@ -23506,6 +23941,9 @@
     {
       "id": "theorem-6-20--proof",
       "sourceId": "theorem-6-20",
+      "sourceIds": [
+        "theorem-6-20"
+      ],
       "title": "Theorem 6.20",
       "kind": "Theorem",
       "cardType": "proof",
@@ -23680,6 +24118,9 @@
     {
       "id": "definition-6-14--recall",
       "sourceId": "definition-6-14",
+      "sourceIds": [
+        "definition-6-14"
+      ],
       "title": "Jordan block",
       "kind": "Definition",
       "cardType": "statement",
@@ -23692,7 +24133,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For λ ∈C, we define the n × n λ-Jordan block as: ⎛ λ 1 0 · · · 0 ⎞ ⎜ 0 λ 1 ... 0 ⎟ ⎜ ⎟ Jn(λ) = ⎜ ⎜ ... ... ... ... ... ⎟⎟ ∈Mn×n(C) ⎜ ⎟ ⎜ 0 0 0 λ 1 ⎟ ⎝ ⎠ 0 0 0 0 λ"
+              "text": "For λ ∈C, we define the n × n λ-Jordan block as:\n                ⎛ λ   1   0     · · ·  0 ⎞\n                ⎜ 0  λ   1    ...  0 ⎟                ⎜          ⎟\n                    Jn(λ) = ⎜                ⎜  ...   ...   ...   ...             ... ⎟⎟ ∈Mn×n(C)\n                ⎜          ⎟\n                ⎜ 0   0   0   λ   1 ⎟                ⎝          ⎠\n                             0   0   0   0  λ\n\n\n\n                                       85"
             }
           ]
         }
@@ -23740,6 +24181,9 @@
     {
       "id": "definition-6-15--recall",
       "sourceId": "definition-6-15",
+      "sourceIds": [
+        "definition-6-15"
+      ],
       "title": "Jordan normal form",
       "kind": "Definition",
       "cardType": "statement",
@@ -23845,6 +24289,9 @@
     {
       "id": "theorem-6-21--recall",
       "sourceId": "theorem-6-21",
+      "sourceIds": [
+        "theorem-6-21"
+      ],
       "title": "Existence and uniqueness of Jordan normal forms",
       "kind": "Theorem",
       "cardType": "statement",
@@ -23916,6 +24363,9 @@
     {
       "id": "theorem-6-21--proof",
       "sourceId": "theorem-6-21",
+      "sourceIds": [
+        "theorem-6-21"
+      ],
       "title": "Existence and uniqueness of Jordan normal forms",
       "kind": "Theorem",
       "cardType": "proof",
@@ -23928,17 +24378,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Every "
-            },
-            {
-              "kind": "math",
-              "latex": "A \\in M_{n\\times n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>∈</mo><msub><mi>M</mi><mrow><mi>n</mi><mo>×</mo><mi>n</mi></mrow></msub></mrow><annotation encoding=\"application/x-tex\">A \\in M_{n\\times n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(C) is similar to a matrix JNF(A) which is in Jordan normal form. Moreover, JNF(A) is unique up to rearrangement of Jordan blocks. We shall only prove uniqueness here although a sketch for the proof of uniqueness will be provided. Existence will be shown fully in IB Groups Rings and Modules"
+              "text": "proof of uniqueness will be\nprovided. Existence will be shown fully in IB Groups Rings and Modules"
             }
           ]
         }
@@ -23988,6 +24428,9 @@
     {
       "id": "proposition-6-22--recall",
       "sourceId": "proposition-6-22",
+      "sourceIds": [
+        "proposition-6-22"
+      ],
       "title": "Proposition 6.22",
       "kind": "Proposition",
       "cardType": "statement",
@@ -24059,6 +24502,9 @@
     {
       "id": "proposition-6-22--proof",
       "sourceId": "proposition-6-22",
+      "sourceIds": [
+        "proposition-6-22"
+      ],
       "title": "Proposition 6.22",
       "kind": "Proposition",
       "cardType": "proof",
@@ -24146,6 +24592,9 @@
     {
       "id": "definition-6-16--recall",
       "sourceId": "definition-6-16",
+      "sourceIds": [
+        "definition-6-16"
+      ],
       "title": "Generalised eigenspace",
       "kind": "Definition",
       "cardType": "statement",
@@ -24237,6 +24686,9 @@
     {
       "id": "lemma-6-23--recall",
       "sourceId": "lemma-6-23",
+      "sourceIds": [
+        "lemma-6-23"
+      ],
       "title": "Linear independence of generalised eigenspaces",
       "kind": "Lemma",
       "cardType": "statement",
@@ -24308,6 +24760,9 @@
     {
       "id": "lemma-6-23--proof",
       "sourceId": "lemma-6-23",
+      "sourceIds": [
+        "lemma-6-23"
+      ],
       "title": "Linear independence of generalised eigenspaces",
       "kind": "Lemma",
       "cardType": "proof",
@@ -24497,6 +24952,9 @@
     {
       "id": "theorem-6-24--recall",
       "sourceId": "theorem-6-24",
+      "sourceIds": [
+        "theorem-6-24"
+      ],
       "title": "Generalised eigenspace decomposition",
       "kind": "Theorem",
       "cardType": "statement",
@@ -24509,7 +24967,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "V is always the direct sum of its generalised eigenspaces."
+              "text": "V  is always the direct sum of its generalised eigenspaces."
             }
           ]
         }
@@ -24558,6 +25016,9 @@
     {
       "id": "theorem-6-24--proof",
       "sourceId": "theorem-6-24",
+      "sourceIds": [
+        "theorem-6-24"
+      ],
       "title": "Generalised eigenspace decomposition",
       "kind": "Theorem",
       "cardType": "proof",
@@ -24620,6 +25081,9 @@
     {
       "id": "theorem-6-25--recall",
       "sourceId": "theorem-6-25",
+      "sourceIds": [
+        "theorem-6-25"
+      ],
       "title": "Theorem 6.25",
       "kind": "Theorem",
       "cardType": "statement",
@@ -24632,7 +25096,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a finite dimensional F-vector space and α ∈L(V, V ) is nilpotent, then V has a basis {v1, . . . , vn} such that for all i we have α(vi) ∈{vi−1, 0}."
+              "text": "If V  is a finite dimensional F-vector space and α ∈L(V, V ) is nilpotent, then V has a\n  basis {v1, . . . , vn} such that for all i we have α(vi) ∈{vi−1, 0}."
             }
           ]
         }
@@ -24681,6 +25145,9 @@
     {
       "id": "theorem-6-25--proof",
       "sourceId": "theorem-6-25",
+      "sourceIds": [
+        "theorem-6-25"
+      ],
       "title": "Theorem 6.25",
       "kind": "Theorem",
       "cardType": "proof",
@@ -24803,6 +25270,9 @@
     {
       "id": "definition-7-1--recall",
       "sourceId": "definition-7-1",
+      "sourceIds": [
+        "definition-7-1"
+      ],
       "title": "Bilinear Form",
       "kind": "Definition",
       "cardType": "statement",
@@ -24913,6 +25383,9 @@
     {
       "id": "definition-7-2--recall",
       "sourceId": "definition-7-2",
+      "sourceIds": [
+        "definition-7-2"
+      ],
       "title": "Matrix of a bilinear form",
       "kind": "Definition",
       "cardType": "statement",
@@ -24999,6 +25472,9 @@
     {
       "id": "proposition-7-1--recall",
       "sourceId": "proposition-7-1",
+      "sourceIds": [
+        "proposition-7-1"
+      ],
       "title": "Proposition 7.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -25105,6 +25581,9 @@
     {
       "id": "proposition-7-1--proof",
       "sourceId": "proposition-7-1",
+      "sourceIds": [
+        "proposition-7-1"
+      ],
       "title": "Proposition 7.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -25344,6 +25823,9 @@
     {
       "id": "corollary-7-1-1--recall",
       "sourceId": "corollary-7-1-1",
+      "sourceIds": [
+        "corollary-7-1-1"
+      ],
       "title": "Base change for bilinear forms",
       "kind": "Corollary",
       "cardType": "statement",
@@ -25415,6 +25897,9 @@
     {
       "id": "corollary-7-1-1--proof",
       "sourceId": "corollary-7-1-1",
+      "sourceIds": [
+        "corollary-7-1-1"
+      ],
       "title": "Base change for bilinear forms",
       "kind": "Corollary",
       "cardType": "proof",
@@ -25524,6 +26009,9 @@
     {
       "id": "definition-7-3--recall",
       "sourceId": "definition-7-3",
+      "sourceIds": [
+        "definition-7-3"
+      ],
       "title": "Rank of a blinear form",
       "kind": "Definition",
       "cardType": "statement",
@@ -25594,6 +26082,9 @@
     {
       "id": "definition-7-4--recall",
       "sourceId": "definition-7-4",
+      "sourceIds": [
+        "definition-7-4"
+      ],
       "title": "Congruent matrices",
       "kind": "Definition",
       "cardType": "statement",
@@ -25664,6 +26155,9 @@
     {
       "id": "definition-7-5--recall",
       "sourceId": "definition-7-5",
+      "sourceIds": [
+        "definition-7-5"
+      ],
       "title": "Definition 7.5",
       "kind": "Definition",
       "cardType": "statement",
@@ -25760,6 +26254,9 @@
     {
       "id": "lemma-7-2--recall",
       "sourceId": "lemma-7-2",
+      "sourceIds": [
+        "lemma-7-2"
+      ],
       "title": "Lemma 7.2",
       "kind": "Lemma",
       "cardType": "statement",
@@ -25861,6 +26358,9 @@
     {
       "id": "lemma-7-2--proof",
       "sourceId": "lemma-7-2",
+      "sourceIds": [
+        "lemma-7-2"
+      ],
       "title": "Lemma 7.2",
       "kind": "Lemma",
       "cardType": "proof",
@@ -25974,6 +26474,9 @@
     {
       "id": "definition-7-6--recall",
       "sourceId": "definition-7-6",
+      "sourceIds": [
+        "definition-7-6"
+      ],
       "title": "Left and right kernels of a bilinear form",
       "kind": "Definition",
       "cardType": "statement",
@@ -26044,6 +26547,9 @@
     {
       "id": "proposition-7-3--recall",
       "sourceId": "proposition-7-3",
+      "sourceIds": [
+        "proposition-7-3"
+      ],
       "title": "Proposition 7.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -26056,7 +26562,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If U and V are finite dimensional F-vector spaces with bases B and C respectively with corresponding dual bases B∗and C∗, then: i. [φL]BC∗= ([φ]B,C)T ii. [φR]CB∗= [φ]B,C"
+              "text": "If U and V are finite dimensional F-vector spaces with bases B and C respectively with\n  corresponding dual bases B∗and C∗, then:\n       i. [φL]BC∗= ([φ]B,C)T\n      ii. [φR]CB∗= [φ]B,C"
             }
           ]
         }
@@ -26105,6 +26611,9 @@
     {
       "id": "proposition-7-3--proof",
       "sourceId": "proposition-7-3",
+      "sourceIds": [
+        "proposition-7-3"
+      ],
       "title": "Proposition 7.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -26255,6 +26764,9 @@
     {
       "id": "corollary-7-3-1--recall",
       "sourceId": "corollary-7-3-1",
+      "sourceIds": [
+        "corollary-7-3-1"
+      ],
       "title": "Corollary 7.3.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -26332,6 +26844,9 @@
     {
       "id": "corollary-7-3-1--proof",
       "sourceId": "corollary-7-3-1",
+      "sourceIds": [
+        "corollary-7-3-1"
+      ],
       "title": "Corollary 7.3.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -26394,6 +26909,9 @@
     {
       "id": "definition-7-7--recall",
       "sourceId": "definition-7-7",
+      "sourceIds": [
+        "definition-7-7"
+      ],
       "title": "Definition 7.7",
       "kind": "Definition",
       "cardType": "statement",
@@ -26406,148 +26924,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Given a subset "
-            },
-            {
-              "kind": "math",
-              "latex": "S \\subset eq V",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi><mo>⊂</mo><mi>e</mi><mi>q</mi><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">S \\subset eq V</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " , we define the right perpendicular/orthogonal subspace as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "S⊥= {v \\in V : φ(s, v) = 0 for all s \\in S}",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>S</mi><mtext>⊥</mtext><mo>=</mo><mrow><mi>v</mi><mo>∈</mo><mi>V</mi><mo>:</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo separator=\"true\">,</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><mi>f</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>l</mi><mi>s</mi><mo>∈</mo><mi>S</mi></mrow></mrow><annotation encoding=\"application/x-tex\">S⊥= {v \\in V : φ(s, v) = 0 for all s \\in S}</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "and given a subset "
-            },
-            {
-              "kind": "math",
-              "latex": "T \\le U",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>≤</mo><mi>U</mi></mrow><annotation encoding=\"application/x-tex\">T \\le U</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", we define the left perpendicular/orthogonal subspace as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "⊥T = {u \\in U : φ(u, t) = 0 for all t \\in T}",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>⊥</mtext><mi>T</mi><mo>=</mo><mrow><mi>u</mi><mo>∈</mo><mi>U</mi><mo>:</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo separator=\"true\">,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn><mi>f</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>l</mi><mi>t</mi><mo>∈</mo><mi>T</mi></mrow></mrow><annotation encoding=\"application/x-tex\">⊥T = {u \\in U : φ(u, t) = 0 for all t \\in T}</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "Remarks: i. If v1, "
-            },
-            {
-              "kind": "math",
-              "latex": "v_{2} \\in S",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>v</mi><mn>2</mn></msub><mo>∈</mo><mi>S</mi></mrow><annotation encoding=\"application/x-tex\">v_{2} \\in S</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "⊥and λ ∈F, then for any "
-            },
-            {
-              "kind": "math",
-              "latex": "s \\in S",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>∈</mo><mi>S</mi></mrow><annotation encoding=\"application/x-tex\">s \\in S</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ":"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "φ(s, v_{1} + \\lambda v_{2}) = φ(s, v_{1}) + \\lambda φ(s, v_{2}) = 0",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo separator=\"true\">,</mo><msub><mi>v</mi><mn>1</mn></msub><mo>+</mo><mi>λ</mi><msub><mi>v</mi><mn>2</mn></msub><mo stretchy=\"false\">)</mo><mo>=</mo><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo separator=\"true\">,</mo><msub><mi>v</mi><mn>1</mn></msub><mo stretchy=\"false\">)</mo><mo>+</mo><mi>λ</mi><mi>φ</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo separator=\"true\">,</mo><msub><mi>v</mi><mn>2</mn></msub><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">φ(s, v_{1} + \\lambda v_{2}) = φ(s, v_{1}) + \\lambda φ(s, v_{2}) = 0</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "So v1 + λv2 ∈S⊥. Thus S⊥≤V by the subspace test (proposition 1.3). Similarly, ⊥"
-            },
-            {
-              "kind": "math",
-              "latex": "T \\le V",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mo>≤</mo><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">T \\le V</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " by the subspace test."
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "If S_{1} \\subset eq S_{2} \\subset eq U, then:",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>I</mi><mi>f</mi><msub><mi>S</mi><mn>1</mn></msub><mo>⊂</mo><mi>e</mi><mi>q</mi><msub><mi>S</mi><mn>2</mn></msub><mo>⊂</mo><mi>e</mi><mi>q</mi><mi>U</mi><mo separator=\"true\">,</mo><mi>t</mi><mi>h</mi><mi>e</mi><mi>n</mi><mo>:</mo></mrow><annotation encoding=\"application/x-tex\">If S_{1} \\subset eq S_{2} \\subset eq U, then:</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "S⊥2 \\le S⊥1 \\le V",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>S</mi><mtext>⊥</mtext><mn>2</mn><mo>≤</mo><mi>S</mi><mtext>⊥</mtext><mn>1</mn><mo>≤</mo><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">S⊥2 \\le S⊥1 \\le V</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "and similarly"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "T_{1} \\subset eq T_{2} \\subset eq V =\\implies ⊥T_{2} \\le ⊥T_{1} \\le U",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo>⊂</mo><mi>e</mi><mi>q</mi><msub><mi>T</mi><mn>2</mn></msub><mo>⊂</mo><mi>e</mi><mi>q</mi><mi>V</mi><mo>=</mo><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><mtext>⊥</mtext><msub><mi>T</mi><mn>2</mn></msub><mo>≤</mo><mtext>⊥</mtext><msub><mi>T</mi><mn>1</mn></msub><mo>≤</mo><mi>U</mi></mrow><annotation encoding=\"application/x-tex\">T_{1} \\subset eq T_{2} \\subset eq V =\\implies ⊥T_{2} \\le ⊥T_{1} \\le U</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "That is, taking perpendicular subspaces is inclusion reversing. iii. In particular, U⊥= ker φR and ⊥"
-            },
-            {
-              "kind": "math",
-              "latex": "V = ker",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>=</mo><mi>k</mi><mi>e</mi><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">V = ker</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " φL."
+              "text": "Given a subset S ⊆V , we define the right perpendicular/orthogonal subspace as:\n\n              S⊥= {v ∈V  : φ(s, v) = 0 for all s ∈S}\n\n  and given a subset T ≤U, we define the left perpendicular/orthogonal subspace as:\n\n                  ⊥T = {u ∈U : φ(u, t) = 0 for all t ∈T}\n\n\n   Remarks:\n         i. If v1, v2 ∈S⊥and λ ∈F, then for any s ∈S:\n\n                             φ(s, v1 + λv2) = φ(s, v1) + λφ(s, v2) = 0\n\n        So v1 + λv2 ∈S⊥. Thus S⊥≤V by the subspace test (proposition 1.3).\n          Similarly, ⊥T ≤V by the subspace test.\n        ii. If S1 ⊆S2 ⊆U, then:\n                             S⊥2 ≤S⊥1 ≤V\n       and similarly\n                             T1 ⊆T2 ⊆V =⇒⊥T2 ≤⊥T1 ≤U\n\n       That is, taking perpendicular subspaces is inclusion reversing.\n\n       iii. In particular, U⊥= ker φR and ⊥V = ker φL."
             }
           ]
         }
@@ -26595,6 +26972,9 @@
     {
       "id": "definition-7-8--recall",
       "sourceId": "definition-7-8",
+      "sourceIds": [
+        "definition-7-8"
+      ],
       "title": "Degenerate bilinear form",
       "kind": "Definition",
       "cardType": "statement",
@@ -26607,7 +26987,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that the bilinear form φ is degenerate if either U⊥or ⊥V is nontrivial. Intuition: A bilinear form is degenerate if there is a non-zero vector which is always sent to 0 by the bilinear form, regardless of the other input."
+              "text": "We say that the bilinear form φ is degenerate if either U⊥or ⊥V  is nontrivial.\n\n   Intuition: A bilinear form is degenerate if there is a non-zero vector which is always\n   sent to 0 by the bilinear form, regardless of the other input."
             }
           ]
         }
@@ -26655,6 +27035,9 @@
     {
       "id": "proposition-7-4--recall",
       "sourceId": "proposition-7-4",
+      "sourceIds": [
+        "proposition-7-4"
+      ],
       "title": "Proposition 7.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -26667,7 +27050,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If U and V are finite dimensional F-vector spaces with bases B and C respectively, then φ is non-degenerate if and only if dim(U) = dim(V ) and [φ]B,C is invertible."
+              "text": "If U and V are finite dimensional F-vector spaces with bases B and C respectively, then\n  φ is non-degenerate if and only if dim(U) = dim(V ) and [φ]B,C is invertible."
             }
           ]
         }
@@ -26716,6 +27099,9 @@
     {
       "id": "proposition-7-4--proof",
       "sourceId": "proposition-7-4",
+      "sourceIds": [
+        "proposition-7-4"
+      ],
       "title": "Proposition 7.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -26778,6 +27164,9 @@
     {
       "id": "definition-7-9--recall",
       "sourceId": "definition-7-9",
+      "sourceIds": [
+        "definition-7-9"
+      ],
       "title": "Symmetric bilinear form",
       "kind": "Definition",
       "cardType": "statement",
@@ -26900,6 +27289,9 @@
     {
       "id": "definition-7-10--recall",
       "sourceId": "definition-7-10",
+      "sourceIds": [
+        "definition-7-10"
+      ],
       "title": "Quadratic form",
       "kind": "Definition",
       "cardType": "statement",
@@ -26976,6 +27368,9 @@
     {
       "id": "proposition-7-5--recall",
       "sourceId": "proposition-7-5",
+      "sourceIds": [
+        "proposition-7-5"
+      ],
       "title": "Polarisation Identity",
       "kind": "Proposition",
       "cardType": "statement",
@@ -27087,6 +27482,9 @@
     {
       "id": "proposition-7-5--proof",
       "sourceId": "proposition-7-5",
+      "sourceIds": [
+        "proposition-7-5"
+      ],
       "title": "Polarisation Identity",
       "kind": "Proposition",
       "cardType": "proof",
@@ -27220,6 +27618,9 @@
     {
       "id": "theorem-7-6--recall",
       "sourceId": "theorem-7-6",
+      "sourceIds": [
+        "theorem-7-6"
+      ],
       "title": "Theorem 7.6",
       "kind": "Theorem",
       "cardType": "statement",
@@ -27291,6 +27692,9 @@
     {
       "id": "theorem-7-6--proof",
       "sourceId": "theorem-7-6",
+      "sourceIds": [
+        "theorem-7-6"
+      ],
       "title": "Theorem 7.6",
       "kind": "Theorem",
       "cardType": "proof",
@@ -27443,6 +27847,9 @@
     {
       "id": "corollary-7-6-1--recall",
       "sourceId": "corollary-7-6-1",
+      "sourceIds": [
+        "corollary-7-6-1"
+      ],
       "title": "Corollary 7.6.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -27455,7 +27862,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is an F-vector space where F is such that 1 + 1 ̸= 0, then every symmetric matrix over F is congruent to a diagonal matrix."
+              "text": "If V  is an F-vector space where F is such that 1 + 1 ̸= 0, then every symmetric matrix\n  over F is congruent to a diagonal matrix."
             }
           ]
         }
@@ -27504,6 +27911,9 @@
     {
       "id": "corollary-7-6-1--proof",
       "sourceId": "corollary-7-6-1",
+      "sourceIds": [
+        "corollary-7-6-1"
+      ],
       "title": "Corollary 7.6.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -27576,6 +27986,9 @@
     {
       "id": "corollary-7-6-2--recall",
       "sourceId": "corollary-7-6-2",
+      "sourceIds": [
+        "corollary-7-6-2"
+      ],
       "title": "Corollary 7.6.2",
       "kind": "Corollary",
       "cardType": "statement",
@@ -27588,112 +28001,9 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Suppose V is a finite F-vector space, φ : V × "
-            },
-            {
-              "kind": "math",
-              "latex": "V \\to F",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>→</mo><mi>F</mi></mrow><annotation encoding=\"application/x-tex\">V \\to F</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " a symmetric bilinear form and Q(v) = φ(v, v). i. If "
-            },
-            {
-              "kind": "math",
-              "latex": "F = \\mathbb{C}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mi mathvariant=\"double-struck\">C</mi></mrow><annotation encoding=\"application/x-tex\">F = \\mathbb{C}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", then there exists a basis B = {v1, . . . , vn} such that: (︃Ir O )︃ [φ]"
-            },
-            {
-              "kind": "math",
-              "latex": "B = O",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>B</mi><mo>=</mo><mi>O</mi></mrow><annotation encoding=\"application/x-tex\">B = O</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " O where "
-            },
-            {
-              "kind": "math",
-              "latex": "r = rank",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>r</mi><mo>=</mo><mi>r</mi><mi>a</mi><mi>n</mi><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">r = rank</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " φ. Equivalently: (︄n )︄ r"
+              "text": "Suppose V  is a finite F-vector space, φ : V × V →F a symmetric bilinear form and\n  Q(v) = φ(v, v).\n       i. If F = C, then there exists a basis B = {v1, . . . , vn} such that:\n\n                                       (︃Ir O )︃\n                                     [φ]B =\n                            O O\n\n       where r = rank φ. Equivalently:\n\n                             (︄n      )︄     r\n                    Q ∑︂ λivi = ∑︂ λ2i\n                                         i=1          i=1\n\n      ii. If F = R, then there exists a basis B = {v1, . . . vn} such that:\n\n                     ⎛ Ip  O  O ⎞\n                                  [φ]B =  O  −Iq O                     ⎝       ⎠\n                          O  O  O\n\n       where p + q = rank φ. Equivalently:\n\n                         (︄n      )︄    p       p+q\n                 Q ∑︂ λivi = ∑︂ λ2i − ∑︂ λ2j                    (7.1)\n                                    i=1          i=1     j=p+1\n\n\n\n\n\n                                      102"
             }
           ]
-        },
-        {
-          "kind": "math",
-          "latex": "Q \\sum  \\lambda ivi = \\sum  \\lambda 2i",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>Q</mi><mo>∑</mo><mi>λ</mi><mi>i</mi><mi>v</mi><mi>i</mi><mo>=</mo><mo>∑</mo><mi>λ</mi><mn>2</mn><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">Q \\sum  \\lambda ivi = \\sum  \\lambda 2i</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "i=1 i=1",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>i</mi><mo>=</mo><mn>1</mn><mi>i</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">i=1 i=1</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "ii. If "
-            },
-            {
-              "kind": "math",
-              "latex": "F = R",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mi>R</mi></mrow><annotation encoding=\"application/x-tex\">F = R</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", then there exists a basis B = {v1, . . . vn} such that: ⎛ Ip O O ⎞ [φ]"
-            },
-            {
-              "kind": "math",
-              "latex": "B = O -Iq",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>B</mi><mo>=</mo><mi>O</mi><mo>−</mo><mi>I</mi><mi>q</mi></mrow><annotation encoding=\"application/x-tex\">B = O -Iq</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " O ⎝ ⎠ O O O where p + "
-            },
-            {
-              "kind": "math",
-              "latex": "q = rank",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>q</mi><mo>=</mo><mi>r</mi><mi>a</mi><mi>n</mi><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">q = rank</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " φ. Equivalently: (︄n )︄ p p+q"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "Q \\sum  \\lambda ivi = \\sum  \\lambda 2i - \\sum  \\lambda 2j (7.1)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>Q</mi><mo>∑</mo><mi>λ</mi><mi>i</mi><mi>v</mi><mi>i</mi><mo>=</mo><mo>∑</mo><mi>λ</mi><mn>2</mn><mi>i</mi><mo>−</mo><mo>∑</mo><mi>λ</mi><mn>2</mn><mi>j</mi><mo stretchy=\"false\">(</mo><mn>7.1</mn><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">Q \\sum  \\lambda ivi = \\sum  \\lambda 2i - \\sum  \\lambda 2j (7.1)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "i=1 i=1 j=p+1",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>i</mi><mo>=</mo><mn>1</mn><mi>i</mi><mo>=</mo><mn>1</mn><mi>j</mi><mo>=</mo><mi>p</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">i=1 i=1 j=p+1</annotation></semantics></math></span>"
         }
       ],
       "answerFormat": "latex-mixed",
@@ -27740,6 +28050,9 @@
     {
       "id": "corollary-7-6-2--proof",
       "sourceId": "corollary-7-6-2",
+      "sourceIds": [
+        "corollary-7-6-2"
+      ],
       "title": "Corollary 7.6.2",
       "kind": "Corollary",
       "cardType": "proof",
@@ -27993,6 +28306,9 @@
     {
       "id": "definition-7-11--recall",
       "sourceId": "definition-7-11",
+      "sourceIds": [
+        "definition-7-11"
+      ],
       "title": "Definiteness",
       "kind": "Definition",
       "cardType": "statement",
@@ -28084,6 +28400,9 @@
     {
       "id": "theorem-7-7--recall",
       "sourceId": "theorem-7-7",
+      "sourceIds": [
+        "theorem-7-7"
+      ],
       "title": "Sylversters Law of Inertia",
       "kind": "Theorem",
       "cardType": "statement",
@@ -28185,6 +28504,9 @@
     {
       "id": "theorem-7-7--proof",
       "sourceId": "theorem-7-7",
+      "sourceIds": [
+        "theorem-7-7"
+      ],
       "title": "Sylversters Law of Inertia",
       "kind": "Theorem",
       "cardType": "proof",
@@ -28247,6 +28569,9 @@
     {
       "id": "definition-7-12--recall",
       "sourceId": "definition-7-12",
+      "sourceIds": [
+        "definition-7-12"
+      ],
       "title": "Signature",
       "kind": "Definition",
       "cardType": "statement",
@@ -28323,6 +28648,9 @@
     {
       "id": "corollary-7-7-1--recall",
       "sourceId": "corollary-7-7-1",
+      "sourceIds": [
+        "corollary-7-7-1"
+      ],
       "title": "Corollary 7.7.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -28384,6 +28712,9 @@
     {
       "id": "corollary-7-7-1--proof",
       "sourceId": "corollary-7-7-1",
+      "sourceIds": [
+        "corollary-7-7-1"
+      ],
       "title": "Corollary 7.7.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -28446,6 +28777,9 @@
     {
       "id": "lemma-7-8--recall",
       "sourceId": "lemma-7-8",
+      "sourceIds": [
+        "lemma-7-8"
+      ],
       "title": "Lemma 7.8",
       "kind": "Lemma",
       "cardType": "statement",
@@ -28557,6 +28891,9 @@
     {
       "id": "lemma-7-8--proof",
       "sourceId": "lemma-7-8",
+      "sourceIds": [
+        "lemma-7-8"
+      ],
       "title": "Lemma 7.8",
       "kind": "Lemma",
       "cardType": "proof",
@@ -28649,6 +28986,9 @@
     {
       "id": "definition-7-13--recall",
       "sourceId": "definition-7-13",
+      "sourceIds": [
+        "definition-7-13"
+      ],
       "title": "Totally isotropic",
       "kind": "Definition",
       "cardType": "statement",
@@ -28723,6 +29063,9 @@
     {
       "id": "proposition-7-9--recall",
       "sourceId": "proposition-7-9",
+      "sourceIds": [
+        "proposition-7-9"
+      ],
       "title": "Proposition 7.9",
       "kind": "Proposition",
       "cardType": "statement",
@@ -28804,6 +29147,9 @@
     {
       "id": "proposition-7-9--proof",
       "sourceId": "proposition-7-9",
+      "sourceIds": [
+        "proposition-7-9"
+      ],
       "title": "Proposition 7.9",
       "kind": "Proposition",
       "cardType": "proof",
@@ -28977,6 +29323,9 @@
     {
       "id": "definition-7-14--recall",
       "sourceId": "definition-7-14",
+      "sourceIds": [
+        "definition-7-14"
+      ],
       "title": "Sesquilinear form",
       "kind": "Definition",
       "cardType": "statement",
@@ -29092,6 +29441,9 @@
     {
       "id": "definition-7-15--recall",
       "sourceId": "definition-7-15",
+      "sourceIds": [
+        "definition-7-15"
+      ],
       "title": "Matrix of a sesquilinear form",
       "kind": "Definition",
       "cardType": "statement",
@@ -29178,6 +29530,9 @@
     {
       "id": "proposition-7-10--recall",
       "sourceId": "proposition-7-10",
+      "sourceIds": [
+        "proposition-7-10"
+      ],
       "title": "Proposition 7.10",
       "kind": "Proposition",
       "cardType": "statement",
@@ -29284,6 +29639,9 @@
     {
       "id": "proposition-7-10--proof",
       "sourceId": "proposition-7-10",
+      "sourceIds": [
+        "proposition-7-10"
+      ],
       "title": "Proposition 7.10",
       "kind": "Proposition",
       "cardType": "proof",
@@ -29346,6 +29704,9 @@
     {
       "id": "corollary-7-10-1--recall",
       "sourceId": "corollary-7-10-1",
+      "sourceIds": [
+        "corollary-7-10-1"
+      ],
       "title": "Corollary 7.10.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -29417,6 +29778,9 @@
     {
       "id": "corollary-7-10-1--proof",
       "sourceId": "corollary-7-10-1",
+      "sourceIds": [
+        "corollary-7-10-1"
+      ],
       "title": "Corollary 7.10.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -29479,6 +29843,9 @@
     {
       "id": "definition-7-16--recall",
       "sourceId": "definition-7-16",
+      "sourceIds": [
+        "definition-7-16"
+      ],
       "title": "Hermitian sesquilinear form",
       "kind": "Definition",
       "cardType": "statement",
@@ -29555,6 +29922,9 @@
     {
       "id": "definition-7-17--recall",
       "sourceId": "definition-7-17",
+      "sourceIds": [
+        "definition-7-17"
+      ],
       "title": "Hermitian matrices",
       "kind": "Definition",
       "cardType": "statement",
@@ -29635,6 +30005,9 @@
     {
       "id": "lemma-7-11--recall",
       "sourceId": "lemma-7-11",
+      "sourceIds": [
+        "lemma-7-11"
+      ],
       "title": "Lemma 7.11",
       "kind": "Lemma",
       "cardType": "statement",
@@ -29706,6 +30079,9 @@
     {
       "id": "lemma-7-11--proof",
       "sourceId": "lemma-7-11",
+      "sourceIds": [
+        "lemma-7-11"
+      ],
       "title": "Lemma 7.11",
       "kind": "Lemma",
       "cardType": "proof",
@@ -29809,6 +30185,9 @@
     {
       "id": "proposition-7-12--recall",
       "sourceId": "proposition-7-12",
+      "sourceIds": [
+        "proposition-7-12"
+      ],
       "title": "Polarisation identity for sesquilinear forms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -29891,6 +30270,9 @@
     {
       "id": "proposition-7-12--proof",
       "sourceId": "proposition-7-12",
+      "sourceIds": [
+        "proposition-7-12"
+      ],
       "title": "Polarisation identity for sesquilinear forms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -29953,6 +30335,9 @@
     {
       "id": "theorem-7-13--recall",
       "sourceId": "theorem-7-13",
+      "sourceIds": [
+        "theorem-7-13"
+      ],
       "title": "Theorem 7.13",
       "kind": "Theorem",
       "cardType": "statement",
@@ -30024,6 +30409,9 @@
     {
       "id": "theorem-7-13--proof",
       "sourceId": "theorem-7-13",
+      "sourceIds": [
+        "theorem-7-13"
+      ],
       "title": "Theorem 7.13",
       "kind": "Theorem",
       "cardType": "proof",
@@ -30222,6 +30610,9 @@
     {
       "id": "definition-8-1--recall",
       "sourceId": "definition-8-1",
+      "sourceIds": [
+        "definition-8-1"
+      ],
       "title": "Real inner product",
       "kind": "Definition",
       "cardType": "statement",
@@ -30234,7 +30625,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "An inner product φ on an R-vector space V is a positive definite symmetric bilinear form on V ."
+              "text": "An inner product φ on an R-vector space V is a positive definite symmetric bilinear\n  form on V ."
             }
           ]
         }
@@ -30282,6 +30673,9 @@
     {
       "id": "definition-8-2--recall",
       "sourceId": "definition-8-2",
+      "sourceIds": [
+        "definition-8-2"
+      ],
       "title": "Complex inner product",
       "kind": "Definition",
       "cardType": "statement",
@@ -30294,7 +30688,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "An inner product φ on a C-vector space V is a positive definite hermitian bilinear form on V ."
+              "text": "An inner product φ on a C-vector space V  is a positive definite hermitian bilinear\n  form on V ."
             }
           ]
         }
@@ -30342,6 +30736,9 @@
     {
       "id": "definition-8-3--recall",
       "sourceId": "definition-8-3",
+      "sourceIds": [
+        "definition-8-3"
+      ],
       "title": "Inner product space",
       "kind": "Definition",
       "cardType": "statement",
@@ -30354,7 +30751,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For a vector space V and inner product φ on V , we call the pair (V, φ) an inner product space."
+              "text": "For a vector space V and inner product φ on V , we call the pair (V, φ) an inner product\n  space."
             }
           ]
         }
@@ -30402,6 +30799,9 @@
     {
       "id": "definition-8-4--recall",
       "sourceId": "definition-8-4",
+      "sourceIds": [
+        "definition-8-4"
+      ],
       "title": "Length",
       "kind": "Definition",
       "cardType": "statement",
@@ -30453,6 +30853,9 @@
     {
       "id": "definition-8-5--recall",
       "sourceId": "definition-8-5",
+      "sourceIds": [
+        "definition-8-5"
+      ],
       "title": "Distance",
       "kind": "Definition",
       "cardType": "statement",
@@ -30574,6 +30977,9 @@
     {
       "id": "lemma-8-1--recall",
       "sourceId": "lemma-8-1",
+      "sourceIds": [
+        "lemma-8-1"
+      ],
       "title": "Cauchy-Schwarz",
       "kind": "Lemma",
       "cardType": "statement",
@@ -30632,6 +31038,9 @@
     {
       "id": "lemma-8-1--proof",
       "sourceId": "lemma-8-1",
+      "sourceIds": [
+        "lemma-8-1"
+      ],
       "title": "Cauchy-Schwarz",
       "kind": "Lemma",
       "cardType": "proof",
@@ -30764,6 +31173,9 @@
     {
       "id": "corollary-8-1-1--recall",
       "sourceId": "corollary-8-1-1",
+      "sourceIds": [
+        "corollary-8-1-1"
+      ],
       "title": "Triangle inequality",
       "kind": "Corollary",
       "cardType": "statement",
@@ -30829,6 +31241,9 @@
     {
       "id": "corollary-8-1-1--proof",
       "sourceId": "corollary-8-1-1",
+      "sourceIds": [
+        "corollary-8-1-1"
+      ],
       "title": "Triangle inequality",
       "kind": "Corollary",
       "cardType": "proof",
@@ -30912,6 +31327,9 @@
     {
       "id": "definition-8-6--recall",
       "sourceId": "definition-8-6",
+      "sourceIds": [
+        "definition-8-6"
+      ],
       "title": "Orthogonal and Orthonormal",
       "kind": "Definition",
       "cardType": "statement",
@@ -31012,6 +31430,9 @@
     {
       "id": "lemma-8-2--recall",
       "sourceId": "lemma-8-2",
+      "sourceIds": [
+        "lemma-8-2"
+      ],
       "title": "Lemma 8.2",
       "kind": "Lemma",
       "cardType": "statement",
@@ -31104,6 +31525,9 @@
     {
       "id": "lemma-8-2--proof",
       "sourceId": "lemma-8-2",
+      "sourceIds": [
+        "lemma-8-2"
+      ],
       "title": "Lemma 8.2",
       "kind": "Lemma",
       "cardType": "proof",
@@ -31218,6 +31642,9 @@
     {
       "id": "corollary-8-2-1--recall",
       "sourceId": "corollary-8-2-1",
+      "sourceIds": [
+        "corollary-8-2-1"
+      ],
       "title": "Parseval’s Identity",
       "kind": "Corollary",
       "cardType": "statement",
@@ -31306,6 +31733,9 @@
     {
       "id": "corollary-8-2-1--proof",
       "sourceId": "corollary-8-2-1",
+      "sourceIds": [
+        "corollary-8-2-1"
+      ],
       "title": "Parseval’s Identity",
       "kind": "Corollary",
       "cardType": "proof",
@@ -31438,6 +31868,9 @@
     {
       "id": "theorem-8-3--recall",
       "sourceId": "theorem-8-3",
+      "sourceIds": [
+        "theorem-8-3"
+      ],
       "title": "Gram-Schmidt Process",
       "kind": "Theorem",
       "cardType": "statement",
@@ -31450,7 +31883,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If (V, ⟨· , · ⟩) is an inner product space and {v1, . . . , vn} ⊆V is linearly independent, then there is an orthonormal set {e1, . . . , en} ⊆V such that: ?? ⟨e1, . . . , ek⟩= ⟨v1, . . . , vk⟩ for each k ∈{1, . . . , n}."
+              "text": "If (V, ⟨· , · ⟩) is an inner product space and {v1, . . . , vn} ⊆V  is linearly independent,\n  then there is an orthonormal set {e1, . . . , en} ⊆V such that: ??\n\n                                    ⟨e1, . . . , ek⟩= ⟨v1, . . . , vk⟩\n\n  for each k ∈{1, . . . , n}.\n\n\n\n                                      113"
             }
           ]
         }
@@ -31493,6 +31926,9 @@
     {
       "id": "theorem-8-3--proof",
       "sourceId": "theorem-8-3",
+      "sourceIds": [
+        "theorem-8-3"
+      ],
       "title": "Gram-Schmidt Process",
       "kind": "Theorem",
       "cardType": "proof",
@@ -31609,6 +32045,9 @@
     {
       "id": "corollary-8-3-1--recall",
       "sourceId": "corollary-8-3-1",
+      "sourceIds": [
+        "corollary-8-3-1"
+      ],
       "title": "Corollary 8.3.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -31621,7 +32060,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If (V, ⟨· , · ⟩) is an inner product space on a finite vector space V , then any orthonormal set in V can be extended to an orthonormal basis for V ."
+              "text": "If (V, ⟨· , · ⟩) is an inner product space on a finite vector space V , then any orthonormal\n  set in V can be extended to an orthonormal basis for V ."
             }
           ]
         }
@@ -31670,6 +32109,9 @@
     {
       "id": "corollary-8-3-1--proof",
       "sourceId": "corollary-8-3-1",
+      "sourceIds": [
+        "corollary-8-3-1"
+      ],
       "title": "Corollary 8.3.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -31742,6 +32184,9 @@
     {
       "id": "definition-8-7--recall",
       "sourceId": "definition-8-7",
+      "sourceIds": [
+        "definition-8-7"
+      ],
       "title": "Orthogonal direct sum",
       "kind": "Definition",
       "cardType": "statement",
@@ -31838,6 +32283,9 @@
     {
       "id": "lemma-8-4--recall",
       "sourceId": "lemma-8-4",
+      "sourceIds": [
+        "lemma-8-4"
+      ],
       "title": "Lemma 8.4",
       "kind": "Lemma",
       "cardType": "statement",
@@ -31919,6 +32367,9 @@
     {
       "id": "lemma-8-4--proof",
       "sourceId": "lemma-8-4",
+      "sourceIds": [
+        "lemma-8-4"
+      ],
       "title": "Lemma 8.4",
       "kind": "Lemma",
       "cardType": "proof",
@@ -32046,6 +32497,9 @@
     {
       "id": "corollary-8-4-1--recall",
       "sourceId": "corollary-8-4-1",
+      "sourceIds": [
+        "corollary-8-4-1"
+      ],
       "title": "Corollary 8.4.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -32117,6 +32571,9 @@
     {
       "id": "corollary-8-4-1--proof",
       "sourceId": "corollary-8-4-1",
+      "sourceIds": [
+        "corollary-8-4-1"
+      ],
       "title": "Corollary 8.4.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -32214,6 +32671,9 @@
     {
       "id": "definition-8-8--recall",
       "sourceId": "definition-8-8",
+      "sourceIds": [
+        "definition-8-8"
+      ],
       "title": "Orthogonal projection",
       "kind": "Definition",
       "cardType": "statement",
@@ -32340,6 +32800,9 @@
     {
       "id": "proposition-8-5--recall",
       "sourceId": "proposition-8-5",
+      "sourceIds": [
+        "proposition-8-5"
+      ],
       "title": "Closest point projection",
       "kind": "Proposition",
       "cardType": "statement",
@@ -32456,6 +32919,9 @@
     {
       "id": "proposition-8-5--proof",
       "sourceId": "proposition-8-5",
+      "sourceIds": [
+        "proposition-8-5"
+      ],
       "title": "Closest point projection",
       "kind": "Proposition",
       "cardType": "proof",
@@ -32601,6 +33067,9 @@
     {
       "id": "definition-8-9--recall",
       "sourceId": "definition-8-9",
+      "sourceIds": [
+        "definition-8-9"
+      ],
       "title": "Inner product on the external direct sum",
       "kind": "Definition",
       "cardType": "statement",
@@ -32613,7 +33082,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If (V1, ⟨· , · ⟩1) and (V2, ⟨· , · ⟩2) are inner product spaces, then: ⟨(v1, v2), (w1, w2)⟩= ⟨v1, w1⟩1 + ⟨v2, w2⟩2 defines an inner product on the external direct sum V1 ⊕V2."
+              "text": "If (V1, ⟨· , · ⟩1) and (V2, ⟨· , · ⟩2) are inner product spaces, then:\n\n                           ⟨(v1, v2), (w1, w2)⟩= ⟨v1, w1⟩1 + ⟨v2, w2⟩2\n\n  defines an inner product on the external direct sum V1 ⊕V2."
             }
           ]
         }
@@ -32661,6 +33130,9 @@
     {
       "id": "theorem-8-6--recall",
       "sourceId": "theorem-8-6",
+      "sourceIds": [
+        "theorem-8-6"
+      ],
       "title": "Theorem 8.6",
       "kind": "Theorem",
       "cardType": "statement",
@@ -32747,6 +33219,9 @@
     {
       "id": "theorem-8-6--proof",
       "sourceId": "theorem-8-6",
+      "sourceIds": [
+        "theorem-8-6"
+      ],
       "title": "Theorem 8.6",
       "kind": "Theorem",
       "cardType": "proof",
@@ -32809,6 +33284,9 @@
     {
       "id": "definition-8-10--recall",
       "sourceId": "definition-8-10",
+      "sourceIds": [
+        "definition-8-10"
+      ],
       "title": "Adjoint map",
       "kind": "Definition",
       "cardType": "statement",
@@ -32869,6 +33347,9 @@
     {
       "id": "corollary-8-6-1--recall",
       "sourceId": "corollary-8-6-1",
+      "sourceIds": [
+        "corollary-8-6-1"
+      ],
       "title": "Corollary 8.6.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -32945,6 +33426,9 @@
     {
       "id": "corollary-8-6-1--proof",
       "sourceId": "corollary-8-6-1",
+      "sourceIds": [
+        "corollary-8-6-1"
+      ],
       "title": "Corollary 8.6.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -33060,6 +33544,9 @@
     {
       "id": "theorem-8-7--recall",
       "sourceId": "theorem-8-7",
+      "sourceIds": [
+        "theorem-8-7"
+      ],
       "title": "Riesz representation",
       "kind": "Theorem",
       "cardType": "statement",
@@ -33131,6 +33618,9 @@
     {
       "id": "theorem-8-7--proof",
       "sourceId": "theorem-8-7",
+      "sourceIds": [
+        "theorem-8-7"
+      ],
       "title": "Riesz representation",
       "kind": "Theorem",
       "cardType": "proof",
@@ -33238,6 +33728,9 @@
     {
       "id": "definition-8-11--recall",
       "sourceId": "definition-8-11",
+      "sourceIds": [
+        "definition-8-11"
+      ],
       "title": "Self-Adjoint",
       "kind": "Definition",
       "cardType": "statement",
@@ -33250,7 +33743,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that α ∈L(V, V ) is self-adjoint if α∗= α."
+              "text": "We say that α ∈L(V, V ) is self-adjoint if α∗= α.\n\n\n\n\n\n                                      120"
             }
           ]
         }
@@ -33298,6 +33791,9 @@
     {
       "id": "lemma-8-8--recall",
       "sourceId": "lemma-8-8",
+      "sourceIds": [
+        "lemma-8-8"
+      ],
       "title": "Lemma 8.8",
       "kind": "Lemma",
       "cardType": "statement",
@@ -33379,6 +33875,9 @@
     {
       "id": "lemma-8-8--proof",
       "sourceId": "lemma-8-8",
+      "sourceIds": [
+        "lemma-8-8"
+      ],
       "title": "Lemma 8.8",
       "kind": "Lemma",
       "cardType": "proof",
@@ -33456,6 +33955,9 @@
     {
       "id": "lemma-8-9--recall",
       "sourceId": "lemma-8-9",
+      "sourceIds": [
+        "lemma-8-9"
+      ],
       "title": "Lemma 8.9",
       "kind": "Lemma",
       "cardType": "statement",
@@ -33517,6 +34019,9 @@
     {
       "id": "lemma-8-9--proof",
       "sourceId": "lemma-8-9",
+      "sourceIds": [
+        "lemma-8-9"
+      ],
       "title": "Lemma 8.9",
       "kind": "Lemma",
       "cardType": "proof",
@@ -33625,6 +34130,9 @@
     {
       "id": "corollary-8-9-1--recall",
       "sourceId": "corollary-8-9-1",
+      "sourceIds": [
+        "corollary-8-9-1"
+      ],
       "title": "Corollary 8.9.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -33696,6 +34204,9 @@
     {
       "id": "corollary-8-9-1--proof",
       "sourceId": "corollary-8-9-1",
+      "sourceIds": [
+        "corollary-8-9-1"
+      ],
       "title": "Corollary 8.9.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -33768,6 +34279,9 @@
     {
       "id": "proposition-8-10--recall",
       "sourceId": "proposition-8-10",
+      "sourceIds": [
+        "proposition-8-10"
+      ],
       "title": "Proposition 8.10",
       "kind": "Proposition",
       "cardType": "statement",
@@ -33780,7 +34294,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If α ∈L(V, V ) is self-adjoint, then for any λ ̸= µ in F, λ-eigenvectors of α and µ- eigenvectors of α are perpendicular, that is, Vλ ≤Vµ⊥ ."
+              "text": "If α ∈L(V, V ) is self-adjoint, then for any λ ̸= µ in F, λ-eigenvectors of α and µ-\n  eigenvectors of α are perpendicular, that is, Vλ ≤Vµ⊥ ."
             }
           ]
         }
@@ -33829,6 +34343,9 @@
     {
       "id": "proposition-8-10--proof",
       "sourceId": "proposition-8-10",
+      "sourceIds": [
+        "proposition-8-10"
+      ],
       "title": "Proposition 8.10",
       "kind": "Proposition",
       "cardType": "proof",
@@ -33962,6 +34479,9 @@
     {
       "id": "theorem-8-11--recall",
       "sourceId": "theorem-8-11",
+      "sourceIds": [
+        "theorem-8-11"
+      ],
       "title": "Spectral theorem – Self-adjoint maps",
       "kind": "Theorem",
       "cardType": "statement",
@@ -33974,7 +34494,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If α ∈L(V, V ) is self-adjoint, then V has an orthonormal basis consisting of eigenvectors of α with real eigenvalues. To show this, we first need a few supplementary lemmas."
+              "text": "If α ∈L(V, V ) is self-adjoint, then V has an orthonormal basis consisting of eigenvectors\n  of α with real eigenvalues.\n\n\nTo show this, we first need a few supplementary lemmas."
             }
           ]
         }
@@ -34023,6 +34543,9 @@
     {
       "id": "theorem-8-11--proof",
       "sourceId": "theorem-8-11",
+      "sourceIds": [
+        "theorem-8-11"
+      ],
       "title": "Spectral theorem – Self-adjoint maps",
       "kind": "Theorem",
       "cardType": "proof",
@@ -34085,6 +34608,9 @@
     {
       "id": "lemma-8-12--recall",
       "sourceId": "lemma-8-12",
+      "sourceIds": [
+        "lemma-8-12"
+      ],
       "title": "Lemma 8.12",
       "kind": "Lemma",
       "cardType": "statement",
@@ -34156,6 +34682,9 @@
     {
       "id": "lemma-8-12--proof",
       "sourceId": "lemma-8-12",
+      "sourceIds": [
+        "lemma-8-12"
+      ],
       "title": "Lemma 8.12",
       "kind": "Lemma",
       "cardType": "proof",
@@ -34258,6 +34787,9 @@
     {
       "id": "lemma-8-13--recall",
       "sourceId": "lemma-8-13",
+      "sourceIds": [
+        "lemma-8-13"
+      ],
       "title": "Lemma 8.13",
       "kind": "Lemma",
       "cardType": "statement",
@@ -34270,7 +34802,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If α ∈L(V, V ) is self-adjoint, then α has an eigenvector."
+              "text": "If α ∈L(V, V ) is self-adjoint, then α has an eigenvector.\n\n\n\n\n                                      122"
             }
           ]
         }
@@ -34319,6 +34851,9 @@
     {
       "id": "lemma-8-13--proof",
       "sourceId": "lemma-8-13",
+      "sourceIds": [
+        "lemma-8-13"
+      ],
       "title": "Lemma 8.13",
       "kind": "Lemma",
       "cardType": "proof",
@@ -34526,6 +35061,9 @@
     {
       "id": "corollary-8-13-1--recall",
       "sourceId": "corollary-8-13-1",
+      "sourceIds": [
+        "corollary-8-13-1"
+      ],
       "title": "Diagonalisability of symmetric and Hermitian matrices",
       "kind": "Corollary",
       "cardType": "statement",
@@ -34627,6 +35165,9 @@
     {
       "id": "corollary-8-13-1--proof",
       "sourceId": "corollary-8-13-1",
+      "sourceIds": [
+        "corollary-8-13-1"
+      ],
       "title": "Diagonalisability of symmetric and Hermitian matrices",
       "kind": "Corollary",
       "cardType": "proof",
@@ -34787,6 +35328,9 @@
     {
       "id": "corollary-8-13-2--recall",
       "sourceId": "corollary-8-13-2",
+      "sourceIds": [
+        "corollary-8-13-2"
+      ],
       "title": "Corollary 8.13.2",
       "kind": "Corollary",
       "cardType": "statement",
@@ -34888,6 +35432,9 @@
     {
       "id": "corollary-8-13-2--proof",
       "sourceId": "corollary-8-13-2",
+      "sourceIds": [
+        "corollary-8-13-2"
+      ],
       "title": "Corollary 8.13.2",
       "kind": "Corollary",
       "cardType": "proof",
@@ -35093,6 +35640,9 @@
     {
       "id": "definition-8-12--recall",
       "sourceId": "definition-8-12",
+      "sourceIds": [
+        "definition-8-12"
+      ],
       "title": "Isometry",
       "kind": "Definition",
       "cardType": "statement",
@@ -35169,6 +35719,9 @@
     {
       "id": "proposition-8-14--recall",
       "sourceId": "proposition-8-14",
+      "sourceIds": [
+        "proposition-8-14"
+      ],
       "title": "Proposition 8.14",
       "kind": "Proposition",
       "cardType": "statement",
@@ -35181,7 +35734,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If α ∈L(V, W) is invertible, then it is an isometry if and only if α−1 = α∗where α∗ denotes the adjoint map of α."
+              "text": "If α ∈L(V, W) is invertible, then it is an isometry if and only if α−1 = α∗where α∗\n  denotes the adjoint map of α."
             }
           ]
         }
@@ -35230,6 +35783,9 @@
     {
       "id": "proposition-8-14--proof",
       "sourceId": "proposition-8-14",
+      "sourceIds": [
+        "proposition-8-14"
+      ],
       "title": "Proposition 8.14",
       "kind": "Proposition",
       "cardType": "proof",
@@ -35390,6 +35946,9 @@
     {
       "id": "corollary-8-14-1--recall",
       "sourceId": "corollary-8-14-1",
+      "sourceIds": [
+        "corollary-8-14-1"
+      ],
       "title": "Corollary 8.14.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -35461,6 +36020,9 @@
     {
       "id": "corollary-8-14-1--proof",
       "sourceId": "corollary-8-14-1",
+      "sourceIds": [
+        "corollary-8-14-1"
+      ],
       "title": "Corollary 8.14.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -35538,6 +36100,9 @@
     {
       "id": "definition-8-13--recall",
       "sourceId": "definition-8-13",
+      "sourceIds": [
+        "definition-8-13"
+      ],
       "title": "Orthogonal/Unitary groups of linear maps",
       "kind": "Definition",
       "cardType": "statement",
@@ -35550,62 +36115,9 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a finite dimensional inner product space, then: i. In the case of "
-            },
-            {
-              "kind": "math",
-              "latex": "F = R",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mi>R</mi></mrow><annotation encoding=\"application/x-tex\">F = R</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", we define the orthogonal group of V as:"
+              "text": "If V  is a finite dimensional inner product space, then:\n       i. In the case of F = R, we define the orthogonal group of V as:\n\n       O(V ) = {α ∈L(V, V ) : α is an isometry}\n         = {α ∈L(V, V ) : [α]BB is orthogonal for some orthogonal basis B of V }\n\n      ii. In the case of F = C, we define the unitary group of V as:\n\n        U(V ) = {α ∈L(V, V ) : α is an isometry}\n          = {α ∈L(V, V ) : [α]BB is unitary for some orthogonal basis B of V }"
             }
           ]
-        },
-        {
-          "kind": "math",
-          "latex": "O(V ) = {\\alpha  \\in L(V, V ) : \\alpha  is an isometry}",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>O</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mrow><mi>α</mi><mo>∈</mo><mi>L</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo separator=\"true\">,</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>:</mo><mi>α</mi><mi>i</mi><mi>s</mi><mi>a</mi><mi>n</mi><mi>i</mi><mi>s</mi><mi>o</mi><mi>m</mi><mi>e</mi><mi>t</mi><mi>r</mi><mi>y</mi></mrow></mrow><annotation encoding=\"application/x-tex\">O(V ) = {\\alpha  \\in L(V, V ) : \\alpha  is an isometry}</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= {\\alpha  \\in L(V, V ) : [\\alpha ]BB is orthogonal for some orthogonal basis B of V }",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mrow><mi>α</mi><mo>∈</mo><mi>L</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo separator=\"true\">,</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>:</mo><mo stretchy=\"false\">[</mo><mi>α</mi><mo stretchy=\"false\">]</mo><mi>B</mi><mi>B</mi><mi>i</mi><mi>s</mi><mi>o</mi><mi>r</mi><mi>t</mi><mi>h</mi><mi>o</mi><mi>g</mi><mi>o</mi><mi>n</mi><mi>a</mi><mi>l</mi><mi>f</mi><mi>o</mi><mi>r</mi><mi>s</mi><mi>o</mi><mi>m</mi><mi>e</mi><mi>o</mi><mi>r</mi><mi>t</mi><mi>h</mi><mi>o</mi><mi>g</mi><mi>o</mi><mi>n</mi><mi>a</mi><mi>l</mi><mi>b</mi><mi>a</mi><mi>s</mi><mi>i</mi><mi>s</mi><mi>B</mi><mi>o</mi><mi>f</mi><mi>V</mi></mrow></mrow><annotation encoding=\"application/x-tex\">= {\\alpha  \\in L(V, V ) : [\\alpha ]BB is orthogonal for some orthogonal basis B of V }</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "ii. In the case of "
-            },
-            {
-              "kind": "math",
-              "latex": "F = \\mathbb{C}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mi mathvariant=\"double-struck\">C</mi></mrow><annotation encoding=\"application/x-tex\">F = \\mathbb{C}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", we define the unitary group of V as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "U(V ) = {\\alpha  \\in L(V, V ) : \\alpha  is an isometry}",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>U</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mrow><mi>α</mi><mo>∈</mo><mi>L</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo separator=\"true\">,</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>:</mo><mi>α</mi><mi>i</mi><mi>s</mi><mi>a</mi><mi>n</mi><mi>i</mi><mi>s</mi><mi>o</mi><mi>m</mi><mi>e</mi><mi>t</mi><mi>r</mi><mi>y</mi></mrow></mrow><annotation encoding=\"application/x-tex\">U(V ) = {\\alpha  \\in L(V, V ) : \\alpha  is an isometry}</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= {\\alpha  \\in L(V, V ) : [\\alpha ]BB is unitary for some orthogonal basis B of V }",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mrow><mi>α</mi><mo>∈</mo><mi>L</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo separator=\"true\">,</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo>:</mo><mo stretchy=\"false\">[</mo><mi>α</mi><mo stretchy=\"false\">]</mo><mi>B</mi><mi>B</mi><mi>i</mi><mi>s</mi><mi>u</mi><mi>n</mi><mi>i</mi><mi>t</mi><mi>a</mi><mi>r</mi><mi>y</mi><mi>f</mi><mi>o</mi><mi>r</mi><mi>s</mi><mi>o</mi><mi>m</mi><mi>e</mi><mi>o</mi><mi>r</mi><mi>t</mi><mi>h</mi><mi>o</mi><mi>g</mi><mi>o</mi><mi>n</mi><mi>a</mi><mi>l</mi><mi>b</mi><mi>a</mi><mi>s</mi><mi>i</mi><mi>s</mi><mi>B</mi><mi>o</mi><mi>f</mi><mi>V</mi></mrow></mrow><annotation encoding=\"application/x-tex\">= {\\alpha  \\in L(V, V ) : [\\alpha ]BB is unitary for some orthogonal basis B of V }</annotation></semantics></math></span>"
         }
       ],
       "answerFormat": "latex-mixed",
@@ -35651,6 +36163,9 @@
     {
       "id": "theorem-8-15--recall",
       "sourceId": "theorem-8-15",
+      "sourceIds": [
+        "theorem-8-15"
+      ],
       "title": "Spectral theorem – Unitary maps",
       "kind": "Theorem",
       "cardType": "statement",
@@ -35663,7 +36178,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a finite dimensional C-vector space and α ∈U(V ), then V has an orthonormal basis of eigenvectors of α which all correspond to eigenvalues of modulus one."
+              "text": "If V  is a finite dimensional C-vector space and α ∈U(V ), then V has an orthonormal\n  basis of eigenvectors of α which all correspond to eigenvalues of modulus one."
             }
           ]
         }
@@ -35712,6 +36227,9 @@
     {
       "id": "theorem-8-15--proof",
       "sourceId": "theorem-8-15",
+      "sourceIds": [
+        "theorem-8-15"
+      ],
       "title": "Spectral theorem – Unitary maps",
       "kind": "Theorem",
       "cardType": "proof",
@@ -35724,7 +36242,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a finite dimensional C-vector space and α ∈U(V ), then V has an orthonormal basis of eigenvectors of α which all correspond to eigenvalues of modulus one."
+              "text": "proof of the above, we will instead prove a generalisation\n   of this relating to normal endomorphisms on Example Sheet 4.\n  Remark: This does not hold for isometries of R-vector spaces. Consider:\n\n                                       (︃cos θ  −sin θ )︃\n                   A =             ∈O(2)\n                                         sin θ   cos θ\n\n   for θ ∈(0, π). If there exists P ∈O(2) such that PAPT is diagonal, then A is diagonal-\n   isable over R as PT = P −1, which is a contradiction as we saw in example 6.2 that the\n   eigenvalues of A are non-real.\n\nThe proof of the above is very similar to the proof for the spectral theorem for self-adjoint\nmaps (theorem 8.11). However, we note the following:\n\n  • Since we are always working over C, it is immediate that every linear map has an\n      eigenvalue and so we no longer need lemma 8.13.\n\n  • We can still use lemma 8.12 and so W ≤V with α(W) ≤W =⇒α∗(W ⊥) ≤W ⊥.\n\n  • We can no longer use corollary 8.9.1 and so do not know that every eigenvalue of α\n       is real.\n\nAs we can no longer use corollary 8.9.1, we instead introduce the following lemma:"
             }
           ]
         }
@@ -35774,6 +36292,9 @@
     {
       "id": "lemma-8-16--recall",
       "sourceId": "lemma-8-16",
+      "sourceIds": [
+        "lemma-8-16"
+      ],
       "title": "Lemma 8.16",
       "kind": "Lemma",
       "cardType": "statement",
@@ -35841,6 +36362,9 @@
     {
       "id": "lemma-8-16--proof",
       "sourceId": "lemma-8-16",
+      "sourceIds": [
+        "lemma-8-16"
+      ],
       "title": "Lemma 8.16",
       "kind": "Lemma",
       "cardType": "proof",
@@ -35966,6 +36490,9 @@
     {
       "id": "example-1-1--recall",
       "sourceId": "example-1-1",
+      "sourceIds": [
+        "example-1-1"
+      ],
       "title": "Examples of fields",
       "kind": "Example",
       "cardType": "statement",
@@ -36018,6 +36545,9 @@
     {
       "id": "example-1-2--recall",
       "sourceId": "example-1-2",
+      "sourceIds": [
+        "example-1-2"
+      ],
       "title": "Non-examples of fields",
       "kind": "Example",
       "cardType": "statement",
@@ -36110,6 +36640,9 @@
     {
       "id": "example-1-3--recall",
       "sourceId": "example-1-3",
+      "sourceIds": [
+        "example-1-3"
+      ],
       "title": "Example 1.3",
       "kind": "Example",
       "cardType": "statement",
@@ -36178,6 +36711,9 @@
     {
       "id": "example-1-4--recall",
       "sourceId": "example-1-4",
+      "sourceIds": [
+        "example-1-4"
+      ],
       "title": "Examples of Vector Spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -36296,6 +36832,9 @@
     {
       "id": "example-1-5--recall",
       "sourceId": "example-1-5",
+      "sourceIds": [
+        "example-1-5"
+      ],
       "title": "Example 1.5",
       "kind": "Example",
       "cardType": "statement",
@@ -36439,6 +36978,9 @@
     {
       "id": "example-1-6--recall",
       "sourceId": "example-1-6",
+      "sourceIds": [
+        "example-1-6"
+      ],
       "title": "Examples of linear maps",
       "kind": "Example",
       "cardType": "statement",
@@ -36692,6 +37234,9 @@
     {
       "id": "example-1-7--recall",
       "sourceId": "example-1-7",
+      "sourceIds": [
+        "example-1-7"
+      ],
       "title": "Non-examples of linear maps",
       "kind": "Example",
       "cardType": "statement",
@@ -36835,6 +37380,9 @@
     {
       "id": "example-1-8--recall",
       "sourceId": "example-1-8",
+      "sourceIds": [
+        "example-1-8"
+      ],
       "title": "Example 1.8",
       "kind": "Example",
       "cardType": "statement",
@@ -36903,6 +37451,9 @@
     {
       "id": "example-2-1--recall",
       "sourceId": "example-2-1",
+      "sourceIds": [
+        "example-2-1"
+      ],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -37075,6 +37626,9 @@
     {
       "id": "example-2-2--recall",
       "sourceId": "example-2-2",
+      "sourceIds": [
+        "example-2-2"
+      ],
       "title": "Example 2.2",
       "kind": "Example",
       "cardType": "statement",
@@ -37197,6 +37751,9 @@
     {
       "id": "example-2-3--recall",
       "sourceId": "example-2-3",
+      "sourceIds": [
+        "example-2-3"
+      ],
       "title": "Example 2.3",
       "kind": "Example",
       "cardType": "statement",
@@ -37312,6 +37869,9 @@
     {
       "id": "example-2-4--recall",
       "sourceId": "example-2-4",
+      "sourceIds": [
+        "example-2-4"
+      ],
       "title": "Example 2.4",
       "kind": "Example",
       "cardType": "statement",
@@ -37372,6 +37932,9 @@
     {
       "id": "example-2-5--recall",
       "sourceId": "example-2-5",
+      "sourceIds": [
+        "example-2-5"
+      ],
       "title": "Example 2.5",
       "kind": "Example",
       "cardType": "statement",
@@ -37448,6 +38011,9 @@
     {
       "id": "example-2-6--recall",
       "sourceId": "example-2-6",
+      "sourceIds": [
+        "example-2-6"
+      ],
       "title": "Example 2.6",
       "kind": "Example",
       "cardType": "statement",
@@ -37518,6 +38084,9 @@
     {
       "id": "example-3-1--recall",
       "sourceId": "example-3-1",
+      "sourceIds": [
+        "example-3-1"
+      ],
       "title": "Example 3.1",
       "kind": "Example",
       "cardType": "statement",
@@ -37578,6 +38147,9 @@
     {
       "id": "example-3-2--recall",
       "sourceId": "example-3-2",
+      "sourceIds": [
+        "example-3-2"
+      ],
       "title": "Equivalent but not similar matrices",
       "kind": "Example",
       "cardType": "statement",
@@ -37688,6 +38260,9 @@
     {
       "id": "example-3-3--recall",
       "sourceId": "example-3-3",
+      "sourceIds": [
+        "example-3-3"
+      ],
       "title": "Example 3.3",
       "kind": "Example",
       "cardType": "statement",
@@ -37748,6 +38323,9 @@
     {
       "id": "example-5-1--recall",
       "sourceId": "example-5-1",
+      "sourceIds": [
+        "example-5-1"
+      ],
       "title": "Example 5.1",
       "kind": "Example",
       "cardType": "statement",
@@ -37885,6 +38463,9 @@
     {
       "id": "example-5-2--recall",
       "sourceId": "example-5-2",
+      "sourceIds": [
+        "example-5-2"
+      ],
       "title": "Example 5.2",
       "kind": "Example",
       "cardType": "statement",
@@ -38057,6 +38638,9 @@
     {
       "id": "example-5-2--counterexample",
       "sourceId": "example-5-2",
+      "sourceIds": [
+        "example-5-2"
+      ],
       "title": "Example 5.2",
       "kind": "Example",
       "cardType": "counterexample",
@@ -38229,6 +38813,9 @@
     {
       "id": "example-5-3--recall",
       "sourceId": "example-5-3",
+      "sourceIds": [
+        "example-5-3"
+      ],
       "title": "Change of basis",
       "kind": "Example",
       "cardType": "statement",
@@ -38314,6 +38901,9 @@
     {
       "id": "example-6-1--recall",
       "sourceId": "example-6-1",
+      "sourceIds": [
+        "example-6-1"
+      ],
       "title": "Infinitely many eigenvalues",
       "kind": "Example",
       "cardType": "statement",
@@ -38424,6 +39014,9 @@
     {
       "id": "example-6-2--recall",
       "sourceId": "example-6-2",
+      "sourceIds": [
+        "example-6-2"
+      ],
       "title": "Example 6.2",
       "kind": "Example",
       "cardType": "statement",
@@ -38514,6 +39107,9 @@
     {
       "id": "example-6-2--counterexample",
       "sourceId": "example-6-2",
+      "sourceIds": [
+        "example-6-2"
+      ],
       "title": "Example 6.2",
       "kind": "Example",
       "cardType": "counterexample",
@@ -38604,6 +39200,9 @@
     {
       "id": "example-6-3--recall",
       "sourceId": "example-6-3",
+      "sourceIds": [
+        "example-6-3"
+      ],
       "title": "Example 6.3",
       "kind": "Example",
       "cardType": "statement",
@@ -38735,6 +39334,9 @@
     {
       "id": "example-6-3--counterexample",
       "sourceId": "example-6-3",
+      "sourceIds": [
+        "example-6-3"
+      ],
       "title": "Example 6.3",
       "kind": "Example",
       "cardType": "counterexample",
@@ -38866,6 +39468,9 @@
     {
       "id": "example-6-4--recall",
       "sourceId": "example-6-4",
+      "sourceIds": [
+        "example-6-4"
+      ],
       "title": "Example 6.4",
       "kind": "Example",
       "cardType": "statement",
@@ -38997,6 +39602,9 @@
     {
       "id": "example-6-5--recall",
       "sourceId": "example-6-5",
+      "sourceIds": [
+        "example-6-5"
+      ],
       "title": "2 × 2 matrices",
       "kind": "Example",
       "cardType": "statement",
@@ -39072,6 +39680,9 @@
     {
       "id": "example-6-6--recall",
       "sourceId": "example-6-6",
+      "sourceIds": [
+        "example-6-6"
+      ],
       "title": "3 × 3 matrices",
       "kind": "Example",
       "cardType": "statement",
@@ -39177,6 +39788,9 @@
     {
       "id": "example-6-7--recall",
       "sourceId": "example-6-7",
+      "sourceIds": [
+        "example-6-7"
+      ],
       "title": "Determining the Jordan normal form of a matrix",
       "kind": "Example",
       "cardType": "statement",
@@ -39372,6 +39986,9 @@
     {
       "id": "example-7-1--recall",
       "sourceId": "example-7-1",
+      "sourceIds": [
+        "example-7-1"
+      ],
       "title": "Example 7.1",
       "kind": "Example",
       "cardType": "statement",
@@ -39533,6 +40150,9 @@
     {
       "id": "example-7-2--recall",
       "sourceId": "example-7-2",
+      "sourceIds": [
+        "example-7-2"
+      ],
       "title": "Example 7.2",
       "kind": "Example",
       "cardType": "statement",
@@ -39663,6 +40283,9 @@
     {
       "id": "example-7-3--recall",
       "sourceId": "example-7-3",
+      "sourceIds": [
+        "example-7-3"
+      ],
       "title": "Example 7.3",
       "kind": "Example",
       "cardType": "statement",
@@ -39887,6 +40510,9 @@
     {
       "id": "example-7-4--recall",
       "sourceId": "example-7-4",
+      "sourceIds": [
+        "example-7-4"
+      ],
       "title": "Example 7.4",
       "kind": "Example",
       "cardType": "statement",
@@ -40037,6 +40663,9 @@
     {
       "id": "example-7-4--counterexample",
       "sourceId": "example-7-4",
+      "sourceIds": [
+        "example-7-4"
+      ],
       "title": "Example 7.4",
       "kind": "Example",
       "cardType": "counterexample",
@@ -40187,6 +40816,9 @@
     {
       "id": "example-7-5--recall",
       "sourceId": "example-7-5",
+      "sourceIds": [
+        "example-7-5"
+      ],
       "title": "Example 7.5",
       "kind": "Example",
       "cardType": "statement",
@@ -40369,6 +41001,9 @@
     {
       "id": "example-7-6--recall",
       "sourceId": "example-7-6",
+      "sourceIds": [
+        "example-7-6"
+      ],
       "title": "Example 7.6",
       "kind": "Example",
       "cardType": "statement",
@@ -40450,6 +41085,9 @@
     {
       "id": "example-8-1--recall",
       "sourceId": "example-8-1",
+      "sourceIds": [
+        "example-8-1"
+      ],
       "title": "Example 8.1",
       "kind": "Example",
       "cardType": "statement",
@@ -40545,6 +41183,9 @@
     {
       "id": "example-8-2--recall",
       "sourceId": "example-8-2",
+      "sourceIds": [
+        "example-8-2"
+      ],
       "title": "Example 8.2",
       "kind": "Example",
       "cardType": "statement",
@@ -40688,6 +41329,9 @@
     {
       "id": "example-8-3--recall",
       "sourceId": "example-8-3",
+      "sourceIds": [
+        "example-8-3"
+      ],
       "title": "Orthogonal Projection",
       "kind": "Example",
       "cardType": "statement",
@@ -40899,6 +41543,9 @@
     {
       "id": "method-1--recall",
       "sourceId": "method-1",
+      "sourceIds": [
+        "method-1"
+      ],
       "title": "Core ideas and techniques in Vector Spaces",
       "kind": "Method",
       "cardType": "statement",
@@ -40977,6 +41624,9 @@
     {
       "id": "method-2--recall",
       "sourceId": "method-2",
+      "sourceIds": [
+        "method-2"
+      ],
       "title": "Core ideas and techniques in Bases",
       "kind": "Method",
       "cardType": "statement",
@@ -41077,6 +41727,9 @@
     {
       "id": "method-3--recall",
       "sourceId": "method-3",
+      "sourceIds": [
+        "method-3"
+      ],
       "title": "Core ideas and techniques in Matrices and Linear Maps",
       "kind": "Method",
       "cardType": "statement",
@@ -41157,6 +41810,9 @@
     {
       "id": "method-4--recall",
       "sourceId": "method-4",
+      "sourceIds": [
+        "method-4"
+      ],
       "title": "Core ideas and techniques in Determinant and Trace",
       "kind": "Method",
       "cardType": "statement",
@@ -41353,6 +42009,9 @@
     {
       "id": "method-5--recall",
       "sourceId": "method-5",
+      "sourceIds": [
+        "method-5"
+      ],
       "title": "Core ideas and techniques in Dual Spaces",
       "kind": "Method",
       "cardType": "statement",
@@ -41433,6 +42092,9 @@
     {
       "id": "method-6--recall",
       "sourceId": "method-6",
+      "sourceIds": [
+        "method-6"
+      ],
       "title": "Core ideas and techniques in Eigenvectors and Eigenvalues",
       "kind": "Method",
       "cardType": "statement",
@@ -41543,6 +42205,9 @@
     {
       "id": "method-7--recall",
       "sourceId": "method-7",
+      "sourceIds": [
+        "method-7"
+      ],
       "title": "Core ideas and techniques in Bilinear Forms",
       "kind": "Method",
       "cardType": "statement",
@@ -41673,6 +42338,9 @@
     {
       "id": "method-8--recall",
       "sourceId": "method-8",
+      "sourceIds": [
+        "method-8"
+      ],
       "title": "Core ideas and techniques in Inner Product Spaces",
       "kind": "Method",
       "cardType": "statement",
@@ -41753,6 +42421,9 @@
     {
       "id": "curated-method-1--recall",
       "sourceId": "curated-method-1",
+      "sourceIds": [
+        "curated-method-1"
+      ],
       "title": "Test whether a subset is a subspace",
       "kind": "Method",
       "cardType": "statement",
@@ -41821,6 +42492,9 @@
     {
       "id": "curated-method-2--recall",
       "sourceId": "curated-method-2",
+      "sourceIds": [
+        "curated-method-2"
+      ],
       "title": "Build a basis from a spanning set",
       "kind": "Method",
       "cardType": "statement",
@@ -41881,6 +42555,9 @@
     {
       "id": "curated-method-3--recall",
       "sourceId": "curated-method-3",
+      "sourceIds": [
+        "curated-method-3"
+      ],
       "title": "Use rank–nullity",
       "kind": "Method",
       "cardType": "statement",
@@ -41959,6 +42636,9 @@
     {
       "id": "curated-method-4--recall",
       "sourceId": "curated-method-4",
+      "sourceIds": [
+        "curated-method-4"
+      ],
       "title": "Change coordinates and transform a matrix",
       "kind": "Method",
       "cardType": "statement",
@@ -42019,6 +42699,9 @@
     {
       "id": "curated-method-5--recall",
       "sourceId": "curated-method-5",
+      "sourceIds": [
+        "curated-method-5"
+      ],
       "title": "Use row reduction to solve a linear system",
       "kind": "Method",
       "cardType": "statement",
@@ -42089,6 +42772,9 @@
     {
       "id": "curated-method-6--recall",
       "sourceId": "curated-method-6",
+      "sourceIds": [
+        "curated-method-6"
+      ],
       "title": "Compute determinants efficiently",
       "kind": "Method",
       "cardType": "statement",
@@ -42159,6 +42845,9 @@
     {
       "id": "curated-method-7--recall",
       "sourceId": "curated-method-7",
+      "sourceIds": [
+        "curated-method-7"
+      ],
       "title": "Construct a dual basis and annihilator",
       "kind": "Method",
       "cardType": "statement",
@@ -42219,6 +42908,9 @@
     {
       "id": "curated-method-8--recall",
       "sourceId": "curated-method-8",
+      "sourceIds": [
+        "curated-method-8"
+      ],
       "title": "Test diagonalizability",
       "kind": "Method",
       "cardType": "statement",
@@ -42267,6 +42959,9 @@
     {
       "id": "curated-method-9--recall",
       "sourceId": "curated-method-9",
+      "sourceIds": [
+        "curated-method-9"
+      ],
       "title": "Construct a Jordan basis",
       "kind": "Method",
       "cardType": "statement",
@@ -42327,6 +43022,9 @@
     {
       "id": "curated-method-10--recall",
       "sourceId": "curated-method-10",
+      "sourceIds": [
+        "curated-method-10"
+      ],
       "title": "Apply Gram–Schmidt and project orthogonally",
       "kind": "Method",
       "cardType": "statement",
@@ -42387,6 +43085,9 @@
     {
       "id": "curated-method-11--recall",
       "sourceId": "curated-method-11",
+      "sourceIds": [
+        "curated-method-11"
+      ],
       "title": "Find the adjoint and use self-adjoint structure",
       "kind": "Method",
       "cardType": "statement",

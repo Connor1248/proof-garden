@@ -6,6 +6,9 @@
     {
       "id": "definition-1-1--recall",
       "sourceId": "definition-1-1",
+      "sourceIds": [
+        "definition-1-1"
+      ],
       "title": "Optimal Solution and Value",
       "kind": "Definition",
       "cardType": "statement",
@@ -18,7 +21,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If x∗solves the problem, then we call it the optimal solution, and for this value f(x∗) is known as the optimal value or cost."
+              "text": "If x∗solves the problem, then we call it the optimal solution, and for this value f(x∗)\n   is known as the optimal value or cost."
             }
           ]
         }
@@ -64,6 +67,9 @@
     {
       "id": "definition-1-2--recall",
       "sourceId": "definition-1-2",
+      "sourceIds": [
+        "definition-1-2"
+      ],
       "title": "Feasible Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -187,6 +193,9 @@
     {
       "id": "definition-1-3--recall",
       "sourceId": "definition-1-3",
+      "sourceIds": [
+        "definition-1-3"
+      ],
       "title": "Convex Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -265,6 +274,9 @@
     {
       "id": "definition-1-4--recall",
       "sourceId": "definition-1-4",
+      "sourceIds": [
+        "definition-1-4"
+      ],
       "title": "Convex Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -358,6 +370,9 @@
     {
       "id": "theorem-1-1--recall",
       "sourceId": "theorem-1-1",
+      "sourceIds": [
+        "theorem-1-1"
+      ],
       "title": "First-order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -443,6 +458,9 @@
     {
       "id": "theorem-1-1--proof",
       "sourceId": "theorem-1-1",
+      "sourceIds": [
+        "theorem-1-1"
+      ],
       "title": "First-order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -743,6 +761,9 @@
     {
       "id": "definition-1-5--recall",
       "sourceId": "definition-1-5",
+      "sourceIds": [
+        "definition-1-5"
+      ],
       "title": "Hessian",
       "kind": "Definition",
       "cardType": "statement",
@@ -755,7 +776,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We define the hessian matrix ∇2f(x) as: ∂2f(x) [∇2f(x)]ij = ∂xi∂xj"
+              "text": "We define the hessian matrix ∇2f(x) as:\n\n                                          ∂2f(x)\n                                  [∇2f(x)]ij =\n                                           ∂xi∂xj"
             }
           ]
         }
@@ -789,6 +810,9 @@
     {
       "id": "definition-1-6--recall",
       "sourceId": "definition-1-6",
+      "sourceIds": [
+        "definition-1-6"
+      ],
       "title": "Positive Semi-definite",
       "kind": "Definition",
       "cardType": "statement",
@@ -867,6 +891,9 @@
     {
       "id": "theorem-1-2--recall",
       "sourceId": "theorem-1-2",
+      "sourceIds": [
+        "theorem-1-2"
+      ],
       "title": "Second-order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -936,6 +963,9 @@
     {
       "id": "theorem-1-2--proof",
       "sourceId": "theorem-1-2",
+      "sourceIds": [
+        "theorem-1-2"
+      ],
       "title": "Second-order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1037,6 +1067,9 @@
     {
       "id": "definition-1-7--recall",
       "sourceId": "definition-1-7",
+      "sourceIds": [
+        "definition-1-7"
+      ],
       "title": "β-smooth",
       "kind": "Definition",
       "cardType": "statement",
@@ -1096,6 +1129,9 @@
     {
       "id": "definition-1-8--recall",
       "sourceId": "definition-1-8",
+      "sourceIds": [
+        "definition-1-8"
+      ],
       "title": "α-strong convexity",
       "kind": "Definition",
       "cardType": "statement",
@@ -1162,6 +1198,9 @@
     {
       "id": "theorem-1-3--recall",
       "sourceId": "theorem-1-3",
+      "sourceIds": [
+        "theorem-1-3"
+      ],
       "title": "Theorem 1.3",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1251,6 +1290,9 @@
     {
       "id": "theorem-1-3--proof",
       "sourceId": "theorem-1-3",
+      "sourceIds": [
+        "theorem-1-3"
+      ],
       "title": "Theorem 1.3",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1357,6 +1399,9 @@
     {
       "id": "corollary-1-3-1--recall",
       "sourceId": "corollary-1-3-1",
+      "sourceIds": [
+        "corollary-1-3-1"
+      ],
       "title": "Corollary 1.3.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1416,6 +1461,9 @@
     {
       "id": "corollary-1-3-1--proof",
       "sourceId": "corollary-1-3-1",
+      "sourceIds": [
+        "corollary-1-3-1"
+      ],
       "title": "Corollary 1.3.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1516,6 +1564,9 @@
     {
       "id": "corollary-1-3-2--recall",
       "sourceId": "corollary-1-3-2",
+      "sourceIds": [
+        "corollary-1-3-2"
+      ],
       "title": "Corollary 1.3.2",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1590,6 +1641,9 @@
     {
       "id": "corollary-1-3-2--proof",
       "sourceId": "corollary-1-3-2",
+      "sourceIds": [
+        "corollary-1-3-2"
+      ],
       "title": "Corollary 1.3.2",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1762,6 +1816,9 @@
     {
       "id": "theorem-1-4--recall",
       "sourceId": "theorem-1-4",
+      "sourceIds": [
+        "theorem-1-4"
+      ],
       "title": "Theorem 1.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1861,6 +1918,9 @@
     {
       "id": "theorem-1-4--proof",
       "sourceId": "theorem-1-4",
+      "sourceIds": [
+        "theorem-1-4"
+      ],
       "title": "Theorem 1.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1966,6 +2026,9 @@
     {
       "id": "definition-1-9--recall",
       "sourceId": "definition-1-9",
+      "sourceIds": [
+        "definition-1-9"
+      ],
       "title": "Matrix Norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -2059,6 +2122,9 @@
     {
       "id": "definition-1-10--recall",
       "sourceId": "definition-1-10",
+      "sourceIds": [
+        "definition-1-10"
+      ],
       "title": "ℓ-Lipschtiz Hessian",
       "kind": "Definition",
       "cardType": "statement",
@@ -2111,6 +2177,9 @@
     {
       "id": "theorem-1-5--recall",
       "sourceId": "theorem-1-5",
+      "sourceIds": [
+        "theorem-1-5"
+      ],
       "title": "Theorem 1.5",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2176,6 +2245,9 @@
     {
       "id": "theorem-1-5--proof",
       "sourceId": "theorem-1-5",
+      "sourceIds": [
+        "theorem-1-5"
+      ],
       "title": "Theorem 1.5",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2236,6 +2308,9 @@
     {
       "id": "definition-2-1--recall",
       "sourceId": "definition-2-1",
+      "sourceIds": [
+        "definition-2-1"
+      ],
       "title": "Lagrangian",
       "kind": "Definition",
       "cardType": "statement",
@@ -2361,6 +2436,9 @@
     {
       "id": "theorem-2-1--recall",
       "sourceId": "theorem-2-1",
+      "sourceIds": [
+        "theorem-2-1"
+      ],
       "title": "Lagrange Sufficiency Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2432,6 +2510,9 @@
     {
       "id": "theorem-2-1--proof",
       "sourceId": "theorem-2-1",
+      "sourceIds": [
+        "theorem-2-1"
+      ],
       "title": "Lagrange Sufficiency Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2612,6 +2693,9 @@
     {
       "id": "definition-2-2--recall",
       "sourceId": "definition-2-2",
+      "sourceIds": [
+        "definition-2-2"
+      ],
       "title": "Dual Objective Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -2692,6 +2776,9 @@
     {
       "id": "definition-2-3--recall",
       "sourceId": "definition-2-3",
+      "sourceIds": [
+        "definition-2-3"
+      ],
       "title": "Dual Problem",
       "kind": "Definition",
       "cardType": "statement",
@@ -2704,7 +2791,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The dual problem is: maximize g(λ) λ ∈Λ"
+              "text": "The dual problem is:\n\n                               maximize  g(λ)\n                         λ ∈Λ"
             }
           ]
         }
@@ -2752,6 +2839,9 @@
     {
       "id": "theorem-2-2--recall",
       "sourceId": "theorem-2-2",
+      "sourceIds": [
+        "theorem-2-2"
+      ],
       "title": "Weak Duality",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2817,6 +2907,9 @@
     {
       "id": "theorem-2-2--proof",
       "sourceId": "theorem-2-2",
+      "sourceIds": [
+        "theorem-2-2"
+      ],
       "title": "Weak Duality",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2919,6 +3012,9 @@
     {
       "id": "definition-2-4--recall",
       "sourceId": "definition-2-4",
+      "sourceIds": [
+        "definition-2-4"
+      ],
       "title": "Duality Gap and Strong Duality",
       "kind": "Definition",
       "cardType": "statement",
@@ -2983,6 +3079,9 @@
     {
       "id": "theorem-2-3--recall",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Theorem 2.3",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3044,6 +3143,9 @@
     {
       "id": "theorem-2-3--proof",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Theorem 2.3",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3222,6 +3324,9 @@
     {
       "id": "definition-2-5--recall",
       "sourceId": "definition-2-5",
+      "sourceIds": [
+        "definition-2-5"
+      ],
       "title": "Supporting Hyperplane",
       "kind": "Definition",
       "cardType": "statement",
@@ -3299,6 +3404,9 @@
     {
       "id": "definition-2-6--recall",
       "sourceId": "definition-2-6",
+      "sourceIds": [
+        "definition-2-6"
+      ],
       "title": "Value Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -3385,6 +3493,9 @@
     {
       "id": "theorem-2-4--recall",
       "sourceId": "theorem-2-4",
+      "sourceIds": [
+        "theorem-2-4"
+      ],
       "title": "Theorem 2.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3397,7 +3508,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If the value function ϕ has a supporting hyperplane at b, then Equation (2.2) satisfies strong duality. Conversely, if strong duality holds for a suitable λ, i.e g(λ) = ϕ(b), then λ is the normal for the supporting hyperplane to ϕ at b."
+              "text": "If the value function ϕ has a supporting hyperplane at b, then Equation (2.2) satisfies\n  strong duality.\n\n  Conversely,  if strong duality holds for a suitable λ, i.e g(λ) = ϕ(b), then λ is the\n  normal for the supporting hyperplane to ϕ at b."
             }
           ]
         }
@@ -3446,6 +3557,9 @@
     {
       "id": "theorem-2-4--proof",
       "sourceId": "theorem-2-4",
+      "sourceIds": [
+        "theorem-2-4"
+      ],
       "title": "Theorem 2.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3706,6 +3820,9 @@
     {
       "id": "theorem-2-5--recall",
       "sourceId": "theorem-2-5",
+      "sourceIds": [
+        "theorem-2-5"
+      ],
       "title": "Theorem 2.5",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3818,6 +3935,9 @@
     {
       "id": "theorem-2-5--proof",
       "sourceId": "theorem-2-5",
+      "sourceIds": [
+        "theorem-2-5"
+      ],
       "title": "Theorem 2.5",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3880,6 +4000,9 @@
     {
       "id": "definition-3-1--recall",
       "sourceId": "definition-3-1",
+      "sourceIds": [
+        "definition-3-1"
+      ],
       "title": "Linear Program",
       "kind": "Definition",
       "cardType": "statement",
@@ -3892,141 +4015,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A linear program or LP has general form: minimize cTx "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">x \\in \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "subject to aTi x \\ge bi, i \\in M_{1},",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>s</mi><mi>u</mi><mi>b</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>t</mi><mi>o</mi><mi>a</mi><mi>T</mi><mi>i</mi><mi>x</mi><mo>≥</mo><mi>b</mi><mi>i</mi><mo separator=\"true\">,</mo><mi>i</mi><mo>∈</mo><msub><mi>M</mi><mn>1</mn></msub><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">subject to aTi x \\ge bi, i \\in M_{1},</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "aTi x \\le bi, i \\in M_{2},",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mi>T</mi><mi>i</mi><mi>x</mi><mo>≤</mo><mi>b</mi><mi>i</mi><mo separator=\"true\">,</mo><mi>i</mi><mo>∈</mo><msub><mi>M</mi><mn>2</mn></msub><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">aTi x \\le bi, i \\in M_{2},</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "(3.1)"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "aTi x = bi, i \\in M_{3},",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mi>T</mi><mi>i</mi><mi>x</mi><mo>=</mo><mi>b</mi><mi>i</mi><mo separator=\"true\">,</mo><mi>i</mi><mo>∈</mo><msub><mi>M</mi><mn>3</mn></msub><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">aTi x = bi, i \\in M_{3},</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "xj \\ge 0, j \\in N_{1},",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>x</mi><mi>j</mi><mo>≥</mo><mn>0</mn><mo separator=\"true\">,</mo><mi>j</mi><mo>∈</mo><msub><mi>N</mi><mn>1</mn></msub><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">xj \\ge 0, j \\in N_{1},</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "xj \\le 0, j \\in N_{2},",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>x</mi><mi>j</mi><mo>≤</mo><mn>0</mn><mo separator=\"true\">,</mo><mi>j</mi><mo>∈</mo><msub><mi>N</mi><mn>2</mn></msub><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">xj \\le 0, j \\in N_{2},</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "xj free, "
-            },
-            {
-              "kind": "math",
-              "latex": "j \\in N_{3}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>j</mi><mo>∈</mo><msub><mi>N</mi><mn>3</mn></msub></mrow><annotation encoding=\"application/x-tex\">j \\in N_{3}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " for indexing sets M1, M2, M3, N1, N2, N3 and ai, "
-            },
-            {
-              "kind": "math",
-              "latex": "c \\in \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>c</mi><mo>∈</mo><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">c \\in \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". There are m constraints, i.e. "
-            },
-            {
-              "kind": "math",
-              "latex": "|M_{1}|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>M</mi><mn>1</mn></msub><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|M_{1}|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " + "
-            },
-            {
-              "kind": "math",
-              "latex": "|M_{2}|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>M</mi><mn>2</mn></msub><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|M_{2}|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " + "
-            },
-            {
-              "kind": "math",
-              "latex": "|M_{3}|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>M</mi><mn>3</mn></msub><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|M_{3}|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " = m, and n components of x, i.e. "
-            },
-            {
-              "kind": "math",
-              "latex": "|N_{1}|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>N</mi><mn>1</mn></msub><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|N_{1}|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " + "
-            },
-            {
-              "kind": "math",
-              "latex": "|N_{2}|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>N</mi><mn>2</mn></msub><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|N_{2}|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " + "
-            },
-            {
-              "kind": "math",
-              "latex": "|N_{3}|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>N</mi><mn>3</mn></msub><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|N_{3}|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " = n. That is, a linear program is a constrained minimisation problem in which the objective function and constraints are all linear functions. It is convenient if we package up the first three types of constraints into a single matrix A: ⎛ ←aT1 → ⎞ ←aT2 → ⎟ A = ⎜ ⎜ · · · ⎟ ⎝ ⎠ ←aTm →"
+              "text": "A linear program or LP has general form:\n\n                           minimize   cTx\n                       x ∈Rn\n                              subject to  aTi x ≥bi, i ∈M1,\n                                     aTi x ≤bi, i ∈M2,\n                                                                                         (3.1)\n                                     aTi x = bi, i ∈M3,\n                                           xj ≥0, j ∈N1,\n                                           xj ≤0, j ∈N2,\n                                           xj free, j ∈N3\n\n  for indexing sets M1, M2, M3, N1, N2, N3 and ai, c ∈Rn. There are m constraints, i.e.\n  |M1| + |M2| + |M3| = m, and n components of x, i.e. |N1| + |N2| + |N3| = n.\n  That is, a linear program is a constrained minimisation problem in which the objective\n  function and constraints are all linear functions.\n\nIt is convenient if we package up the first three types of constraints into a single matrix A:\n\n                     ⎛ ←aT1 → ⎞\n                         ←aT2 → ⎟                     A = ⎜\n                     ⎜     · · ·  ⎟\n                     ⎝    ⎠\n                         ←aTm →"
             }
           ]
         }
@@ -4074,6 +4063,9 @@
     {
       "id": "theorem-3-1--recall",
       "sourceId": "theorem-3-1",
+      "sourceIds": [
+        "theorem-3-1"
+      ],
       "title": "Theorem 3.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4187,6 +4179,9 @@
     {
       "id": "theorem-3-1--proof",
       "sourceId": "theorem-3-1",
+      "sourceIds": [
+        "theorem-3-1"
+      ],
       "title": "Theorem 3.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4616,6 +4611,9 @@
     {
       "id": "theorem-3-2--recall",
       "sourceId": "theorem-3-2",
+      "sourceIds": [
+        "theorem-3-2"
+      ],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4687,6 +4685,9 @@
     {
       "id": "theorem-3-2--proof",
       "sourceId": "theorem-3-2",
+      "sourceIds": [
+        "theorem-3-2"
+      ],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4888,6 +4889,9 @@
     {
       "id": "definition-3-2--recall",
       "sourceId": "definition-3-2",
+      "sourceIds": [
+        "definition-3-2"
+      ],
       "title": "Standard Form of an LP",
       "kind": "Definition",
       "cardType": "statement",
@@ -4900,140 +4904,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that a linear program is in standard form if it is in the form: minimize cTx "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">x \\in \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " subject to "
-            },
-            {
-              "kind": "math",
-              "latex": "Ax = b",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mi>x</mi><mo>=</mo><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">Ax = b</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">x \\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " We can easily convert from the standard form to the reduced form using the method above as this is just a specific case. We can also convert from the reduced general form to standard form. Firstly, we add a slack vector s to convert the inequality constraint into an equality constraint. We then observe that any "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">x \\in \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " can be expressed as "
-            },
-            {
-              "kind": "math",
-              "latex": "x = x",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x = x</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "+ −x−where x+, x−≥0:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "minimize cT(x+ -x-)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>m</mi><mi>i</mi><mi>n</mi><mi>i</mi><mi>m</mi><mi>i</mi><mi>z</mi><mi>e</mi><mi>c</mi><mi>T</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mo>−</mo><mi>x</mi><mo>−</mo><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">minimize cT(x+ -x-)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "x \\in \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">x \\in \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "subject to A(x+ -x-) + s = b,",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>s</mi><mi>u</mi><mi>b</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>t</mi><mi>o</mi><mi>A</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>+</mo><mo>−</mo><mi>x</mi><mo>−</mo><mo stretchy=\"false\">)</mo><mo>+</mo><mi>s</mi><mo>=</mo><mi>b</mi><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">subject to A(x+ -x-) + s = b,</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "x+ ≥0,"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "x-\\ge 0,",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>x</mi><mo>−</mo><mo>≥</mo><mn>0</mn><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">x-\\ge 0,</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "s \\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">s \\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " We can then package x+, x−and s up into a higher dimensional vector z = (x+, x−, s) and construct a new vector c′ and A′ such that cT(x+ −x−) = c′Tz and A(x+ −x−) + "
-            },
-            {
-              "kind": "math",
-              "latex": "s = A",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>s</mi><mo>=</mo><mi>A</mi></mrow><annotation encoding=\"application/x-tex\">s = A</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "′z so that the problem becomes: minimize c′Tz z subject to A′"
-            },
-            {
-              "kind": "math",
-              "latex": "z = b",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>z</mi><mo>=</mo><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">z = b</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", "
-            },
-            {
-              "kind": "math",
-              "latex": "z \\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>z</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">z \\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " which is a standard form problem."
+              "text": "We say that a linear program is in standard form if it is in the form:\n\n                               minimize   cTx\n                          x ∈Rn\n                                  subject to Ax = b,\n                                   x ≥0\n\n\n\nWe can easily convert from the standard form to the reduced form using the method above\nas this is just a specific case.\n\nWe can also convert from the reduced general form to standard form.  Firstly, we add a\nslack vector s to convert the inequality constraint into an equality constraint. We then\nobserve that any x ∈Rn can be expressed as x = x+ −x−where x+, x−≥0:\n\n                         minimize   cT(x+ −x−)\n                     x ∈Rn\n                            subject to  A(x+ −x−) + s = b,\n                                       x+ ≥0,\n                                   x−≥0,\n                                                      s ≥0\n\nWe can then package x+, x−and s up into a higher dimensional vector z = (x+, x−, s) and\nconstruct a new vector c′ and A′ such that cT(x+ −x−) = c′Tz and A(x+ −x−) + s = A′z\nso that the problem becomes:\n\n                               minimize   c′Tz\n                                 z\n                                  subject to  A′z = b,\n                                          z ≥0\n\nwhich is a standard form problem.\n\n\n\n\n\n                                       25"
             }
           ]
         }
@@ -5081,6 +4952,9 @@
     {
       "id": "definition-3-3--recall",
       "sourceId": "definition-3-3",
+      "sourceIds": [
+        "definition-3-3"
+      ],
       "title": "Extreme Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -5177,6 +5051,9 @@
     {
       "id": "lemma-3-3--recall",
       "sourceId": "lemma-3-3",
+      "sourceIds": [
+        "lemma-3-3"
+      ],
       "title": "Lemma 3.3",
       "kind": "Lemma",
       "cardType": "statement",
@@ -5189,7 +5066,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A convex function f on a convex set S has at least one maximiser at an extreme point of C."
+              "text": "A convex function f on a convex set S has at least one maximiser at an extreme point\n  of C."
             }
           ]
         }
@@ -5238,6 +5115,9 @@
     {
       "id": "lemma-3-3--proof",
       "sourceId": "lemma-3-3",
+      "sourceIds": [
+        "lemma-3-3"
+      ],
       "title": "Lemma 3.3",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5300,6 +5180,9 @@
     {
       "id": "definition-3-4--recall",
       "sourceId": "definition-3-4",
+      "sourceIds": [
+        "definition-3-4"
+      ],
       "title": "Basic Solution",
       "kind": "Definition",
       "cardType": "statement",
@@ -5370,6 +5253,9 @@
     {
       "id": "definition-3-5--recall",
       "sourceId": "definition-3-5",
+      "sourceIds": [
+        "definition-3-5"
+      ],
       "title": "Basic Feasible Solution",
       "kind": "Definition",
       "cardType": "statement",
@@ -5500,6 +5386,9 @@
     {
       "id": "definition-3-6--recall",
       "sourceId": "definition-3-6",
+      "sourceIds": [
+        "definition-3-6"
+      ],
       "title": "Variable Names",
       "kind": "Definition",
       "cardType": "statement",
@@ -5576,6 +5465,9 @@
     {
       "id": "theorem-3-4--recall",
       "sourceId": "theorem-3-4",
+      "sourceIds": [
+        "theorem-3-4"
+      ],
       "title": "Theorem 3.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5652,6 +5544,9 @@
     {
       "id": "theorem-3-4--proof",
       "sourceId": "theorem-3-4",
+      "sourceIds": [
+        "theorem-3-4"
+      ],
       "title": "Theorem 3.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6080,6 +5975,9 @@
     {
       "id": "theorem-3-5--recall",
       "sourceId": "theorem-3-5",
+      "sourceIds": [
+        "theorem-3-5"
+      ],
       "title": "Theorem 3.5",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6156,6 +6054,9 @@
     {
       "id": "theorem-3-5--proof",
       "sourceId": "theorem-3-5",
+      "sourceIds": [
+        "theorem-3-5"
+      ],
       "title": "Theorem 3.5",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6318,6 +6219,9 @@
     {
       "id": "corollary-3-5-1--recall",
       "sourceId": "corollary-3-5-1",
+      "sourceIds": [
+        "corollary-3-5-1"
+      ],
       "title": "Corollary 3.5.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6379,6 +6283,9 @@
     {
       "id": "corollary-3-5-1--proof",
       "sourceId": "corollary-3-5-1",
+      "sourceIds": [
+        "corollary-3-5-1"
+      ],
       "title": "Corollary 3.5.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -6441,6 +6348,9 @@
     {
       "id": "definition-3-7--recall",
       "sourceId": "definition-3-7",
+      "sourceIds": [
+        "definition-3-7"
+      ],
       "title": "Vector of reduced costs",
       "kind": "Definition",
       "cardType": "statement",
@@ -6547,6 +6457,9 @@
     {
       "id": "definition-4-1--recall",
       "sourceId": "definition-4-1",
+      "sourceIds": [
+        "definition-4-1"
+      ],
       "title": "Two Person Zero-Sum Game",
       "kind": "Definition",
       "cardType": "statement",
@@ -6559,7 +6472,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A two person zero-sum game is an abstract game with two players in which P1 can pick from any of {1, . . . , m} actions and P2 can pick from any of {1, . . . , n} actions. We say the game is zero-sum because when P1 attains score, P2 loses an equal amount of score and vice versa."
+              "text": "A two person zero-sum game is an abstract game with two players in which P1 can pick\n  from any of {1, . . . , m} actions and P2 can pick from any of {1, . . . , n} actions. We say\n  the game is zero-sum because when P1 attains score, P2 loses an equal amount\n  of score and vice versa."
             }
           ]
         }
@@ -6607,6 +6520,9 @@
     {
       "id": "definition-4-2--recall",
       "sourceId": "definition-4-2",
+      "sourceIds": [
+        "definition-4-2"
+      ],
       "title": "Payoff Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -6673,6 +6589,9 @@
     {
       "id": "lemma-4-1--recall",
       "sourceId": "lemma-4-1",
+      "sourceIds": [
+        "lemma-4-1"
+      ],
       "title": "Lemma 4.1",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6750,6 +6669,9 @@
     {
       "id": "lemma-4-1--proof",
       "sourceId": "lemma-4-1",
+      "sourceIds": [
+        "lemma-4-1"
+      ],
       "title": "Lemma 4.1",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6889,6 +6811,9 @@
     {
       "id": "definition-4-3--recall",
       "sourceId": "definition-4-3",
+      "sourceIds": [
+        "definition-4-3"
+      ],
       "title": "Saddle Point",
       "kind": "Definition",
       "cardType": "statement",
@@ -6975,6 +6900,9 @@
     {
       "id": "proposition-4-2--recall",
       "sourceId": "proposition-4-2",
+      "sourceIds": [
+        "proposition-4-2"
+      ],
       "title": "Proposition 4.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7061,6 +6989,9 @@
     {
       "id": "proposition-4-2--proof",
       "sourceId": "proposition-4-2",
+      "sourceIds": [
+        "proposition-4-2"
+      ],
       "title": "Proposition 4.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7248,6 +7179,9 @@
     {
       "id": "definition-4-4--recall",
       "sourceId": "definition-4-4",
+      "sourceIds": [
+        "definition-4-4"
+      ],
       "title": "Strategy",
       "kind": "Definition",
       "cardType": "statement",
@@ -7308,6 +7242,9 @@
     {
       "id": "definition-4-5--recall",
       "sourceId": "definition-4-5",
+      "sourceIds": [
+        "definition-4-5"
+      ],
       "title": "Pure and Mixed Strategies",
       "kind": "Definition",
       "cardType": "statement",
@@ -7320,7 +7257,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A pure strategy is a strategy where one single action has probability 1, i.e. the player will always pick a particular action. If a strategy is not pure, then we call it a mixed strategy."
+              "text": "A pure strategy is a strategy where one single action has probability 1, i.e. the player\n  will always pick a particular action.  If a strategy is not pure, then we call it a mixed\n  strategy."
             }
           ]
         }
@@ -7368,6 +7305,9 @@
     {
       "id": "theorem-4-3--recall",
       "sourceId": "theorem-4-3",
+      "sourceIds": [
+        "theorem-4-3"
+      ],
       "title": "Theorem 4.3",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7380,7 +7320,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The optimisation problems for P1, in equation (4.2), and P2, in equation (4.3), are dual."
+              "text": "The optimisation problems for P1, in equation (4.2), and P2, in equation (4.3), are\n  dual.\n\n\n\n\n\n                                       40"
             }
           ]
         }
@@ -7429,6 +7369,9 @@
     {
       "id": "theorem-4-3--proof",
       "sourceId": "theorem-4-3",
+      "sourceIds": [
+        "theorem-4-3"
+      ],
       "title": "Theorem 4.3",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7655,6 +7598,9 @@
     {
       "id": "corollary-4-3-1--recall",
       "sourceId": "corollary-4-3-1",
+      "sourceIds": [
+        "corollary-4-3-1"
+      ],
       "title": "Optimal Strategies",
       "kind": "Corollary",
       "cardType": "statement",
@@ -7761,6 +7707,9 @@
     {
       "id": "corollary-4-3-1--proof",
       "sourceId": "corollary-4-3-1",
+      "sourceIds": [
+        "corollary-4-3-1"
+      ],
       "title": "Optimal Strategies",
       "kind": "Corollary",
       "cardType": "proof",
@@ -7903,6 +7852,9 @@
     {
       "id": "definition-4-6--recall",
       "sourceId": "definition-4-6",
+      "sourceIds": [
+        "definition-4-6"
+      ],
       "title": "Directed Graph",
       "kind": "Definition",
       "cardType": "statement",
@@ -7993,6 +7945,9 @@
     {
       "id": "definition-4-7--recall",
       "sourceId": "definition-4-7",
+      "sourceIds": [
+        "definition-4-7"
+      ],
       "title": "Flow",
       "kind": "Definition",
       "cardType": "statement",
@@ -8057,6 +8012,9 @@
     {
       "id": "definition-4-8--recall",
       "sourceId": "definition-4-8",
+      "sourceIds": [
+        "definition-4-8"
+      ],
       "title": "Flow Vector, Source & Sink Vertices",
       "kind": "Definition",
       "cardType": "statement",
@@ -8147,6 +8105,9 @@
     {
       "id": "definition-4-9--recall",
       "sourceId": "definition-4-9",
+      "sourceIds": [
+        "definition-4-9"
+      ],
       "title": "Cost Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -8227,6 +8188,9 @@
     {
       "id": "definition-4-10--recall",
       "sourceId": "definition-4-10",
+      "sourceIds": [
+        "definition-4-10"
+      ],
       "title": "Capacity Constraints",
       "kind": "Definition",
       "cardType": "statement",
@@ -8307,6 +8271,9 @@
     {
       "id": "definition-4-11--recall",
       "sourceId": "definition-4-11",
+      "sourceIds": [
+        "definition-4-11"
+      ],
       "title": "Minimum Cost Flow",
       "kind": "Definition",
       "cardType": "statement",
@@ -8319,116 +8286,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The minimum cost flow problem is a linear program given by: minimize ∑︂ Cijxij"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "xij \\in \\mathbb{R} \\forall i, j (i,j)\\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>x</mi><mi>i</mi><mi>j</mi><mo>∈</mo><mi mathvariant=\"double-struck\">R</mi><mi mathvariant=\"normal\">∀</mi><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">xij \\in \\mathbb{R} \\forall i, j (i,j)\\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "subject to bi + ∑︂ xji = ∑︂ xij "
-            },
-            {
-              "kind": "math",
-              "latex": "\\forall i \\in  {1,\\dots ,n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>i</mi><mo>∈</mo><mrow><mn>1</mn><mo separator=\"true\">,</mo><mo>…</mo><mo separator=\"true\">,</mo><mi>n</mi></mrow></mrow><annotation encoding=\"application/x-tex\">\\forall i \\in  {1,\\dots ,n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", (4.4)"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "j:(j,i)\\in E j:(i,j)\\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>j</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mi>j</mi><mo separator=\"true\">,</mo><mi>i</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi><mi>j</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">j:(j,i)\\in E j:(i,j)\\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "M ij \\le xij \\le M ij \\forall (i, j) \\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>M</mi><mi>i</mi><mi>j</mi><mo>≤</mo><mi>x</mi><mi>i</mi><mi>j</mi><mo>≤</mo><mi>M</mi><mi>i</mi><mi>j</mi><mi mathvariant=\"normal\">∀</mi><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">M ij \\le xij \\le M ij \\forall (i, j) \\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "The quantity we are trying to minimise is the total cost over the whole graph, the first constraint ensures that the total flow into a vertex is equal to the total flow out (i.e. flow is conserved, a quantity cannot just sit at a vertex), and the second represents the capacity constraints. If a graph is feasible for the above problem, then using flow conservation: n ⎡ ⎤ n"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\sum  ⎣bi + \\sum  xji ⎦= \\sum  \\sum  xij",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>∑</mo><mtext>⎣</mtext><mi>b</mi><mi>i</mi><mo>+</mo><mo>∑</mo><mi>x</mi><mi>j</mi><mi>i</mi><mtext>⎦</mtext><mo>=</mo><mo>∑</mo><mo>∑</mo><mi>x</mi><mi>i</mi><mi>j</mi></mrow><annotation encoding=\"application/x-tex\">\\sum  ⎣bi + \\sum  xji ⎦= \\sum  \\sum  xij</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "i=1 j:(j,i)\\in E i=1 j:(i,j)\\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>i</mi><mo>=</mo><mn>1</mn><mi>j</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mi>j</mi><mo separator=\"true\">,</mo><mi>i</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi><mi>i</mi><mo>=</mo><mn>1</mn><mi>j</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">i=1 j:(j,i)\\in E i=1 j:(i,j)\\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "n"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "=\\implies  \\sum  bi + \\sum  xij = \\sum  xij",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><mo>∑</mo><mi>b</mi><mi>i</mi><mo>+</mo><mo>∑</mo><mi>x</mi><mi>i</mi><mi>j</mi><mo>=</mo><mo>∑</mo><mi>x</mi><mi>i</mi><mi>j</mi></mrow><annotation encoding=\"application/x-tex\">=\\implies  \\sum  bi + \\sum  xij = \\sum  xij</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "i=1 (i,j)\\in E (i,j)\\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>i</mi><mo>=</mo><mn>1</mn><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">i=1 (i,j)\\in E (i,j)\\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "n"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "=\\implies  \\sum  bi = 0",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><mo>∑</mo><mi>b</mi><mi>i</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">=\\implies  \\sum  bi = 0</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "i=1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">i=1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " This means that the net flow of quantity into and out of the graph as a whole is 0. We usually assume that this holds otherwise the graph cannot be feasible for the problem."
+              "text": "The minimum cost flow problem is a linear program given by:\n\n               minimize   ∑︂  Cijxij\n                 xij ∈R ∀i, j   (i,j)∈E\n                 subject to    bi +  ∑︂   xji =  ∑︂   xij ∀i ∈{1, . . . , n},         (4.4)\n\n                                           j:(j,i)∈E        j:(i,j)∈E\n                M ij ≤xij ≤M ij ∀(i, j) ∈E\n\n  The quantity we are trying to minimise is the total cost over the whole graph, the first\n  constraint ensures that the total flow into a vertex is equal to the total flow out (i.e.\n  flow is conserved, a quantity cannot just sit at a vertex), and the second represents the\n  capacity constraints.\n\n\nIf a graph is feasible for the above problem, then using flow conservation:\n\n                        n ⎡          ⎤    n\n                ∑︂ ⎣bi +  ∑︂   xji ⎦= ∑︂ ∑︂   xij\n                           i=1        j:(j,i)∈E        i=1 j:(i,j)∈E\n\n                            n\n              =⇒ ∑︂ bi + ∑︂  xij = ∑︂  xij\n                               i=1      (i,j)∈E       (i,j)∈E\n\n                                       n\n                    =⇒ ∑︂ bi = 0\n                                           i=1\n\nThis means that the net flow of quantity into and out of the graph as a whole is 0. We\nusually assume that this holds otherwise the graph cannot be feasible for the problem."
             }
           ]
         }
@@ -8476,6 +8334,9 @@
     {
       "id": "definition-4-12--recall",
       "sourceId": "definition-4-12",
+      "sourceIds": [
+        "definition-4-12"
+      ],
       "title": "Transport Problem",
       "kind": "Definition",
       "cardType": "statement",
@@ -8488,110 +8349,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The transport problem is a linear program given by: minimize ∑︂ Cijxij"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "xij \\in \\mathbb{R} \\forall i, j 1\\le i\\le n",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>x</mi><mi>i</mi><mi>j</mi><mo>∈</mo><mi mathvariant=\"double-struck\">R</mi><mi mathvariant=\"normal\">∀</mi><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">xij \\in \\mathbb{R} \\forall i, j 1\\le i\\le n</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "1\\le j\\le m",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>j</mi><mo>≤</mo><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">1\\le j\\le m</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "m"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "subject to \\sum  xij = si \\forall i \\in {1, . . . , n},",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>s</mi><mi>u</mi><mi>b</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>t</mi><mi>o</mi><mo>∑</mo><mi>x</mi><mi>i</mi><mi>j</mi><mo>=</mo><mi>s</mi><mi>i</mi><mi mathvariant=\"normal\">∀</mi><mi>i</mi><mo>∈</mo><mrow><mn>1</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>n</mi></mrow><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">subject to \\sum  xij = si \\forall i \\in {1, . . . , n},</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "j=1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">j=1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " n"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\sum  xij = dj \\forall j \\in {1, . . . , m},",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>∑</mo><mi>x</mi><mi>i</mi><mi>j</mi><mo>=</mo><mi>d</mi><mi>j</mi><mi mathvariant=\"normal\">∀</mi><mi>j</mi><mo>∈</mo><mrow><mn>1</mn><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>m</mi></mrow><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">\\sum  xij = dj \\forall j \\in {1, . . . , m},</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "i=1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">i=1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " "
-            },
-            {
-              "kind": "math",
-              "latex": "xij \\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mi>i</mi><mi>j</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">xij \\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " "
-            },
-            {
-              "kind": "math",
-              "latex": "\\forall i \\in  {1,\\dots ,n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>i</mi><mo>∈</mo><mrow><mn>1</mn><mo separator=\"true\">,</mo><mo>…</mo><mo separator=\"true\">,</mo><mi>n</mi></mrow></mrow><annotation encoding=\"application/x-tex\">\\forall i \\in  {1,\\dots ,n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and j ∈{1, . . . , m} Again, we are trying to minimise the total cost over the whole graph, the first set of constraints ensures that all of the supply produced by each supplier is used, and the second set of constraints ensures that the demand of every supplier is exactly satisfied. Remarks: • We can reformulate the first two sets of constraints using matrix multiplication and the objective function as a dot product and so this problem is already in the standard form for linear programs from definition 3.2. • Since we assume that ∑︁"
-            },
-            {
-              "kind": "math",
-              "latex": "ni=1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mi>i</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">ni=1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " si = ∑︁"
-            },
-            {
-              "kind": "math",
-              "latex": "ni=1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mi>i</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">ni=1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " dj, we have some redundant constraints within the first two sets of constraints and so cannot directly apply the simplex algorithm. We could remove the redundant constraints, however we can instead use the Transport Algorithm, which we will introduce later. • Here we use a formulation where every supplier is connected to every consumer, however we can equally have a transport problem where some of these routes are prohibited by introducing an edge set. We can clearly recast any transport problem as a minimum cost flow problem as this is just a special type of graph with a minimum flow of 0 on each vertex. Interestingly, it turns out that we can recast any minimum cost flow problem with finite capacities as a transport problem. This means that we need only study the transport problem in order to solve any more general minimum cost flow problem."
+              "text": "The transport problem is a linear program given by:\n\n               minimize   ∑︂  Cijxij\n                 xij ∈R ∀i, j   1≤i≤n\n                        1≤j≤m\n                   m\n                subject to  ∑︂ xij = si ∀i ∈{1, . . . , n},\n                            j=1\n                           n\n                  ∑︂ xij = dj ∀j ∈{1, . . . , m},\n                              i=1\n                                     xij ≥0 ∀i ∈{1, . . . , n} and j ∈{1, . . . , m}\n\n  Again, we are trying to minimise the total cost over the whole graph, the first set of\n  constraints ensures that all of the supply produced by each supplier is used, and the\n  second set of constraints ensures that the demand of every supplier is exactly satisfied.\n\n  Remarks:\n\n   • We can reformulate the first two sets of constraints using matrix multiplication\n       and the objective function as a dot product and so this problem is already in the\n        standard form for linear programs from definition 3.2.\n   • Since we assume that ∑︁ni=1 si = ∑︁ni=1 dj, we have some redundant constraints\n        within the first two sets of constraints and so cannot directly apply the simplex\n        algorithm. We could remove the redundant constraints, however we can instead\n        use the Transport Algorithm, which we will introduce later.\n\n   • Here we use a formulation where every supplier is connected to every consumer,\n        however we can equally have a transport problem where some of these routes are\n        prohibited by introducing an edge set.\n\nWe can clearly recast any transport problem as a minimum cost flow problem as this is just\na special type of graph with a minimum flow of 0 on each vertex. Interestingly, it turns out\nthat we can recast any minimum cost flow problem with finite capacities as a transport\nproblem. This means that we need only study the transport problem in order to solve any\nmore general minimum cost flow problem."
             }
           ]
         }
@@ -8639,6 +8397,9 @@
     {
       "id": "theorem-4-4--recall",
       "sourceId": "theorem-4-4",
+      "sourceIds": [
+        "theorem-4-4"
+      ],
       "title": "Theorem 4.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8716,6 +8477,9 @@
     {
       "id": "theorem-4-4--proof",
       "sourceId": "theorem-4-4",
+      "sourceIds": [
+        "theorem-4-4"
+      ],
       "title": "Theorem 4.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9024,6 +8788,9 @@
     {
       "id": "theorem-4-5--recall",
       "sourceId": "theorem-4-5",
+      "sourceIds": [
+        "theorem-4-5"
+      ],
       "title": "Optimality Conditions",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9100,6 +8867,9 @@
     {
       "id": "theorem-4-5--proof",
       "sourceId": "theorem-4-5",
+      "sourceIds": [
+        "theorem-4-5"
+      ],
       "title": "Optimality Conditions",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9223,6 +8993,9 @@
     {
       "id": "definition-4-13--recall",
       "sourceId": "definition-4-13",
+      "sourceIds": [
+        "definition-4-13"
+      ],
       "title": "Spanning Tree",
       "kind": "Definition",
       "cardType": "statement",
@@ -9235,7 +9008,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A spanning tree of an undirected graph is a subset of G without any cycles such that every vertex can be reached from every other vertex."
+              "text": "A spanning tree of an undirected graph is a subset of G without any cycles such that\n  every vertex can be reached from every other vertex."
             }
           ]
         }
@@ -9264,6 +9037,9 @@
     {
       "id": "theorem-4-6--recall",
       "sourceId": "theorem-4-6",
+      "sourceIds": [
+        "theorem-4-6"
+      ],
       "title": "Theorem 4.6",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9276,7 +9052,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "When constructing a basic feasible flow using the north-west corner rule, if we con- struct a undirected graph using the set of edges with positive flow, then we obtain a spanning tree T with exactly m + n −1 edges."
+              "text": "When constructing a basic feasible flow using the north-west corner rule,  if we con-\n  struct a undirected graph using the set of edges with positive flow, then we obtain a\n  spanning tree T with exactly m + n −1 edges."
             }
           ]
         }
@@ -9325,6 +9101,9 @@
     {
       "id": "theorem-4-6--proof",
       "sourceId": "theorem-4-6",
+      "sourceIds": [
+        "theorem-4-6"
+      ],
       "title": "Theorem 4.6",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9387,6 +9166,9 @@
     {
       "id": "definition-4-14--recall",
       "sourceId": "definition-4-14",
+      "sourceIds": [
+        "definition-4-14"
+      ],
       "title": "Max-Flow Problem",
       "kind": "Definition",
       "cardType": "statement",
@@ -9399,64 +9181,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The max-flow problem finds the maximum possible flow δ through the graph between the source and sink vertex. It can be stated as: maximize δ"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\delta  \\in \\mathbb{R}, xij \\in \\mathbb{R} \\forall (i, j) \\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>δ</mi><mo>∈</mo><mi mathvariant=\"double-struck\">R</mi><mo separator=\"true\">,</mo><mi>x</mi><mi>i</mi><mi>j</mi><mo>∈</mo><mi mathvariant=\"double-struck\">R</mi><mi mathvariant=\"normal\">∀</mi><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">\\delta  \\in \\mathbb{R}, xij \\in \\mathbb{R} \\forall (i, j) \\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "subject to \\sum  x1j - \\sum  xi1 = \\delta ,",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>s</mi><mi>u</mi><mi>b</mi><mi>j</mi><mi>e</mi><mi>c</mi><mi>t</mi><mi>t</mi><mi>o</mi><mo>∑</mo><mi>x</mi><mn>1</mn><mi>j</mi><mo>−</mo><mo>∑</mo><mi>x</mi><mi>i</mi><mn>1</mn><mo>=</mo><mi>δ</mi><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">subject to \\sum  x1j - \\sum  xi1 = \\delta ,</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "j:(1,j)\\in E i:(i,1)\\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>j</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi><mi>i</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">j:(1,j)\\in E i:(i,1)\\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "\\sum  xnj - \\sum  xin = -\\delta ,",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>∑</mo><mi>x</mi><mi>n</mi><mi>j</mi><mo>−</mo><mo>∑</mo><mi>x</mi><mi>i</mi><mi>n</mi><mo>=</mo><mo>−</mo><mi>δ</mi><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">\\sum  xnj - \\sum  xin = -\\delta ,</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "j:(n,j)\\in E i:(i,1)\\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>j</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi><mi>i</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">j:(n,j)\\in E i:(i,1)\\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "\\sum  xik - \\sum  xki = 0 \\forall i /\\in {1, n},",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>∑</mo><mi>x</mi><mi>i</mi><mi>k</mi><mo>−</mo><mo>∑</mo><mi>x</mi><mi>k</mi><mi>i</mi><mo>=</mo><mn>0</mn><mi mathvariant=\"normal\">∀</mi><mi>i</mi><mi mathvariant=\"normal\">/</mi><mo>∈</mo><mrow><mn>1</mn><mo separator=\"true\">,</mo><mi>n</mi></mrow><mo separator=\"true\">,</mo></mrow><annotation encoding=\"application/x-tex\">\\sum  xik - \\sum  xki = 0 \\forall i /\\in {1, n},</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "k:(i,k)\\in E k:(k,i)\\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>k</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi><mi>k</mi><mo>:</mo><mo stretchy=\"false\">(</mo><mi>k</mi><mo separator=\"true\">,</mo><mi>i</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">k:(i,k)\\in E k:(k,i)\\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "0 \\le xij \\le Cij \\forall (i, j) \\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mi>i</mi><mi>j</mi><mo>≤</mo><mi>C</mi><mi>i</mi><mi>j</mi><mi mathvariant=\"normal\">∀</mi><mo stretchy=\"false\">(</mo><mi>i</mi><mo separator=\"true\">,</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">0 \\le xij \\le Cij \\forall (i, j) \\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "The quantities in the above can be explained as follows: • δ is the flow into the source vertex and also the flow out of the sink vertex. • The first constraint ensures that the total flow entering the graph at the source vertex v1 is δ and the second constraint ensures that the total flow exiting the graph at the sink vertex vn is also δ. • The third constraint ensures that the flow is conserved at all intermediate vertices (i.e. total flow exiting the graph at all other vertices is 0). • Finally, the last constraint enforces the maximum edge capacities. It is convenient to define ϕi(x) to be the flow entering the graph at vertex i, i.e. the"
+              "text": "The max-flow problem finds the maximum possible flow δ through the graph between\n  the source and sink vertex. It can be stated as:\n\n               maximize          δ\n          δ ∈R, xij ∈R ∀(i, j) ∈E\n                 subject to        ∑︂   x1j −  ∑︂   xi1 = δ,\n\n                                             j:(1,j)∈E        i:(i,1)∈E\n                        ∑︂   xnj −  ∑︂  xin = −δ,\n\n                                           j:(n,j)∈E        i:(i,1)∈E\n                        ∑︂   xik −  ∑︂   xki = 0 ∀i /∈{1, n},\n\n                                            k:(i,k)∈E       k:(k,i)∈E\n                                                 0 ≤xij ≤Cij ∀(i, j) ∈E\n\n  The quantities in the above can be explained as follows:\n\n   • δ is the flow into the source vertex and also the flow out of the sink vertex.\n\n   • The first constraint ensures that the total flow entering the graph at the source\n        vertex v1 is δ and the second constraint ensures that the total flow exiting the\n       graph at the sink vertex vn is also δ.\n   • The third constraint ensures that the flow is conserved at all intermediate vertices\n          (i.e. total flow exiting the graph at all other vertices is 0).\n\n   • Finally, the last constraint enforces the maximum edge capacities.\n\nIt is convenient to define ϕi(x) to be the flow entering the graph at vertex  i,  i.e.  the\n\n\n\n                                       51"
             }
           ]
         }
@@ -9504,6 +9229,9 @@
     {
       "id": "definition-4-15--recall",
       "sourceId": "definition-4-15",
+      "sourceIds": [
+        "definition-4-15"
+      ],
       "title": "Cut",
       "kind": "Definition",
       "cardType": "statement",
@@ -9545,6 +9273,9 @@
     {
       "id": "definition-4-16--recall",
       "sourceId": "definition-4-16",
+      "sourceIds": [
+        "definition-4-16"
+      ],
       "title": "Cut Capacity",
       "kind": "Definition",
       "cardType": "statement",
@@ -9626,6 +9357,9 @@
     {
       "id": "theorem-4-7--recall",
       "sourceId": "theorem-4-7",
+      "sourceIds": [
+        "theorem-4-7"
+      ],
       "title": "Theorem 4.7",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9707,6 +9441,9 @@
     {
       "id": "theorem-4-7--proof",
       "sourceId": "theorem-4-7",
+      "sourceIds": [
+        "theorem-4-7"
+      ],
       "title": "Theorem 4.7",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9924,6 +9661,9 @@
     {
       "id": "theorem-4-8--recall",
       "sourceId": "theorem-4-8",
+      "sourceIds": [
+        "theorem-4-8"
+      ],
       "title": "Max-Flow Min-Cut Theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10000,6 +9740,9 @@
     {
       "id": "theorem-4-8--proof",
       "sourceId": "theorem-4-8",
+      "sourceIds": [
+        "theorem-4-8"
+      ],
       "title": "Max-Flow Min-Cut Theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10137,6 +9880,9 @@
     {
       "id": "example-1-1--recall",
       "sourceId": "example-1-1",
+      "sourceIds": [
+        "example-1-1"
+      ],
       "title": "Example 1.1",
       "kind": "Example",
       "cardType": "statement",
@@ -10278,6 +10024,9 @@
     {
       "id": "example-2-1--recall",
       "sourceId": "example-2-1",
+      "sourceIds": [
+        "example-2-1"
+      ],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -10714,6 +10463,9 @@
     {
       "id": "example-2-2--recall",
       "sourceId": "example-2-2",
+      "sourceIds": [
+        "example-2-2"
+      ],
       "title": "Example 2.2",
       "kind": "Example",
       "cardType": "statement",
@@ -11240,6 +10992,9 @@
     {
       "id": "example-2-2--counterexample",
       "sourceId": "example-2-2",
+      "sourceIds": [
+        "example-2-2"
+      ],
       "title": "Example 2.2",
       "kind": "Example",
       "cardType": "counterexample",
@@ -11766,6 +11521,9 @@
     {
       "id": "example-4-1--recall",
       "sourceId": "example-4-1",
+      "sourceIds": [
+        "example-4-1"
+      ],
       "title": "Example 4.1",
       "kind": "Example",
       "cardType": "statement",
@@ -11886,6 +11644,9 @@
     {
       "id": "example-4-2--recall",
       "sourceId": "example-4-2",
+      "sourceIds": [
+        "example-4-2"
+      ],
       "title": "Example 4.2",
       "kind": "Example",
       "cardType": "statement",
@@ -11994,6 +11755,9 @@
     {
       "id": "example-4-2--counterexample",
       "sourceId": "example-4-2",
+      "sourceIds": [
+        "example-4-2"
+      ],
       "title": "Example 4.2",
       "kind": "Example",
       "cardType": "counterexample",
@@ -12102,6 +11866,9 @@
     {
       "id": "example-4-3--recall",
       "sourceId": "example-4-3",
+      "sourceIds": [
+        "example-4-3"
+      ],
       "title": "Example 4.3",
       "kind": "Example",
       "cardType": "statement",
@@ -12240,6 +12007,9 @@
     {
       "id": "example-4-3--counterexample",
       "sourceId": "example-4-3",
+      "sourceIds": [
+        "example-4-3"
+      ],
       "title": "Example 4.3",
       "kind": "Example",
       "cardType": "counterexample",
@@ -12378,6 +12148,9 @@
     {
       "id": "example-4-4--recall",
       "sourceId": "example-4-4",
+      "sourceIds": [
+        "example-4-4"
+      ],
       "title": "Example 4.4",
       "kind": "Example",
       "cardType": "statement",
@@ -12560,6 +12333,9 @@
     {
       "id": "example-4-5--recall",
       "sourceId": "example-4-5",
+      "sourceIds": [
+        "example-4-5"
+      ],
       "title": "Example 4.5",
       "kind": "Example",
       "cardType": "statement",
@@ -12638,6 +12414,9 @@
     {
       "id": "method-1--recall",
       "sourceId": "method-1",
+      "sourceIds": [
+        "method-1"
+      ],
       "title": "Core ideas and techniques in Minimising Convex Functions",
       "kind": "Method",
       "cardType": "statement",
@@ -12726,6 +12505,9 @@
     {
       "id": "method-2--recall",
       "sourceId": "method-2",
+      "sourceIds": [
+        "method-2"
+      ],
       "title": "Core ideas and techniques in Lagrange's Method",
       "kind": "Method",
       "cardType": "statement",
@@ -12812,6 +12594,9 @@
     {
       "id": "method-3--recall",
       "sourceId": "method-3",
+      "sourceIds": [
+        "method-3"
+      ],
       "title": "Core ideas and techniques in Linear Programming",
       "kind": "Method",
       "cardType": "statement",
@@ -12988,6 +12773,9 @@
     {
       "id": "method-4--recall",
       "sourceId": "method-4",
+      "sourceIds": [
+        "method-4"
+      ],
       "title": "Core ideas and techniques in Applications of Linear Programs",
       "kind": "Method",
       "cardType": "statement",
@@ -13048,6 +12836,9 @@
     {
       "id": "curated-method-1--recall",
       "sourceId": "curated-method-1",
+      "sourceIds": [
+        "curated-method-1"
+      ],
       "title": "Check convexity and global optimality",
       "kind": "Method",
       "cardType": "statement",
@@ -13106,6 +12897,9 @@
     {
       "id": "curated-method-2--recall",
       "sourceId": "curated-method-2",
+      "sourceIds": [
+        "curated-method-2"
+      ],
       "title": "Choose and run gradient descent",
       "kind": "Method",
       "cardType": "statement",
@@ -13164,6 +12958,9 @@
     {
       "id": "curated-method-3--recall",
       "sourceId": "curated-method-3",
+      "sourceIds": [
+        "curated-method-3"
+      ],
       "title": "Apply Newton’s method",
       "kind": "Method",
       "cardType": "statement",
@@ -13222,6 +13019,9 @@
     {
       "id": "curated-method-4--recall",
       "sourceId": "curated-method-4",
+      "sourceIds": [
+        "curated-method-4"
+      ],
       "title": "Set up a logarithmic barrier method",
       "kind": "Method",
       "cardType": "statement",
@@ -13280,6 +13080,9 @@
     {
       "id": "curated-method-5--recall",
       "sourceId": "curated-method-5",
+      "sourceIds": [
+        "curated-method-5"
+      ],
       "title": "Run the Lagrange method for constrained optimisation",
       "kind": "Method",
       "cardType": "statement",
@@ -13340,6 +13143,9 @@
     {
       "id": "curated-method-6--recall",
       "sourceId": "curated-method-6",
+      "sourceIds": [
+        "curated-method-6"
+      ],
       "title": "Construct and use a dual problem",
       "kind": "Method",
       "cardType": "statement",
@@ -13400,6 +13206,9 @@
     {
       "id": "curated-method-7--recall",
       "sourceId": "curated-method-7",
+      "sourceIds": [
+        "curated-method-7"
+      ],
       "title": "Convert a linear program to standard form",
       "kind": "Method",
       "cardType": "statement",
@@ -13460,6 +13269,9 @@
     {
       "id": "curated-method-8--recall",
       "sourceId": "curated-method-8",
+      "sourceIds": [
+        "curated-method-8"
+      ],
       "title": "Use the simplex tableau",
       "kind": "Method",
       "cardType": "statement",
@@ -13520,6 +13332,9 @@
     {
       "id": "curated-method-9--recall",
       "sourceId": "curated-method-9",
+      "sourceIds": [
+        "curated-method-9"
+      ],
       "title": "Solve a two-player zero-sum game as a linear program",
       "kind": "Method",
       "cardType": "statement",
@@ -13580,6 +13395,9 @@
     {
       "id": "curated-method-10--recall",
       "sourceId": "curated-method-10",
+      "sourceIds": [
+        "curated-method-10"
+      ],
       "title": "Find a minimum-cost flow or maximum flow",
       "kind": "Method",
       "cardType": "statement",

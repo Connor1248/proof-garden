@@ -6,6 +6,9 @@
     {
       "id": "definition-1-1--recall",
       "sourceId": "definition-1-1",
+      "sourceIds": [
+        "definition-1-1"
+      ],
       "title": "Convex Set",
       "kind": "Definition",
       "cardType": "statement",
@@ -84,6 +87,9 @@
     {
       "id": "definition-1-2--recall",
       "sourceId": "definition-1-2",
+      "sourceIds": [
+        "definition-1-2"
+      ],
       "title": "Graph",
       "kind": "Definition",
       "cardType": "statement",
@@ -133,6 +139,9 @@
     {
       "id": "definition-1-3--recall",
       "sourceId": "definition-1-3",
+      "sourceIds": [
+        "definition-1-3"
+      ],
       "title": "Chord",
       "kind": "Definition",
       "cardType": "statement",
@@ -172,6 +181,9 @@
     {
       "id": "definition-1-4--recall",
       "sourceId": "definition-1-4",
+      "sourceIds": [
+        "definition-1-4"
+      ],
       "title": "Convex Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -255,6 +267,9 @@
     {
       "id": "definition-1-5--recall",
       "sourceId": "definition-1-5",
+      "sourceIds": [
+        "definition-1-5"
+      ],
       "title": "Strictly Convex Function",
       "kind": "Definition",
       "cardType": "statement",
@@ -323,6 +338,9 @@
     {
       "id": "theorem-1-1--recall",
       "sourceId": "theorem-1-1",
+      "sourceIds": [
+        "theorem-1-1"
+      ],
       "title": "Theorem 1.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -397,6 +415,9 @@
     {
       "id": "theorem-1-1--proof",
       "sourceId": "theorem-1-1",
+      "sourceIds": [
+        "theorem-1-1"
+      ],
       "title": "Theorem 1.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -604,6 +625,9 @@
     {
       "id": "corollary-1-1-1--recall",
       "sourceId": "corollary-1-1-1",
+      "sourceIds": [
+        "corollary-1-1-1"
+      ],
       "title": "Corollary 1.1.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -663,6 +687,9 @@
     {
       "id": "corollary-1-1-1--proof",
       "sourceId": "corollary-1-1-1",
+      "sourceIds": [
+        "corollary-1-1-1"
+      ],
       "title": "Corollary 1.1.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -738,6 +765,9 @@
     {
       "id": "proposition-1-2--recall",
       "sourceId": "proposition-1-2",
+      "sourceIds": [
+        "proposition-1-2"
+      ],
       "title": "Alternative First Order Conditon",
       "kind": "Proposition",
       "cardType": "statement",
@@ -803,6 +833,9 @@
     {
       "id": "proposition-1-2--proof",
       "sourceId": "proposition-1-2",
+      "sourceIds": [
+        "proposition-1-2"
+      ],
       "title": "Alternative First Order Conditon",
       "kind": "Proposition",
       "cardType": "proof",
@@ -980,6 +1013,9 @@
     {
       "id": "theorem-1-3--recall",
       "sourceId": "theorem-1-3",
+      "sourceIds": [
+        "theorem-1-3"
+      ],
       "title": "Second Order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1059,6 +1095,9 @@
     {
       "id": "theorem-1-3--proof",
       "sourceId": "theorem-1-3",
+      "sourceIds": [
+        "theorem-1-3"
+      ],
       "title": "Second Order Condition for Convexity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1290,6 +1329,9 @@
     {
       "id": "definition-2-1--recall",
       "sourceId": "definition-2-1",
+      "sourceIds": [
+        "definition-2-1"
+      ],
       "title": "Definition 2.1",
       "kind": "Definition",
       "cardType": "statement",
@@ -1381,6 +1423,9 @@
     {
       "id": "lemma-2-1--recall",
       "sourceId": "lemma-2-1",
+      "sourceIds": [
+        "lemma-2-1"
+      ],
       "title": "Lemma 2.1",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1442,6 +1487,9 @@
     {
       "id": "lemma-2-1--proof",
       "sourceId": "lemma-2-1",
+      "sourceIds": [
+        "lemma-2-1"
+      ],
       "title": "Lemma 2.1",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1622,6 +1670,9 @@
     {
       "id": "proposition-2-2--recall",
       "sourceId": "proposition-2-2",
+      "sourceIds": [
+        "proposition-2-2"
+      ],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1634,7 +1685,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If f is convex, then so is Fp(x) = f(x) −p · x."
+              "text": "If f is convex, then so is Fp(x) = f(x) −p · x.\n\n\n\n\n\n                                       10"
             }
           ]
         }
@@ -1683,6 +1734,9 @@
     {
       "id": "proposition-2-2--proof",
       "sourceId": "proposition-2-2",
+      "sourceIds": [
+        "proposition-2-2"
+      ],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1782,6 +1836,9 @@
     {
       "id": "corollary-2-2-1--recall",
       "sourceId": "corollary-2-2-1",
+      "sourceIds": [
+        "corollary-2-2-1"
+      ],
       "title": "Corollary 2.2.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1878,6 +1935,9 @@
     {
       "id": "corollary-2-2-1--proof",
       "sourceId": "corollary-2-2-1",
+      "sourceIds": [
+        "corollary-2-2-1"
+      ],
       "title": "Corollary 2.2.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1991,6 +2051,9 @@
     {
       "id": "theorem-2-3--recall",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Theorem 2.3",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2003,7 +2066,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If f is convex and twice continuously differentiable then f∗∗= f, i.e. the Legendre transform of the Legendre transform of a convex function is just the function itself."
+              "text": "If f  is convex and twice continuously differentiable then f∗∗= f, i.e.  the Legendre\n  transform of the Legendre transform of a convex function is just the function itself."
             }
           ]
         }
@@ -2052,6 +2115,9 @@
     {
       "id": "theorem-2-3--proof",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Theorem 2.3",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2191,6 +2257,9 @@
     {
       "id": "definition-2-2--recall",
       "sourceId": "definition-2-2",
+      "sourceIds": [
+        "definition-2-2"
+      ],
       "title": "Entropy",
       "kind": "Definition",
       "cardType": "statement",
@@ -2242,6 +2311,9 @@
     {
       "id": "definition-2-3--recall",
       "sourceId": "definition-2-3",
+      "sourceIds": [
+        "definition-2-3"
+      ],
       "title": "Temperature and Pressure",
       "kind": "Definition",
       "cardType": "statement",
@@ -2320,6 +2392,9 @@
     {
       "id": "definition-4-1--recall",
       "sourceId": "definition-4-1",
+      "sourceIds": [
+        "definition-4-1"
+      ],
       "title": "Functional",
       "kind": "Definition",
       "cardType": "statement",
@@ -2415,6 +2490,9 @@
     {
       "id": "proposition-4-1--recall",
       "sourceId": "proposition-4-1",
+      "sourceIds": [
+        "proposition-4-1"
+      ],
       "title": "Proposition 4.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2501,6 +2579,9 @@
     {
       "id": "proposition-4-1--proof",
       "sourceId": "proposition-4-1",
+      "sourceIds": [
+        "proposition-4-1"
+      ],
       "title": "Proposition 4.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2648,6 +2729,9 @@
     {
       "id": "definition-4-2--recall",
       "sourceId": "definition-4-2",
+      "sourceIds": [
+        "definition-4-2"
+      ],
       "title": "Refractive Index",
       "kind": "Definition",
       "cardType": "statement",
@@ -2704,6 +2788,9 @@
     {
       "id": "definition-5-1--recall",
       "sourceId": "definition-5-1",
+      "sourceIds": [
+        "definition-5-1"
+      ],
       "title": "Lagrangian",
       "kind": "Definition",
       "cardType": "statement",
@@ -2779,6 +2866,9 @@
     {
       "id": "definition-5-2--recall",
       "sourceId": "definition-5-2",
+      "sourceIds": [
+        "definition-5-2"
+      ],
       "title": "Action",
       "kind": "Definition",
       "cardType": "statement",
@@ -2854,6 +2944,9 @@
     {
       "id": "proposition-5-1--recall",
       "sourceId": "proposition-5-1",
+      "sourceIds": [
+        "proposition-5-1"
+      ],
       "title": "Proposition 5.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2940,6 +3033,9 @@
     {
       "id": "proposition-5-1--proof",
       "sourceId": "proposition-5-1",
+      "sourceIds": [
+        "proposition-5-1"
+      ],
       "title": "Proposition 5.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3158,6 +3254,9 @@
     {
       "id": "definition-5-3--recall",
       "sourceId": "definition-5-3",
+      "sourceIds": [
+        "definition-5-3"
+      ],
       "title": "Definition 5.3",
       "kind": "Definition",
       "cardType": "statement",
@@ -3248,6 +3347,9 @@
     {
       "id": "definition-5-4--recall",
       "sourceId": "definition-5-4",
+      "sourceIds": [
+        "definition-5-4"
+      ],
       "title": "Symmetry of the Action",
       "kind": "Definition",
       "cardType": "statement",
@@ -3364,6 +3466,9 @@
     {
       "id": "theorem-5-2--recall",
       "sourceId": "theorem-5-2",
+      "sourceIds": [
+        "theorem-5-2"
+      ],
       "title": "Noether’s Theorem – Verson 1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3425,6 +3530,9 @@
     {
       "id": "theorem-5-2--proof",
       "sourceId": "theorem-5-2",
+      "sourceIds": [
+        "theorem-5-2"
+      ],
       "title": "Noether’s Theorem – Verson 1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3633,6 +3741,9 @@
     {
       "id": "definition-5-5--recall",
       "sourceId": "definition-5-5",
+      "sourceIds": [
+        "definition-5-5"
+      ],
       "title": "Time Transformation Symmetries of the Action",
       "kind": "Definition",
       "cardType": "statement",
@@ -3739,6 +3850,9 @@
     {
       "id": "theorem-5-3--recall",
       "sourceId": "theorem-5-3",
+      "sourceIds": [
+        "theorem-5-3"
+      ],
       "title": "Noether’s Theorem – Version 2",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3820,6 +3934,9 @@
     {
       "id": "theorem-5-3--proof",
       "sourceId": "theorem-5-3",
+      "sourceIds": [
+        "theorem-5-3"
+      ],
       "title": "Noether’s Theorem – Version 2",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4200,6 +4317,9 @@
     {
       "id": "theorem-7-1--recall",
       "sourceId": "theorem-7-1",
+      "sourceIds": [
+        "theorem-7-1"
+      ],
       "title": "Theorem 7.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4321,6 +4441,9 @@
     {
       "id": "theorem-7-1--proof",
       "sourceId": "theorem-7-1",
+      "sourceIds": [
+        "theorem-7-1"
+      ],
       "title": "Theorem 7.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4383,6 +4506,9 @@
     {
       "id": "proposition-7-2--recall",
       "sourceId": "proposition-7-2",
+      "sourceIds": [
+        "proposition-7-2"
+      ],
       "title": "Proposition 7.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4534,6 +4660,9 @@
     {
       "id": "proposition-7-2--proof",
       "sourceId": "proposition-7-2",
+      "sourceIds": [
+        "proposition-7-2"
+      ],
       "title": "Proposition 7.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4596,6 +4725,9 @@
     {
       "id": "proposition-7-3--recall",
       "sourceId": "proposition-7-3",
+      "sourceIds": [
+        "proposition-7-3"
+      ],
       "title": "Lengendre Condition",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4683,6 +4815,9 @@
     {
       "id": "proposition-7-3--proof",
       "sourceId": "proposition-7-3",
+      "sourceIds": [
+        "proposition-7-3"
+      ],
       "title": "Lengendre Condition",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4830,6 +4965,9 @@
     {
       "id": "proposition-7-4--recall",
       "sourceId": "proposition-7-4",
+      "sourceIds": [
+        "proposition-7-4"
+      ],
       "title": "Proposition 7.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4907,6 +5045,9 @@
     {
       "id": "proposition-7-4--proof",
       "sourceId": "proposition-7-4",
+      "sourceIds": [
+        "proposition-7-4"
+      ],
       "title": "Proposition 7.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4999,6 +5140,9 @@
     {
       "id": "proposition-7-5--recall",
       "sourceId": "proposition-7-5",
+      "sourceIds": [
+        "proposition-7-5"
+      ],
       "title": "Proposition 7.5",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5090,6 +5234,9 @@
     {
       "id": "proposition-7-5--proof",
       "sourceId": "proposition-7-5",
+      "sourceIds": [
+        "proposition-7-5"
+      ],
       "title": "Proposition 7.5",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5353,6 +5500,9 @@
     {
       "id": "theorem-7-6--recall",
       "sourceId": "theorem-7-6",
+      "sourceIds": [
+        "theorem-7-6"
+      ],
       "title": "Jacobi Condition",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5424,6 +5574,9 @@
     {
       "id": "theorem-7-6--proof",
       "sourceId": "theorem-7-6",
+      "sourceIds": [
+        "theorem-7-6"
+      ],
       "title": "Jacobi Condition",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5486,6 +5639,9 @@
     {
       "id": "example-1-1--recall",
       "sourceId": "example-1-1",
+      "sourceIds": [
+        "example-1-1"
+      ],
       "title": "Example 1.1",
       "kind": "Example",
       "cardType": "statement",
@@ -5757,6 +5913,9 @@
     {
       "id": "example-1-2--recall",
       "sourceId": "example-1-2",
+      "sourceIds": [
+        "example-1-2"
+      ],
       "title": "Example 1.2",
       "kind": "Example",
       "cardType": "statement",
@@ -5859,6 +6018,9 @@
     {
       "id": "example-1-3--recall",
       "sourceId": "example-1-3",
+      "sourceIds": [
+        "example-1-3"
+      ],
       "title": "Example 1.3",
       "kind": "Example",
       "cardType": "statement",
@@ -6005,6 +6167,9 @@
     {
       "id": "example-1-3--counterexample",
       "sourceId": "example-1-3",
+      "sourceIds": [
+        "example-1-3"
+      ],
       "title": "Example 1.3",
       "kind": "Example",
       "cardType": "counterexample",
@@ -6151,6 +6316,9 @@
     {
       "id": "example-2-1--recall",
       "sourceId": "example-2-1",
+      "sourceIds": [
+        "example-2-1"
+      ],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -6372,6 +6540,9 @@
     {
       "id": "example-4-1--recall",
       "sourceId": "example-4-1",
+      "sourceIds": [
+        "example-4-1"
+      ],
       "title": "Light Rays",
       "kind": "Example",
       "cardType": "statement",
@@ -6610,6 +6781,9 @@
     {
       "id": "example-4-2--recall",
       "sourceId": "example-4-2",
+      "sourceIds": [
+        "example-4-2"
+      ],
       "title": "Brachistochrone Curve",
       "kind": "Example",
       "cardType": "statement",
@@ -6879,6 +7053,9 @@
     {
       "id": "example-4-2--counterexample",
       "sourceId": "example-4-2",
+      "sourceIds": [
+        "example-4-2"
+      ],
       "title": "Brachistochrone Curve",
       "kind": "Example",
       "cardType": "counterexample",
@@ -7148,6 +7325,9 @@
     {
       "id": "example-4-3--recall",
       "sourceId": "example-4-3",
+      "sourceIds": [
+        "example-4-3"
+      ],
       "title": "Further Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -7208,6 +7388,9 @@
     {
       "id": "example-4-4--recall",
       "sourceId": "example-4-4",
+      "sourceIds": [
+        "example-4-4"
+      ],
       "title": "Example 4.4",
       "kind": "Example",
       "cardType": "statement",
@@ -7291,6 +7474,9 @@
     {
       "id": "example-5-1--recall",
       "sourceId": "example-5-1",
+      "sourceIds": [
+        "example-5-1"
+      ],
       "title": "Example 5.1",
       "kind": "Example",
       "cardType": "statement",
@@ -7409,6 +7595,9 @@
     {
       "id": "example-5-2--recall",
       "sourceId": "example-5-2",
+      "sourceIds": [
+        "example-5-2"
+      ],
       "title": "Example 5.2",
       "kind": "Example",
       "cardType": "statement",
@@ -7515,6 +7704,9 @@
     {
       "id": "example-5-3--recall",
       "sourceId": "example-5-3",
+      "sourceIds": [
+        "example-5-3"
+      ],
       "title": "Polar Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -7685,6 +7877,9 @@
     {
       "id": "example-5-4--recall",
       "sourceId": "example-5-4",
+      "sourceIds": [
+        "example-5-4"
+      ],
       "title": "Cartesian Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -7811,6 +8006,9 @@
     {
       "id": "example-5-5--recall",
       "sourceId": "example-5-5",
+      "sourceIds": [
+        "example-5-5"
+      ],
       "title": "Polar Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -7907,6 +8105,9 @@
     {
       "id": "example-5-6--recall",
       "sourceId": "example-5-6",
+      "sourceIds": [
+        "example-5-6"
+      ],
       "title": "Space Translational Symmetry in One Coordinate",
       "kind": "Example",
       "cardType": "statement",
@@ -7989,6 +8190,9 @@
     {
       "id": "example-5-6--counterexample",
       "sourceId": "example-5-6",
+      "sourceIds": [
+        "example-5-6"
+      ],
       "title": "Space Translational Symmetry in One Coordinate",
       "kind": "Example",
       "cardType": "counterexample",
@@ -8071,6 +8275,9 @@
     {
       "id": "example-5-7--recall",
       "sourceId": "example-5-7",
+      "sourceIds": [
+        "example-5-7"
+      ],
       "title": "Translational Symmetry in Euclian Space",
       "kind": "Example",
       "cardType": "statement",
@@ -8238,6 +8445,9 @@
     {
       "id": "example-5-8--recall",
       "sourceId": "example-5-8",
+      "sourceIds": [
+        "example-5-8"
+      ],
       "title": "Rotational Symmetries of Cartesian Coordinates",
       "kind": "Example",
       "cardType": "statement",
@@ -8462,6 +8672,9 @@
     {
       "id": "example-5-9--recall",
       "sourceId": "example-5-9",
+      "sourceIds": [
+        "example-5-9"
+      ],
       "title": "Galilean Boosts",
       "kind": "Example",
       "cardType": "statement",
@@ -8540,6 +8753,9 @@
     {
       "id": "example-5-10--recall",
       "sourceId": "example-5-10",
+      "sourceIds": [
+        "example-5-10"
+      ],
       "title": "Example 5.10",
       "kind": "Example",
       "cardType": "statement",
@@ -8594,6 +8810,9 @@
     {
       "id": "example-7-1--recall",
       "sourceId": "example-7-1",
+      "sourceIds": [
+        "example-7-1"
+      ],
       "title": "Geodesics Revisted",
       "kind": "Example",
       "cardType": "statement",
@@ -8690,6 +8909,9 @@
     {
       "id": "example-7-2--recall",
       "sourceId": "example-7-2",
+      "sourceIds": [
+        "example-7-2"
+      ],
       "title": "Geodesics on a Circle",
       "kind": "Example",
       "cardType": "statement",
@@ -8761,6 +8983,9 @@
     {
       "id": "example-7-3--recall",
       "sourceId": "example-7-3",
+      "sourceIds": [
+        "example-7-3"
+      ],
       "title": "Example 7.3",
       "kind": "Example",
       "cardType": "statement",
@@ -8904,6 +9129,9 @@
     {
       "id": "example-7-3--counterexample",
       "sourceId": "example-7-3",
+      "sourceIds": [
+        "example-7-3"
+      ],
       "title": "Example 7.3",
       "kind": "Example",
       "cardType": "counterexample",
@@ -9047,6 +9275,9 @@
     {
       "id": "example-7-4--recall",
       "sourceId": "example-7-4",
+      "sourceIds": [
+        "example-7-4"
+      ],
       "title": "Brachistochrone Revisited",
       "kind": "Example",
       "cardType": "statement",
@@ -9282,6 +9513,9 @@
     {
       "id": "example-7-5--recall",
       "sourceId": "example-7-5",
+      "sourceIds": [
+        "example-7-5"
+      ],
       "title": "Example 7.5",
       "kind": "Example",
       "cardType": "statement",
@@ -9680,6 +9914,9 @@
     {
       "id": "example-7-5--counterexample",
       "sourceId": "example-7-5",
+      "sourceIds": [
+        "example-7-5"
+      ],
       "title": "Example 7.5",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10078,6 +10315,9 @@
     {
       "id": "example-7-6--recall",
       "sourceId": "example-7-6",
+      "sourceIds": [
+        "example-7-6"
+      ],
       "title": "Example 7.6",
       "kind": "Example",
       "cardType": "statement",
@@ -10141,6 +10381,9 @@
     {
       "id": "example-7-6--counterexample",
       "sourceId": "example-7-6",
+      "sourceIds": [
+        "example-7-6"
+      ],
       "title": "Example 7.6",
       "kind": "Example",
       "cardType": "counterexample",
@@ -10204,6 +10447,9 @@
     {
       "id": "method-1--recall",
       "sourceId": "method-1",
+      "sourceIds": [
+        "method-1"
+      ],
       "title": "Core methods in Introduction",
       "kind": "Method",
       "cardType": "statement",
@@ -10282,6 +10528,9 @@
     {
       "id": "method-2--recall",
       "sourceId": "method-2",
+      "sourceIds": [
+        "method-2"
+      ],
       "title": "Core methods in Legendre Transform",
       "kind": "Method",
       "cardType": "statement",
@@ -10372,6 +10621,9 @@
     {
       "id": "method-3--recall",
       "sourceId": "method-3",
+      "sourceIds": [
+        "method-3"
+      ],
       "title": "Core methods in Minimising with Constraints",
       "kind": "Method",
       "cardType": "statement",
@@ -10482,6 +10734,9 @@
     {
       "id": "method-4--recall",
       "sourceId": "method-4",
+      "sourceIds": [
+        "method-4"
+      ],
       "title": "Core methods in Functionals",
       "kind": "Method",
       "cardType": "statement",
@@ -10582,6 +10837,9 @@
     {
       "id": "method-5--recall",
       "sourceId": "method-5",
+      "sourceIds": [
+        "method-5"
+      ],
       "title": "Core methods in Principle of Least Action",
       "kind": "Method",
       "cardType": "statement",
@@ -10662,6 +10920,9 @@
     {
       "id": "method-6--recall",
       "sourceId": "method-6",
+      "sourceIds": [
+        "method-6"
+      ],
       "title": "Core methods in Variational PDEs",
       "kind": "Method",
       "cardType": "statement",
@@ -10792,6 +11053,9 @@
     {
       "id": "method-7--recall",
       "sourceId": "method-7",
+      "sourceIds": [
+        "method-7"
+      ],
       "title": "Core methods in The Second Variation",
       "kind": "Method",
       "cardType": "statement",
@@ -10872,6 +11136,9 @@
     {
       "id": "curated-method-1--recall",
       "sourceId": "curated-method-1",
+      "sourceIds": [
+        "curated-method-1"
+      ],
       "title": "Classify a stationary point with the Hessian",
       "kind": "Method",
       "cardType": "statement",
@@ -10940,6 +11207,9 @@
     {
       "id": "curated-method-2--recall",
       "sourceId": "curated-method-2",
+      "sourceIds": [
+        "curated-method-2"
+      ],
       "title": "Test convexity from the Hessian",
       "kind": "Method",
       "cardType": "statement",
@@ -10998,6 +11268,9 @@
     {
       "id": "curated-method-3--recall",
       "sourceId": "curated-method-3",
+      "sourceIds": [
+        "curated-method-3"
+      ],
       "title": "Compute a Legendre transform",
       "kind": "Method",
       "cardType": "statement",
@@ -11068,6 +11341,9 @@
     {
       "id": "curated-method-4--recall",
       "sourceId": "curated-method-4",
+      "sourceIds": [
+        "curated-method-4"
+      ],
       "title": "Set up Lagrange multipliers for a constraint",
       "kind": "Method",
       "cardType": "statement",
@@ -11128,6 +11404,9 @@
     {
       "id": "curated-method-5--recall",
       "sourceId": "curated-method-5",
+      "sourceIds": [
+        "curated-method-5"
+      ],
       "title": "Derive the Euler–Lagrange equation",
       "kind": "Method",
       "cardType": "statement",
@@ -11188,6 +11467,9 @@
     {
       "id": "curated-method-6--recall",
       "sourceId": "curated-method-6",
+      "sourceIds": [
+        "curated-method-6"
+      ],
       "title": "Use a first integral when the integrand omits a variable",
       "kind": "Method",
       "cardType": "statement",
@@ -11248,6 +11530,9 @@
     {
       "id": "curated-method-7--recall",
       "sourceId": "curated-method-7",
+      "sourceIds": [
+        "curated-method-7"
+      ],
       "title": "Handle a constrained functional",
       "kind": "Method",
       "cardType": "statement",
@@ -11308,6 +11593,9 @@
     {
       "id": "curated-method-8--recall",
       "sourceId": "curated-method-8",
+      "sourceIds": [
+        "curated-method-8"
+      ],
       "title": "Pass from the Lagrangian to Hamiltonian equations",
       "kind": "Method",
       "cardType": "statement",
@@ -11378,6 +11666,9 @@
     {
       "id": "curated-method-9--recall",
       "sourceId": "curated-method-9",
+      "sourceIds": [
+        "curated-method-9"
+      ],
       "title": "Find a conserved quantity from a continuous symmetry",
       "kind": "Method",
       "cardType": "statement",
@@ -11438,6 +11729,9 @@
     {
       "id": "curated-method-10--recall",
       "sourceId": "curated-method-10",
+      "sourceIds": [
+        "curated-method-10"
+      ],
       "title": "Derive the minimal-surface equation",
       "kind": "Method",
       "cardType": "statement",
@@ -11528,6 +11822,9 @@
     {
       "id": "curated-method-11--recall",
       "sourceId": "curated-method-11",
+      "sourceIds": [
+        "curated-method-11"
+      ],
       "title": "Use the second variation to test a stationary path",
       "kind": "Method",
       "cardType": "statement",
@@ -11588,6 +11885,9 @@
     {
       "id": "derivation-6--recall",
       "sourceId": "derivation-6",
+      "sourceIds": [
+        "derivation-6"
+      ],
       "title": "Derive: Recall the theorem about If f is differentiable then convexity is equivalent to: f(y) ≥f(x) + (y −x) · ∇f(x) ∀x, y ∈D(f) That is, the graph of f lies on or…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -11793,6 +12093,9 @@
     {
       "id": "derivation-7--recall",
       "sourceId": "derivation-7",
+      "sourceIds": [
+        "derivation-7"
+      ],
       "title": "Derive: Recall the corollary concerning If f is convex and differentiable, then any stationary point is a global minimum.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -11866,6 +12169,9 @@
     {
       "id": "derivation-8--recall",
       "sourceId": "derivation-8",
+      "sourceIds": [
+        "derivation-8"
+      ],
       "title": "Derive: Alternative First Order Conditon",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12041,6 +12347,9 @@
     {
       "id": "derivation-9--recall",
       "sourceId": "derivation-9",
+      "sourceIds": [
+        "derivation-9"
+      ],
       "title": "Derive: Second Order Condition for Convexity",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12270,6 +12579,9 @@
     {
       "id": "derivation-11--recall",
       "sourceId": "derivation-11",
+      "sourceIds": [
+        "derivation-11"
+      ],
       "title": "Derive: Recall the lemma concerning The Legendre transform f∗as defined above is convex.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12448,6 +12760,9 @@
     {
       "id": "derivation-12--recall",
       "sourceId": "derivation-12",
+      "sourceIds": [
+        "derivation-12"
+      ],
       "title": "Derive: Recall the proposition concerning If f is convex, then so is Fp(x) = f(x) −p · x. 10",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12545,6 +12860,9 @@
     {
       "id": "derivation-13--recall",
       "sourceId": "derivation-13",
+      "sourceIds": [
+        "derivation-13"
+      ],
       "title": "Derive: Recall the corollary about If f is convex and differentiable then any stationary point of p · x −f(x) is a global maximum occurring at the point x(p) which is…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12656,6 +12974,9 @@
     {
       "id": "derivation-14--recall",
       "sourceId": "derivation-14",
+      "sourceIds": [
+        "derivation-14"
+      ],
       "title": "Derive: Recall the theorem about If f is convex and twice continuously differentiable then f∗∗= f, i.e. the Legendre transform of the Legendre transform of a convex…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12793,6 +13114,9 @@
     {
       "id": "derivation-18--recall",
       "sourceId": "derivation-18",
+      "sourceIds": [
+        "derivation-18"
+      ],
       "title": "Derive: Recall the proposition concerning If f has no explicit x-dependence, that is ∂f∂x = 0, then: ∂f f −y′ = constant ∂y′ for any solution of the Euler-Lagrange equation.",
       "kind": "Derivation",
       "cardType": "statement",
@@ -12938,6 +13262,9 @@
     {
       "id": "derivation-22--recall",
       "sourceId": "derivation-22",
+      "sourceIds": [
+        "derivation-22"
+      ],
       "title": "Derive: Recall the proposition about If L has no explicit t dependence, then for any solution of the Euler-Lagrange equations there exists a first integral: 3N ∂L L − ∑︂…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -13154,6 +13481,9 @@
     {
       "id": "derivation-25--recall",
       "sourceId": "derivation-25",
+      "sourceIds": [
+        "derivation-25"
+      ],
       "title": "Derive: Noether’s Theorem – Verson 1",
       "kind": "Derivation",
       "cardType": "statement",
@@ -13366,6 +13696,9 @@
     {
       "id": "derivation-27--recall",
       "sourceId": "derivation-27",
+      "sourceIds": [
+        "derivation-27"
+      ],
       "title": "Derive: Noether’s Theorem – Version 2",
       "kind": "Derivation",
       "cardType": "statement",
@@ -13750,6 +14083,9 @@
     {
       "id": "derivation-28--recall",
       "sourceId": "derivation-28",
+      "sourceIds": [
+        "derivation-28"
+      ],
       "title": "Derive: Recall the theorem about If δ2F[y, ξ] ≥0 for all y ∈C and allowable ξ(x), then y = y0 is a global minimum of F within C if y0 ∈C satisfies the Euler-Lagrange…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -13810,6 +14146,9 @@
     {
       "id": "derivation-29--recall",
       "sourceId": "derivation-29",
+      "sourceIds": [
+        "derivation-29"
+      ],
       "title": "Derive: Recall the proposition about If y0 ∈C satisfies the Euler-Lagrange equation for F, then: • If δ2F[y0, ξ] > 0 for all allowed ξ(x) that are not identically 0, then…",
       "kind": "Derivation",
       "cardType": "statement",
@@ -13870,6 +14209,9 @@
     {
       "id": "derivation-30--recall",
       "sourceId": "derivation-30",
+      "sourceIds": [
+        "derivation-30"
+      ],
       "title": "Derive: Lengendre Condition",
       "kind": "Derivation",
       "cardType": "statement",
@@ -14015,6 +14357,9 @@
     {
       "id": "derivation-31--recall",
       "sourceId": "derivation-31",
+      "sourceIds": [
+        "derivation-31"
+      ],
       "title": "Derive: Recall the proposition concerning A sufficient condition for a solution of the Euler-Lagrange equation y0 to be local minimum is: ρ > 0 and σ ≥0 ∀x ∈(α, β)",
       "kind": "Derivation",
       "cardType": "statement",
@@ -14105,6 +14450,9 @@
     {
       "id": "derivation-32--recall",
       "sourceId": "derivation-32",
+      "sourceIds": [
+        "derivation-32"
+      ],
       "title": "Derive: Recall the proposition concerning 51",
       "kind": "Derivation",
       "cardType": "statement",
@@ -14366,6 +14714,9 @@
     {
       "id": "derivation-33--recall",
       "sourceId": "derivation-33",
+      "sourceIds": [
+        "derivation-33"
+      ],
       "title": "Derive: Jacobi Condition",
       "kind": "Derivation",
       "cardType": "statement",

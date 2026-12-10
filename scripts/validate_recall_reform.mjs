@@ -33,16 +33,19 @@ for (const course of catalog) {
   for (const card of data.recallCards) {
     if (ids.has(card.id)) errors.push(`${course.id}: duplicate card id ${card.id}`);
     ids.add(card.id);
-    if (!sourceIds.has(card.sourceId)) errors.push(`${course.id}:${card.id}: missing source ${card.sourceId}`);
+    const linkedSourceIds = Array.isArray(card.sourceIds) && card.sourceIds.length ? card.sourceIds : [card.sourceId];
+    if (!linkedSourceIds.includes(card.sourceId) || linkedSourceIds.some(sourceId => !sourceIds.has(sourceId))) errors.push(`${course.id}:${card.id}: missing or invalid source links`);
     if (!RECALL_ROLES.includes(card.recallRole)) errors.push(`${course.id}:${card.id}: invalid role ${card.recallRole}`);
     if (!RESPONSE_TYPES.includes(card.responseType)) errors.push(`${course.id}:${card.id}: invalid response type ${card.responseType}`);
     if (!card.prompt || !card.rubric?.length || !card.answerBlocks?.length) errors.push(`${course.id}:${card.id}: missing explicit prompt, model answer, or rubric`);
     if (card.answerFormat !== 'latex-mixed' || !answerBlocksRenderable(card.answerBlocks)) errors.push(`${course.id}:${card.id}: answer is not marked/renderable as mixed LaTeX`);
     if (!card.outcomeId || !card.outcomeLabel) errors.push(`${course.id}:${card.id}: missing outcome link`);
     if (!data.chapters.some(chapter => card.page >= chapter.range[0] && card.page <= chapter.range[1])) errors.push(`${course.id}:${card.id}: unmapped chapter`);
-    const rows = cardsBySource.get(card.sourceId) || [];
-    rows.push(card);
-    cardsBySource.set(card.sourceId, rows);
+    for (const sourceId of linkedSourceIds) {
+      const rows = cardsBySource.get(sourceId) || [];
+      rows.push(card);
+      cardsBySource.set(sourceId, rows);
+    }
     if (card.quality?.flags?.length) warnings.push(`${course.id}:${card.id}: ${card.quality.flags.join(', ')}`);
   }
   for (const source of sourceEntries) {
@@ -55,7 +58,7 @@ for (const course of catalog) {
   const proofGaps = proofCards.filter(card => card.proofStatus === 'source-proof-missing').length;
   const proofEditorialAnswers = proofCards.filter(card => card.proofStatus === 'editorial-proof').length;
   if (proofGaps) errors.push(`${course.id}: ${proofGaps} proof cards still lack a source or editorial answer`);
-  summary.push({id: course.id, sourceEntries: sourceEntries.length, explicitCards: data.recallCards.length, formalResults: formal.length, proofCards: proofCards.length, proofAnswersFromSource: proofCards.length - proofEditorialAnswers - proofGaps, proofEditorialAnswers, proofEditorialGaps: proofGaps, counterexamples: data.recallCards.filter(card => card.cardType === 'counterexample').length});
+  summary.push({id: course.id, sourceEntries: sourceEntries.length, mergedSourceEntries: sourceEntries.length - new Set(data.recallCards.map(card => card.sourceId)).size, explicitCards: data.recallCards.length, formalResults: formal.length, proofCards: proofCards.length, proofAnswersFromSource: proofCards.length - proofEditorialAnswers - proofGaps, proofEditorialAnswers, proofEditorialGaps: proofGaps, counterexamples: data.recallCards.filter(card => card.cardType === 'counterexample').length});
 }
 
 console.log(JSON.stringify({version: RECALL_VERSION, courses: summary, errors, warnings}, null, 2));

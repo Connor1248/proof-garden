@@ -6,6 +6,9 @@
     {
       "id": "definition-1-1--recall",
       "sourceId": "definition-1-1",
+      "sourceIds": [
+        "definition-1-1"
+      ],
       "title": "Markov Chain",
       "kind": "Definition",
       "cardType": "statement",
@@ -140,6 +143,9 @@
     {
       "id": "definition-1-2--recall",
       "sourceId": "definition-1-2",
+      "sourceIds": [
+        "definition-1-2"
+      ],
       "title": "Time-Homogenous Markov Chain",
       "kind": "Definition",
       "cardType": "statement",
@@ -208,6 +214,9 @@
     {
       "id": "definition-1-3--recall",
       "sourceId": "definition-1-3",
+      "sourceIds": [
+        "definition-1-3"
+      ],
       "title": "Transition Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -272,6 +281,9 @@
     {
       "id": "definition-1-4--recall",
       "sourceId": "definition-1-4",
+      "sourceIds": [
+        "definition-1-4"
+      ],
       "title": "Stochastic Matrix",
       "kind": "Definition",
       "cardType": "statement",
@@ -380,6 +392,9 @@
     {
       "id": "definition-1-5--recall",
       "sourceId": "definition-1-5",
+      "sourceIds": [
+        "definition-1-5"
+      ],
       "title": "Initial Distribution",
       "kind": "Definition",
       "cardType": "statement",
@@ -473,6 +488,9 @@
     {
       "id": "theorem-1-1--recall",
       "sourceId": "theorem-1-1",
+      "sourceIds": [
+        "theorem-1-1"
+      ],
       "title": "Theorem 1.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -622,6 +640,9 @@
     {
       "id": "theorem-1-1--proof",
       "sourceId": "theorem-1-1",
+      "sourceIds": [
+        "theorem-1-1"
+      ],
       "title": "Theorem 1.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -900,6 +921,9 @@
     {
       "id": "corollary-1-1-1--recall",
       "sourceId": "corollary-1-1-1",
+      "sourceIds": [
+        "corollary-1-1-1"
+      ],
       "title": "Corollary 1.1.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -969,6 +993,9 @@
     {
       "id": "corollary-1-1-1--proof",
       "sourceId": "corollary-1-1-1",
+      "sourceIds": [
+        "corollary-1-1-1"
+      ],
       "title": "Corollary 1.1.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1125,6 +1152,9 @@
     {
       "id": "definition-1-6--recall",
       "sourceId": "definition-1-6",
+      "sourceIds": [
+        "definition-1-6"
+      ],
       "title": "δi-mass",
       "kind": "Definition",
       "cardType": "statement",
@@ -1194,6 +1224,9 @@
     {
       "id": "lemma-1-2--recall",
       "sourceId": "lemma-1-2",
+      "sourceIds": [
+        "lemma-1-2"
+      ],
       "title": "Independence within a sequence",
       "kind": "Lemma",
       "cardType": "statement",
@@ -1263,6 +1296,9 @@
     {
       "id": "lemma-1-2--proof",
       "sourceId": "lemma-1-2",
+      "sourceIds": [
+        "lemma-1-2"
+      ],
       "title": "Independence within a sequence",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1323,6 +1359,9 @@
     {
       "id": "definition-1-7--recall",
       "sourceId": "definition-1-7",
+      "sourceIds": [
+        "definition-1-7"
+      ],
       "title": "Independence of sequences",
       "kind": "Definition",
       "cardType": "statement",
@@ -1335,294 +1374,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The sequences of random variables X = (Xn)"
-            },
-            {
-              "kind": "math",
-              "latex": "n\\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n\\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and Y = (Yn)"
-            },
-            {
-              "kind": "math",
-              "latex": "n\\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n\\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " are independent if for any 0 ≤"
-            },
-            {
-              "kind": "math",
-              "latex": "t_{1} < t_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>t</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">t_{1} &lt; t_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " < · · · < tl and 0 ≤"
-            },
-            {
-              "kind": "math",
-              "latex": "s_{1} < s_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>s</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>s</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">s_{1} &lt; s_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " < · · · < sk we have: P(Xt1 = "
-            },
-            {
-              "kind": "math",
-              "latex": "x_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", . . . , "
-            },
-            {
-              "kind": "math",
-              "latex": "Xtl = xl",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>X</mi><mi>t</mi><mi>l</mi><mo>=</mo><mi>x</mi><mi>l</mi></mrow><annotation encoding=\"application/x-tex\">Xtl = xl</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", Ys1 = "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", . . . , "
-            },
-            {
-              "kind": "math",
-              "latex": "Ysk = yk",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>Y</mi><mi>s</mi><mi>k</mi><mo>=</mo><mi>y</mi><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">Ysk = yk</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ")"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= P(Xt1 = x_{1}, . . . , Xtl = xl) \\cdot P(Ys1 = y_{1}, . . . , Ysk = yk) (∗)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mi>t</mi><mn>1</mn><mo>=</mo><msub><mi>x</mi><mn>1</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>X</mi><mi>t</mi><mi>l</mi><mo>=</mo><mi>x</mi><mi>l</mi><mo stretchy=\"false\">)</mo><mo>⋅</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>Y</mi><mi>s</mi><mn>1</mn><mo>=</mo><msub><mi>y</mi><mn>1</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>Y</mi><mi>s</mi><mi>k</mi><mo>=</mo><mi>y</mi><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mo>∗</mo><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= P(Xt1 = x_{1}, . . . , Xtl = xl) \\cdot P(Ys1 = y_{1}, . . . , Ysk = yk) (∗)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "for all "
-            },
-            {
-              "kind": "math",
-              "latex": "x_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", . . . , xl, "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", . . . , "
-            },
-            {
-              "kind": "math",
-              "latex": "yk \\in I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mi>k</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">yk \\in I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". Remarks: • Equivalently, X = (Xn)"
-            },
-            {
-              "kind": "math",
-              "latex": "n\\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n\\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and Y = (Yn)"
-            },
-            {
-              "kind": "math",
-              "latex": "n\\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n\\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " are independent if and only if for any n, "
-            },
-            {
-              "kind": "math",
-              "latex": "m \\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">m \\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " we have:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "P(X_{0} = x_{0}, . . . , Xn = xn, Y_{0} = y_{0}, . . . , Ym = ym)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>X</mi><mn>0</mn></msub><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>X</mi><mi>n</mi><mo>=</mo><mi>x</mi><mi>n</mi><mo separator=\"true\">,</mo><msub><mi>Y</mi><mn>0</mn></msub><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>Y</mi><mi>m</mi><mo>=</mo><mi>y</mi><mi>m</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">P(X_{0} = x_{0}, . . . , Xn = xn, Y_{0} = y_{0}, . . . , Ym = ym)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= P(X_{0} = x_{0}, . . . , Xn = xn)P(Y_{0} = y_{0}, . . . , Ym = ym) (†)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>X</mi><mn>0</mn></msub><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>X</mi><mi>n</mi><mo>=</mo><mi>x</mi><mi>n</mi><mo stretchy=\"false\">)</mo><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>Y</mi><mn>0</mn></msub><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>Y</mi><mi>m</mi><mo>=</mo><mi>y</mi><mi>m</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mtext>†</mtext><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= P(X_{0} = x_{0}, . . . , Xn = xn)P(Y_{0} = y_{0}, . . . , Ym = ym) (†)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "for all "
-            },
-            {
-              "kind": "math",
-              "latex": "x_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", . . . , xn, "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", . . . , "
-            },
-            {
-              "kind": "math",
-              "latex": "ym \\in I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mi>m</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">ym \\in I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". Again, this equivalent form is usually more convenient to check for Markov chains. The forward direction of this equivalence is immediate. To show the reverse, for 0 ≤t1 < · · · < tl and 0 ≤s1 < · · · < sk we take "
-            },
-            {
-              "kind": "math",
-              "latex": "n = tl",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mi>t</mi><mi>l</mi></mrow><annotation encoding=\"application/x-tex\">n = tl</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and "
-            },
-            {
-              "kind": "math",
-              "latex": "m = sk",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>=</mo><mi>s</mi><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">m = sk</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and then sum over I of all xi with i /∈{t1, . . . , tl} and yj with j /∈{s1, . . . , sk} on both sides of equation (†). This removes all the indices we are not bothered about to yield equation (∗). • If X is a finite sequence (X0, . . . , Xn), then we only need:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "P(X_{0} = x_{0}, . . . , Xn = xn, Y_{0} = y_{0}, . . . , Ym = ym)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>X</mi><mn>0</mn></msub><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>X</mi><mi>n</mi><mo>=</mo><mi>x</mi><mi>n</mi><mo separator=\"true\">,</mo><msub><mi>Y</mi><mn>0</mn></msub><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>Y</mi><mi>m</mi><mo>=</mo><mi>y</mi><mi>m</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">P(X_{0} = x_{0}, . . . , Xn = xn, Y_{0} = y_{0}, . . . , Ym = ym)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= P(X_{0} = x_{0}, . . . , Xn = xn)P(Y_{0} = y_{0}, . . . , Ym = ym)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>X</mi><mn>0</mn></msub><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>X</mi><mi>n</mi><mo>=</mo><mi>x</mi><mi>n</mi><mo stretchy=\"false\">)</mo><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>Y</mi><mn>0</mn></msub><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mi mathvariant=\"normal\">.</mi><mo separator=\"true\">,</mo><mi>Y</mi><mi>m</mi><mo>=</mo><mi>y</mi><mi>m</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= P(X_{0} = x_{0}, . . . , Xn = xn)P(Y_{0} = y_{0}, . . . , Ym = ym)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "for all "
-            },
-            {
-              "kind": "math",
-              "latex": "x_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", . . . , xn, "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", . . . , "
-            },
-            {
-              "kind": "math",
-              "latex": "ym \\in I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mi>m</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">ym \\in I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and "
-            },
-            {
-              "kind": "math",
-              "latex": "m \\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">m \\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "."
+              "text": "The sequences of random variables X = (Xn)n≥0 and Y = (Yn)n≥0 are independent if\n  for any 0 ≤t1 < t2 < · · · < tl and 0 ≤s1 < s2 < · · · < sk we have:\n\n               P(Xt1 = x1, . . . , Xtl = xl, Ys1 = y1, . . . , Ysk = yk)\n          = P(Xt1 = x1, . . . , Xtl = xl) · P(Ys1 = y1, . . . , Ysk = yk)             (∗)\n\n  for all x1, . . . , xl, y1, . . . , yk ∈I.\n\n  Remarks:\n   • Equivalently, X = (Xn)n≥0 and Y = (Yn)n≥0 are independent if and only if for\n       any n, m ≥0 we have:\n\n                  P(X0 = x0, . . . , Xn = xn, Y0 = y0, . . . , Ym = ym)\n             = P(X0 = x0, . . . , Xn = xn)P(Y0 = y0, . . . , Ym = ym)            (†)\n\n          for all x0, . . . , xn, y0, . . . , ym ∈I.  Again, this equivalent form is usually more\n        convenient to check for Markov chains.\n\n       The forward direction of this equivalence is immediate. To show the reverse, for\n        0 ≤t1 < · · · < tl and 0 ≤s1 < · · · < sk we take n = tl and m = sk and then\n      sum over I of all xi with i /∈{t1, . . . , tl} and yj with j /∈{s1, . . . , sk} on both sides\n         of equation (†). This removes all the indices we are not bothered about to yield\n        equation (∗).\n   • If X is a finite sequence (X0, . . . , Xn), then we only need:\n\n                  P(X0 = x0, . . . , Xn = xn, Y0 = y0, . . . , Ym = ym)\n             = P(X0 = x0, . . . , Xn = xn)P(Y0 = y0, . . . , Ym = ym)\n\n          for all x0, . . . , xn, y0, . . . , ym ∈I and m ≥0."
             }
           ]
         }
@@ -1662,6 +1414,9 @@
     {
       "id": "theorem-1-3--recall",
       "sourceId": "theorem-1-3",
+      "sourceIds": [
+        "theorem-1-3"
+      ],
       "title": "Simple Markov Property",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1781,6 +1536,9 @@
     {
       "id": "theorem-1-3--proof",
       "sourceId": "theorem-1-3",
+      "sourceIds": [
+        "theorem-1-3"
+      ],
       "title": "Simple Markov Property",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2327,6 +2085,9 @@
     {
       "id": "proposition-1-4--recall",
       "sourceId": "proposition-1-4",
+      "sourceIds": [
+        "proposition-1-4"
+      ],
       "title": "Proposition 1.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2392,6 +2153,9 @@
     {
       "id": "proposition-1-4--proof",
       "sourceId": "proposition-1-4",
+      "sourceIds": [
+        "proposition-1-4"
+      ],
       "title": "Proposition 1.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2512,6 +2276,9 @@
     {
       "id": "lemma-1-5--recall",
       "sourceId": "lemma-1-5",
+      "sourceIds": [
+        "lemma-1-5"
+      ],
       "title": "Lemma 1.5",
       "kind": "Lemma",
       "cardType": "statement",
@@ -2591,6 +2358,9 @@
     {
       "id": "lemma-1-5--proof",
       "sourceId": "lemma-1-5",
+      "sourceIds": [
+        "lemma-1-5"
+      ],
       "title": "Lemma 1.5",
       "kind": "Lemma",
       "cardType": "proof",
@@ -2651,6 +2421,9 @@
     {
       "id": "definition-2-1--recall",
       "sourceId": "definition-2-1",
+      "sourceIds": [
+        "definition-2-1"
+      ],
       "title": "Leads to",
       "kind": "Definition",
       "cardType": "statement",
@@ -2727,6 +2500,9 @@
     {
       "id": "definition-2-2--recall",
       "sourceId": "definition-2-2",
+      "sourceIds": [
+        "definition-2-2"
+      ],
       "title": "Communicates with",
       "kind": "Definition",
       "cardType": "statement",
@@ -2808,6 +2584,9 @@
     {
       "id": "theorem-2-1--recall",
       "sourceId": "theorem-2-1",
+      "sourceIds": [
+        "theorem-2-1"
+      ],
       "title": "Theorem 2.1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2940,6 +2719,9 @@
     {
       "id": "theorem-2-1--proof",
       "sourceId": "theorem-2-1",
+      "sourceIds": [
+        "theorem-2-1"
+      ],
       "title": "Theorem 2.1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3171,6 +2953,9 @@
     {
       "id": "corollary-2-1-1--recall",
       "sourceId": "corollary-2-1-1",
+      "sourceIds": [
+        "corollary-2-1-1"
+      ],
       "title": "Corollary 2.1.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -3232,6 +3017,9 @@
     {
       "id": "corollary-2-1-1--proof",
       "sourceId": "corollary-2-1-1",
+      "sourceIds": [
+        "corollary-2-1-1"
+      ],
       "title": "Corollary 2.1.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -3384,6 +3172,9 @@
     {
       "id": "definition-2-3--recall",
       "sourceId": "definition-2-3",
+      "sourceIds": [
+        "definition-2-3"
+      ],
       "title": "Communicating Classes",
       "kind": "Definition",
       "cardType": "statement",
@@ -3454,6 +3245,9 @@
     {
       "id": "definition-2-4--recall",
       "sourceId": "definition-2-4",
+      "sourceIds": [
+        "definition-2-4"
+      ],
       "title": "Closed Class",
       "kind": "Definition",
       "cardType": "statement",
@@ -3550,6 +3344,9 @@
     {
       "id": "definition-2-5--recall",
       "sourceId": "definition-2-5",
+      "sourceIds": [
+        "definition-2-5"
+      ],
       "title": "Irreducible",
       "kind": "Definition",
       "cardType": "statement",
@@ -3562,7 +3359,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A transition matrix P (or a Markov chain with transition matrix P) is called irreducible if there is only one communicating class, which must be all of I."
+              "text": "A transition matrix P (or a Markov chain with transition matrix P) is called irreducible\n   if there is only one communicating class, which must be all of I."
             }
           ]
         }
@@ -3610,6 +3407,9 @@
     {
       "id": "definition-2-6--recall",
       "sourceId": "definition-2-6",
+      "sourceIds": [
+        "definition-2-6"
+      ],
       "title": "Absorbing",
       "kind": "Definition",
       "cardType": "statement",
@@ -3674,6 +3474,9 @@
     {
       "id": "definition-2-7--recall",
       "sourceId": "definition-2-7",
+      "sourceIds": [
+        "definition-2-7"
+      ],
       "title": "Hitting Time and Probability",
       "kind": "Definition",
       "cardType": "statement",
@@ -3686,132 +3489,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let "
-            },
-            {
-              "kind": "math",
-              "latex": "A \\subset eq I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>⊂</mo><mi>e</mi><mi>q</mi><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">A \\subset eq I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " be a subset of states. We define the following: • The first hitting time TA of A is a discrete random variable defined as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "TA = inf{n \\ge 0 : Xn \\in A}",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>T</mi><mi>A</mi><mo>=</mo><mi>i</mi><mi>n</mi><mi>f</mi><mrow><mi>n</mi><mo>≥</mo><mn>0</mn><mo>:</mo><mi>X</mi><mi>n</mi><mo>∈</mo><mi>A</mi></mrow></mrow><annotation encoding=\"application/x-tex\">TA = inf{n \\ge 0 : Xn \\in A}</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "where we take the convention inf ∅= ∞, i.e. "
-            },
-            {
-              "kind": "math",
-              "latex": "TA = \\in fty if",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mi>A</mi><mo>=</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mi>i</mi><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">TA = \\in fty if</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " the chain never enters A • The hitting probability of A is defined to be the function hA : I →[0, 1] given by:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "hAi = Pi(TA < \\in fty)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>h</mi><mi>A</mi><mi>i</mi><mo>=</mo><mi>P</mi><mi>i</mi><mo stretchy=\"false\">(</mo><mi>T</mi><mi>A</mi><mo>&lt;</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">hAi = Pi(TA &lt; \\in fty)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "That is, hAi is the probability that chain enters A at some future step given we start at "
-            },
-            {
-              "kind": "math",
-              "latex": "i \\in I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">i \\in I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". • The mean hitting time of A is defined to be the function kA : I →[0, ∞] given by: {︄∑︁"
-            },
-            {
-              "kind": "math",
-              "latex": "n\\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n\\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " n · P("
-            },
-            {
-              "kind": "math",
-              "latex": "TA = n",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mi>A</mi><mo>=</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">TA = n</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ") if Pi("
-            },
-            {
-              "kind": "math",
-              "latex": "TA = \\in fty",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mi>A</mi><mo>=</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">TA = \\in fty</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ") = 0 "
-            },
-            {
-              "kind": "math",
-              "latex": "kAi = Ei",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mi>A</mi><mi>i</mi><mo>=</mo><mi>E</mi><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">kAi = Ei</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "[TA] ="
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\in fty if Pi(TA = \\in fty) > 0",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mi>i</mi><mi>f</mi><mi>P</mi><mi>i</mi><mo stretchy=\"false\">(</mo><mi>T</mi><mi>A</mi><mo>=</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mo stretchy=\"false\">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\in fty if Pi(TA = \\in fty) &gt; 0</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "That is, kAi is the expected number of steps required for the chain to enter A for the first time given that we start at "
-            },
-            {
-              "kind": "math",
-              "latex": "i \\in I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">i \\in I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "."
+              "text": "Let A ⊆I be a subset of states. We define the following:\n   • The first hitting time TA of A is a discrete random variable defined as:\n\n                          TA = inf{n ≥0 : Xn ∈A}\n\n       where we take the convention inf ∅= ∞, i.e. TA = ∞if the chain never enters A\n   • The hitting probability of A is defined to be the function hA : I →[0, 1] given by:\n\n                             hAi = Pi(TA < ∞)\n\n      That is, hAi  is the probability that chain enters A at some future step given we\n        start at i ∈I.\n\n   • The mean hitting time of A is defined to be the function kA : I →[0, ∞] given\n        by:\n                                {︄∑︁n≥0 n · P(TA = n)     if Pi(TA = ∞) = 0              kAi = Ei[TA] =\n                ∞                               if Pi(TA = ∞) > 0\n\n      That is, kAi  is the expected number of steps required for the chain to enter A for\n       the first time given that we start at i ∈I."
             }
           ]
         }
@@ -3859,6 +3537,9 @@
     {
       "id": "theorem-2-2--recall",
       "sourceId": "theorem-2-2",
+      "sourceIds": [
+        "theorem-2-2"
+      ],
       "title": "Calculating hitting probabilitities",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3965,6 +3646,9 @@
     {
       "id": "theorem-2-2--proof",
       "sourceId": "theorem-2-2",
+      "sourceIds": [
+        "theorem-2-2"
+      ],
       "title": "Calculating hitting probabilitities",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4653,6 +4337,9 @@
     {
       "id": "theorem-2-3--recall",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Calculating mean hitting times",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4789,6 +4476,9 @@
     {
       "id": "theorem-2-3--proof",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Calculating mean hitting times",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5257,6 +4947,9 @@
     {
       "id": "definition-2-8--recall",
       "sourceId": "definition-2-8",
+      "sourceIds": [
+        "definition-2-8"
+      ],
       "title": "Stopping time",
       "kind": "Definition",
       "cardType": "statement",
@@ -5347,6 +5040,9 @@
     {
       "id": "theorem-2-4--recall",
       "sourceId": "theorem-2-4",
+      "sourceIds": [
+        "theorem-2-4"
+      ],
       "title": "Strong Markov Property",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5453,6 +5149,9 @@
     {
       "id": "theorem-2-4--proof",
       "sourceId": "theorem-2-4",
+      "sourceIds": [
+        "theorem-2-4"
+      ],
       "title": "Strong Markov Property",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6063,6 +5762,9 @@
     {
       "id": "definition-2-9--recall",
       "sourceId": "definition-2-9",
+      "sourceIds": [
+        "definition-2-9"
+      ],
       "title": "Reurrence and Transcience",
       "kind": "Definition",
       "cardType": "statement",
@@ -6075,149 +5777,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let X be a Markov chain on a set of states I with transition matrix P. Define the following: i. We say that a state "
-            },
-            {
-              "kind": "math",
-              "latex": "i \\in I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">i \\in I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is recurrent if: Pi("
-            },
-            {
-              "kind": "math",
-              "latex": "Xn = i",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>X</mi><mi>n</mi><mo>=</mo><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">Xn = i</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " for infinitely many n) = 1 ii. We say that the transition matrix P is recurrent if all states are recurrent. iii. We say that a state "
-            },
-            {
-              "kind": "math",
-              "latex": "i \\in I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">i \\in I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is transient if: Pi("
-            },
-            {
-              "kind": "math",
-              "latex": "Xn = i",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>X</mi><mi>n</mi><mo>=</mo><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">Xn = i</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " for infinity many n) = 0 iv. We say that the transition matrix P is transient if all states are transient. v. For a state "
-            },
-            {
-              "kind": "math",
-              "latex": "i \\in I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">i \\in I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", we define the return times to i as: T i(0) = 0 and Ti(k+1) = inf{"
-            },
-            {
-              "kind": "math",
-              "latex": "n > Ti",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mi>T</mi><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">n &gt; Ti</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(k) : "
-            },
-            {
-              "kind": "math",
-              "latex": "Xn = i",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>X</mi><mi>n</mi><mo>=</mo><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">Xn = i</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "} for "
-            },
-            {
-              "kind": "math",
-              "latex": "k \\ge 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">k \\ge 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " That is, Ti(k) is the total number of steps for the chain to return to the state i for the k-th time. As we have before denote the first return time as just "
-            },
-            {
-              "kind": "math",
-              "latex": "Ti = Ti",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>T</mi><mi>i</mi><mo>=</mo><mi>T</mi><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">Ti = Ti</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(1) . vi. We define the return probabilities as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "fi = Pi(Ti < \\in fty) for i \\in I",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>f</mi><mi>i</mi><mo>=</mo><mi>P</mi><mi>i</mi><mo stretchy=\"false\">(</mo><mi>T</mi><mi>i</mi><mo>&lt;</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mo stretchy=\"false\">)</mo><mi>f</mi><mi>o</mi><mi>r</mi><mi>i</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">fi = Pi(Ti &lt; \\in fty) for i \\in I</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "That is, "
-            },
-            {
-              "kind": "math",
-              "latex": "fi",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>f</mi><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">fi</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is the probability that starting from i, we return to i at some later point. vii. We define the total visits a state "
-            },
-            {
-              "kind": "math",
-              "latex": "i \\in I",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow><annotation encoding=\"application/x-tex\">i \\in I</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " as: ∞"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "Vi = \\sum  1(Xk = i)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>V</mi><mi>i</mi><mo>=</mo><mo>∑</mo><mn>1</mn><mo stretchy=\"false\">(</mo><mi>X</mi><mi>k</mi><mo>=</mo><mi>i</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">Vi = \\sum  1(Xk = i)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "k=0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">k=0</annotation></semantics></math></span>"
+              "text": "Let X be a Markov chain on a set of states I with transition matrix P. Define the\n  following:\n\n       i. We say that a state i ∈I is recurrent if:\n\n                         Pi(Xn = i for infinitely many n) = 1\n\n      ii. We say that the transition matrix P is recurrent if all states are recurrent.\n\n     iii. We say that a state i ∈I is transient if:\n\n                         Pi(Xn = i for infinity many n) = 0\n\n    iv. We say that the transition matrix P is transient if all states are transient.\n\n    v. For a state i ∈I, we define the return times to i as:\n\n               T i(0) = 0 and Ti(k+1) = inf{n > Ti(k) : Xn = i} for k ≥0\n\n      That is, Ti(k) is the total number of steps for the chain to return to the state i for\n       the k-th time. As we have before denote the first return time as just Ti = Ti(1) .\n    vi. We define the return probabilities as:\n\n                                        fi = Pi(Ti < ∞) for i ∈I\n\n      That is, fi is the probability that starting from i, we return to i at some later\n        point.\n\n   vii. We define the total visits a state i ∈I as:\n\n                        ∞\n                                       Vi = ∑︂ 1(Xk = i)\n\n                                        k=0"
             }
           ]
         }
@@ -6246,6 +5806,9 @@
     {
       "id": "lemma-2-5--recall",
       "sourceId": "lemma-2-5",
+      "sourceIds": [
+        "lemma-2-5"
+      ],
       "title": "Lemma 2.5",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6337,6 +5900,9 @@
     {
       "id": "lemma-2-5--proof",
       "sourceId": "lemma-2-5",
+      "sourceIds": [
+        "lemma-2-5"
+      ],
       "title": "Lemma 2.5",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6557,6 +6123,9 @@
     {
       "id": "theorem-2-6--recall",
       "sourceId": "theorem-2-6",
+      "sourceIds": [
+        "theorem-2-6"
+      ],
       "title": "Dichotomy of recurrence and transience",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6688,6 +6257,9 @@
     {
       "id": "theorem-2-6--proof",
       "sourceId": "theorem-2-6",
+      "sourceIds": [
+        "theorem-2-6"
+      ],
       "title": "Dichotomy of recurrence and transience",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6948,6 +6520,9 @@
     {
       "id": "theorem-2-7--recall",
       "sourceId": "theorem-2-7",
+      "sourceIds": [
+        "theorem-2-7"
+      ],
       "title": "Theorem 2.7",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7019,6 +6594,9 @@
     {
       "id": "theorem-2-7--proof",
       "sourceId": "theorem-2-7",
+      "sourceIds": [
+        "theorem-2-7"
+      ],
       "title": "Theorem 2.7",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7190,6 +6768,9 @@
     {
       "id": "corollary-2-7-1--recall",
       "sourceId": "corollary-2-7-1",
+      "sourceIds": [
+        "corollary-2-7-1"
+      ],
       "title": "Corollary 2.7.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -7261,6 +6842,9 @@
     {
       "id": "corollary-2-7-1--proof",
       "sourceId": "corollary-2-7-1",
+      "sourceIds": [
+        "corollary-2-7-1"
+      ],
       "title": "Corollary 2.7.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -7323,6 +6907,9 @@
     {
       "id": "theorem-2-8--recall",
       "sourceId": "theorem-2-8",
+      "sourceIds": [
+        "theorem-2-8"
+      ],
       "title": "Theorem 2.8",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7394,6 +6981,9 @@
     {
       "id": "theorem-2-8--proof",
       "sourceId": "theorem-2-8",
+      "sourceIds": [
+        "theorem-2-8"
+      ],
       "title": "Theorem 2.8",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7521,6 +7111,9 @@
     {
       "id": "theorem-2-9--recall",
       "sourceId": "theorem-2-9",
+      "sourceIds": [
+        "theorem-2-9"
+      ],
       "title": "Theorem 2.9",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7592,6 +7185,9 @@
     {
       "id": "theorem-2-9--proof",
       "sourceId": "theorem-2-9",
+      "sourceIds": [
+        "theorem-2-9"
+      ],
       "title": "Theorem 2.9",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7806,6 +7402,9 @@
     {
       "id": "theorem-2-10--recall",
       "sourceId": "theorem-2-10",
+      "sourceIds": [
+        "theorem-2-10"
+      ],
       "title": "Theorem 2.10",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7908,6 +7507,9 @@
     {
       "id": "theorem-2-10--proof",
       "sourceId": "theorem-2-10",
+      "sourceIds": [
+        "theorem-2-10"
+      ],
       "title": "Theorem 2.10",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8180,6 +7782,9 @@
     {
       "id": "definition-2-10--recall",
       "sourceId": "definition-2-10",
+      "sourceIds": [
+        "definition-2-10"
+      ],
       "title": "Simple Symmetric Random Walk",
       "kind": "Definition",
       "cardType": "statement",
@@ -8255,6 +7860,9 @@
     {
       "id": "theorem-2-11--recall",
       "sourceId": "theorem-2-11",
+      "sourceIds": [
+        "theorem-2-11"
+      ],
       "title": "Reccurence of SSRWs",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8323,6 +7931,9 @@
     {
       "id": "theorem-2-11--proof",
       "sourceId": "theorem-2-11",
+      "sourceIds": [
+        "theorem-2-11"
+      ],
       "title": "Reccurence of SSRWs",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8458,6 +8069,9 @@
     {
       "id": "definition-2-11--recall",
       "sourceId": "definition-2-11",
+      "sourceIds": [
+        "definition-2-11"
+      ],
       "title": "Measure",
       "kind": "Definition",
       "cardType": "statement",
@@ -8528,6 +8142,9 @@
     {
       "id": "definition-2-12--recall",
       "sourceId": "definition-2-12",
+      "sourceIds": [
+        "definition-2-12"
+      ],
       "title": "Invariant Measure",
       "kind": "Definition",
       "cardType": "statement",
@@ -8609,6 +8226,9 @@
     {
       "id": "theorem-2-12--recall",
       "sourceId": "theorem-2-12",
+      "sourceIds": [
+        "theorem-2-12"
+      ],
       "title": "Theorem 2.12",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8670,6 +8290,9 @@
     {
       "id": "theorem-2-12--proof",
       "sourceId": "theorem-2-12",
+      "sourceIds": [
+        "theorem-2-12"
+      ],
       "title": "Theorem 2.12",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8763,6 +8386,9 @@
     {
       "id": "theorem-2-13--recall",
       "sourceId": "theorem-2-13",
+      "sourceIds": [
+        "theorem-2-13"
+      ],
       "title": "Theorem 2.13",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8854,6 +8480,9 @@
     {
       "id": "theorem-2-13--proof",
       "sourceId": "theorem-2-13",
+      "sourceIds": [
+        "theorem-2-13"
+      ],
       "title": "Theorem 2.13",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9049,6 +8678,9 @@
     {
       "id": "definition-2-13--recall",
       "sourceId": "definition-2-13",
+      "sourceIds": [
+        "definition-2-13"
+      ],
       "title": "Expected visits during an excursion",
       "kind": "Definition",
       "cardType": "statement",
@@ -9170,6 +8802,9 @@
     {
       "id": "theorem-2-14--recall",
       "sourceId": "theorem-2-14",
+      "sourceIds": [
+        "theorem-2-14"
+      ],
       "title": "Theorem 2.14",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9256,6 +8891,9 @@
     {
       "id": "theorem-2-14--proof",
       "sourceId": "theorem-2-14",
+      "sourceIds": [
+        "theorem-2-14"
+      ],
       "title": "Theorem 2.14",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9344,6 +8982,9 @@
     {
       "id": "theorem-2-15--recall",
       "sourceId": "theorem-2-15",
+      "sourceIds": [
+        "theorem-2-15"
+      ],
       "title": "Theorem 2.15",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9356,7 +8997,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Suppose P is an irreducible transition matrix and λ is an invariant measure of P such that λk = 1, then: i. λ ≥νk ii. If P is also recurrent, then λ = νk. Intuition: So νk is the minimal measure on I such that νk(k) = 1, and if P is recurrent, then it is the only measure with λk = 1."
+              "text": "Suppose P is an irreducible transition matrix and λ is an invariant measure of P such\n  that λk = 1, then:\n\n       i. λ ≥νk\n      ii. If P is also recurrent, then λ = νk.\n\n   Intuition: So νk is the minimal measure on I such that νk(k) = 1, and if P is recurrent,\n   then it is the only measure with λk = 1.\n\n\n\n\n\n                                       34"
             }
           ]
         }
@@ -9405,6 +9046,9 @@
     {
       "id": "theorem-2-15--proof",
       "sourceId": "theorem-2-15",
+      "sourceIds": [
+        "theorem-2-15"
+      ],
       "title": "Theorem 2.15",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9742,6 +9386,9 @@
     {
       "id": "definition-2-14--recall",
       "sourceId": "definition-2-14",
+      "sourceIds": [
+        "definition-2-14"
+      ],
       "title": "Positive and null reccurent states",
       "kind": "Definition",
       "cardType": "statement",
@@ -9812,6 +9459,9 @@
     {
       "id": "theorem-2-16--recall",
       "sourceId": "theorem-2-16",
+      "sourceIds": [
+        "theorem-2-16"
+      ],
       "title": "Theorem 2.16",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9888,6 +9538,9 @@
     {
       "id": "theorem-2-16--proof",
       "sourceId": "theorem-2-16",
+      "sourceIds": [
+        "theorem-2-16"
+      ],
       "title": "Theorem 2.16",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10253,6 +9906,9 @@
     {
       "id": "corollary-2-16-1--recall",
       "sourceId": "corollary-2-16-1",
+      "sourceIds": [
+        "corollary-2-16-1"
+      ],
       "title": "Corollary 2.16.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -10339,6 +9995,9 @@
     {
       "id": "corollary-2-16-1--proof",
       "sourceId": "corollary-2-16-1",
+      "sourceIds": [
+        "corollary-2-16-1"
+      ],
       "title": "Corollary 2.16.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -10441,6 +10100,9 @@
     {
       "id": "definition-2-15--recall",
       "sourceId": "definition-2-15",
+      "sourceIds": [
+        "definition-2-15"
+      ],
       "title": "Reversible chain",
       "kind": "Definition",
       "cardType": "statement",
@@ -10516,6 +10178,9 @@
     {
       "id": "theorem-2-17--recall",
       "sourceId": "theorem-2-17",
+      "sourceIds": [
+        "theorem-2-17"
+      ],
       "title": "Theorem 2.17",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10607,6 +10272,9 @@
     {
       "id": "theorem-2-17--proof",
       "sourceId": "theorem-2-17",
+      "sourceIds": [
+        "theorem-2-17"
+      ],
       "title": "Theorem 2.17",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10891,6 +10559,9 @@
     {
       "id": "lemma-2-18--recall",
       "sourceId": "lemma-2-18",
+      "sourceIds": [
+        "lemma-2-18"
+      ],
       "title": "Detailed balance conditions",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10982,6 +10653,9 @@
     {
       "id": "lemma-2-18--proof",
       "sourceId": "lemma-2-18",
+      "sourceIds": [
+        "lemma-2-18"
+      ],
       "title": "Detailed balance conditions",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11085,6 +10759,9 @@
     {
       "id": "definition-2-16--recall",
       "sourceId": "definition-2-16",
+      "sourceIds": [
+        "definition-2-16"
+      ],
       "title": "Period",
       "kind": "Definition",
       "cardType": "statement",
@@ -11180,6 +10857,9 @@
     {
       "id": "lemma-2-19--recall",
       "sourceId": "lemma-2-19",
+      "sourceIds": [
+        "lemma-2-19"
+      ],
       "title": "Lemma 2.19",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11251,6 +10931,9 @@
     {
       "id": "lemma-2-19--proof",
       "sourceId": "lemma-2-19",
+      "sourceIds": [
+        "lemma-2-19"
+      ],
       "title": "Lemma 2.19",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11383,6 +11066,9 @@
     {
       "id": "lemma-2-20--recall",
       "sourceId": "lemma-2-20",
+      "sourceIds": [
+        "lemma-2-20"
+      ],
       "title": "Lemma 2.20",
       "kind": "Lemma",
       "cardType": "statement",
@@ -11454,6 +11140,9 @@
     {
       "id": "lemma-2-20--proof",
       "sourceId": "lemma-2-20",
+      "sourceIds": [
+        "lemma-2-20"
+      ],
       "title": "Lemma 2.20",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11556,6 +11245,9 @@
     {
       "id": "theorem-2-21--recall",
       "sourceId": "theorem-2-21",
+      "sourceIds": [
+        "theorem-2-21"
+      ],
       "title": "Theorem 2.21",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11683,6 +11375,9 @@
     {
       "id": "theorem-2-21--proof",
       "sourceId": "theorem-2-21",
+      "sourceIds": [
+        "theorem-2-21"
+      ],
       "title": "Theorem 2.21",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12390,6 +12085,9 @@
     {
       "id": "theorem-2-22--recall",
       "sourceId": "theorem-2-22",
+      "sourceIds": [
+        "theorem-2-22"
+      ],
       "title": "Theorem 2.22",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12467,6 +12165,9 @@
     {
       "id": "theorem-2-22--proof",
       "sourceId": "theorem-2-22",
+      "sourceIds": [
+        "theorem-2-22"
+      ],
       "title": "Theorem 2.22",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13034,6 +12735,9 @@
     {
       "id": "theorem-2-23--recall",
       "sourceId": "theorem-2-23",
+      "sourceIds": [
+        "theorem-2-23"
+      ],
       "title": "Theorem 2.23",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13131,6 +12835,9 @@
     {
       "id": "theorem-2-23--proof",
       "sourceId": "theorem-2-23",
+      "sourceIds": [
+        "theorem-2-23"
+      ],
       "title": "Theorem 2.23",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13353,6 +13060,9 @@
     {
       "id": "example-1-1--recall",
       "sourceId": "example-1-1",
+      "sourceIds": [
+        "example-1-1"
+      ],
       "title": "Binary Markov Chain",
       "kind": "Example",
       "cardType": "statement",
@@ -13426,6 +13136,9 @@
     {
       "id": "example-1-2--recall",
       "sourceId": "example-1-2",
+      "sourceIds": [
+        "example-1-2"
+      ],
       "title": "Example 1.2",
       "kind": "Example",
       "cardType": "statement",
@@ -13494,6 +13207,9 @@
     {
       "id": "example-1-3--recall",
       "sourceId": "example-1-3",
+      "sourceIds": [
+        "example-1-3"
+      ],
       "title": "Example 1.3",
       "kind": "Example",
       "cardType": "statement",
@@ -13585,6 +13301,9 @@
     {
       "id": "example-1-4--recall",
       "sourceId": "example-1-4",
+      "sourceIds": [
+        "example-1-4"
+      ],
       "title": "Example 1.4",
       "kind": "Example",
       "cardType": "statement",
@@ -13708,6 +13427,9 @@
     {
       "id": "example-2-1--recall",
       "sourceId": "example-2-1",
+      "sourceIds": [
+        "example-2-1"
+      ],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -13768,6 +13490,9 @@
     {
       "id": "example-2-2--recall",
       "sourceId": "example-2-2",
+      "sourceIds": [
+        "example-2-2"
+      ],
       "title": "Example 2.2",
       "kind": "Example",
       "cardType": "statement",
@@ -13828,6 +13553,9 @@
     {
       "id": "example-2-3--recall",
       "sourceId": "example-2-3",
+      "sourceIds": [
+        "example-2-3"
+      ],
       "title": "Example 2.3",
       "kind": "Example",
       "cardType": "statement",
@@ -13888,6 +13616,9 @@
     {
       "id": "example-2-4--recall",
       "sourceId": "example-2-4",
+      "sourceIds": [
+        "example-2-4"
+      ],
       "title": "Example 2.4",
       "kind": "Example",
       "cardType": "statement",
@@ -14018,6 +13749,9 @@
     {
       "id": "example-2-5--recall",
       "sourceId": "example-2-5",
+      "sourceIds": [
+        "example-2-5"
+      ],
       "title": "Random Walk",
       "kind": "Example",
       "cardType": "statement",
@@ -14532,6 +14266,9 @@
     {
       "id": "example-2-6--recall",
       "sourceId": "example-2-6",
+      "sourceIds": [
+        "example-2-6"
+      ],
       "title": "Birth and Death Chain",
       "kind": "Example",
       "cardType": "statement",
@@ -14777,6 +14514,9 @@
     {
       "id": "example-2-7--recall",
       "sourceId": "example-2-7",
+      "sourceIds": [
+        "example-2-7"
+      ],
       "title": "Calculating hitting times intuitively",
       "kind": "Example",
       "cardType": "statement",
@@ -14857,6 +14597,9 @@
     {
       "id": "example-2-8--recall",
       "sourceId": "example-2-8",
+      "sourceIds": [
+        "example-2-8"
+      ],
       "title": "Examples and non-examples of stopping times",
       "kind": "Example",
       "cardType": "statement",
@@ -15023,6 +14766,9 @@
     {
       "id": "example-2-9--recall",
       "sourceId": "example-2-9",
+      "sourceIds": [
+        "example-2-9"
+      ],
       "title": "Simple symmetric random walk",
       "kind": "Example",
       "cardType": "statement",
@@ -15159,6 +14905,9 @@
     {
       "id": "example-2-10--recall",
       "sourceId": "example-2-10",
+      "sourceIds": [
+        "example-2-10"
+      ],
       "title": "Asymmetric random walk on Z",
       "kind": "Example",
       "cardType": "statement",
@@ -15310,6 +15059,9 @@
     {
       "id": "example-2-11--recall",
       "sourceId": "example-2-11",
+      "sourceIds": [
+        "example-2-11"
+      ],
       "title": "Example 2.11",
       "kind": "Example",
       "cardType": "statement",
@@ -15506,6 +15258,9 @@
     {
       "id": "example-2-12--recall",
       "sourceId": "example-2-12",
+      "sourceIds": [
+        "example-2-12"
+      ],
       "title": "Example 2.12",
       "kind": "Example",
       "cardType": "statement",
@@ -15706,6 +15461,9 @@
     {
       "id": "example-2-12--counterexample",
       "sourceId": "example-2-12",
+      "sourceIds": [
+        "example-2-12"
+      ],
       "title": "Example 2.12",
       "kind": "Example",
       "cardType": "counterexample",
@@ -15906,6 +15664,9 @@
     {
       "id": "example-2-13--recall",
       "sourceId": "example-2-13",
+      "sourceIds": [
+        "example-2-13"
+      ],
       "title": "Example 2.13",
       "kind": "Example",
       "cardType": "statement",
@@ -16215,6 +15976,9 @@
     {
       "id": "method-1--recall",
       "sourceId": "method-1",
+      "sourceIds": [
+        "method-1"
+      ],
       "title": "Core ideas and techniques in Introduction",
       "kind": "Method",
       "cardType": "statement",
@@ -16347,6 +16111,9 @@
     {
       "id": "method-2--recall",
       "sourceId": "method-2",
+      "sourceIds": [
+        "method-2"
+      ],
       "title": "Core ideas and techniques in Communicating Classes",
       "kind": "Method",
       "cardType": "statement",
@@ -16503,6 +16270,9 @@
     {
       "id": "method-3--recall",
       "sourceId": "method-3",
+      "sourceIds": [
+        "method-3"
+      ],
       "title": "Core ideas and techniques in Hitting Probabilities and Times",
       "kind": "Method",
       "cardType": "statement",
@@ -16613,6 +16383,9 @@
     {
       "id": "method-4--recall",
       "sourceId": "method-4",
+      "sourceIds": [
+        "method-4"
+      ],
       "title": "Core ideas and techniques in Strong Markov Property and Stopping Times",
       "kind": "Method",
       "cardType": "statement",
@@ -16793,6 +16566,9 @@
     {
       "id": "method-5--recall",
       "sourceId": "method-5",
+      "sourceIds": [
+        "method-5"
+      ],
       "title": "Core ideas and techniques in Recurrence, Transience and Random Walks",
       "kind": "Method",
       "cardType": "statement",
@@ -16903,6 +16679,9 @@
     {
       "id": "method-6--recall",
       "sourceId": "method-6",
+      "sourceIds": [
+        "method-6"
+      ],
       "title": "Core ideas and techniques in Invariant Distributions and Reversibility",
       "kind": "Method",
       "cardType": "statement",
@@ -16993,6 +16772,9 @@
     {
       "id": "method-7--recall",
       "sourceId": "method-7",
+      "sourceIds": [
+        "method-7"
+      ],
       "title": "Core ideas and techniques in Convergence to Equilibrium and Ergodic Theorem",
       "kind": "Method",
       "cardType": "statement",
@@ -17063,6 +16845,9 @@
     {
       "id": "curated-method-1--recall",
       "sourceId": "curated-method-1",
+      "sourceIds": [
+        "curated-method-1"
+      ],
       "title": "Build a transition matrix and compute n-step laws",
       "kind": "Method",
       "cardType": "statement",
@@ -17121,6 +16906,9 @@
     {
       "id": "curated-method-2--recall",
       "sourceId": "curated-method-2",
+      "sourceIds": [
+        "curated-method-2"
+      ],
       "title": "Find communicating classes",
       "kind": "Method",
       "cardType": "statement",
@@ -17191,6 +16979,9 @@
     {
       "id": "curated-method-3--recall",
       "sourceId": "curated-method-3",
+      "sourceIds": [
+        "curated-method-3"
+      ],
       "title": "Calculate hitting probabilities and expected hitting times",
       "kind": "Method",
       "cardType": "statement",
@@ -17251,6 +17042,9 @@
     {
       "id": "curated-method-4--recall",
       "sourceId": "curated-method-4",
+      "sourceIds": [
+        "curated-method-4"
+      ],
       "title": "Apply the strong Markov property at a stopping time",
       "kind": "Method",
       "cardType": "statement",
@@ -17311,6 +17105,9 @@
     {
       "id": "curated-method-5--recall",
       "sourceId": "curated-method-5",
+      "sourceIds": [
+        "curated-method-5"
+      ],
       "title": "Classify recurrence and transience",
       "kind": "Method",
       "cardType": "statement",
@@ -17371,6 +17168,9 @@
     {
       "id": "curated-method-6--recall",
       "sourceId": "curated-method-6",
+      "sourceIds": [
+        "curated-method-6"
+      ],
       "title": "Solve for an invariant distribution",
       "kind": "Method",
       "cardType": "statement",
@@ -17431,6 +17231,9 @@
     {
       "id": "curated-method-7--recall",
       "sourceId": "curated-method-7",
+      "sourceIds": [
+        "curated-method-7"
+      ],
       "title": "Check time reversibility",
       "kind": "Method",
       "cardType": "statement",
@@ -17491,6 +17294,9 @@
     {
       "id": "curated-method-8--recall",
       "sourceId": "curated-method-8",
+      "sourceIds": [
+        "curated-method-8"
+      ],
       "title": "Use convergence and the ergodic theorem",
       "kind": "Method",
       "cardType": "statement",

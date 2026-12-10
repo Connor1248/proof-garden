@@ -6,6 +6,9 @@
     {
       "id": "definition-1-1--recall",
       "sourceId": "definition-1-1",
+      "sourceIds": [
+        "definition-1-1"
+      ],
       "title": "Convergence at a point",
       "kind": "Definition",
       "cardType": "statement",
@@ -114,6 +117,9 @@
     {
       "id": "definition-1-2--recall",
       "sourceId": "definition-1-2",
+      "sourceIds": [
+        "definition-1-2"
+      ],
       "title": "Pointwise Convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -227,6 +233,9 @@
     {
       "id": "definition-1-3--recall",
       "sourceId": "definition-1-3",
+      "sourceIds": [
+        "definition-1-3"
+      ],
       "title": "Uniform Convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -239,188 +248,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let "
-            },
-            {
-              "kind": "math",
-              "latex": "f_{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">f_{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " be a series of functions on E and let f : "
-            },
-            {
-              "kind": "math",
-              "latex": "E \\to \\mathbb{R}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>→</mo><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">E \\to \\mathbb{R}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". We say that "
-            },
-            {
-              "kind": "math",
-              "latex": "f_{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">f_{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " converges uniformly to f if for all ε > 0, there exists N(ε) ∈N such that for all "
-            },
-            {
-              "kind": "math",
-              "latex": "n \\ge N",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>≥</mo><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">n \\ge N</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in E",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">x \\in E</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ","
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "we have |f_{n}(x) -f(x)| < \\varepsilon .",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>w</mi><mi>e</mi><mi>h</mi><mi>a</mi><mi>v</mi><mi>e</mi><mi mathvariant=\"normal\">∣</mi><msub><mi>f</mi><mi>n</mi></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">we have |f_{n}(x) -f(x)| &lt; \\varepsilon .</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "Symbolically, this is:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\forall \\varepsilon  > 0 \\exists N = N(\\varepsilon ) \\in \\mathbb{N} \\text{ s.t. } |f_{n}(x) -f(x)| < \\varepsilon  \\forall n \\ge N, x \\in E",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mi mathvariant=\"normal\">∃</mi><mi>N</mi><mo>=</mo><mi>N</mi><mo stretchy=\"false\">(</mo><mi>ε</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi mathvariant=\"double-struck\">N</mi><mtext> s.t. </mtext><mi mathvariant=\"normal\">∣</mi><msub><mi>f</mi><mi>n</mi></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>≥</mo><mi>N</mi><mo separator=\"true\">,</mo><mi>x</mi><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">\\forall \\varepsilon  &gt; 0 \\exists N = N(\\varepsilon ) \\in \\mathbb{N} \\text{ s.t. } |f_{n}(x) -f(x)| &lt; \\varepsilon  \\forall n \\ge N, x \\in E</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "Remarks: • Note that N may depend on ε but does not need to. • We can equivalently restate the above as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\forall \\varepsilon  > 0 \\exists N = N(\\varepsilon ) \\in \\mathbb{N} \\text{ s.t. } sup |f_{n}(x) -f(x)| < \\varepsilon  \\forall n \\ge N",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">∀</mi><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mi mathvariant=\"normal\">∃</mi><mi>N</mi><mo>=</mo><mi>N</mi><mo stretchy=\"false\">(</mo><mi>ε</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><mi mathvariant=\"double-struck\">N</mi><mtext> s.t. </mtext><mi>s</mi><mi>u</mi><mi>p</mi><mi mathvariant=\"normal\">∣</mi><msub><mi>f</mi><mi>n</mi></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mo>&lt;</mo><mi>ε</mi><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>≥</mo><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">\\forall \\varepsilon  &gt; 0 \\exists N = N(\\varepsilon ) \\in \\mathbb{N} \\text{ s.t. } sup |f_{n}(x) -f(x)| &lt; \\varepsilon  \\forall n \\ge N</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "x\\in E",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">x\\in E</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " or again equivalently: sup "
-            },
-            {
-              "kind": "math",
-              "latex": "|f_{n}(x) -f(x)|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>f</mi><mi>n</mi></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|f_{n}(x) -f(x)|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " →0 as "
-            },
-            {
-              "kind": "math",
-              "latex": "n \\to \\in fty",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>→</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">n \\to \\in fty</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " "
-            },
-            {
-              "kind": "math",
-              "latex": "x\\in E",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">x\\in E</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " The above two forms tend to be more convenient to apply as there are fewer quantifiers to keep track of and we can use limit values we already know. To see how this differs to pointwise convergence, we unpack the pointwise convergence definition in definition 1.2: ∀ε > 0 and "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in E",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">x \\in E</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", ∃N(ε, x) ∈N s.t. "
-            },
-            {
-              "kind": "math",
-              "latex": "|f_{n}(x) -f(x)|",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><msub><mi>f</mi><mi>n</mi></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi></mrow><annotation encoding=\"application/x-tex\">|f_{n}(x) -f(x)|</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " < ε ∀"
-            },
-            {
-              "kind": "math",
-              "latex": "n \\ge N",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>≥</mo><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">n \\ge N</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " So for some fixed ε, the key difference is that for uniform convergence our choice of N(ε) has to work for all choices of "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in E",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">x \\in E</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " whereas for pointwise convergence, we pick N(ε, x) after also fixing some "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in E",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>E</mi></mrow><annotation encoding=\"application/x-tex\">x \\in E</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "."
+              "text": "4\n\n\nChapter 1.  Uniform Convergence                              1B Analysis II\n\n\n\n  Let fn be a series of functions on E and let f  : E →R. We say that fn converges\n  uniformly to f if for all ε > 0, there exists N(ε) ∈N such that for all n ≥N and x ∈E,\n  we have |fn(x) −f(x)| < ε.\n  Symbolically, this is:\n\n            ∀ε > 0 ∃N = N(ε) ∈N s.t. |fn(x) −f(x)| < ε ∀n ≥N, x ∈E\n\n\n  Remarks:\n\n   • Note that N may depend on ε but does not need to.\n\n   • We can equivalently restate the above as:\n\n                 ∀ε > 0 ∃N = N(ε) ∈N s.t. sup |fn(x) −f(x)| < ε ∀n ≥N\n                                        x∈E\n\n         or again equivalently:\n\n                             sup |fn(x) −f(x)| →0 as n →∞\n                           x∈E\n\n       The above two forms tend to be more convenient to apply as there are fewer\n         quantifiers to keep track of and we can use limit values we already know.\n\nTo see how this differs to pointwise convergence, we unpack the pointwise convergence\ndefinition in definition 1.2:\n\n           ∀ε > 0 and x ∈E, ∃N(ε, x) ∈N s.t. |fn(x) −f(x)| < ε ∀n ≥N\n\nSo for some fixed ε, the key difference is that for uniform convergence our choice of N(ε)\nhas to work for all choices of x ∈E whereas for pointwise convergence, we pick N(ε, x)\nafter also fixing some x ∈E."
             }
           ]
         }
@@ -466,6 +294,9 @@
     {
       "id": "proposition-1-1--recall",
       "sourceId": "proposition-1-1",
+      "sourceIds": [
+        "proposition-1-1"
+      ],
       "title": "Proposition 1.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -565,6 +396,9 @@
     {
       "id": "proposition-1-1--proof",
       "sourceId": "proposition-1-1",
+      "sourceIds": [
+        "proposition-1-1"
+      ],
       "title": "Proposition 1.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -706,6 +540,9 @@
     {
       "id": "definition-1-4--recall",
       "sourceId": "definition-1-4",
+      "sourceIds": [
+        "definition-1-4"
+      ],
       "title": "Uniformly Cauchy",
       "kind": "Definition",
       "cardType": "statement",
@@ -801,6 +638,9 @@
     {
       "id": "theorem-1-2--recall",
       "sourceId": "theorem-1-2",
+      "sourceIds": [
+        "theorem-1-2"
+      ],
       "title": "Cauchy criterion for uniform convergence",
       "kind": "Theorem",
       "cardType": "statement",
@@ -880,6 +720,9 @@
     {
       "id": "theorem-1-2--proof",
       "sourceId": "theorem-1-2",
+      "sourceIds": [
+        "theorem-1-2"
+      ],
       "title": "Cauchy criterion for uniform convergence",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1384,6 +1227,9 @@
     {
       "id": "theorem-1-3--recall",
       "sourceId": "theorem-1-3",
+      "sourceIds": [
+        "theorem-1-3"
+      ],
       "title": "Uniform limits preserve continuity at points",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1523,6 +1369,9 @@
     {
       "id": "theorem-1-3--proof",
       "sourceId": "theorem-1-3",
+      "sourceIds": [
+        "theorem-1-3"
+      ],
       "title": "Uniform limits preserve continuity at points",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1674,6 +1523,9 @@
     {
       "id": "corollary-1-3-1--recall",
       "sourceId": "corollary-1-3-1",
+      "sourceIds": [
+        "corollary-1-3-1"
+      ],
       "title": "Uniform limits of continious functions are continious",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1753,6 +1605,9 @@
     {
       "id": "corollary-1-3-1--proof",
       "sourceId": "corollary-1-3-1",
+      "sourceIds": [
+        "corollary-1-3-1"
+      ],
       "title": "Uniform limits of continious functions are continious",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1813,6 +1668,9 @@
     {
       "id": "corollary-1-3-2--recall",
       "sourceId": "corollary-1-3-2",
+      "sourceIds": [
+        "corollary-1-3-2"
+      ],
       "title": "Corollary 1.3.2",
       "kind": "Corollary",
       "cardType": "statement",
@@ -1912,6 +1770,9 @@
     {
       "id": "corollary-1-3-2--proof",
       "sourceId": "corollary-1-3-2",
+      "sourceIds": [
+        "corollary-1-3-2"
+      ],
       "title": "Corollary 1.3.2",
       "kind": "Corollary",
       "cardType": "proof",
@@ -1992,6 +1853,9 @@
     {
       "id": "theorem-1-4--recall",
       "sourceId": "theorem-1-4",
+      "sourceIds": [
+        "theorem-1-4"
+      ],
       "title": "Convergence of integrals under uniform convergence",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2111,6 +1975,9 @@
     {
       "id": "theorem-1-4--proof",
       "sourceId": "theorem-1-4",
+      "sourceIds": [
+        "theorem-1-4"
+      ],
       "title": "Convergence of integrals under uniform convergence",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2251,6 +2118,9 @@
     {
       "id": "proposition-1-5--recall",
       "sourceId": "proposition-1-5",
+      "sourceIds": [
+        "proposition-1-5"
+      ],
       "title": "Proposition 1.5",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2340,6 +2210,9 @@
     {
       "id": "proposition-1-5--proof",
       "sourceId": "proposition-1-5",
+      "sourceIds": [
+        "proposition-1-5"
+      ],
       "title": "Proposition 1.5",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2859,6 +2732,9 @@
     {
       "id": "theorem-1-6--recall",
       "sourceId": "theorem-1-6",
+      "sourceIds": [
+        "theorem-1-6"
+      ],
       "title": "Uniform convergence and differentiability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2978,6 +2854,9 @@
     {
       "id": "theorem-1-6--proof",
       "sourceId": "theorem-1-6",
+      "sourceIds": [
+        "theorem-1-6"
+      ],
       "title": "Uniform convergence and differentiability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3550,6 +3429,9 @@
     {
       "id": "proposition-1-7--recall",
       "sourceId": "proposition-1-7",
+      "sourceIds": [
+        "proposition-1-7"
+      ],
       "title": "Limit laws for uniform convergence",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3709,6 +3591,9 @@
     {
       "id": "proposition-1-7--proof",
       "sourceId": "proposition-1-7",
+      "sourceIds": [
+        "proposition-1-7"
+      ],
       "title": "Limit laws for uniform convergence",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3769,6 +3654,9 @@
     {
       "id": "definition-2-1--recall",
       "sourceId": "definition-2-1",
+      "sourceIds": [
+        "definition-2-1"
+      ],
       "title": "n-th Partial Sum",
       "kind": "Definition",
       "cardType": "statement",
@@ -3886,6 +3774,9 @@
     {
       "id": "definition-2-2--recall",
       "sourceId": "definition-2-2",
+      "sourceIds": [
+        "definition-2-2"
+      ],
       "title": "Convergence of a series of functions at a point",
       "kind": "Definition",
       "cardType": "statement",
@@ -3986,6 +3877,9 @@
     {
       "id": "definition-2-3--recall",
       "sourceId": "definition-2-3",
+      "sourceIds": [
+        "definition-2-3"
+      ],
       "title": "Uniform convergece for series of functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -4076,6 +3970,9 @@
     {
       "id": "definition-2-4--recall",
       "sourceId": "definition-2-4",
+      "sourceIds": [
+        "definition-2-4"
+      ],
       "title": "Absolute convergence for series of functions at a point",
       "kind": "Definition",
       "cardType": "statement",
@@ -4172,6 +4069,9 @@
     {
       "id": "definition-2-5--recall",
       "sourceId": "definition-2-5",
+      "sourceIds": [
+        "definition-2-5"
+      ],
       "title": "Absolute uniform convergence for series of functions",
       "kind": "Definition",
       "cardType": "statement",
@@ -4272,6 +4172,9 @@
     {
       "id": "proposition-2-1--recall",
       "sourceId": "proposition-2-1",
+      "sourceIds": [
+        "proposition-2-1"
+      ],
       "title": "Proposition 2.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4393,6 +4296,9 @@
     {
       "id": "proposition-2-1--proof",
       "sourceId": "proposition-2-1",
+      "sourceIds": [
+        "proposition-2-1"
+      ],
       "title": "Proposition 2.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4675,6 +4581,9 @@
     {
       "id": "theorem-2-2--recall",
       "sourceId": "theorem-2-2",
+      "sourceIds": [
+        "theorem-2-2"
+      ],
       "title": "WeierstrassM-test",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4817,6 +4726,9 @@
     {
       "id": "theorem-2-2--proof",
       "sourceId": "theorem-2-2",
+      "sourceIds": [
+        "theorem-2-2"
+      ],
       "title": "WeierstrassM-test",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5043,6 +4955,9 @@
     {
       "id": "theorem-2-3--recall",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Absolute uniform convergence of power series",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5190,6 +5105,9 @@
     {
       "id": "theorem-2-3--proof",
       "sourceId": "theorem-2-3",
+      "sourceIds": [
+        "theorem-2-3"
+      ],
       "title": "Absolute uniform convergence of power series",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5359,6 +5277,9 @@
     {
       "id": "definition-2-6--recall",
       "sourceId": "definition-2-6",
+      "sourceIds": [
+        "definition-2-6"
+      ],
       "title": "Locally Uniform Convergence",
       "kind": "Definition",
       "cardType": "statement",
@@ -5479,6 +5400,9 @@
     {
       "id": "theorem-2-4--recall",
       "sourceId": "theorem-2-4",
+      "sourceIds": [
+        "theorem-2-4"
+      ],
       "title": "Differentiability of power series",
       "kind": "Theorem",
       "cardType": "statement",
@@ -5601,6 +5525,9 @@
     {
       "id": "theorem-2-4--proof",
       "sourceId": "theorem-2-4",
+      "sourceIds": [
+        "theorem-2-4"
+      ],
       "title": "Differentiability of power series",
       "kind": "Theorem",
       "cardType": "proof",
@@ -5779,6 +5706,9 @@
     {
       "id": "corollary-2-4-1--recall",
       "sourceId": "corollary-2-4-1",
+      "sourceIds": [
+        "corollary-2-4-1"
+      ],
       "title": "Corollary 2.4.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5898,6 +5828,9 @@
     {
       "id": "corollary-2-4-1--proof",
       "sourceId": "corollary-2-4-1",
+      "sourceIds": [
+        "corollary-2-4-1"
+      ],
       "title": "Corollary 2.4.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5960,6 +5893,9 @@
     {
       "id": "definition-2-7--recall",
       "sourceId": "definition-2-7",
+      "sourceIds": [
+        "definition-2-7"
+      ],
       "title": "Definition 2.7",
       "kind": "Definition",
       "cardType": "statement",
@@ -6030,6 +5966,9 @@
     {
       "id": "definition-3-1--recall",
       "sourceId": "definition-3-1",
+      "sourceIds": [
+        "definition-3-1"
+      ],
       "title": "Uniform continuity",
       "kind": "Definition",
       "cardType": "statement",
@@ -6136,6 +6075,9 @@
     {
       "id": "proposition-3-1--recall",
       "sourceId": "proposition-3-1",
+      "sourceIds": [
+        "proposition-3-1"
+      ],
       "title": "Sequential uniform continuity",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6227,6 +6169,9 @@
     {
       "id": "proposition-3-1--proof",
       "sourceId": "proposition-3-1",
+      "sourceIds": [
+        "proposition-3-1"
+      ],
       "title": "Sequential uniform continuity",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6429,6 +6374,9 @@
     {
       "id": "theorem-3-2--recall",
       "sourceId": "theorem-3-2",
+      "sourceIds": [
+        "theorem-3-2"
+      ],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6510,6 +6458,9 @@
     {
       "id": "theorem-3-2--proof",
       "sourceId": "theorem-3-2",
+      "sourceIds": [
+        "theorem-3-2"
+      ],
       "title": "Theorem 3.2",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6712,6 +6663,9 @@
     {
       "id": "theorem-3-3--recall",
       "sourceId": "theorem-3-3",
+      "sourceIds": [
+        "theorem-3-3"
+      ],
       "title": "Riemann integrability critereon",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6795,6 +6749,9 @@
     {
       "id": "theorem-3-3--proof",
       "sourceId": "theorem-3-3",
+      "sourceIds": [
+        "theorem-3-3"
+      ],
       "title": "Riemann integrability critereon",
       "kind": "Theorem",
       "cardType": "proof",
@@ -6838,6 +6795,9 @@
     {
       "id": "theorem-3-4--recall",
       "sourceId": "theorem-3-4",
+      "sourceIds": [
+        "theorem-3-4"
+      ],
       "title": "Theorem 3.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -6850,7 +6810,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If f : [a, b] →[A, B] is integrable and g : [A, B] →R is continuous, then g◦f : [a, b] →R is integrable."
+              "text": "If f : [a, b] →[A, B] is integrable and g : [A, B] →R is continuous, then g◦f : [a, b] →R\n   is integrable.\n\n\n\n                                       22\n\n\nChapter 3.  Uniform Continuity and Integration                    1B Analysis II"
             }
           ]
         }
@@ -6899,6 +6859,9 @@
     {
       "id": "theorem-3-4--proof",
       "sourceId": "theorem-3-4",
+      "sourceIds": [
+        "theorem-3-4"
+      ],
       "title": "Theorem 3.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7328,6 +7291,9 @@
     {
       "id": "corollary-3-4-1--recall",
       "sourceId": "corollary-3-4-1",
+      "sourceIds": [
+        "corollary-3-4-1"
+      ],
       "title": "Integrability of continious functions",
       "kind": "Corollary",
       "cardType": "statement",
@@ -7389,6 +7355,9 @@
     {
       "id": "corollary-3-4-1--proof",
       "sourceId": "corollary-3-4-1",
+      "sourceIds": [
+        "corollary-3-4-1"
+      ],
       "title": "Integrability of continious functions",
       "kind": "Corollary",
       "cardType": "proof",
@@ -7523,6 +7492,9 @@
     {
       "id": "theorem-3-5--recall",
       "sourceId": "theorem-3-5",
+      "sourceIds": [
+        "theorem-3-5"
+      ],
       "title": "Uniform limits of integrable functions are integrable",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7624,6 +7596,9 @@
     {
       "id": "theorem-3-5--proof",
       "sourceId": "theorem-3-5",
+      "sourceIds": [
+        "theorem-3-5"
+      ],
       "title": "Uniform limits of integrable functions are integrable",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7876,6 +7851,9 @@
     {
       "id": "definition-3-2--recall",
       "sourceId": "definition-3-2",
+      "sourceIds": [
+        "definition-3-2"
+      ],
       "title": "Null set",
       "kind": "Definition",
       "cardType": "statement",
@@ -7967,6 +7945,9 @@
     {
       "id": "proposition-3-6--recall",
       "sourceId": "proposition-3-6",
+      "sourceIds": [
+        "proposition-3-6"
+      ],
       "title": "Properties of null sets",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8058,6 +8039,9 @@
     {
       "id": "proposition-3-6--proof",
       "sourceId": "proposition-3-6",
+      "sourceIds": [
+        "proposition-3-6"
+      ],
       "title": "Properties of null sets",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8120,6 +8104,9 @@
     {
       "id": "lemma-3-7--recall",
       "sourceId": "lemma-3-7",
+      "sourceIds": [
+        "lemma-3-7"
+      ],
       "title": "Lemma 3.7",
       "kind": "Lemma",
       "cardType": "statement",
@@ -8209,6 +8196,9 @@
     {
       "id": "lemma-3-7--proof",
       "sourceId": "lemma-3-7",
+      "sourceIds": [
+        "lemma-3-7"
+      ],
       "title": "Lemma 3.7",
       "kind": "Lemma",
       "cardType": "proof",
@@ -8271,6 +8261,9 @@
     {
       "id": "theorem-3-8--recall",
       "sourceId": "theorem-3-8",
+      "sourceIds": [
+        "theorem-3-8"
+      ],
       "title": "Lebesgue’s criterion for integrability",
       "kind": "Theorem",
       "cardType": "statement",
@@ -8320,6 +8313,9 @@
     {
       "id": "theorem-3-8--proof",
       "sourceId": "theorem-3-8",
+      "sourceIds": [
+        "theorem-3-8"
+      ],
       "title": "Lebesgue’s criterion for integrability",
       "kind": "Theorem",
       "cardType": "proof",
@@ -8370,6 +8366,9 @@
     {
       "id": "corollary-3-8-1--recall",
       "sourceId": "corollary-3-8-1",
+      "sourceIds": [
+        "corollary-3-8-1"
+      ],
       "title": "Corollary 3.8.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -8451,6 +8450,9 @@
     {
       "id": "corollary-3-8-1--proof",
       "sourceId": "corollary-3-8-1",
+      "sourceIds": [
+        "corollary-3-8-1"
+      ],
       "title": "Corollary 3.8.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -8553,6 +8555,9 @@
     {
       "id": "definition-4-1--recall",
       "sourceId": "definition-4-1",
+      "sourceIds": [
+        "definition-4-1"
+      ],
       "title": "Metric",
       "kind": "Definition",
       "cardType": "statement",
@@ -8643,6 +8648,9 @@
     {
       "id": "definition-4-2--recall",
       "sourceId": "definition-4-2",
+      "sourceIds": [
+        "definition-4-2"
+      ],
       "title": "Norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -8754,6 +8762,9 @@
     {
       "id": "proposition-4-1--recall",
       "sourceId": "proposition-4-1",
+      "sourceIds": [
+        "proposition-4-1"
+      ],
       "title": "Proposition 4.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8830,6 +8841,9 @@
     {
       "id": "proposition-4-1--proof",
       "sourceId": "proposition-4-1",
+      "sourceIds": [
+        "proposition-4-1"
+      ],
       "title": "Proposition 4.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8937,6 +8951,9 @@
     {
       "id": "definition-4-3--recall",
       "sourceId": "definition-4-3",
+      "sourceIds": [
+        "definition-4-3"
+      ],
       "title": "Metric subpaces",
       "kind": "Definition",
       "cardType": "statement",
@@ -9017,6 +9034,9 @@
     {
       "id": "definition-4-4--recall",
       "sourceId": "definition-4-4",
+      "sourceIds": [
+        "definition-4-4"
+      ],
       "title": "Open ball",
       "kind": "Definition",
       "cardType": "statement",
@@ -9093,6 +9113,9 @@
     {
       "id": "definition-4-5--recall",
       "sourceId": "definition-4-5",
+      "sourceIds": [
+        "definition-4-5"
+      ],
       "title": "Open subset",
       "kind": "Definition",
       "cardType": "statement",
@@ -9183,6 +9206,9 @@
     {
       "id": "definition-4-6--recall",
       "sourceId": "definition-4-6",
+      "sourceIds": [
+        "definition-4-6"
+      ],
       "title": "Closed subset",
       "kind": "Definition",
       "cardType": "statement",
@@ -9253,6 +9279,9 @@
     {
       "id": "lemma-4-2--recall",
       "sourceId": "lemma-4-2",
+      "sourceIds": [
+        "lemma-4-2"
+      ],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9314,6 +9343,9 @@
     {
       "id": "lemma-4-2--proof",
       "sourceId": "lemma-4-2",
+      "sourceIds": [
+        "lemma-4-2"
+      ],
       "title": "Lemma 4.2",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9396,6 +9428,9 @@
     {
       "id": "proposition-4-3--recall",
       "sourceId": "proposition-4-3",
+      "sourceIds": [
+        "proposition-4-3"
+      ],
       "title": "Proposition 4.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9477,6 +9512,9 @@
     {
       "id": "proposition-4-3--proof",
       "sourceId": "proposition-4-3",
+      "sourceIds": [
+        "proposition-4-3"
+      ],
       "title": "Proposition 4.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9594,6 +9632,9 @@
     {
       "id": "theorem-4-4--recall",
       "sourceId": "theorem-4-4",
+      "sourceIds": [
+        "theorem-4-4"
+      ],
       "title": "Unions and intersections of open sets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9606,7 +9647,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If (X, d) is a metric space, then: i. The union of any (possibly uncountable) collection of open sets is an open set. ii. The intersection of a finite collection of open sets is an open set."
+              "text": "If (X, d) is a metric space, then:\n\n       i. The union of any (possibly uncountable) collection of open sets is an open set.\n\n\n\n\n                                       35\n\n\nChapter 4.  Metric and Normed Spaces                          1B Analysis II\n\n\n\n      ii. The intersection of a finite collection of open sets is an open set."
             }
           ]
         }
@@ -9655,6 +9696,9 @@
     {
       "id": "theorem-4-4--proof",
       "sourceId": "theorem-4-4",
+      "sourceIds": [
+        "theorem-4-4"
+      ],
       "title": "Unions and intersections of open sets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9787,6 +9831,9 @@
     {
       "id": "theorem-4-5--recall",
       "sourceId": "theorem-4-5",
+      "sourceIds": [
+        "theorem-4-5"
+      ],
       "title": "Unions and intersections of closed sets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9799,7 +9846,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If (X, d) is a metric space, then: i. The intersection of any (possibly uncountable) collection of closed sets is a closed set. ii. The union of a finite collection of closed sets is a closed set."
+              "text": "If (X, d) is a metric space, then:\n\n       i. The intersection of any (possibly uncountable) collection of closed sets is a closed\n         set.\n\n      ii. The union of a finite collection of closed sets is a closed set."
             }
           ]
         }
@@ -9848,6 +9895,9 @@
     {
       "id": "theorem-4-5--proof",
       "sourceId": "theorem-4-5",
+      "sourceIds": [
+        "theorem-4-5"
+      ],
       "title": "Unions and intersections of closed sets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9955,6 +10005,9 @@
     {
       "id": "corollary-4-5-1--recall",
       "sourceId": "corollary-4-5-1",
+      "sourceIds": [
+        "corollary-4-5-1"
+      ],
       "title": "Closure of finite sets",
       "kind": "Corollary",
       "cardType": "statement",
@@ -9967,7 +10020,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If (X, d) is a metric space, then any finite subset of X is closed."
+              "text": "36\n\n\nChapter 4.  Metric and Normed Spaces                          1B Analysis II\n\n\n\n   If (X, d) is a metric space, then any finite subset of X is closed."
             }
           ]
         }
@@ -10016,6 +10069,9 @@
     {
       "id": "corollary-4-5-1--proof",
       "sourceId": "corollary-4-5-1",
+      "sourceIds": [
+        "corollary-4-5-1"
+      ],
       "title": "Closure of finite sets",
       "kind": "Corollary",
       "cardType": "proof",
@@ -10088,6 +10144,9 @@
     {
       "id": "definition-4-7--recall",
       "sourceId": "definition-4-7",
+      "sourceIds": [
+        "definition-4-7"
+      ],
       "title": "Convergence in a metric space",
       "kind": "Definition",
       "cardType": "statement",
@@ -10168,6 +10227,9 @@
     {
       "id": "proposition-4-6--recall",
       "sourceId": "proposition-4-6",
+      "sourceIds": [
+        "proposition-4-6"
+      ],
       "title": "Uniqueness of limits",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10227,6 +10289,9 @@
     {
       "id": "proposition-4-6--proof",
       "sourceId": "proposition-4-6",
+      "sourceIds": [
+        "proposition-4-6"
+      ],
       "title": "Uniqueness of limits",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10302,6 +10367,9 @@
     {
       "id": "proposition-4-7--recall",
       "sourceId": "proposition-4-7",
+      "sourceIds": [
+        "proposition-4-7"
+      ],
       "title": "Convergence inR n with respect to the Euclidean metric",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10375,6 +10443,9 @@
     {
       "id": "proposition-4-7--proof",
       "sourceId": "proposition-4-7",
+      "sourceIds": [
+        "proposition-4-7"
+      ],
       "title": "Convergence inR n with respect to the Euclidean metric",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10587,6 +10658,9 @@
     {
       "id": "definition-4-8--recall",
       "sourceId": "definition-4-8",
+      "sourceIds": [
+        "definition-4-8"
+      ],
       "title": "Bounded set",
       "kind": "Definition",
       "cardType": "statement",
@@ -10687,6 +10761,9 @@
     {
       "id": "corollary-4-7-1--recall",
       "sourceId": "corollary-4-7-1",
+      "sourceIds": [
+        "corollary-4-7-1"
+      ],
       "title": "Subsequences of a convergent sequence onR n",
       "kind": "Corollary",
       "cardType": "statement",
@@ -10768,6 +10845,9 @@
     {
       "id": "corollary-4-7-1--proof",
       "sourceId": "corollary-4-7-1",
+      "sourceIds": [
+        "corollary-4-7-1"
+      ],
       "title": "Subsequences of a convergent sequence onR n",
       "kind": "Corollary",
       "cardType": "proof",
@@ -10860,6 +10940,9 @@
     {
       "id": "proposition-4-8--recall",
       "sourceId": "proposition-4-8",
+      "sourceIds": [
+        "proposition-4-8"
+      ],
       "title": "Bolzano-Weierstrass inR n",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10872,7 +10955,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Any bounded sequence in Rn has a convergent subsequence. We will assume the metric is induced by the Euclidean norm but as in the previous remark, the result also holds with respect to any norm induced metric on a finite dimensional vector space."
+              "text": "Any bounded sequence in Rn has a convergent subsequence.\n\n\nWe will assume the metric is induced by the Euclidean norm but as in the previous remark,\nthe result also holds with respect to any norm induced metric on a finite dimensional vector\nspace."
             }
           ]
         }
@@ -10921,6 +11004,9 @@
     {
       "id": "proposition-4-8--proof",
       "sourceId": "proposition-4-8",
+      "sourceIds": [
+        "proposition-4-8"
+      ],
       "title": "Bolzano-Weierstrass inR n",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11118,6 +11204,9 @@
     {
       "id": "definition-4-9--recall",
       "sourceId": "definition-4-9",
+      "sourceIds": [
+        "definition-4-9"
+      ],
       "title": "Limit point",
       "kind": "Definition",
       "cardType": "statement",
@@ -11198,6 +11287,9 @@
     {
       "id": "definition-4-10--recall",
       "sourceId": "definition-4-10",
+      "sourceIds": [
+        "definition-4-10"
+      ],
       "title": "Isolated point",
       "kind": "Definition",
       "cardType": "statement",
@@ -11268,6 +11360,9 @@
     {
       "id": "definition-4-11--recall",
       "sourceId": "definition-4-11",
+      "sourceIds": [
+        "definition-4-11"
+      ],
       "title": "Closure",
       "kind": "Definition",
       "cardType": "statement",
@@ -11354,6 +11449,9 @@
     {
       "id": "definition-4-12--recall",
       "sourceId": "definition-4-12",
+      "sourceIds": [
+        "definition-4-12"
+      ],
       "title": "Interior",
       "kind": "Definition",
       "cardType": "statement",
@@ -11422,6 +11520,9 @@
     {
       "id": "proposition-4-9--recall",
       "sourceId": "proposition-4-9",
+      "sourceIds": [
+        "proposition-4-9"
+      ],
       "title": "Proposition 4.9",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11513,6 +11614,9 @@
     {
       "id": "proposition-4-9--proof",
       "sourceId": "proposition-4-9",
+      "sourceIds": [
+        "proposition-4-9"
+      ],
       "title": "Proposition 4.9",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11575,6 +11679,9 @@
     {
       "id": "proposition-4-10--recall",
       "sourceId": "proposition-4-10",
+      "sourceIds": [
+        "proposition-4-10"
+      ],
       "title": "Proposition 4.10",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11676,6 +11783,9 @@
     {
       "id": "proposition-4-10--proof",
       "sourceId": "proposition-4-10",
+      "sourceIds": [
+        "proposition-4-10"
+      ],
       "title": "Proposition 4.10",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11788,6 +11898,9 @@
     {
       "id": "definition-4-13--recall",
       "sourceId": "definition-4-13",
+      "sourceIds": [
+        "definition-4-13"
+      ],
       "title": "Cauchy sequence",
       "kind": "Definition",
       "cardType": "statement",
@@ -11864,6 +11977,9 @@
     {
       "id": "proposition-4-11--recall",
       "sourceId": "proposition-4-11",
+      "sourceIds": [
+        "proposition-4-11"
+      ],
       "title": "Proposition 4.11",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11965,6 +12081,9 @@
     {
       "id": "proposition-4-11--proof",
       "sourceId": "proposition-4-11",
+      "sourceIds": [
+        "proposition-4-11"
+      ],
       "title": "Proposition 4.11",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12067,6 +12186,9 @@
     {
       "id": "definition-4-14--recall",
       "sourceId": "definition-4-14",
+      "sourceIds": [
+        "definition-4-14"
+      ],
       "title": "Completeness",
       "kind": "Definition",
       "cardType": "statement",
@@ -12079,7 +12201,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that a metric space (X, d) is complete if every Cauchy sequence in X converges to some element in X. Moreover, we say a normed space (V, ∥· ∥) is complete if it is complete as a metric space when equipped with the norm induced metric."
+              "text": "We say that a metric space (X, d) is complete if every Cauchy sequence in X converges\n  to some element in X.\n\n  Moreover, we say a normed space (V, ∥· ∥) is complete if it is complete as a metric space\n  when equipped with the norm induced metric."
             }
           ]
         }
@@ -12108,6 +12230,9 @@
     {
       "id": "theorem-4-12--recall",
       "sourceId": "theorem-4-12",
+      "sourceIds": [
+        "theorem-4-12"
+      ],
       "title": "Completeness ofR n",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12120,7 +12245,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Rn with the Euclidean metric ∥· ∥2 is complete. Remark: As discussed previously, this result will also holds with respect to any norm induced metric on a finite dimensional vector space."
+              "text": "Rn with the Euclidean metric ∥· ∥2 is complete.\n\n  Remark: As discussed previously, this result will also holds with respect to any norm\n   induced metric on a finite dimensional vector space."
             }
           ]
         }
@@ -12150,6 +12275,9 @@
     {
       "id": "theorem-4-12--proof",
       "sourceId": "theorem-4-12",
+      "sourceIds": [
+        "theorem-4-12"
+      ],
       "title": "Completeness ofR n",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12311,6 +12439,9 @@
     {
       "id": "theorem-4-13--recall",
       "sourceId": "theorem-4-13",
+      "sourceIds": [
+        "theorem-4-13"
+      ],
       "title": "Theorem 4.13",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12372,6 +12503,9 @@
     {
       "id": "theorem-4-13--proof",
       "sourceId": "theorem-4-13",
+      "sourceIds": [
+        "theorem-4-13"
+      ],
       "title": "Theorem 4.13",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12489,6 +12623,9 @@
     {
       "id": "theorem-4-14--recall",
       "sourceId": "theorem-4-14",
+      "sourceIds": [
+        "theorem-4-14"
+      ],
       "title": "Completeness ofℓ 1,ℓ 2, andℓ ∞",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12501,7 +12638,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The metric spaces (ℓ1, ∥· ∥1), (ℓ2, ∥· ∥2), and (ℓ∞, ∥· ∥∞) are all complete normed spaces."
+              "text": "The metric spaces (ℓ1, ∥· ∥1), (ℓ2, ∥· ∥2), and (ℓ∞, ∥· ∥∞) are all complete normed\n  spaces."
             }
           ]
         }
@@ -12531,6 +12668,9 @@
     {
       "id": "theorem-4-14--proof",
       "sourceId": "theorem-4-14",
+      "sourceIds": [
+        "theorem-4-14"
+      ],
       "title": "Completeness ofℓ 1,ℓ 2, andℓ ∞",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12574,6 +12714,9 @@
     {
       "id": "theorem-4-15--recall",
       "sourceId": "theorem-4-15",
+      "sourceIds": [
+        "theorem-4-15"
+      ],
       "title": "Completness of closed subsets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12645,6 +12788,9 @@
     {
       "id": "theorem-4-15--proof",
       "sourceId": "theorem-4-15",
+      "sourceIds": [
+        "theorem-4-15"
+      ],
       "title": "Completness of closed subsets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12767,6 +12913,9 @@
     {
       "id": "definition-4-15--recall",
       "sourceId": "definition-4-15",
+      "sourceIds": [
+        "definition-4-15"
+      ],
       "title": "Sequential Compactness",
       "kind": "Definition",
       "cardType": "statement",
@@ -12818,6 +12967,9 @@
     {
       "id": "theorem-4-16--recall",
       "sourceId": "theorem-4-16",
+      "sourceIds": [
+        "theorem-4-16"
+      ],
       "title": "Theorem 4.16",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12830,7 +12982,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If (X, d) is compact, then: i. (X, d) is complete ii. (X, d) is bounded"
+              "text": "If (X, d) is compact, then:\n\n       i. (X, d) is complete\n\n      ii. (X, d) is bounded"
             }
           ]
         }
@@ -12879,6 +13031,9 @@
     {
       "id": "theorem-4-16--proof",
       "sourceId": "theorem-4-16",
+      "sourceIds": [
+        "theorem-4-16"
+      ],
       "title": "Theorem 4.16",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12981,6 +13136,9 @@
     {
       "id": "theorem-4-17--recall",
       "sourceId": "theorem-4-17",
+      "sourceIds": [
+        "theorem-4-17"
+      ],
       "title": "Compact subsets",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13052,6 +13210,9 @@
     {
       "id": "theorem-4-17--proof",
       "sourceId": "theorem-4-17",
+      "sourceIds": [
+        "theorem-4-17"
+      ],
       "title": "Compact subsets",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13134,6 +13295,9 @@
     {
       "id": "theorem-4-18--recall",
       "sourceId": "theorem-4-18",
+      "sourceIds": [
+        "theorem-4-18"
+      ],
       "title": "Theorem 4.18",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13205,6 +13369,9 @@
     {
       "id": "theorem-4-18--proof",
       "sourceId": "theorem-4-18",
+      "sourceIds": [
+        "theorem-4-18"
+      ],
       "title": "Theorem 4.18",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13317,6 +13484,9 @@
     {
       "id": "definition-4-16--recall",
       "sourceId": "definition-4-16",
+      "sourceIds": [
+        "definition-4-16"
+      ],
       "title": "Totally bounded",
       "kind": "Definition",
       "cardType": "statement",
@@ -13417,6 +13587,9 @@
     {
       "id": "theorem-4-19--recall",
       "sourceId": "theorem-4-19",
+      "sourceIds": [
+        "theorem-4-19"
+      ],
       "title": "Compactness and total boundedness",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13429,7 +13602,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "A metric space is compact if and only if it is complete and totally bounded."
+              "text": "A metric space is compact if and only if it is complete and totally bounded.\n\n\n\n\n                                       46\n\n\nChapter 4.  Metric and Normed Spaces                          1B Analysis II"
             }
           ]
         }
@@ -13472,6 +13645,9 @@
     {
       "id": "theorem-4-19--proof",
       "sourceId": "theorem-4-19",
+      "sourceIds": [
+        "theorem-4-19"
+      ],
       "title": "Compactness and total boundedness",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13528,6 +13704,9 @@
     {
       "id": "definition-4-17--recall",
       "sourceId": "definition-4-17",
+      "sourceIds": [
+        "definition-4-17"
+      ],
       "title": "Continuous function",
       "kind": "Definition",
       "cardType": "statement",
@@ -13540,83 +13719,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let (X, d) and (X′, d′) be metric spaces. We say that a map f : "
-            },
-            {
-              "kind": "math",
-              "latex": "X \\to X",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>X</mi><mo>→</mo><mi>X</mi></mrow><annotation encoding=\"application/x-tex\">X \\to X</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "′ is continuous at "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in X",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>X</mi></mrow><annotation encoding=\"application/x-tex\">x \\in X</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " if for all ε > 0 there exists δ = δ(ε) > 0 such that:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "d(x, y) < \\delta  =\\implies d^{\\prime}(f(x), f(y)) < \\varepsilon",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>d</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo separator=\"true\">,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mi>δ</mi><mo>=</mo><mtext>  </mtext><mo>⟹</mo><mtext>  </mtext><msup><mi>d</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo separator=\"true\">,</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding=\"application/x-tex\">d(x, y) &lt; \\delta  =\\implies d^{\\prime}(f(x), f(y)) &lt; \\varepsilon</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "or equivalently:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "B\\delta (x) \\subset eq f -1(B^{\\prime}\\varepsilon (f(x)))",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>B</mi><mi>δ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>⊂</mo><mi>e</mi><mi>q</mi><mi>f</mi><mo>−</mo><mn>1</mn><mo stretchy=\"false\">(</mo><msup><mi>B</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mi>ε</mi><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">B\\delta (x) \\subset eq f -1(B^{\\prime}\\varepsilon (f(x)))</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "= {y \\in X : f(y) \\in B^{\\prime}\\varepsilon (f(x))}",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mrow><mi>y</mi><mo>∈</mo><mi>X</mi><mo>:</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo>∈</mo><msup><mi>B</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mi>ε</mi><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">= {y \\in X : f(y) \\in B^{\\prime}\\varepsilon (f(x))}</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "where B′ is an open ball with respect to the metric d′. Moreover, we say that f is continuous on X if f is continuous at every "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in X",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>X</mi></mrow><annotation encoding=\"application/x-tex\">x \\in X</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". Similarly to continuity for f : "
-            },
-            {
-              "kind": "math",
-              "latex": "R \\to \\mathbb{R}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi><mo>→</mo><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">R \\to \\mathbb{R}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", it is useful to have a sequential characterisation of this more general notion of continuity."
+              "text": "Let (X, d) and (X′, d′) be metric spaces. We say that a map f : X →X′ is continuous\n  at x ∈X if for all ε > 0 there exists δ = δ(ε) > 0 such that:\n\n                            d(x, y) < δ =⇒d′(f(x), f(y)) < ε\n\n  or equivalently:\n\n                        Bδ(x) ⊆f −1(B′ε(f(x)))\n                   = {y ∈X : f(y) ∈B′ε(f(x))}\n\n  where B′ is an open ball with respect to the metric d′.\n\n  Moreover, we say that f is continuous on X if f is continuous at every x ∈X.\n\nSimilarly to continuity for f  : R →R, it is useful to have a sequential characterisation of\nthis more general notion of continuity."
             }
           ]
         }
@@ -13664,6 +13767,9 @@
     {
       "id": "theorem-4-20--recall",
       "sourceId": "theorem-4-20",
+      "sourceIds": [
+        "theorem-4-20"
+      ],
       "title": "Sequential characterisation of continuity",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13765,6 +13871,9 @@
     {
       "id": "theorem-4-20--proof",
       "sourceId": "theorem-4-20",
+      "sourceIds": [
+        "theorem-4-20"
+      ],
       "title": "Sequential characterisation of continuity",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13947,6 +14056,9 @@
     {
       "id": "theorem-4-21--recall",
       "sourceId": "theorem-4-21",
+      "sourceIds": [
+        "theorem-4-21"
+      ],
       "title": "Theorem 4.21",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14058,6 +14170,9 @@
     {
       "id": "theorem-4-21--proof",
       "sourceId": "theorem-4-21",
+      "sourceIds": [
+        "theorem-4-21"
+      ],
       "title": "Theorem 4.21",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14298,6 +14413,9 @@
     {
       "id": "definition-4-18--recall",
       "sourceId": "definition-4-18",
+      "sourceIds": [
+        "definition-4-18"
+      ],
       "title": "Definition 4.18",
       "kind": "Definition",
       "cardType": "statement",
@@ -14408,6 +14526,9 @@
     {
       "id": "definition-4-19--recall",
       "sourceId": "definition-4-19",
+      "sourceIds": [
+        "definition-4-19"
+      ],
       "title": "Lipschitz",
       "kind": "Definition",
       "cardType": "statement",
@@ -14488,6 +14609,9 @@
     {
       "id": "definition-4-20--recall",
       "sourceId": "definition-4-20",
+      "sourceIds": [
+        "definition-4-20"
+      ],
       "title": "Lipschitz constant",
       "kind": "Definition",
       "cardType": "statement",
@@ -14558,6 +14682,9 @@
     {
       "id": "theorem-4-22--recall",
       "sourceId": "theorem-4-22",
+      "sourceIds": [
+        "theorem-4-22"
+      ],
       "title": "Theorem 4.22",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14659,6 +14786,9 @@
     {
       "id": "theorem-4-22--proof",
       "sourceId": "theorem-4-22",
+      "sourceIds": [
+        "theorem-4-22"
+      ],
       "title": "Theorem 4.22",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14721,6 +14851,9 @@
     {
       "id": "definition-4-21--recall",
       "sourceId": "definition-4-21",
+      "sourceIds": [
+        "definition-4-21"
+      ],
       "title": "Lipschitz Equivalent",
       "kind": "Definition",
       "cardType": "statement",
@@ -14797,6 +14930,9 @@
     {
       "id": "proposition-4-23--recall",
       "sourceId": "proposition-4-23",
+      "sourceIds": [
+        "proposition-4-23"
+      ],
       "title": "Proposition 4.23",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14918,6 +15054,9 @@
     {
       "id": "proposition-4-23--proof",
       "sourceId": "proposition-4-23",
+      "sourceIds": [
+        "proposition-4-23"
+      ],
       "title": "Proposition 4.23",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14980,6 +15119,9 @@
     {
       "id": "lemma-4-24--recall",
       "sourceId": "lemma-4-24",
+      "sourceIds": [
+        "lemma-4-24"
+      ],
       "title": "Lipschitz equivalence is an equivalance relation",
       "kind": "Lemma",
       "cardType": "statement",
@@ -14992,7 +15134,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Lipschitz equivalence forms an equivalence relation on the set of all valid norms on a set X."
+              "text": "Lipschitz equivalence forms an equivalence relation on the set of all valid norms on a\n  set X."
             }
           ]
         }
@@ -15041,6 +15183,9 @@
     {
       "id": "lemma-4-24--proof",
       "sourceId": "lemma-4-24",
+      "sourceIds": [
+        "lemma-4-24"
+      ],
       "title": "Lipschitz equivalence is an equivalance relation",
       "kind": "Lemma",
       "cardType": "proof",
@@ -15205,6 +15350,9 @@
     {
       "id": "theorem-4-25--recall",
       "sourceId": "theorem-4-25",
+      "sourceIds": [
+        "theorem-4-25"
+      ],
       "title": "Theorem 4.25",
       "kind": "Theorem",
       "cardType": "statement",
@@ -15266,6 +15414,9 @@
     {
       "id": "theorem-4-25--proof",
       "sourceId": "theorem-4-25",
+      "sourceIds": [
+        "theorem-4-25"
+      ],
       "title": "Theorem 4.25",
       "kind": "Theorem",
       "cardType": "proof",
@@ -15802,6 +15953,9 @@
     {
       "id": "definition-5-1--recall",
       "sourceId": "definition-5-1",
+      "sourceIds": [
+        "definition-5-1"
+      ],
       "title": "Limits in higher dimensions",
       "kind": "Definition",
       "cardType": "statement",
@@ -15892,6 +16046,9 @@
     {
       "id": "definition-5-2--recall",
       "sourceId": "definition-5-2",
+      "sourceIds": [
+        "definition-5-2"
+      ],
       "title": "Derivative",
       "kind": "Definition",
       "cardType": "statement",
@@ -16012,6 +16169,9 @@
     {
       "id": "lemma-5-1--recall",
       "sourceId": "lemma-5-1",
+      "sourceIds": [
+        "lemma-5-1"
+      ],
       "title": "Continious⇐⇒Components continious",
       "kind": "Lemma",
       "cardType": "statement",
@@ -16094,6 +16254,9 @@
     {
       "id": "lemma-5-1--proof",
       "sourceId": "lemma-5-1",
+      "sourceIds": [
+        "lemma-5-1"
+      ],
       "title": "Continious⇐⇒Components continious",
       "kind": "Lemma",
       "cardType": "proof",
@@ -16275,6 +16438,9 @@
     {
       "id": "proposition-5-2--recall",
       "sourceId": "proposition-5-2",
+      "sourceIds": [
+        "proposition-5-2"
+      ],
       "title": "Properties of derivatives",
       "kind": "Proposition",
       "cardType": "statement",
@@ -16366,6 +16532,9 @@
     {
       "id": "proposition-5-2--proof",
       "sourceId": "proposition-5-2",
+      "sourceIds": [
+        "proposition-5-2"
+      ],
       "title": "Properties of derivatives",
       "kind": "Proposition",
       "cardType": "proof",
@@ -16599,6 +16768,9 @@
     {
       "id": "definition-5-3--recall",
       "sourceId": "definition-5-3",
+      "sourceIds": [
+        "definition-5-3"
+      ],
       "title": "Directional derivative",
       "kind": "Definition",
       "cardType": "statement",
@@ -16720,6 +16892,9 @@
     {
       "id": "proposition-5-3--recall",
       "sourceId": "proposition-5-3",
+      "sourceIds": [
+        "proposition-5-3"
+      ],
       "title": "Proposition 5.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -16806,6 +16981,9 @@
     {
       "id": "proposition-5-3--proof",
       "sourceId": "proposition-5-3",
+      "sourceIds": [
+        "proposition-5-3"
+      ],
       "title": "Proposition 5.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -16990,6 +17168,9 @@
     {
       "id": "theorem-5-4--recall",
       "sourceId": "theorem-5-4",
+      "sourceIds": [
+        "theorem-5-4"
+      ],
       "title": "Theorem 5.4",
       "kind": "Theorem",
       "cardType": "statement",
@@ -17081,6 +17262,9 @@
     {
       "id": "theorem-5-4--proof",
       "sourceId": "theorem-5-4",
+      "sourceIds": [
+        "theorem-5-4"
+      ],
       "title": "Theorem 5.4",
       "kind": "Theorem",
       "cardType": "proof",
@@ -17143,6 +17327,9 @@
     {
       "id": "theorem-5-5--recall",
       "sourceId": "theorem-5-5",
+      "sourceIds": [
+        "theorem-5-5"
+      ],
       "title": "Continuity of partials =⇒differentiabilty",
       "kind": "Theorem",
       "cardType": "statement",
@@ -17274,6 +17461,9 @@
     {
       "id": "theorem-5-5--proof",
       "sourceId": "theorem-5-5",
+      "sourceIds": [
+        "theorem-5-5"
+      ],
       "title": "Continuity of partials =⇒differentiabilty",
       "kind": "Theorem",
       "cardType": "proof",
@@ -17551,6 +17741,9 @@
     {
       "id": "definition-5-4--recall",
       "sourceId": "definition-5-4",
+      "sourceIds": [
+        "definition-5-4"
+      ],
       "title": "Operator norm",
       "kind": "Definition",
       "cardType": "statement",
@@ -17634,6 +17827,9 @@
     {
       "id": "proposition-5-6--recall",
       "sourceId": "proposition-5-6",
+      "sourceIds": [
+        "proposition-5-6"
+      ],
       "title": "Properties of the operator norm",
       "kind": "Proposition",
       "cardType": "statement",
@@ -17765,6 +17961,9 @@
     {
       "id": "proposition-5-6--proof",
       "sourceId": "proposition-5-6",
+      "sourceIds": [
+        "proposition-5-6"
+      ],
       "title": "Properties of the operator norm",
       "kind": "Proposition",
       "cardType": "proof",
@@ -17882,6 +18081,9 @@
     {
       "id": "proposition-5-7--recall",
       "sourceId": "proposition-5-7",
+      "sourceIds": [
+        "proposition-5-7"
+      ],
       "title": "Special cases of the operator norm",
       "kind": "Proposition",
       "cardType": "statement",
@@ -18053,6 +18255,9 @@
     {
       "id": "proposition-5-7--proof",
       "sourceId": "proposition-5-7",
+      "sourceIds": [
+        "proposition-5-7"
+      ],
       "title": "Special cases of the operator norm",
       "kind": "Proposition",
       "cardType": "proof",
@@ -18115,6 +18320,9 @@
     {
       "id": "theorem-5-8--recall",
       "sourceId": "theorem-5-8",
+      "sourceIds": [
+        "theorem-5-8"
+      ],
       "title": "Chain rule",
       "kind": "Theorem",
       "cardType": "statement",
@@ -18236,6 +18444,9 @@
     {
       "id": "theorem-5-8--proof",
       "sourceId": "theorem-5-8",
+      "sourceIds": [
+        "theorem-5-8"
+      ],
       "title": "Chain rule",
       "kind": "Theorem",
       "cardType": "proof",
@@ -18467,6 +18678,9 @@
     {
       "id": "theorem-5-9--recall",
       "sourceId": "theorem-5-9",
+      "sourceIds": [
+        "theorem-5-9"
+      ],
       "title": "Mean value inequality –n= 1",
       "kind": "Theorem",
       "cardType": "statement",
@@ -18479,107 +18693,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If f : [a, b] →Rm is continuous everywhere and differentiable on (a, b) and there exists "
-            },
-            {
-              "kind": "math",
-              "latex": "M > 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>M</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">M &gt; 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " such that ∥Df(t)∥"
-            },
-            {
-              "kind": "math",
-              "latex": "op \\le M",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>o</mi><mi>p</mi><mo>≤</mo><mi>M</mi></mrow><annotation encoding=\"application/x-tex\">op \\le M</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " for all t ∈[a, b], then:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\|f(b) -f(a)\\|\\le M(b -a)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">∥</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∥</mi><mo>≤</mo><mi>M</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\|f(b) -f(a)\\|\\le M(b -a)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "Note: We note that since f : [a, b] →Rm we have Df(t) ∈L(R, Rm). As a matrix Df(t) = ("
-            },
-            {
-              "kind": "math",
-              "latex": "f_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">f_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(t),′ . . . , "
-            },
-            {
-              "kind": "math",
-              "latex": "f_{n}(t)",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f_{n}(t)</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ")T,′ so in particular, Df(t)[1] = (f′1(t), . . . , "
-            },
-            {
-              "kind": "math",
-              "latex": "f_{n}(t)",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f_{n}(t)</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ")T.′ Thus by proposition 5.7 (i), we have that:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\|Df(t)\\|op = \\|f ^{\\prime}(t)\\|2",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">∥</mi><mi>D</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∥</mi><mi>o</mi><mi>p</mi><mo>=</mo><mi mathvariant=\"normal\">∥</mi><msup><mi>f</mi><mo mathvariant=\"normal\" lspace=\"0em\" rspace=\"0em\">′</mo></msup><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∥</mi><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\|Df(t)\\|op = \\|f ^{\\prime}(t)\\|2</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "where f ′(t) ≡("
-            },
-            {
-              "kind": "math",
-              "latex": "f_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">f_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(t),′ . . . , "
-            },
-            {
-              "kind": "math",
-              "latex": "f_{m}(t)",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mi>m</mi></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f_{m}(t)</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ")T′ ∈Rm."
+              "text": "65\n\n\nChapter 5.  Differentiation in Rn                               1B Analysis II\n\n\n\n   If f : [a, b] →Rm is continuous everywhere and differentiable on (a, b) and there exists\n M > 0 such that ∥Df(t)∥op ≤M for all t ∈[a, b], then:\n\n                               ∥f(b) −f(a)∥≤M(b −a)\n\n\n  Note: We note that since f  : [a, b] →Rm we have Df(t) ∈L(R, Rm). As a matrix\n   Df(t) = (f1(t),′      . . . , fn(t))T,′       so in particular, Df(t)[1] = (f′1(t), . . . , fn(t))T.′      Thus by\n   proposition 5.7 (i), we have that:\n\n                                ∥Df(t)∥op = ∥f ′(t)∥2\n\n   where f ′(t) ≡(f1(t),′      . . . , fm(t))T′    ∈Rm."
             }
           ]
         }
@@ -18628,6 +18742,9 @@
     {
       "id": "theorem-5-9--proof",
       "sourceId": "theorem-5-9",
+      "sourceIds": [
+        "theorem-5-9"
+      ],
       "title": "Mean value inequality –n= 1",
       "kind": "Theorem",
       "cardType": "proof",
@@ -18836,6 +18953,9 @@
     {
       "id": "theorem-5-10--recall",
       "sourceId": "theorem-5-10",
+      "sourceIds": [
+        "theorem-5-10"
+      ],
       "title": "Mean value inequality in balls",
       "kind": "Theorem",
       "cardType": "statement",
@@ -18942,6 +19062,9 @@
     {
       "id": "theorem-5-10--proof",
       "sourceId": "theorem-5-10",
+      "sourceIds": [
+        "theorem-5-10"
+      ],
       "title": "Mean value inequality in balls",
       "kind": "Theorem",
       "cardType": "proof",
@@ -19102,6 +19225,9 @@
     {
       "id": "corollary-5-10-1--recall",
       "sourceId": "corollary-5-10-1",
+      "sourceIds": [
+        "corollary-5-10-1"
+      ],
       "title": "Corollary 5.10.1",
       "kind": "Corollary",
       "cardType": "statement",
@@ -19173,6 +19299,9 @@
     {
       "id": "corollary-5-10-1--proof",
       "sourceId": "corollary-5-10-1",
+      "sourceIds": [
+        "corollary-5-10-1"
+      ],
       "title": "Corollary 5.10.1",
       "kind": "Corollary",
       "cardType": "proof",
@@ -19270,6 +19399,9 @@
     {
       "id": "definition-5-5--recall",
       "sourceId": "definition-5-5",
+      "sourceIds": [
+        "definition-5-5"
+      ],
       "title": "Path connected",
       "kind": "Definition",
       "cardType": "statement",
@@ -19338,6 +19470,9 @@
     {
       "id": "theorem-5-11--recall",
       "sourceId": "theorem-5-11",
+      "sourceIds": [
+        "theorem-5-11"
+      ],
       "title": "Theorem 5.11",
       "kind": "Theorem",
       "cardType": "statement",
@@ -19429,6 +19564,9 @@
     {
       "id": "theorem-5-11--proof",
       "sourceId": "theorem-5-11",
+      "sourceIds": [
+        "theorem-5-11"
+      ],
       "title": "Theorem 5.11",
       "kind": "Theorem",
       "cardType": "proof",
@@ -19551,6 +19689,9 @@
     {
       "id": "definition-5-6--recall",
       "sourceId": "definition-5-6",
+      "sourceIds": [
+        "definition-5-6"
+      ],
       "title": "C 1 function",
       "kind": "Definition",
       "cardType": "statement",
@@ -19641,6 +19782,9 @@
     {
       "id": "definition-5-7--recall",
       "sourceId": "definition-5-7",
+      "sourceIds": [
+        "definition-5-7"
+      ],
       "title": "C 2 function",
       "kind": "Definition",
       "cardType": "statement",
@@ -19721,6 +19865,9 @@
     {
       "id": "theorem-5-12--recall",
       "sourceId": "theorem-5-12",
+      "sourceIds": [
+        "theorem-5-12"
+      ],
       "title": "Symmetry of second partial derivatives",
       "kind": "Theorem",
       "cardType": "statement",
@@ -19842,6 +19989,9 @@
     {
       "id": "theorem-5-12--proof",
       "sourceId": "theorem-5-12",
+      "sourceIds": [
+        "theorem-5-12"
+      ],
       "title": "Symmetry of second partial derivatives",
       "kind": "Theorem",
       "cardType": "proof",
@@ -20000,6 +20150,9 @@
     {
       "id": "definition-5-8--recall",
       "sourceId": "definition-5-8",
+      "sourceIds": [
+        "definition-5-8"
+      ],
       "title": "D 2fas a bilinear map",
       "kind": "Definition",
       "cardType": "statement",
@@ -20140,6 +20293,9 @@
     {
       "id": "theorem-5-13--recall",
       "sourceId": "theorem-5-13",
+      "sourceIds": [
+        "theorem-5-13"
+      ],
       "title": "Theorem 5.13",
       "kind": "Theorem",
       "cardType": "statement",
@@ -20273,6 +20429,9 @@
     {
       "id": "theorem-5-13--proof",
       "sourceId": "theorem-5-13",
+      "sourceIds": [
+        "theorem-5-13"
+      ],
       "title": "Theorem 5.13",
       "kind": "Theorem",
       "cardType": "proof",
@@ -20515,6 +20674,9 @@
     {
       "id": "definition-5-9--recall",
       "sourceId": "definition-5-9",
+      "sourceIds": [
+        "definition-5-9"
+      ],
       "title": "Critical points and local extrema",
       "kind": "Definition",
       "cardType": "statement",
@@ -20527,110 +20689,9 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For a differentiable f : "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\to \\mathbb{R}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>→</mo><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">U \\to \\mathbb{R}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and a point "
-            },
-            {
-              "kind": "math",
-              "latex": "a \\in U",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>U</mi></mrow><annotation encoding=\"application/x-tex\">a \\in U</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ": i. We say that a is a critical point of f if Df(a) = 0. ii. We say that f has a local minimum at a if there exists "
-            },
-            {
-              "kind": "math",
-              "latex": "r > 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">r &gt; 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " such that f(x) ≥f(a) for all "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in Br",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>B</mi><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">x \\in Br</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(a). iii. We say that f has a local maximum at a if there exists "
-            },
-            {
-              "kind": "math",
-              "latex": "r > 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">r &gt; 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " such that f(x) ≤f(a) for all "
-            },
-            {
-              "kind": "math",
-              "latex": "x \\in Br",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>B</mi><mi>r</mi></mrow><annotation encoding=\"application/x-tex\">x \\in Br</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(a). iv. We say that f has a strict local minimum at a if there exists "
-            },
-            {
-              "kind": "math",
-              "latex": "r > 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">r &gt; 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " such that"
+              "text": "For a differentiable f : U →R and a point a ∈U:\n\n       i. We say that a is a critical point of f  if Df(a) = 0.\n\n      ii. We say that f has a local minimum at a if there exists r > 0 such that f(x) ≥f(a)\n         for all x ∈Br(a).\n     iii. We say that f has a local maximum at a if there exists r > 0 such that f(x) ≤f(a)\n         for all x ∈Br(a).\n    iv. We say that f has a strict local minimum at a if there exists r > 0 such that\n       f(x) > f(a) for all x ∈Br(a) \\ {a}.\n    v. We say that f has a strict local maximum at a if there exists r > 0 such that\n       f(x) < f(a) for all x ∈Br(a) \\ {a}."
             }
           ]
-        },
-        {
-          "kind": "math",
-          "latex": "f(x) > f(a) for all x \\in Br(a) \\ {a}.",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>&gt;</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mi>f</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>l</mi><mi>x</mi><mo>∈</mo><mi>B</mi><mi>r</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mtext> </mtext><mi>a</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">f(x) &gt; f(a) for all x \\in Br(a) \\ {a}.</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "v. We say that f has a strict local maximum at a if there exists "
-            },
-            {
-              "kind": "math",
-              "latex": "r > 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">r &gt; 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " such that"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "f(x) < f(a) for all x \\in Br(a) \\ {a}.",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mi>f</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>l</mi><mi>x</mi><mo>∈</mo><mi>B</mi><mi>r</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mtext> </mtext><mi>a</mi><mi mathvariant=\"normal\">.</mi></mrow><annotation encoding=\"application/x-tex\">f(x) &lt; f(a) for all x \\in Br(a) \\ {a}.</annotation></semantics></math></span>"
         }
       ],
       "answerFormat": "latex-mixed",
@@ -20676,6 +20737,9 @@
     {
       "id": "theorem-5-14--recall",
       "sourceId": "theorem-5-14",
+      "sourceIds": [
+        "theorem-5-14"
+      ],
       "title": "Classifying critical points",
       "kind": "Theorem",
       "cardType": "statement",
@@ -20688,127 +20752,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\subset eq \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>⊂</mo><mi>e</mi><mi>q</mi><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">U \\subset eq \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is open, f : "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\to \\mathbb{R}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>→</mo><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">U \\to \\mathbb{R}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is C2, and "
-            },
-            {
-              "kind": "math",
-              "latex": "a \\in U",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>U</mi></mrow><annotation encoding=\"application/x-tex\">a \\in U</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", then: i. We have a second order Taylor expansion: f(a + h) = f(a) + Df(a)h + 2D2f(a)[h, h] + E(h) where E(h) = o(∥h∥2), i.e. E(h)/ ∥h∥2 →0 as "
-            },
-            {
-              "kind": "math",
-              "latex": "h \\to 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>h</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">h \\to 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". ii. If "
-            },
-            {
-              "kind": "math",
-              "latex": "x = a",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">x = a</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is a critical point and Hf,"
-            },
-            {
-              "kind": "math",
-              "latex": "a = D2f",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mi>D</mi><mn>2</mn><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">a = D2f</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(a) is positive definite, then "
-            },
-            {
-              "kind": "math",
-              "latex": "x = a",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">x = a</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is a strict local minimum. iii. If "
-            },
-            {
-              "kind": "math",
-              "latex": "x = a",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">x = a</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is a critical point and Hf,a is negative definite, then "
-            },
-            {
-              "kind": "math",
-              "latex": "x = a",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">x = a</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is a strict local maximum. iv. If f has a local minimum at "
-            },
-            {
-              "kind": "math",
-              "latex": "x = a",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">x = a</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", then a is a critical point and Hf,a is positive semidefinite. v. If f has a local maximum at "
-            },
-            {
-              "kind": "math",
-              "latex": "x = a",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">x = a</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", then a is a critical point and Hf,a is negative semidefinite. Remark: From IB Linear Algebra, positive (or negative) definiteness of Hf,a(h) = D2f(a)[h, h] is equivalent to all of the eigenvalues of the symmetric matrix (Dijf(a))1≤i,"
-            },
-            {
-              "kind": "math",
-              "latex": "j\\le n",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>j</mi><mo>≤</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">j\\le n</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " being positive (or negative respectively)."
+              "text": "If U ⊆Rn is open, f : U →R is C2, and a ∈U, then:\n\n       i. We have a second order Taylor expansion:\n\n                                             1\n                    f(a + h) = f(a) + Df(a)h + 2D2f(a)[h, h] + E(h)\n\n       where E(h) = o(∥h∥2), i.e. E(h)/ ∥h∥2 →0 as h →0.\n      ii. If x = a is a critical point and Hf,a = D2f(a) is positive definite, then x = a is a\n         strict local minimum.\n\n     iii. If x = a is a critical point and Hf,a is negative definite, then x = a is a strict\n        local maximum.\n\n    iv. If f has a local minimum at x = a, then a is a critical point and Hf,a is positive\n        semidefinite.\n\n    v. If f has a local maximum at x = a, then a is a critical point and Hf,a is negative\n        semidefinite.\n\n  Remark: From IB Linear Algebra, positive (or negative) definiteness of Hf,a(h) =\n   D2f(a)[h, h]  is  equivalent  to  all  of  the  eigenvalues  of  the  symmetric  matrix\n   (Dijf(a))1≤i,j≤n being positive (or negative respectively)."
             }
           ]
         }
@@ -20857,6 +20801,9 @@
     {
       "id": "theorem-5-14--proof",
       "sourceId": "theorem-5-14",
+      "sourceIds": [
+        "theorem-5-14"
+      ],
       "title": "Classifying critical points",
       "kind": "Theorem",
       "cardType": "proof",
@@ -21305,6 +21252,9 @@
     {
       "id": "definition-6-1--recall",
       "sourceId": "definition-6-1",
+      "sourceIds": [
+        "definition-6-1"
+      ],
       "title": "Contraction map",
       "kind": "Definition",
       "cardType": "statement",
@@ -21381,6 +21331,9 @@
     {
       "id": "theorem-6-1--recall",
       "sourceId": "theorem-6-1",
+      "sourceIds": [
+        "theorem-6-1"
+      ],
       "title": "Contraction mapping theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -21462,6 +21415,9 @@
     {
       "id": "theorem-6-1--proof",
       "sourceId": "theorem-6-1",
+      "sourceIds": [
+        "theorem-6-1"
+      ],
       "title": "Contraction mapping theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -21752,6 +21708,9 @@
     {
       "id": "corollary-6-1-1--recall",
       "sourceId": "corollary-6-1-1",
+      "sourceIds": [
+        "corollary-6-1-1"
+      ],
       "title": "Contraction mapping theorem for iterates",
       "kind": "Corollary",
       "cardType": "statement",
@@ -21843,6 +21802,9 @@
     {
       "id": "corollary-6-1-1--proof",
       "sourceId": "corollary-6-1-1",
+      "sourceIds": [
+        "corollary-6-1-1"
+      ],
       "title": "Contraction mapping theorem for iterates",
       "kind": "Corollary",
       "cardType": "proof",
@@ -22010,6 +21972,9 @@
     {
       "id": "definition-6-2--recall",
       "sourceId": "definition-6-2",
+      "sourceIds": [
+        "definition-6-2"
+      ],
       "title": "Diffeomorphism onR n",
       "kind": "Definition",
       "cardType": "statement",
@@ -22071,6 +22036,9 @@
     {
       "id": "theorem-6-2--recall",
       "sourceId": "theorem-6-2",
+      "sourceIds": [
+        "theorem-6-2"
+      ],
       "title": "Inverse function theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -22083,142 +22051,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\subset eq \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>⊂</mo><mi>e</mi><mi>q</mi><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">U \\subset eq \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " be open, "
-            },
-            {
-              "kind": "math",
-              "latex": "a \\in U",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>U</mi></mrow><annotation encoding=\"application/x-tex\">a \\in U</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", and suppose that f : "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\to \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>→</mo><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">U \\to \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is C1. If Df(a) ∈L(Rn, Rn) is invertible, then there exists an open set "
-            },
-            {
-              "kind": "math",
-              "latex": "V \\subset eq U",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>⊂</mo><mi>e</mi><mi>q</mi><mi>U</mi></mrow><annotation encoding=\"application/x-tex\">V \\subset eq U</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " with "
-            },
-            {
-              "kind": "math",
-              "latex": "a \\in V",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>V</mi></mrow><annotation encoding=\"application/x-tex\">a \\in V</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and an open set "
-            },
-            {
-              "kind": "math",
-              "latex": "W \\subset eq \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>W</mi><mo>⊂</mo><mi>e</mi><mi>q</mi><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">W \\subset eq \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " with f(a) ∈W such that f|V : "
-            },
-            {
-              "kind": "math",
-              "latex": "V \\to W",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>V</mi><mo>→</mo><mi>W</mi></mrow><annotation encoding=\"application/x-tex\">V \\to W</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is a diffeomorphism. Intuition: For a C1 map f : "
-            },
-            {
-              "kind": "math",
-              "latex": "U \\to \\mathbb{R}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>U</mi><mo>→</mo><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">U \\to \\mathbb{R}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", if the linear approximation to f is invertible at a point a then f is invertible near a. Warning: Even if f is C1 and Df(a) is invertible for all "
-            },
-            {
-              "kind": "math",
-              "latex": "a \\in U",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>U</mi></mrow><annotation encoding=\"application/x-tex\">a \\in U</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", it is not necessarily the case that f is a global diffeomorphism into its image. Remark: If "
-            },
-            {
-              "kind": "math",
-              "latex": "A \\in L",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>∈</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">A \\in L</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(Rn, Rm) then for any a, "
-            },
-            {
-              "kind": "math",
-              "latex": "h \\in \\mathbb{R}^{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>h</mi><mo>∈</mo><msup><mi mathvariant=\"double-struck\">R</mi><mi>n</mi></msup></mrow><annotation encoding=\"application/x-tex\">h \\in \\mathbb{R}^{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ": A(a + h) = Aa + Ah"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= Aa + Ah + o(h)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>A</mi><mi>a</mi><mo>+</mo><mi>A</mi><mi>h</mi><mo>+</mo><mi>o</mi><mo stretchy=\"false\">(</mo><mi>h</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">= Aa + Ah + o(h)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "Thus as "
-            },
-            {
-              "kind": "math",
-              "latex": "A \\in L",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>∈</mo><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">A \\in L</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(Rn, Rm), A is differentiable with DA(a) = A."
+              "text": "Let U ⊆Rn be open, a ∈U, and suppose that f : U →Rn is C1. If Df(a) ∈L(Rn, Rn)\n   is invertible, then there exists an open set V ⊆U with a ∈V and an open set W ⊆Rn\n  with f(a) ∈W such that f|V  : V →W is a diffeomorphism.\n\n   Intuition: For a C1 map f : U →R, if the linear approximation to f is invertible at a\n   point a then f is invertible near a.\n\n  Warning: Even if f is C1 and Df(a) is invertible for all a ∈U, it is not necessarily the\n   case that f is a global diffeomorphism into its image.\n\n  Remark: If A ∈L(Rn, Rm) then for any a, h ∈Rn:\n\n                          A(a + h) = Aa + Ah\n                        = Aa + Ah + o(h)\n\n  Thus as A ∈L(Rn, Rm), A is differentiable with DA(a) = A."
             }
           ]
         }
@@ -22267,6 +22100,9 @@
     {
       "id": "theorem-6-2--proof",
       "sourceId": "theorem-6-2",
+      "sourceIds": [
+        "theorem-6-2"
+      ],
       "title": "Inverse function theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -23237,6 +23073,9 @@
     {
       "id": "theorem-6-3--recall",
       "sourceId": "theorem-6-3",
+      "sourceIds": [
+        "theorem-6-3"
+      ],
       "title": "Implicit function theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -23368,6 +23207,9 @@
     {
       "id": "theorem-6-3--proof",
       "sourceId": "theorem-6-3",
+      "sourceIds": [
+        "theorem-6-3"
+      ],
       "title": "Implicit function theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -23687,6 +23529,9 @@
     {
       "id": "theorem-6-4--recall",
       "sourceId": "theorem-6-4",
+      "sourceIds": [
+        "theorem-6-4"
+      ],
       "title": "Picard-Lindel¨ of existence theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -23699,162 +23544,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let "
-            },
-            {
-              "kind": "math",
-              "latex": "x_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ∈Rn, "
-            },
-            {
-              "kind": "math",
-              "latex": "R > 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">R &gt; 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", a, "
-            },
-            {
-              "kind": "math",
-              "latex": "b \\in \\mathbb{R}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>b</mi><mo>∈</mo><mi mathvariant=\"double-struck\">R</mi></mrow><annotation encoding=\"application/x-tex\">b \\in \\mathbb{R}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " with "
-            },
-            {
-              "kind": "math",
-              "latex": "a < b",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>&lt;</mo><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">a &lt; b</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", t0 ∈[a, b], and let F : [a, b] × BR("
-            },
-            {
-              "kind": "math",
-              "latex": "x_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ") →Rn be continuous. Suppose further that there exists "
-            },
-            {
-              "kind": "math",
-              "latex": "K > 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>K</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">K &gt; 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " such that for all t ∈[a, b] and x, "
-            },
-            {
-              "kind": "math",
-              "latex": "y \\in BR",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>y</mi><mo>∈</mo><mi>B</mi><mi>R</mi></mrow><annotation encoding=\"application/x-tex\">y \\in BR</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "("
-            },
-            {
-              "kind": "math",
-              "latex": "x_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "):"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\|F(t, x) -F(t, y)\\|\\le K \\|x -y\\|",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">∥</mi><mi>F</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo separator=\"true\">,</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>F</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo separator=\"true\">,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∥</mi><mo>≤</mo><mi>K</mi><mi mathvariant=\"normal\">∥</mi><mi>x</mi><mo>−</mo><mi>y</mi><mi mathvariant=\"normal\">∥</mi></mrow><annotation encoding=\"application/x-tex\">\\|F(t, x) -F(t, y)\\|\\le K \\|x -y\\|</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "i.e. F is Lipschitz in x. We then have: i. Local Existence - There exists an ε > 0 and a unique differentiable function:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "f : [t_{0} -\\varepsilon , t_{0} + \\varepsilon ] \\cap[a, b] \\to BR(x_{0})",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>f</mi><mo>:</mo><mo stretchy=\"false\">[</mo><msub><mi>t</mi><mn>0</mn></msub><mo>−</mo><mi>ε</mi><mo separator=\"true\">,</mo><msub><mi>t</mi><mn>0</mn></msub><mo>+</mo><mi>ε</mi><mo stretchy=\"false\">]</mo><mo>∩</mo><mo stretchy=\"false\">[</mo><mi>a</mi><mo separator=\"true\">,</mo><mi>b</mi><mo stretchy=\"false\">]</mo><mo>→</mo><mi>B</mi><mi>R</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mn>0</mn></msub><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">f : [t_{0} -\\varepsilon , t_{0} + \\varepsilon ] \\cap[a, b] \\to BR(x_{0})</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "which solves the couple system, i.e.: df (t) = F(t, f(t)) ∀t ∈[a, b] and f(t0) = "
-            },
-            {
-              "kind": "math",
-              "latex": "x_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " dt ii. Full Existence - If we further have: R"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "sup \\|F(t, x)\\|\\le",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>s</mi><mi>u</mi><mi>p</mi><mi mathvariant=\"normal\">∥</mi><mi>F</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo separator=\"true\">,</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∥</mi><mo>≤</mo></mrow><annotation encoding=\"application/x-tex\">sup \\|F(t, x)\\|\\le</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "b −a [a,b]×BR("
-            },
-            {
-              "kind": "math",
-              "latex": "x_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ") then there exists a unique differentiable f : [a, b] →BR("
-            },
-            {
-              "kind": "math",
-              "latex": "x_{0}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding=\"application/x-tex\">x_{0}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ") which solves the coupled system for all t ∈[a, b]. Remark: Since F is continuous, so are its components and so any solution is immedi- ately C1 over its domain. To prove this, we will first prove (ii) and then show that (ii) =⇒(i)."
+              "text": "Let x0 ∈Rn, R > 0, a, b ∈R with a < b, t0 ∈[a, b], and let F  : [a, b] × BR(x0) →Rn\n  be continuous. Suppose further that there exists K > 0 such that for all t ∈[a, b] and\n  x, y ∈BR(x0):\n                            ∥F(t, x) −F(t, y)∥≤K ∥x −y∥\n\n   i.e. F is Lipschitz in x.\n\n We then have:\n\n       i. Local Existence - There exists an ε > 0 and a unique differentiable function:\n\n                           f : [t0 −ε, t0 + ε] ∩[a, b] →BR(x0)\n\n       which solves the couple system, i.e.:\n\n                     df\n                                  (t) = F(t, f(t)) ∀t ∈[a, b] and f(t0) = x0\n                         dt\n\n      ii. Full Existence - If we further have:\n\n                                  R\n                                 sup    ∥F(t, x)∥≤\n                                                          b −a\n                                     [a,b]×BR(x0)\n\n\n\n                                       83\n\n\nChapter 6.  Contraction Mapping Theorem and Applications           1B Analysis II\n\n\n\n       then there exists a unique differentiable f  : [a, b] →BR(x0) which solves the\n       coupled system for all t ∈[a, b].\n\n  Remark: Since F is continuous, so are its components and so any solution is immedi-\n   ately C1 over its domain.\n\nTo prove this, we will first prove (ii) and then show that (ii) =⇒(i)."
             }
           ]
         }
@@ -23903,6 +23593,9 @@
     {
       "id": "theorem-6-4--proof",
       "sourceId": "theorem-6-4",
+      "sourceIds": [
+        "theorem-6-4"
+      ],
       "title": "Picard-Lindel¨ of existence theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -24549,6 +24242,9 @@
     {
       "id": "example-1-1--recall",
       "sourceId": "example-1-1",
+      "sourceIds": [
+        "example-1-1"
+      ],
       "title": "Continuity is not preserved",
       "kind": "Example",
       "cardType": "statement",
@@ -24680,6 +24376,9 @@
     {
       "id": "example-1-1--counterexample",
       "sourceId": "example-1-1",
+      "sourceIds": [
+        "example-1-1"
+      ],
       "title": "Continuity is not preserved",
       "kind": "Example",
       "cardType": "counterexample",
@@ -24811,6 +24510,9 @@
     {
       "id": "example-1-2--recall",
       "sourceId": "example-1-2",
+      "sourceIds": [
+        "example-1-2"
+      ],
       "title": "Integrability is not preserved",
       "kind": "Example",
       "cardType": "statement",
@@ -24946,6 +24648,9 @@
     {
       "id": "example-1-2--counterexample",
       "sourceId": "example-1-2",
+      "sourceIds": [
+        "example-1-2"
+      ],
       "title": "Integrability is not preserved",
       "kind": "Example",
       "cardType": "counterexample",
@@ -25081,6 +24786,9 @@
     {
       "id": "example-1-3--recall",
       "sourceId": "example-1-3",
+      "sourceIds": [
+        "example-1-3"
+      ],
       "title": "Values of integrals are not preserved",
       "kind": "Example",
       "cardType": "statement",
@@ -25285,6 +24993,9 @@
     {
       "id": "example-1-3--counterexample",
       "sourceId": "example-1-3",
+      "sourceIds": [
+        "example-1-3"
+      ],
       "title": "Values of integrals are not preserved",
       "kind": "Example",
       "cardType": "counterexample",
@@ -25489,6 +25200,9 @@
     {
       "id": "example-1-4--recall",
       "sourceId": "example-1-4",
+      "sourceIds": [
+        "example-1-4"
+      ],
       "title": "Example 1.4",
       "kind": "Example",
       "cardType": "statement",
@@ -25598,6 +25312,9 @@
     {
       "id": "example-1-4--counterexample",
       "sourceId": "example-1-4",
+      "sourceIds": [
+        "example-1-4"
+      ],
       "title": "Example 1.4",
       "kind": "Example",
       "cardType": "counterexample",
@@ -25707,6 +25424,9 @@
     {
       "id": "example-1-5--recall",
       "sourceId": "example-1-5",
+      "sourceIds": [
+        "example-1-5"
+      ],
       "title": "Example 1.5",
       "kind": "Example",
       "cardType": "statement",
@@ -25903,6 +25623,9 @@
     {
       "id": "example-3-1--recall",
       "sourceId": "example-3-1",
+      "sourceIds": [
+        "example-3-1"
+      ],
       "title": "Continuous but not uniformly continuous function",
       "kind": "Example",
       "cardType": "statement",
@@ -26019,6 +25742,9 @@
     {
       "id": "example-3-2--recall",
       "sourceId": "example-3-2",
+      "sourceIds": [
+        "example-3-2"
+      ],
       "title": "Continuous and bounded but not uniformly continuous function",
       "kind": "Example",
       "cardType": "statement",
@@ -26125,6 +25851,9 @@
     {
       "id": "example-3-2--counterexample",
       "sourceId": "example-3-2",
+      "sourceIds": [
+        "example-3-2"
+      ],
       "title": "Continuous and bounded but not uniformly continuous function",
       "kind": "Example",
       "cardType": "counterexample",
@@ -26231,6 +25960,9 @@
     {
       "id": "example-4-1--recall",
       "sourceId": "example-4-1",
+      "sourceIds": [
+        "example-4-1"
+      ],
       "title": "Finite dimensional vector space",
       "kind": "Example",
       "cardType": "statement",
@@ -26496,6 +26228,9 @@
     {
       "id": "example-4-2--recall",
       "sourceId": "example-4-2",
+      "sourceIds": [
+        "example-4-2"
+      ],
       "title": "Infinite dimensional vector space",
       "kind": "Example",
       "cardType": "statement",
@@ -26914,6 +26649,9 @@
     {
       "id": "example-4-3--recall",
       "sourceId": "example-4-3",
+      "sourceIds": [
+        "example-4-3"
+      ],
       "title": "On continuous functions",
       "kind": "Example",
       "cardType": "statement",
@@ -27100,6 +26838,9 @@
     {
       "id": "example-4-4--recall",
       "sourceId": "example-4-4",
+      "sourceIds": [
+        "example-4-4"
+      ],
       "title": "Discrete metric",
       "kind": "Example",
       "cardType": "statement",
@@ -27227,6 +26968,9 @@
     {
       "id": "example-4-4--counterexample",
       "sourceId": "example-4-4",
+      "sourceIds": [
+        "example-4-4"
+      ],
       "title": "Discrete metric",
       "kind": "Example",
       "cardType": "counterexample",
@@ -27354,6 +27098,9 @@
     {
       "id": "example-4-5--recall",
       "sourceId": "example-4-5",
+      "sourceIds": [
+        "example-4-5"
+      ],
       "title": "British/French Railways metric",
       "kind": "Example",
       "cardType": "statement",
@@ -27450,6 +27197,9 @@
     {
       "id": "example-4-6--recall",
       "sourceId": "example-4-6",
+      "sourceIds": [
+        "example-4-6"
+      ],
       "title": "New metrics from a given metric",
       "kind": "Example",
       "cardType": "statement",
@@ -27542,6 +27292,9 @@
     {
       "id": "example-4-7--recall",
       "sourceId": "example-4-7",
+      "sourceIds": [
+        "example-4-7"
+      ],
       "title": "Translations of open balls",
       "kind": "Example",
       "cardType": "statement",
@@ -27603,6 +27356,9 @@
     {
       "id": "example-4-8--recall",
       "sourceId": "example-4-8",
+      "sourceIds": [
+        "example-4-8"
+      ],
       "title": "Open balls under the railway metric",
       "kind": "Example",
       "cardType": "statement",
@@ -27699,6 +27455,9 @@
     {
       "id": "example-4-9--recall",
       "sourceId": "example-4-9",
+      "sourceIds": [
+        "example-4-9"
+      ],
       "title": "Subspace metric",
       "kind": "Example",
       "cardType": "statement",
@@ -27805,6 +27564,9 @@
     {
       "id": "example-4-10--recall",
       "sourceId": "example-4-10",
+      "sourceIds": [
+        "example-4-10"
+      ],
       "title": "Example 4.10",
       "kind": "Example",
       "cardType": "statement",
@@ -27946,6 +27708,9 @@
     {
       "id": "example-4-11--recall",
       "sourceId": "example-4-11",
+      "sourceIds": [
+        "example-4-11"
+      ],
       "title": "Example 4.11",
       "kind": "Example",
       "cardType": "statement",
@@ -28097,6 +27862,9 @@
     {
       "id": "example-4-11--counterexample",
       "sourceId": "example-4-11",
+      "sourceIds": [
+        "example-4-11"
+      ],
       "title": "Example 4.11",
       "kind": "Example",
       "cardType": "counterexample",
@@ -28248,6 +28016,9 @@
     {
       "id": "example-4-12--recall",
       "sourceId": "example-4-12",
+      "sourceIds": [
+        "example-4-12"
+      ],
       "title": "Example 4.12",
       "kind": "Example",
       "cardType": "statement",
@@ -28329,6 +28100,9 @@
     {
       "id": "example-4-12--counterexample",
       "sourceId": "example-4-12",
+      "sourceIds": [
+        "example-4-12"
+      ],
       "title": "Example 4.12",
       "kind": "Example",
       "cardType": "counterexample",
@@ -28410,6 +28184,9 @@
     {
       "id": "example-4-13--recall",
       "sourceId": "example-4-13",
+      "sourceIds": [
+        "example-4-13"
+      ],
       "title": "Incomplete normed space",
       "kind": "Example",
       "cardType": "statement",
@@ -28511,6 +28288,9 @@
     {
       "id": "example-4-14--recall",
       "sourceId": "example-4-14",
+      "sourceIds": [
+        "example-4-14"
+      ],
       "title": "Functions bounded by a specific value",
       "kind": "Example",
       "cardType": "statement",
@@ -28678,6 +28458,9 @@
     {
       "id": "example-4-15--recall",
       "sourceId": "example-4-15",
+      "sourceIds": [
+        "example-4-15"
+      ],
       "title": "Incompleteness of the RiemannL 1 norm",
       "kind": "Example",
       "cardType": "statement",
@@ -28749,6 +28532,9 @@
     {
       "id": "example-4-16--recall",
       "sourceId": "example-4-16",
+      "sourceIds": [
+        "example-4-16"
+      ],
       "title": "Examples of compact and non-compact spaces",
       "kind": "Example",
       "cardType": "statement",
@@ -28830,6 +28616,9 @@
     {
       "id": "example-4-16--counterexample",
       "sourceId": "example-4-16",
+      "sourceIds": [
+        "example-4-16"
+      ],
       "title": "Examples of compact and non-compact spaces",
       "kind": "Example",
       "cardType": "counterexample",
@@ -28911,6 +28700,9 @@
     {
       "id": "example-4-17--recall",
       "sourceId": "example-4-17",
+      "sourceIds": [
+        "example-4-17"
+      ],
       "title": "Example 4.17",
       "kind": "Example",
       "cardType": "statement",
@@ -29047,6 +28839,9 @@
     {
       "id": "example-4-17--counterexample",
       "sourceId": "example-4-17",
+      "sourceIds": [
+        "example-4-17"
+      ],
       "title": "Example 4.17",
       "kind": "Example",
       "cardType": "counterexample",
@@ -29183,6 +28978,9 @@
     {
       "id": "example-4-18--recall",
       "sourceId": "example-4-18",
+      "sourceIds": [
+        "example-4-18"
+      ],
       "title": "Example 4.18",
       "kind": "Example",
       "cardType": "statement",
@@ -29370,6 +29168,9 @@
     {
       "id": "example-4-19--recall",
       "sourceId": "example-4-19",
+      "sourceIds": [
+        "example-4-19"
+      ],
       "title": "Norms which are not Lipschitz equivalent",
       "kind": "Example",
       "cardType": "statement",
@@ -29476,6 +29277,9 @@
     {
       "id": "example-5-1--recall",
       "sourceId": "example-5-1",
+      "sourceIds": [
+        "example-5-1"
+      ],
       "title": "All partials exist ata̸=⇒all directional derivatives exist ata",
       "kind": "Example",
       "cardType": "statement",
@@ -29608,6 +29412,9 @@
     {
       "id": "example-5-1--counterexample",
       "sourceId": "example-5-1",
+      "sourceIds": [
+        "example-5-1"
+      ],
       "title": "All partials exist ata̸=⇒all directional derivatives exist ata",
       "kind": "Example",
       "cardType": "counterexample",
@@ -29740,6 +29547,9 @@
     {
       "id": "example-5-2--recall",
       "sourceId": "example-5-2",
+      "sourceIds": [
+        "example-5-2"
+      ],
       "title": "All directional derivatives exist ata̸=⇒fis differentiable ata",
       "kind": "Example",
       "cardType": "statement",
@@ -29893,6 +29703,9 @@
     {
       "id": "example-5-2--counterexample",
       "sourceId": "example-5-2",
+      "sourceIds": [
+        "example-5-2"
+      ],
       "title": "All directional derivatives exist ata̸=⇒fis differentiable ata",
       "kind": "Example",
       "cardType": "counterexample",
@@ -30046,6 +29859,9 @@
     {
       "id": "example-5-3--recall",
       "sourceId": "example-5-3",
+      "sourceIds": [
+        "example-5-3"
+      ],
       "title": "Contradiction using linearity",
       "kind": "Example",
       "cardType": "statement",
@@ -30292,6 +30108,9 @@
     {
       "id": "example-5-3--counterexample",
       "sourceId": "example-5-3",
+      "sourceIds": [
+        "example-5-3"
+      ],
       "title": "Contradiction using linearity",
       "kind": "Example",
       "cardType": "counterexample",
@@ -30538,6 +30357,9 @@
     {
       "id": "method-1--recall",
       "sourceId": "method-1",
+      "sourceIds": [
+        "method-1"
+      ],
       "title": "Prove uniform convergence",
       "kind": "Method",
       "cardType": "statement",
@@ -30607,6 +30429,9 @@
     {
       "id": "method-2--recall",
       "sourceId": "method-2",
+      "sourceIds": [
+        "method-2"
+      ],
       "title": "Use the uniform Cauchy criterion",
       "kind": "Method",
       "cardType": "statement",
@@ -30686,6 +30511,9 @@
     {
       "id": "method-3--recall",
       "sourceId": "method-3",
+      "sourceIds": [
+        "method-3"
+      ],
       "title": "Transfer continuity through a uniform limit",
       "kind": "Method",
       "cardType": "statement",
@@ -30785,6 +30613,9 @@
     {
       "id": "method-4--recall",
       "sourceId": "method-4",
+      "sourceIds": [
+        "method-4"
+      ],
       "title": "Pass a uniform limit through an integral",
       "kind": "Method",
       "cardType": "statement",
@@ -30864,6 +30695,9 @@
     {
       "id": "method-5--recall",
       "sourceId": "method-5",
+      "sourceIds": [
+        "method-5"
+      ],
       "title": "Apply the Weierstrass M-test",
       "kind": "Method",
       "cardType": "statement",
@@ -30965,6 +30799,9 @@
     {
       "id": "method-6--recall",
       "sourceId": "method-6",
+      "sourceIds": [
+        "method-6"
+      ],
       "title": "Differentiate a power series term by term",
       "kind": "Method",
       "cardType": "statement",
@@ -31026,6 +30863,9 @@
     {
       "id": "method-7--recall",
       "sourceId": "method-7",
+      "sourceIds": [
+        "method-7"
+      ],
       "title": "Prove uniform continuity on a compact interval",
       "kind": "Method",
       "cardType": "statement",
@@ -31107,6 +30947,9 @@
     {
       "id": "method-8--recall",
       "sourceId": "method-8",
+      "sourceIds": [
+        "method-8"
+      ],
       "title": "Show Riemann integrability with oscillations",
       "kind": "Method",
       "cardType": "statement",
@@ -31149,6 +30992,9 @@
     {
       "id": "method-9--recall",
       "sourceId": "method-9",
+      "sourceIds": [
+        "method-9"
+      ],
       "title": "Prove a metric space is complete",
       "kind": "Method",
       "cardType": "statement",
@@ -31210,6 +31056,9 @@
     {
       "id": "method-10--recall",
       "sourceId": "method-10",
+      "sourceIds": [
+        "method-10"
+      ],
       "title": "Prove a set is closed using sequences",
       "kind": "Method",
       "cardType": "statement",
@@ -31271,6 +31120,9 @@
     {
       "id": "method-11--recall",
       "sourceId": "method-11",
+      "sourceIds": [
+        "method-11"
+      ],
       "title": "Check differentiability in Rⁿ",
       "kind": "Method",
       "cardType": "statement",
@@ -31323,6 +31175,9 @@
     {
       "id": "method-12--recall",
       "sourceId": "method-12",
+      "sourceIds": [
+        "method-12"
+      ],
       "title": "Prove differentiability from continuous partials",
       "kind": "Method",
       "cardType": "statement",
@@ -31394,6 +31249,9 @@
     {
       "id": "method-13--recall",
       "sourceId": "method-13",
+      "sourceIds": [
+        "method-13"
+      ],
       "title": "Use the chain rule for maps between Euclidean spaces",
       "kind": "Method",
       "cardType": "statement",
@@ -31475,6 +31333,9 @@
     {
       "id": "method-14--recall",
       "sourceId": "method-14",
+      "sourceIds": [
+        "method-14"
+      ],
       "title": "Derive a mean value inequality along a segment",
       "kind": "Method",
       "cardType": "statement",
@@ -31576,6 +31437,9 @@
     {
       "id": "method-15--recall",
       "sourceId": "method-15",
+      "sourceIds": [
+        "method-15"
+      ],
       "title": "Classify a critical point with the Hessian",
       "kind": "Method",
       "cardType": "statement",
@@ -31647,6 +31511,9 @@
     {
       "id": "method-16--recall",
       "sourceId": "method-16",
+      "sourceIds": [
+        "method-16"
+      ],
       "title": "Prove a contraction has a unique fixed point",
       "kind": "Method",
       "cardType": "statement",
@@ -31708,6 +31575,9 @@
     {
       "id": "method-17--recall",
       "sourceId": "method-17",
+      "sourceIds": [
+        "method-17"
+      ],
       "title": "Use contractions in the inverse function theorem",
       "kind": "Method",
       "cardType": "statement",
@@ -31779,6 +31649,9 @@
     {
       "id": "method-18--recall",
       "sourceId": "method-18",
+      "sourceIds": [
+        "method-18"
+      ],
       "title": "Reduce the implicit function theorem to the inverse theorem",
       "kind": "Method",
       "cardType": "statement",
@@ -31850,6 +31723,9 @@
     {
       "id": "method-19--recall",
       "sourceId": "method-19",
+      "sourceIds": [
+        "method-19"
+      ],
       "title": "Turn an ODE into a fixed-point problem",
       "kind": "Method",
       "cardType": "statement",

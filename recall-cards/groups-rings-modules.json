@@ -6,6 +6,9 @@
     {
       "id": "note-groups-definition-1-1-group--recall",
       "sourceId": "note-groups-definition-1-1-group",
+      "sourceIds": [
+        "note-groups-definition-1-1-group"
+      ],
       "title": "Group",
       "kind": "Definition",
       "cardType": "statement",
@@ -64,6 +67,9 @@
     {
       "id": "note-groups-proposition-1-2-reminders--recall",
       "sourceId": "note-groups-proposition-1-2-reminders",
+      "sourceIds": [
+        "note-groups-proposition-1-2-reminders"
+      ],
       "title": "Proposition about Reminders",
       "kind": "Proposition",
       "cardType": "statement",
@@ -104,6 +110,9 @@
     {
       "id": "note-groups-proposition-1-2-reminders--proof",
       "sourceId": "note-groups-proposition-1-2-reminders",
+      "sourceIds": [
+        "note-groups-proposition-1-2-reminders"
+      ],
       "title": "Proposition about Reminders",
       "kind": "Proposition",
       "cardType": "proof",
@@ -145,6 +154,9 @@
     {
       "id": "note-groups-definition-1-3-subgroup--recall",
       "sourceId": "note-groups-definition-1-3-subgroup",
+      "sourceIds": [
+        "note-groups-definition-1-3-subgroup"
+      ],
       "title": "Subgroup",
       "kind": "Definition",
       "cardType": "statement",
@@ -203,6 +215,9 @@
     {
       "id": "note-groups-proposition-1-4-reminders--recall",
       "sourceId": "note-groups-proposition-1-4-reminders",
+      "sourceIds": [
+        "note-groups-proposition-1-4-reminders"
+      ],
       "title": "Proposition about Reminders",
       "kind": "Proposition",
       "cardType": "statement",
@@ -243,6 +258,9 @@
     {
       "id": "note-groups-proposition-1-4-reminders--proof",
       "sourceId": "note-groups-proposition-1-4-reminders",
+      "sourceIds": [
+        "note-groups-proposition-1-4-reminders"
+      ],
       "title": "Proposition about Reminders",
       "kind": "Proposition",
       "cardType": "proof",
@@ -284,6 +302,9 @@
     {
       "id": "note-groups-definition-1-5-abelian--recall",
       "sourceId": "note-groups-definition-1-5-abelian",
+      "sourceIds": [
+        "note-groups-definition-1-5-abelian"
+      ],
       "title": "Abelian",
       "kind": "Definition",
       "cardType": "statement",
@@ -342,6 +363,9 @@
     {
       "id": "note-groups-definition-1-6-coset--recall",
       "sourceId": "note-groups-definition-1-6-coset",
+      "sourceIds": [
+        "note-groups-definition-1-6-coset"
+      ],
       "title": "Coset",
       "kind": "Definition",
       "cardType": "statement",
@@ -388,6 +412,9 @@
     {
       "id": "note-groups-theorem-1-7-lagrange--recall",
       "sourceId": "note-groups-theorem-1-7-lagrange",
+      "sourceIds": [
+        "note-groups-theorem-1-7-lagrange"
+      ],
       "title": "Lagrange",
       "kind": "Theorem",
       "cardType": "statement",
@@ -447,6 +474,9 @@
     {
       "id": "note-groups-theorem-1-7-lagrange--proof",
       "sourceId": "note-groups-theorem-1-7-lagrange",
+      "sourceIds": [
+        "note-groups-theorem-1-7-lagrange"
+      ],
       "title": "Lagrange",
       "kind": "Theorem",
       "cardType": "proof",
@@ -507,6 +537,9 @@
     {
       "id": "note-groups-definition-1-8-order-of-an-element--recall",
       "sourceId": "note-groups-definition-1-8-order-of-an-element",
+      "sourceIds": [
+        "note-groups-definition-1-8-order-of-an-element"
+      ],
       "title": "Order of an element",
       "kind": "Definition",
       "cardType": "statement",
@@ -565,6 +598,9 @@
     {
       "id": "note-groups-proposition-1-9-normal-subgroups-quotients-and-homomorphisms--recall",
       "sourceId": "note-groups-proposition-1-9-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-proposition-1-9-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Proposition about Normal subgroups, quotients, and homomorphisms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -624,6 +660,9 @@
     {
       "id": "note-groups-proposition-1-9-normal-subgroups-quotients-and-homomorphisms--proof",
       "sourceId": "note-groups-proposition-1-9-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-proposition-1-9-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Proposition about Normal subgroups, quotients, and homomorphisms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -684,6 +723,9 @@
     {
       "id": "note-groups-theorem-13-normal-subgroups-quotients-and-homomorphisms--recall",
       "sourceId": "note-groups-theorem-13-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-theorem-13-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Theorem about Normal subgroups, quotients, and homomorphisms",
       "kind": "Theorem",
       "cardType": "statement",
@@ -743,6 +785,9 @@
     {
       "id": "note-groups-theorem-13-normal-subgroups-quotients-and-homomorphisms--proof",
       "sourceId": "note-groups-theorem-13-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-theorem-13-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Theorem about Normal subgroups, quotients, and homomorphisms",
       "kind": "Theorem",
       "cardType": "proof",
@@ -803,6 +848,9 @@
     {
       "id": "note-groups-definition-1-10-normality--recall",
       "sourceId": "note-groups-definition-1-10-normality",
+      "sourceIds": [
+        "note-groups-definition-1-10-normality"
+      ],
       "title": "Normality",
       "kind": "Definition",
       "cardType": "statement",
@@ -861,6 +909,9 @@
     {
       "id": "note-groups-definition-1-11-homomorphism--recall",
       "sourceId": "note-groups-definition-1-11-homomorphism",
+      "sourceIds": [
+        "note-groups-definition-1-11-homomorphism"
+      ],
       "title": "Homomorphism",
       "kind": "Definition",
       "cardType": "statement",
@@ -919,6 +970,9 @@
     {
       "id": "note-groups-lemma-1-12-normal-subgroups-quotients-and-homomorphisms--recall",
       "sourceId": "note-groups-lemma-1-12-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-lemma-1-12-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Lemma about Normal subgroups, quotients, and homomorphisms",
       "kind": "Lemma",
       "cardType": "statement",
@@ -978,6 +1032,9 @@
     {
       "id": "note-groups-lemma-1-12-normal-subgroups-quotients-and-homomorphisms--proof",
       "sourceId": "note-groups-lemma-1-12-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-lemma-1-12-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Lemma about Normal subgroups, quotients, and homomorphisms",
       "kind": "Lemma",
       "cardType": "proof",
@@ -1038,6 +1095,9 @@
     {
       "id": "note-groups-definition-1-13-normal-subgroups-quotients-and-homomorphisms--recall",
       "sourceId": "note-groups-definition-1-13-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-definition-1-13-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Definition about Normal subgroups, quotients, and homomorphisms",
       "kind": "Definition",
       "cardType": "statement",
@@ -1096,6 +1156,9 @@
     {
       "id": "note-groups-proposition-1-14-normal-subgroups-quotients-and-homomorphisms--recall",
       "sourceId": "note-groups-proposition-1-14-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-proposition-1-14-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Proposition about Normal subgroups, quotients, and homomorphisms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1155,6 +1218,9 @@
     {
       "id": "note-groups-proposition-1-14-normal-subgroups-quotients-and-homomorphisms--proof",
       "sourceId": "note-groups-proposition-1-14-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-proposition-1-14-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Proposition about Normal subgroups, quotients, and homomorphisms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1215,6 +1281,9 @@
     {
       "id": "note-groups-remark-1-normal-subgroups-quotients-and-homomorphisms--recall",
       "sourceId": "note-groups-remark-1-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-remark-1-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Remark about Normal subgroups, quotients, and homomorphisms",
       "kind": "Remark",
       "cardType": "statement",
@@ -1274,6 +1343,9 @@
     {
       "id": "note-groups-definition-1-15-isomorphism--recall",
       "sourceId": "note-groups-definition-1-15-isomorphism",
+      "sourceIds": [
+        "note-groups-definition-1-15-isomorphism"
+      ],
       "title": "isomorphism",
       "kind": "Definition",
       "cardType": "statement",
@@ -1332,6 +1404,9 @@
     {
       "id": "note-groups-theorem-1-16-first-isomorphism-theorem--recall",
       "sourceId": "note-groups-theorem-1-16-first-isomorphism-theorem",
+      "sourceIds": [
+        "note-groups-theorem-1-16-first-isomorphism-theorem"
+      ],
       "title": "First isomorphism theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1391,6 +1466,9 @@
     {
       "id": "note-groups-theorem-1-16-first-isomorphism-theorem--proof",
       "sourceId": "note-groups-theorem-1-16-first-isomorphism-theorem",
+      "sourceIds": [
+        "note-groups-theorem-1-16-first-isomorphism-theorem"
+      ],
       "title": "First isomorphism theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1451,6 +1529,9 @@
     {
       "id": "note-groups-theorem-1-17-second-isomorphism-theorem--recall",
       "sourceId": "note-groups-theorem-1-17-second-isomorphism-theorem",
+      "sourceIds": [
+        "note-groups-theorem-1-17-second-isomorphism-theorem"
+      ],
       "title": "Second isomorphism theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1510,6 +1591,9 @@
     {
       "id": "note-groups-theorem-1-17-second-isomorphism-theorem--proof",
       "sourceId": "note-groups-theorem-1-17-second-isomorphism-theorem",
+      "sourceIds": [
+        "note-groups-theorem-1-17-second-isomorphism-theorem"
+      ],
       "title": "Second isomorphism theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1570,6 +1654,9 @@
     {
       "id": "note-groups-remark-2-normal-subgroups-quotients-and-homomorphisms--recall",
       "sourceId": "note-groups-remark-2-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-remark-2-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Remark about Normal subgroups, quotients, and homomorphisms",
       "kind": "Remark",
       "cardType": "statement",
@@ -1629,6 +1716,9 @@
     {
       "id": "note-groups-theorem-1-18-third-isomorphism-theorem--recall",
       "sourceId": "note-groups-theorem-1-18-third-isomorphism-theorem",
+      "sourceIds": [
+        "note-groups-theorem-1-18-third-isomorphism-theorem"
+      ],
       "title": "Third isomorphism theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1688,6 +1778,9 @@
     {
       "id": "note-groups-theorem-1-18-third-isomorphism-theorem--proof",
       "sourceId": "note-groups-theorem-1-18-third-isomorphism-theorem",
+      "sourceIds": [
+        "note-groups-theorem-1-18-third-isomorphism-theorem"
+      ],
       "title": "Third isomorphism theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1748,6 +1841,9 @@
     {
       "id": "note-groups-definition-1-19-simplicity--recall",
       "sourceId": "note-groups-definition-1-19-simplicity",
+      "sourceIds": [
+        "note-groups-definition-1-19-simplicity"
+      ],
       "title": "Simplicity",
       "kind": "Definition",
       "cardType": "statement",
@@ -1806,6 +1902,9 @@
     {
       "id": "note-groups-proposition-1-20-group-actions-and-permutations--recall",
       "sourceId": "note-groups-proposition-1-20-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-proposition-1-20-group-actions-and-permutations"
+      ],
       "title": "Proposition about Group actions and permutations",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1865,6 +1964,9 @@
     {
       "id": "note-groups-proposition-1-20-group-actions-and-permutations--proof",
       "sourceId": "note-groups-proposition-1-20-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-proposition-1-20-group-actions-and-permutations"
+      ],
       "title": "Proposition about Group actions and permutations",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1925,6 +2027,9 @@
     {
       "id": "note-groups-theorem-1-21-group-actions-and-permutations--recall",
       "sourceId": "note-groups-theorem-1-21-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-theorem-1-21-group-actions-and-permutations"
+      ],
       "title": "Theorem about Group actions and permutations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1984,6 +2089,9 @@
     {
       "id": "note-groups-theorem-1-21-group-actions-and-permutations--proof",
       "sourceId": "note-groups-theorem-1-21-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-theorem-1-21-group-actions-and-permutations"
+      ],
       "title": "Theorem about Group actions and permutations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2044,6 +2152,9 @@
     {
       "id": "note-groups-remark-3-group-actions-and-permutations--recall",
       "sourceId": "note-groups-remark-3-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-remark-3-group-actions-and-permutations"
+      ],
       "title": "Remark about Group actions and permutations",
       "kind": "Remark",
       "cardType": "statement",
@@ -2103,6 +2214,9 @@
     {
       "id": "note-groups-definition-1-22-group-actions-and-permutations--recall",
       "sourceId": "note-groups-definition-1-22-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-definition-1-22-group-actions-and-permutations"
+      ],
       "title": "Definition about Group actions and permutations",
       "kind": "Definition",
       "cardType": "statement",
@@ -2161,6 +2275,9 @@
     {
       "id": "note-groups-definition-1-23-action--recall",
       "sourceId": "note-groups-definition-1-23-action",
+      "sourceIds": [
+        "note-groups-definition-1-23-action"
+      ],
       "title": "Action",
       "kind": "Definition",
       "cardType": "statement",
@@ -2219,6 +2336,9 @@
     {
       "id": "note-groups-proposition-1-24-group-actions-and-permutations--recall",
       "sourceId": "note-groups-proposition-1-24-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-proposition-1-24-group-actions-and-permutations"
+      ],
       "title": "Proposition about Group actions and permutations",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2278,6 +2398,9 @@
     {
       "id": "note-groups-proposition-1-24-group-actions-and-permutations--proof",
       "sourceId": "note-groups-proposition-1-24-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-proposition-1-24-group-actions-and-permutations"
+      ],
       "title": "Proposition about Group actions and permutations",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2338,6 +2461,9 @@
     {
       "id": "note-groups-theorem-35-group-actions-and-permutations--recall",
       "sourceId": "note-groups-theorem-35-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-theorem-35-group-actions-and-permutations"
+      ],
       "title": "Theorem about Group actions and permutations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2397,6 +2523,9 @@
     {
       "id": "note-groups-theorem-35-group-actions-and-permutations--proof",
       "sourceId": "note-groups-theorem-35-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-theorem-35-group-actions-and-permutations"
+      ],
       "title": "Theorem about Group actions and permutations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2457,6 +2586,9 @@
     {
       "id": "note-groups-theorem-1-25-group-actions-and-permutations--recall",
       "sourceId": "note-groups-theorem-1-25-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-theorem-1-25-group-actions-and-permutations"
+      ],
       "title": "Theorem about Group actions and permutations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2516,6 +2648,9 @@
     {
       "id": "note-groups-theorem-1-25-group-actions-and-permutations--proof",
       "sourceId": "note-groups-theorem-1-25-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-theorem-1-25-group-actions-and-permutations"
+      ],
       "title": "Theorem about Group actions and permutations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2576,6 +2711,9 @@
     {
       "id": "note-groups-corollary-1-26-group-actions-and-permutations--recall",
       "sourceId": "note-groups-corollary-1-26-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-corollary-1-26-group-actions-and-permutations"
+      ],
       "title": "Corollary about Group actions and permutations",
       "kind": "Corollary",
       "cardType": "statement",
@@ -2635,6 +2773,9 @@
     {
       "id": "note-groups-corollary-1-26-group-actions-and-permutations--proof",
       "sourceId": "note-groups-corollary-1-26-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-corollary-1-26-group-actions-and-permutations"
+      ],
       "title": "Corollary about Group actions and permutations",
       "kind": "Corollary",
       "cardType": "proof",
@@ -2695,6 +2836,9 @@
     {
       "id": "note-groups-theorem-39-group-actions-and-permutations--recall",
       "sourceId": "note-groups-theorem-39-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-theorem-39-group-actions-and-permutations"
+      ],
       "title": "Theorem about Group actions and permutations",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2754,6 +2898,9 @@
     {
       "id": "note-groups-theorem-39-group-actions-and-permutations--proof",
       "sourceId": "note-groups-theorem-39-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-theorem-39-group-actions-and-permutations"
+      ],
       "title": "Theorem about Group actions and permutations",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2814,6 +2961,9 @@
     {
       "id": "note-groups-definition-1-27-orbits-and-stabilisers--recall",
       "sourceId": "note-groups-definition-1-27-orbits-and-stabilisers",
+      "sourceIds": [
+        "note-groups-definition-1-27-orbits-and-stabilisers"
+      ],
       "title": "Orbits and stabilisers",
       "kind": "Definition",
       "cardType": "statement",
@@ -2872,6 +3022,9 @@
     {
       "id": "note-groups-theorem-1-28-orbit-stabiliser--recall",
       "sourceId": "note-groups-theorem-1-28-orbit-stabiliser",
+      "sourceIds": [
+        "note-groups-theorem-1-28-orbit-stabiliser"
+      ],
       "title": "Orbit-stabiliser",
       "kind": "Theorem",
       "cardType": "statement",
@@ -2931,6 +3084,9 @@
     {
       "id": "note-groups-theorem-1-28-orbit-stabiliser--proof",
       "sourceId": "note-groups-theorem-1-28-orbit-stabiliser",
+      "sourceIds": [
+        "note-groups-theorem-1-28-orbit-stabiliser"
+      ],
       "title": "Orbit-stabiliser",
       "kind": "Theorem",
       "cardType": "proof",
@@ -2991,6 +3147,9 @@
     {
       "id": "note-groups-definition-1-29-automorphism--recall",
       "sourceId": "note-groups-definition-1-29-automorphism",
+      "sourceIds": [
+        "note-groups-definition-1-29-automorphism"
+      ],
       "title": "Automorphism",
       "kind": "Definition",
       "cardType": "statement",
@@ -3049,6 +3208,9 @@
     {
       "id": "note-groups-definition-1-30-conjugacy-class-centraliser-and-centre--recall",
       "sourceId": "note-groups-definition-1-30-conjugacy-class-centraliser-and-centre",
+      "sourceIds": [
+        "note-groups-definition-1-30-conjugacy-class-centraliser-and-centre"
+      ],
       "title": "Conjugacy class, centraliser, and centre",
       "kind": "Definition",
       "cardType": "statement",
@@ -3107,6 +3269,9 @@
     {
       "id": "note-groups-definition-1-31-centre--recall",
       "sourceId": "note-groups-definition-1-31-centre",
+      "sourceIds": [
+        "note-groups-definition-1-31-centre"
+      ],
       "title": "Centre",
       "kind": "Definition",
       "cardType": "statement",
@@ -3165,6 +3330,9 @@
     {
       "id": "note-groups-proposition-1-32-conjugacy-centralisers-normalisers-etc--recall",
       "sourceId": "note-groups-proposition-1-32-conjugacy-centralisers-normalisers-etc",
+      "sourceIds": [
+        "note-groups-proposition-1-32-conjugacy-centralisers-normalisers-etc"
+      ],
       "title": "Proposition about Conjugacy, centralisers, normalisers, etc",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3224,6 +3392,9 @@
     {
       "id": "note-groups-proposition-1-32-conjugacy-centralisers-normalisers-etc--proof",
       "sourceId": "note-groups-proposition-1-32-conjugacy-centralisers-normalisers-etc",
+      "sourceIds": [
+        "note-groups-proposition-1-32-conjugacy-centralisers-normalisers-etc"
+      ],
       "title": "Proposition about Conjugacy, centralisers, normalisers, etc",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3284,6 +3455,9 @@
     {
       "id": "note-groups-definition-1-33-normaliser--recall",
       "sourceId": "note-groups-definition-1-33-normaliser",
+      "sourceIds": [
+        "note-groups-definition-1-33-normaliser"
+      ],
       "title": "Normaliser",
       "kind": "Definition",
       "cardType": "statement",
@@ -3342,6 +3516,9 @@
     {
       "id": "note-groups-theorem-1-34-finite-p-groups--recall",
       "sourceId": "note-groups-theorem-1-34-finite-p-groups",
+      "sourceIds": [
+        "note-groups-theorem-1-34-finite-p-groups"
+      ],
       "title": "Theorem about Finite p-groups",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3401,6 +3578,9 @@
     {
       "id": "note-groups-theorem-1-34-finite-p-groups--proof",
       "sourceId": "note-groups-theorem-1-34-finite-p-groups",
+      "sourceIds": [
+        "note-groups-theorem-1-34-finite-p-groups"
+      ],
       "title": "Theorem about Finite p-groups",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3413,7 +3593,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Let n ≥5, then An is simple. We had previously shown this for n = 5 in Part IA Groups via conjugacy class counting. Here we give a different proof for all n ≥5 via 3-cycle generation. We require three claims (n ≥5 throughout):"
+              "text": "proof for all n ≥5 via 3-cycle generation. We require three claims (n ≥5 throughout):"
             }
           ]
         }
@@ -3461,6 +3641,9 @@
     {
       "id": "note-groups-claim-1-35-finite-p-groups--recall",
       "sourceId": "note-groups-claim-1-35-finite-p-groups",
+      "sourceIds": [
+        "note-groups-claim-1-35-finite-p-groups"
+      ],
       "title": "Claim about Finite p-groups",
       "kind": "Claim",
       "cardType": "statement",
@@ -3520,6 +3703,9 @@
     {
       "id": "note-groups-claim-1-35-finite-p-groups--proof",
       "sourceId": "note-groups-claim-1-35-finite-p-groups",
+      "sourceIds": [
+        "note-groups-claim-1-35-finite-p-groups"
+      ],
       "title": "Claim about Finite p-groups",
       "kind": "Claim",
       "cardType": "proof",
@@ -3580,6 +3766,9 @@
     {
       "id": "note-groups-claim-1-36-finite-p-groups--recall",
       "sourceId": "note-groups-claim-1-36-finite-p-groups",
+      "sourceIds": [
+        "note-groups-claim-1-36-finite-p-groups"
+      ],
       "title": "Claim about Finite p-groups",
       "kind": "Claim",
       "cardType": "statement",
@@ -3639,6 +3828,9 @@
     {
       "id": "note-groups-claim-1-36-finite-p-groups--proof",
       "sourceId": "note-groups-claim-1-36-finite-p-groups",
+      "sourceIds": [
+        "note-groups-claim-1-36-finite-p-groups"
+      ],
       "title": "Claim about Finite p-groups",
       "kind": "Claim",
       "cardType": "proof",
@@ -3699,6 +3891,9 @@
     {
       "id": "note-groups-claim-1-37-finite-p-groups--recall",
       "sourceId": "note-groups-claim-1-37-finite-p-groups",
+      "sourceIds": [
+        "note-groups-claim-1-37-finite-p-groups"
+      ],
       "title": "Claim about Finite p-groups",
       "kind": "Claim",
       "cardType": "statement",
@@ -3758,6 +3953,9 @@
     {
       "id": "note-groups-claim-1-37-finite-p-groups--proof",
       "sourceId": "note-groups-claim-1-37-finite-p-groups",
+      "sourceIds": [
+        "note-groups-claim-1-37-finite-p-groups"
+      ],
       "title": "Claim about Finite p-groups",
       "kind": "Claim",
       "cardType": "proof",
@@ -3818,6 +4016,9 @@
     {
       "id": "note-groups-theorem-1-38-finite-p-groups--recall",
       "sourceId": "note-groups-theorem-1-38-finite-p-groups",
+      "sourceIds": [
+        "note-groups-theorem-1-38-finite-p-groups"
+      ],
       "title": "Theorem about Finite p-groups",
       "kind": "Theorem",
       "cardType": "statement",
@@ -3877,6 +4078,9 @@
     {
       "id": "note-groups-theorem-1-38-finite-p-groups--proof",
       "sourceId": "note-groups-theorem-1-38-finite-p-groups",
+      "sourceIds": [
+        "note-groups-theorem-1-38-finite-p-groups"
+      ],
       "title": "Theorem about Finite p-groups",
       "kind": "Theorem",
       "cardType": "proof",
@@ -3937,6 +4141,9 @@
     {
       "id": "note-groups-lemma-1-39-sylow-theorems--recall",
       "sourceId": "note-groups-lemma-1-39-sylow-theorems",
+      "sourceIds": [
+        "note-groups-lemma-1-39-sylow-theorems"
+      ],
       "title": "Lemma about Sylow theorems",
       "kind": "Lemma",
       "cardType": "statement",
@@ -3996,6 +4203,9 @@
     {
       "id": "note-groups-lemma-1-39-sylow-theorems--proof",
       "sourceId": "note-groups-lemma-1-39-sylow-theorems",
+      "sourceIds": [
+        "note-groups-lemma-1-39-sylow-theorems"
+      ],
       "title": "Lemma about Sylow theorems",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4056,6 +4266,9 @@
     {
       "id": "note-groups-theorem-1-40-sylow-theorems--recall",
       "sourceId": "note-groups-theorem-1-40-sylow-theorems",
+      "sourceIds": [
+        "note-groups-theorem-1-40-sylow-theorems"
+      ],
       "title": "Theorem about Sylow theorems",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4115,6 +4328,9 @@
     {
       "id": "note-groups-theorem-1-40-sylow-theorems--proof",
       "sourceId": "note-groups-theorem-1-40-sylow-theorems",
+      "sourceIds": [
+        "note-groups-theorem-1-40-sylow-theorems"
+      ],
       "title": "Theorem about Sylow theorems",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4175,6 +4391,9 @@
     {
       "id": "note-groups-theorem-1-41-sylow-theorems--recall",
       "sourceId": "note-groups-theorem-1-41-sylow-theorems",
+      "sourceIds": [
+        "note-groups-theorem-1-41-sylow-theorems"
+      ],
       "title": "Theorem about Sylow theorems",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4234,6 +4453,9 @@
     {
       "id": "note-groups-theorem-1-41-sylow-theorems--proof",
       "sourceId": "note-groups-theorem-1-41-sylow-theorems",
+      "sourceIds": [
+        "note-groups-theorem-1-41-sylow-theorems"
+      ],
       "title": "Theorem about Sylow theorems",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4294,6 +4516,9 @@
     {
       "id": "note-groups-theorem-1-42-classification-of-finite-abelian-groups--recall",
       "sourceId": "note-groups-theorem-1-42-classification-of-finite-abelian-groups",
+      "sourceIds": [
+        "note-groups-theorem-1-42-classification-of-finite-abelian-groups"
+      ],
       "title": "Classification of finite abelian groups",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4353,6 +4578,9 @@
     {
       "id": "note-groups-theorem-1-42-classification-of-finite-abelian-groups--proof",
       "sourceId": "note-groups-theorem-1-42-classification-of-finite-abelian-groups",
+      "sourceIds": [
+        "note-groups-theorem-1-42-classification-of-finite-abelian-groups"
+      ],
       "title": "Classification of finite abelian groups",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4413,6 +4641,9 @@
     {
       "id": "note-groups-lemma-1-43-chinese-remainder-theorem--recall",
       "sourceId": "note-groups-lemma-1-43-chinese-remainder-theorem",
+      "sourceIds": [
+        "note-groups-lemma-1-43-chinese-remainder-theorem"
+      ],
       "title": "Chinese remainder theorem",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4472,6 +4703,9 @@
     {
       "id": "note-groups-lemma-1-43-chinese-remainder-theorem--proof",
       "sourceId": "note-groups-lemma-1-43-chinese-remainder-theorem",
+      "sourceIds": [
+        "note-groups-lemma-1-43-chinese-remainder-theorem"
+      ],
       "title": "Chinese remainder theorem",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4532,6 +4766,9 @@
     {
       "id": "note-groups-corollary-1-44-primary-decomposition--recall",
       "sourceId": "note-groups-corollary-1-44-primary-decomposition",
+      "sourceIds": [
+        "note-groups-corollary-1-44-primary-decomposition"
+      ],
       "title": "Primary decomposition",
       "kind": "Corollary",
       "cardType": "statement",
@@ -4591,6 +4828,9 @@
     {
       "id": "note-groups-corollary-1-44-primary-decomposition--proof",
       "sourceId": "note-groups-corollary-1-44-primary-decomposition",
+      "sourceIds": [
+        "note-groups-corollary-1-44-primary-decomposition"
+      ],
       "title": "Primary decomposition",
       "kind": "Corollary",
       "cardType": "proof",
@@ -4651,6 +4891,9 @@
     {
       "id": "note-groups-definition-1-45-sylow-p-subgroup--recall",
       "sourceId": "note-groups-definition-1-45-sylow-p-subgroup",
+      "sourceIds": [
+        "note-groups-definition-1-45-sylow-p-subgroup"
+      ],
       "title": "Sylow p-subgroup",
       "kind": "Definition",
       "cardType": "statement",
@@ -4709,6 +4952,9 @@
     {
       "id": "note-groups-theorem-1-46-sylow--recall",
       "sourceId": "note-groups-theorem-1-46-sylow",
+      "sourceIds": [
+        "note-groups-theorem-1-46-sylow"
+      ],
       "title": "Sylow",
       "kind": "Theorem",
       "cardType": "statement",
@@ -4768,6 +5014,9 @@
     {
       "id": "note-groups-theorem-1-46-sylow--proof",
       "sourceId": "note-groups-theorem-1-46-sylow",
+      "sourceIds": [
+        "note-groups-theorem-1-46-sylow"
+      ],
       "title": "Sylow",
       "kind": "Theorem",
       "cardType": "proof",
@@ -4828,6 +5077,9 @@
     {
       "id": "note-groups-lemma-1-47-sylow-theorems--recall",
       "sourceId": "note-groups-lemma-1-47-sylow-theorems",
+      "sourceIds": [
+        "note-groups-lemma-1-47-sylow-theorems"
+      ],
       "title": "Lemma about Sylow theorems",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4887,6 +5139,9 @@
     {
       "id": "note-groups-lemma-1-47-sylow-theorems--proof",
       "sourceId": "note-groups-lemma-1-47-sylow-theorems",
+      "sourceIds": [
+        "note-groups-lemma-1-47-sylow-theorems"
+      ],
       "title": "Lemma about Sylow theorems",
       "kind": "Lemma",
       "cardType": "proof",
@@ -4947,6 +5202,9 @@
     {
       "id": "note-groups-corollary-1-48-sylow-theorems--recall",
       "sourceId": "note-groups-corollary-1-48-sylow-theorems",
+      "sourceIds": [
+        "note-groups-corollary-1-48-sylow-theorems"
+      ],
       "title": "Corollary about Sylow theorems",
       "kind": "Corollary",
       "cardType": "statement",
@@ -5006,6 +5264,9 @@
     {
       "id": "note-groups-corollary-1-48-sylow-theorems--proof",
       "sourceId": "note-groups-corollary-1-48-sylow-theorems",
+      "sourceIds": [
+        "note-groups-corollary-1-48-sylow-theorems"
+      ],
       "title": "Corollary about Sylow theorems",
       "kind": "Corollary",
       "cardType": "proof",
@@ -5066,6 +5327,9 @@
     {
       "id": "note-groups-claim-1-49-sylow-theorems--recall",
       "sourceId": "note-groups-claim-1-49-sylow-theorems",
+      "sourceIds": [
+        "note-groups-claim-1-49-sylow-theorems"
+      ],
       "title": "Claim about Sylow theorems",
       "kind": "Claim",
       "cardType": "statement",
@@ -5125,6 +5389,9 @@
     {
       "id": "note-groups-claim-1-49-sylow-theorems--proof",
       "sourceId": "note-groups-claim-1-49-sylow-theorems",
+      "sourceIds": [
+        "note-groups-claim-1-49-sylow-theorems"
+      ],
       "title": "Claim about Sylow theorems",
       "kind": "Claim",
       "cardType": "proof",
@@ -5185,6 +5452,9 @@
     {
       "id": "note-groups-claim-1-50-sylow-theorems--recall",
       "sourceId": "note-groups-claim-1-50-sylow-theorems",
+      "sourceIds": [
+        "note-groups-claim-1-50-sylow-theorems"
+      ],
       "title": "Claim about Sylow theorems",
       "kind": "Claim",
       "cardType": "statement",
@@ -5244,6 +5514,9 @@
     {
       "id": "note-groups-claim-1-50-sylow-theorems--proof",
       "sourceId": "note-groups-claim-1-50-sylow-theorems",
+      "sourceIds": [
+        "note-groups-claim-1-50-sylow-theorems"
+      ],
       "title": "Claim about Sylow theorems",
       "kind": "Claim",
       "cardType": "proof",
@@ -5304,6 +5577,9 @@
     {
       "id": "note-rings-definition-2-1-ring--recall",
       "sourceId": "note-rings-definition-2-1-ring",
+      "sourceIds": [
+        "note-rings-definition-2-1-ring"
+      ],
       "title": "Ring",
       "kind": "Definition",
       "cardType": "statement",
@@ -5364,6 +5640,9 @@
     {
       "id": "note-rings-definition-2-2-subring--recall",
       "sourceId": "note-rings-definition-2-2-subring",
+      "sourceIds": [
+        "note-rings-definition-2-2-subring"
+      ],
       "title": "Subring",
       "kind": "Definition",
       "cardType": "statement",
@@ -5424,6 +5703,9 @@
     {
       "id": "note-rings-definition-2-3-unit--recall",
       "sourceId": "note-rings-definition-2-3-unit",
+      "sourceIds": [
+        "note-rings-definition-2-3-unit"
+      ],
       "title": "Unit",
       "kind": "Definition",
       "cardType": "statement",
@@ -5484,6 +5766,9 @@
     {
       "id": "note-rings-definition-2-4-field--recall",
       "sourceId": "note-rings-definition-2-4-field",
+      "sourceIds": [
+        "note-rings-definition-2-4-field"
+      ],
       "title": "Field",
       "kind": "Definition",
       "cardType": "statement",
@@ -5544,6 +5829,9 @@
     {
       "id": "note-rings-definition-2-5-direct-product--recall",
       "sourceId": "note-rings-definition-2-5-direct-product",
+      "sourceIds": [
+        "note-rings-definition-2-5-direct-product"
+      ],
       "title": "Direct product",
       "kind": "Definition",
       "cardType": "statement",
@@ -5604,6 +5892,9 @@
     {
       "id": "note-rings-definition-2-6-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-definition-2-6-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-definition-2-6-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Definition about Homomorphisms, ideals, quotients, etc",
       "kind": "Definition",
       "cardType": "statement",
@@ -5664,6 +5955,9 @@
     {
       "id": "note-rings-definition-2-7-polynomial-ring--recall",
       "sourceId": "note-rings-definition-2-7-polynomial-ring",
+      "sourceIds": [
+        "note-rings-definition-2-7-polynomial-ring"
+      ],
       "title": "Polynomial ring",
       "kind": "Definition",
       "cardType": "statement",
@@ -5724,6 +6018,9 @@
     {
       "id": "note-rings-definition-2-8-formal-power-series--recall",
       "sourceId": "note-rings-definition-2-8-formal-power-series",
+      "sourceIds": [
+        "note-rings-definition-2-8-formal-power-series"
+      ],
       "title": "Formal power series",
       "kind": "Definition",
       "cardType": "statement",
@@ -5784,6 +6081,9 @@
     {
       "id": "note-rings-definition-2-9-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-definition-2-9-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-definition-2-9-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Definition about Homomorphisms, ideals, quotients, etc",
       "kind": "Definition",
       "cardType": "statement",
@@ -5844,6 +6144,9 @@
     {
       "id": "note-rings-definition-2-10-ring-homomorphism--recall",
       "sourceId": "note-rings-definition-2-10-ring-homomorphism",
+      "sourceIds": [
+        "note-rings-definition-2-10-ring-homomorphism"
+      ],
       "title": "Ring homomorphism",
       "kind": "Definition",
       "cardType": "statement",
@@ -5904,6 +6207,9 @@
     {
       "id": "note-rings-definition-2-11-ring-isomorphism--recall",
       "sourceId": "note-rings-definition-2-11-ring-isomorphism",
+      "sourceIds": [
+        "note-rings-definition-2-11-ring-isomorphism"
+      ],
       "title": "Ring isomorphism",
       "kind": "Definition",
       "cardType": "statement",
@@ -5964,6 +6270,9 @@
     {
       "id": "note-rings-remark-4-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-remark-4-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-remark-4-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Remark about Homomorphisms, ideals, quotients, etc",
       "kind": "Remark",
       "cardType": "statement",
@@ -6025,6 +6334,9 @@
     {
       "id": "note-rings-definition-2-12-kernel-and-image--recall",
       "sourceId": "note-rings-definition-2-12-kernel-and-image",
+      "sourceIds": [
+        "note-rings-definition-2-12-kernel-and-image"
+      ],
       "title": "Kernel and image",
       "kind": "Definition",
       "cardType": "statement",
@@ -6085,6 +6397,9 @@
     {
       "id": "note-rings-lemma-2-13-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-lemma-2-13-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-lemma-2-13-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Lemma about Homomorphisms, ideals, quotients, etc",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6146,6 +6461,9 @@
     {
       "id": "note-rings-lemma-2-13-homomorphisms-ideals-quotients-etc--proof",
       "sourceId": "note-rings-lemma-2-13-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-lemma-2-13-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Lemma about Homomorphisms, ideals, quotients, etc",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6208,6 +6526,9 @@
     {
       "id": "note-rings-definition-2-14-ideal--recall",
       "sourceId": "note-rings-definition-2-14-ideal",
+      "sourceIds": [
+        "note-rings-definition-2-14-ideal"
+      ],
       "title": "Ideal",
       "kind": "Definition",
       "cardType": "statement",
@@ -6268,6 +6589,9 @@
     {
       "id": "note-rings-lemma-2-15-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-lemma-2-15-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-lemma-2-15-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Lemma about Homomorphisms, ideals, quotients, etc",
       "kind": "Lemma",
       "cardType": "statement",
@@ -6329,6 +6653,9 @@
     {
       "id": "note-rings-lemma-2-15-homomorphisms-ideals-quotients-etc--proof",
       "sourceId": "note-rings-lemma-2-15-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-lemma-2-15-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Lemma about Homomorphisms, ideals, quotients, etc",
       "kind": "Lemma",
       "cardType": "proof",
@@ -6391,6 +6718,9 @@
     {
       "id": "note-rings-remark-5-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-remark-5-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-remark-5-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Remark about Homomorphisms, ideals, quotients, etc",
       "kind": "Remark",
       "cardType": "statement",
@@ -6452,6 +6782,9 @@
     {
       "id": "note-rings-definition-2-16-ideal-generation--recall",
       "sourceId": "note-rings-definition-2-16-ideal-generation",
+      "sourceIds": [
+        "note-rings-definition-2-16-ideal-generation"
+      ],
       "title": "Ideal generation",
       "kind": "Definition",
       "cardType": "statement",
@@ -6512,6 +6845,9 @@
     {
       "id": "note-rings-definition-2-17-quotient-ring--recall",
       "sourceId": "note-rings-definition-2-17-quotient-ring",
+      "sourceIds": [
+        "note-rings-definition-2-17-quotient-ring"
+      ],
       "title": "Quotient ring",
       "kind": "Definition",
       "cardType": "statement",
@@ -6572,6 +6908,9 @@
     {
       "id": "note-rings-proposition-2-18-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-proposition-2-18-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-proposition-2-18-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Proposition about Homomorphisms, ideals, quotients, etc",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6633,6 +6972,9 @@
     {
       "id": "note-rings-proposition-2-18-homomorphisms-ideals-quotients-etc--proof",
       "sourceId": "note-rings-proposition-2-18-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-proposition-2-18-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Proposition about Homomorphisms, ideals, quotients, etc",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6695,6 +7037,9 @@
     {
       "id": "note-rings-proposition-2-19-euclidean-algorithm-for-polynomials--recall",
       "sourceId": "note-rings-proposition-2-19-euclidean-algorithm-for-polynomials",
+      "sourceIds": [
+        "note-rings-proposition-2-19-euclidean-algorithm-for-polynomials"
+      ],
       "title": "Euclidean algorithm for polynomials",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6756,6 +7101,9 @@
     {
       "id": "note-rings-proposition-2-19-euclidean-algorithm-for-polynomials--proof",
       "sourceId": "note-rings-proposition-2-19-euclidean-algorithm-for-polynomials",
+      "sourceIds": [
+        "note-rings-proposition-2-19-euclidean-algorithm-for-polynomials"
+      ],
       "title": "Euclidean algorithm for polynomials",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6818,6 +7166,9 @@
     {
       "id": "note-rings-corollary-2-20-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-corollary-2-20-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-corollary-2-20-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Corollary about Homomorphisms, ideals, quotients, etc",
       "kind": "Corollary",
       "cardType": "statement",
@@ -6879,6 +7230,9 @@
     {
       "id": "note-rings-corollary-2-20-homomorphisms-ideals-quotients-etc--proof",
       "sourceId": "note-rings-corollary-2-20-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-corollary-2-20-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Corollary about Homomorphisms, ideals, quotients, etc",
       "kind": "Corollary",
       "cardType": "proof",
@@ -6941,6 +7295,9 @@
     {
       "id": "note-rings-theorem-2-21-first-isomorphism-theorem--recall",
       "sourceId": "note-rings-theorem-2-21-first-isomorphism-theorem",
+      "sourceIds": [
+        "note-rings-theorem-2-21-first-isomorphism-theorem"
+      ],
       "title": "First isomorphism theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7002,6 +7359,9 @@
     {
       "id": "note-rings-theorem-2-21-first-isomorphism-theorem--proof",
       "sourceId": "note-rings-theorem-2-21-first-isomorphism-theorem",
+      "sourceIds": [
+        "note-rings-theorem-2-21-first-isomorphism-theorem"
+      ],
       "title": "First isomorphism theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7064,6 +7424,9 @@
     {
       "id": "note-rings-theorem-2-22-second-isomorphism-theorem--recall",
       "sourceId": "note-rings-theorem-2-22-second-isomorphism-theorem",
+      "sourceIds": [
+        "note-rings-theorem-2-22-second-isomorphism-theorem"
+      ],
       "title": "Second isomorphism theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7125,6 +7488,9 @@
     {
       "id": "note-rings-theorem-2-22-second-isomorphism-theorem--proof",
       "sourceId": "note-rings-theorem-2-22-second-isomorphism-theorem",
+      "sourceIds": [
+        "note-rings-theorem-2-22-second-isomorphism-theorem"
+      ],
       "title": "Second isomorphism theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7187,6 +7553,9 @@
     {
       "id": "note-rings-theorem-2-23-third-isomorphism-theorem--recall",
       "sourceId": "note-rings-theorem-2-23-third-isomorphism-theorem",
+      "sourceIds": [
+        "note-rings-theorem-2-23-third-isomorphism-theorem"
+      ],
       "title": "Third isomorphism theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7248,6 +7617,9 @@
     {
       "id": "note-rings-theorem-2-23-third-isomorphism-theorem--proof",
       "sourceId": "note-rings-theorem-2-23-third-isomorphism-theorem",
+      "sourceIds": [
+        "note-rings-theorem-2-23-third-isomorphism-theorem"
+      ],
       "title": "Third isomorphism theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7310,6 +7682,9 @@
     {
       "id": "note-rings-definition-2-24-integral-domain--recall",
       "sourceId": "note-rings-definition-2-24-integral-domain",
+      "sourceIds": [
+        "note-rings-definition-2-24-integral-domain"
+      ],
       "title": "Integral domain",
       "kind": "Definition",
       "cardType": "statement",
@@ -7370,6 +7745,9 @@
     {
       "id": "note-rings-lemma-2-25-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-lemma-2-25-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-lemma-2-25-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Lemma about Integral domains, fields of fractions, prime ideals",
       "kind": "Lemma",
       "cardType": "statement",
@@ -7431,6 +7809,9 @@
     {
       "id": "note-rings-lemma-2-25-integral-domains-fields-of-fractions-prime-ideals--proof",
       "sourceId": "note-rings-lemma-2-25-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-lemma-2-25-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Lemma about Integral domains, fields of fractions, prime ideals",
       "kind": "Lemma",
       "cardType": "proof",
@@ -7493,6 +7874,9 @@
     {
       "id": "note-rings-definition-2-26-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-definition-2-26-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-definition-2-26-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Definition about Integral domains, fields of fractions, prime ideals",
       "kind": "Definition",
       "cardType": "statement",
@@ -7553,6 +7937,9 @@
     {
       "id": "note-rings-theorem-2-27-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-theorem-2-27-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-theorem-2-27-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Theorem about Integral domains, fields of fractions, prime ideals",
       "kind": "Theorem",
       "cardType": "statement",
@@ -7614,6 +8001,9 @@
     {
       "id": "note-rings-theorem-2-27-integral-domains-fields-of-fractions-prime-ideals--proof",
       "sourceId": "note-rings-theorem-2-27-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-theorem-2-27-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Theorem about Integral domains, fields of fractions, prime ideals",
       "kind": "Theorem",
       "cardType": "proof",
@@ -7676,6 +8066,9 @@
     {
       "id": "note-rings-proposition-2-28-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-proposition-2-28-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-28-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7737,6 +8130,9 @@
     {
       "id": "note-rings-proposition-2-28-integral-domains-fields-of-fractions-prime-ideals--proof",
       "sourceId": "note-rings-proposition-2-28-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-28-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7799,6 +8195,9 @@
     {
       "id": "note-rings-definition-2-29-maximal-ideal--recall",
       "sourceId": "note-rings-definition-2-29-maximal-ideal",
+      "sourceIds": [
+        "note-rings-definition-2-29-maximal-ideal"
+      ],
       "title": "Maximal ideal",
       "kind": "Definition",
       "cardType": "statement",
@@ -7859,6 +8258,9 @@
     {
       "id": "note-rings-proposition-2-30-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-proposition-2-30-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-30-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7920,6 +8322,9 @@
     {
       "id": "note-rings-proposition-2-30-integral-domains-fields-of-fractions-prime-ideals--proof",
       "sourceId": "note-rings-proposition-2-30-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-30-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7982,6 +8387,9 @@
     {
       "id": "note-rings-definition-2-31-prime-ideal--recall",
       "sourceId": "note-rings-definition-2-31-prime-ideal",
+      "sourceIds": [
+        "note-rings-definition-2-31-prime-ideal"
+      ],
       "title": "Prime ideal",
       "kind": "Definition",
       "cardType": "statement",
@@ -8042,6 +8450,9 @@
     {
       "id": "note-rings-proposition-2-32-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-proposition-2-32-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-32-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8103,6 +8514,9 @@
     {
       "id": "note-rings-proposition-2-32-integral-domains-fields-of-fractions-prime-ideals--proof",
       "sourceId": "note-rings-proposition-2-32-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-32-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8165,6 +8579,9 @@
     {
       "id": "note-rings-proposition-2-33-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-proposition-2-33-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-33-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8226,6 +8643,9 @@
     {
       "id": "note-rings-proposition-2-33-integral-domains-fields-of-fractions-prime-ideals--proof",
       "sourceId": "note-rings-proposition-2-33-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-33-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8288,6 +8708,9 @@
     {
       "id": "note-rings-proposition-2-34-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-proposition-2-34-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-34-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8349,6 +8772,9 @@
     {
       "id": "note-rings-proposition-2-34-integral-domains-fields-of-fractions-prime-ideals--proof",
       "sourceId": "note-rings-proposition-2-34-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-proposition-2-34-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Proposition about Integral domains, fields of fractions, prime ideals",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8411,6 +8837,9 @@
     {
       "id": "note-rings-definition-2-35-division--recall",
       "sourceId": "note-rings-definition-2-35-division",
+      "sourceIds": [
+        "note-rings-definition-2-35-division"
+      ],
       "title": "Division",
       "kind": "Definition",
       "cardType": "statement",
@@ -8471,6 +8900,9 @@
     {
       "id": "note-rings-definition-2-36-associate--recall",
       "sourceId": "note-rings-definition-2-36-associate",
+      "sourceIds": [
+        "note-rings-definition-2-36-associate"
+      ],
       "title": "Associate",
       "kind": "Definition",
       "cardType": "statement",
@@ -8531,6 +8963,9 @@
     {
       "id": "note-rings-definition-2-37-irreducible-element--recall",
       "sourceId": "note-rings-definition-2-37-irreducible-element",
+      "sourceIds": [
+        "note-rings-definition-2-37-irreducible-element"
+      ],
       "title": "Irreducible element",
       "kind": "Definition",
       "cardType": "statement",
@@ -8591,6 +9026,9 @@
     {
       "id": "note-rings-definition-2-38-prime-element--recall",
       "sourceId": "note-rings-definition-2-38-prime-element",
+      "sourceIds": [
+        "note-rings-definition-2-38-prime-element"
+      ],
       "title": "Prime element",
       "kind": "Definition",
       "cardType": "statement",
@@ -8651,6 +9089,9 @@
     {
       "id": "note-rings-proposition-2-39-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-proposition-2-39-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-proposition-2-39-factorisation-in-integral-domains"
+      ],
       "title": "Proposition about Factorisation in integral domains",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8712,6 +9153,9 @@
     {
       "id": "note-rings-proposition-2-39-factorisation-in-integral-domains--proof",
       "sourceId": "note-rings-proposition-2-39-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-proposition-2-39-factorisation-in-integral-domains"
+      ],
       "title": "Proposition about Factorisation in integral domains",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8774,6 +9218,9 @@
     {
       "id": "note-rings-proposition-2-40-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-proposition-2-40-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-proposition-2-40-factorisation-in-integral-domains"
+      ],
       "title": "Proposition about Factorisation in integral domains",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8835,6 +9282,9 @@
     {
       "id": "note-rings-proposition-2-40-factorisation-in-integral-domains--proof",
       "sourceId": "note-rings-proposition-2-40-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-proposition-2-40-factorisation-in-integral-domains"
+      ],
       "title": "Proposition about Factorisation in integral domains",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8897,6 +9347,9 @@
     {
       "id": "note-rings-definition-2-41-euclidean-domain--recall",
       "sourceId": "note-rings-definition-2-41-euclidean-domain",
+      "sourceIds": [
+        "note-rings-definition-2-41-euclidean-domain"
+      ],
       "title": "Euclidean domain",
       "kind": "Definition",
       "cardType": "statement",
@@ -8957,6 +9410,9 @@
     {
       "id": "note-rings-remark-6-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-remark-6-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-remark-6-factorisation-in-integral-domains"
+      ],
       "title": "Remark about Factorisation in integral domains",
       "kind": "Remark",
       "cardType": "statement",
@@ -9018,6 +9474,9 @@
     {
       "id": "note-rings-definition-2-42-principal-ideal-domain--recall",
       "sourceId": "note-rings-definition-2-42-principal-ideal-domain",
+      "sourceIds": [
+        "note-rings-definition-2-42-principal-ideal-domain"
+      ],
       "title": "Principal ideal domain",
       "kind": "Definition",
       "cardType": "statement",
@@ -9078,6 +9537,9 @@
     {
       "id": "note-rings-proposition-2-43-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-proposition-2-43-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-proposition-2-43-factorisation-in-integral-domains"
+      ],
       "title": "Proposition about Factorisation in integral domains",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9139,6 +9601,9 @@
     {
       "id": "note-rings-proposition-2-43-factorisation-in-integral-domains--proof",
       "sourceId": "note-rings-proposition-2-43-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-proposition-2-43-factorisation-in-integral-domains"
+      ],
       "title": "Proposition about Factorisation in integral domains",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9201,6 +9666,9 @@
     {
       "id": "note-rings-definition-2-44-unique-factorisation-domain--recall",
       "sourceId": "note-rings-definition-2-44-unique-factorisation-domain",
+      "sourceIds": [
+        "note-rings-definition-2-44-unique-factorisation-domain"
+      ],
       "title": "Unique factorisation domain",
       "kind": "Definition",
       "cardType": "statement",
@@ -9261,6 +9729,9 @@
     {
       "id": "note-rings-lemma-2-45-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-lemma-2-45-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-lemma-2-45-factorisation-in-integral-domains"
+      ],
       "title": "Lemma about Factorisation in integral domains",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9322,6 +9793,9 @@
     {
       "id": "note-rings-lemma-2-45-factorisation-in-integral-domains--proof",
       "sourceId": "note-rings-lemma-2-45-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-lemma-2-45-factorisation-in-integral-domains"
+      ],
       "title": "Lemma about Factorisation in integral domains",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9384,6 +9858,9 @@
     {
       "id": "note-rings-lemma-2-46-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-lemma-2-46-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-lemma-2-46-factorisation-in-integral-domains"
+      ],
       "title": "Lemma about Factorisation in integral domains",
       "kind": "Lemma",
       "cardType": "statement",
@@ -9445,6 +9922,9 @@
     {
       "id": "note-rings-lemma-2-46-factorisation-in-integral-domains--proof",
       "sourceId": "note-rings-lemma-2-46-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-lemma-2-46-factorisation-in-integral-domains"
+      ],
       "title": "Lemma about Factorisation in integral domains",
       "kind": "Lemma",
       "cardType": "proof",
@@ -9507,6 +9987,9 @@
     {
       "id": "note-rings-theorem-2-47-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-theorem-2-47-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-theorem-2-47-factorisation-in-integral-domains"
+      ],
       "title": "Theorem about Factorisation in integral domains",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9568,6 +10051,9 @@
     {
       "id": "note-rings-theorem-2-47-factorisation-in-integral-domains--proof",
       "sourceId": "note-rings-theorem-2-47-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-theorem-2-47-factorisation-in-integral-domains"
+      ],
       "title": "Theorem about Factorisation in integral domains",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9630,6 +10116,9 @@
     {
       "id": "note-rings-remark-7-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-remark-7-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-remark-7-factorisation-in-integral-domains"
+      ],
       "title": "Remark about Factorisation in integral domains",
       "kind": "Remark",
       "cardType": "statement",
@@ -9691,6 +10180,9 @@
     {
       "id": "note-rings-definition-2-48-gcd-and-lcm--recall",
       "sourceId": "note-rings-definition-2-48-gcd-and-lcm",
+      "sourceIds": [
+        "note-rings-definition-2-48-gcd-and-lcm"
+      ],
       "title": "GCD and LCM",
       "kind": "Definition",
       "cardType": "statement",
@@ -9751,6 +10243,9 @@
     {
       "id": "note-rings-theorem-2-49-factorisation-in-polynomial-rings--recall",
       "sourceId": "note-rings-theorem-2-49-factorisation-in-polynomial-rings",
+      "sourceIds": [
+        "note-rings-theorem-2-49-factorisation-in-polynomial-rings"
+      ],
       "title": "Theorem about Factorisation in polynomial rings",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9812,6 +10307,9 @@
     {
       "id": "note-rings-theorem-2-49-factorisation-in-polynomial-rings--proof",
       "sourceId": "note-rings-theorem-2-49-factorisation-in-polynomial-rings",
+      "sourceIds": [
+        "note-rings-theorem-2-49-factorisation-in-polynomial-rings"
+      ],
       "title": "Theorem about Factorisation in polynomial rings",
       "kind": "Theorem",
       "cardType": "proof",
@@ -9874,6 +10372,9 @@
     {
       "id": "note-rings-definition-2-50-factorisation-in-polynomial-rings--recall",
       "sourceId": "note-rings-definition-2-50-factorisation-in-polynomial-rings",
+      "sourceIds": [
+        "note-rings-definition-2-50-factorisation-in-polynomial-rings"
+      ],
       "title": "Definition about Factorisation in polynomial rings",
       "kind": "Definition",
       "cardType": "statement",
@@ -9934,6 +10435,9 @@
     {
       "id": "note-rings-theorem-2-51-gauss-lemma--recall",
       "sourceId": "note-rings-theorem-2-51-gauss-lemma",
+      "sourceIds": [
+        "note-rings-theorem-2-51-gauss-lemma"
+      ],
       "title": "Gauss’ lemma",
       "kind": "Theorem",
       "cardType": "statement",
@@ -9995,6 +10499,9 @@
     {
       "id": "note-rings-theorem-2-51-gauss-lemma--proof",
       "sourceId": "note-rings-theorem-2-51-gauss-lemma",
+      "sourceIds": [
+        "note-rings-theorem-2-51-gauss-lemma"
+      ],
       "title": "Gauss’ lemma",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10057,6 +10564,9 @@
     {
       "id": "note-rings-lemma-2-52-factorisation-in-polynomial-rings--recall",
       "sourceId": "note-rings-lemma-2-52-factorisation-in-polynomial-rings",
+      "sourceIds": [
+        "note-rings-lemma-2-52-factorisation-in-polynomial-rings"
+      ],
       "title": "Lemma about Factorisation in polynomial rings",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10118,6 +10628,9 @@
     {
       "id": "note-rings-lemma-2-52-factorisation-in-polynomial-rings--proof",
       "sourceId": "note-rings-lemma-2-52-factorisation-in-polynomial-rings",
+      "sourceIds": [
+        "note-rings-lemma-2-52-factorisation-in-polynomial-rings"
+      ],
       "title": "Lemma about Factorisation in polynomial rings",
       "kind": "Lemma",
       "cardType": "proof",
@@ -10180,6 +10693,9 @@
     {
       "id": "note-rings-corollary-2-53-factorisation-in-polynomial-rings--recall",
       "sourceId": "note-rings-corollary-2-53-factorisation-in-polynomial-rings",
+      "sourceIds": [
+        "note-rings-corollary-2-53-factorisation-in-polynomial-rings"
+      ],
       "title": "Corollary about Factorisation in polynomial rings",
       "kind": "Corollary",
       "cardType": "statement",
@@ -10241,6 +10757,9 @@
     {
       "id": "note-rings-corollary-2-53-factorisation-in-polynomial-rings--proof",
       "sourceId": "note-rings-corollary-2-53-factorisation-in-polynomial-rings",
+      "sourceIds": [
+        "note-rings-corollary-2-53-factorisation-in-polynomial-rings"
+      ],
       "title": "Corollary about Factorisation in polynomial rings",
       "kind": "Corollary",
       "cardType": "proof",
@@ -10303,6 +10822,9 @@
     {
       "id": "note-rings-proposition-2-54-gaussian-integers--recall",
       "sourceId": "note-rings-proposition-2-54-gaussian-integers",
+      "sourceIds": [
+        "note-rings-proposition-2-54-gaussian-integers"
+      ],
       "title": "Proposition about Gaussian integers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10364,6 +10886,9 @@
     {
       "id": "note-rings-proposition-2-54-gaussian-integers--proof",
       "sourceId": "note-rings-proposition-2-54-gaussian-integers",
+      "sourceIds": [
+        "note-rings-proposition-2-54-gaussian-integers"
+      ],
       "title": "Proposition about Gaussian integers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10426,6 +10951,9 @@
     {
       "id": "note-rings-theorem-2-55-gaussian-integers--recall",
       "sourceId": "note-rings-theorem-2-55-gaussian-integers",
+      "sourceIds": [
+        "note-rings-theorem-2-55-gaussian-integers"
+      ],
       "title": "Theorem about Gaussian integers",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10487,6 +11015,9 @@
     {
       "id": "note-rings-theorem-2-55-gaussian-integers--proof",
       "sourceId": "note-rings-theorem-2-55-gaussian-integers",
+      "sourceIds": [
+        "note-rings-theorem-2-55-gaussian-integers"
+      ],
       "title": "Theorem about Gaussian integers",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10549,6 +11080,9 @@
     {
       "id": "note-rings-theorem-2-56-eisenstein-s-criterion--recall",
       "sourceId": "note-rings-theorem-2-56-eisenstein-s-criterion",
+      "sourceIds": [
+        "note-rings-theorem-2-56-eisenstein-s-criterion"
+      ],
       "title": "Eisenstein’s criterion",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10610,6 +11144,9 @@
     {
       "id": "note-rings-theorem-2-56-eisenstein-s-criterion--proof",
       "sourceId": "note-rings-theorem-2-56-eisenstein-s-criterion",
+      "sourceIds": [
+        "note-rings-theorem-2-56-eisenstein-s-criterion"
+      ],
       "title": "Eisenstein’s criterion",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10672,6 +11209,9 @@
     {
       "id": "note-rings-proposition-2-57-algebraic-integers--recall",
       "sourceId": "note-rings-proposition-2-57-algebraic-integers",
+      "sourceIds": [
+        "note-rings-proposition-2-57-algebraic-integers"
+      ],
       "title": "Proposition about Algebraic integers",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10733,6 +11273,9 @@
     {
       "id": "note-rings-proposition-2-57-algebraic-integers--proof",
       "sourceId": "note-rings-proposition-2-57-algebraic-integers",
+      "sourceIds": [
+        "note-rings-proposition-2-57-algebraic-integers"
+      ],
       "title": "Proposition about Algebraic integers",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10795,6 +11338,9 @@
     {
       "id": "note-rings-theorem-2-58-algebraic-integers--recall",
       "sourceId": "note-rings-theorem-2-58-algebraic-integers",
+      "sourceIds": [
+        "note-rings-theorem-2-58-algebraic-integers"
+      ],
       "title": "Theorem about Algebraic integers",
       "kind": "Theorem",
       "cardType": "statement",
@@ -10856,6 +11402,9 @@
     {
       "id": "note-rings-theorem-2-58-algebraic-integers--proof",
       "sourceId": "note-rings-theorem-2-58-algebraic-integers",
+      "sourceIds": [
+        "note-rings-theorem-2-58-algebraic-integers"
+      ],
       "title": "Theorem about Algebraic integers",
       "kind": "Theorem",
       "cardType": "proof",
@@ -10918,6 +11467,9 @@
     {
       "id": "note-rings-lemma-2-59-algebraic-integers--recall",
       "sourceId": "note-rings-lemma-2-59-algebraic-integers",
+      "sourceIds": [
+        "note-rings-lemma-2-59-algebraic-integers"
+      ],
       "title": "Lemma about Algebraic integers",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10979,6 +11531,9 @@
     {
       "id": "note-rings-lemma-2-59-algebraic-integers--proof",
       "sourceId": "note-rings-lemma-2-59-algebraic-integers",
+      "sourceIds": [
+        "note-rings-lemma-2-59-algebraic-integers"
+      ],
       "title": "Lemma about Algebraic integers",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11041,6 +11596,9 @@
     {
       "id": "note-rings-corollary-2-60-algebraic-integers--recall",
       "sourceId": "note-rings-corollary-2-60-algebraic-integers",
+      "sourceIds": [
+        "note-rings-corollary-2-60-algebraic-integers"
+      ],
       "title": "Corollary about Algebraic integers",
       "kind": "Corollary",
       "cardType": "statement",
@@ -11102,6 +11660,9 @@
     {
       "id": "note-rings-corollary-2-60-algebraic-integers--proof",
       "sourceId": "note-rings-corollary-2-60-algebraic-integers",
+      "sourceIds": [
+        "note-rings-corollary-2-60-algebraic-integers"
+      ],
       "title": "Corollary about Algebraic integers",
       "kind": "Corollary",
       "cardType": "proof",
@@ -11164,6 +11725,9 @@
     {
       "id": "note-rings-definition-2-61-algebraic-integer--recall",
       "sourceId": "note-rings-definition-2-61-algebraic-integer",
+      "sourceIds": [
+        "note-rings-definition-2-61-algebraic-integer"
+      ],
       "title": "Algebraic integer",
       "kind": "Definition",
       "cardType": "statement",
@@ -11224,6 +11788,9 @@
     {
       "id": "note-rings-proposition-2-62-hilbert-basis-theorem--recall",
       "sourceId": "note-rings-proposition-2-62-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-proposition-2-62-hilbert-basis-theorem"
+      ],
       "title": "Proposition about Hilbert basis theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11285,6 +11852,9 @@
     {
       "id": "note-rings-proposition-2-62-hilbert-basis-theorem--proof",
       "sourceId": "note-rings-proposition-2-62-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-proposition-2-62-hilbert-basis-theorem"
+      ],
       "title": "Proposition about Hilbert basis theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11347,6 +11917,9 @@
     {
       "id": "note-rings-proposition-2-63-hilbert-basis-theorem--recall",
       "sourceId": "note-rings-proposition-2-63-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-proposition-2-63-hilbert-basis-theorem"
+      ],
       "title": "Proposition about Hilbert basis theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11408,6 +11981,9 @@
     {
       "id": "note-rings-proposition-2-63-hilbert-basis-theorem--proof",
       "sourceId": "note-rings-proposition-2-63-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-proposition-2-63-hilbert-basis-theorem"
+      ],
       "title": "Proposition about Hilbert basis theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11470,6 +12046,9 @@
     {
       "id": "note-rings-definition-2-64-noetherian-ring--recall",
       "sourceId": "note-rings-definition-2-64-noetherian-ring",
+      "sourceIds": [
+        "note-rings-definition-2-64-noetherian-ring"
+      ],
       "title": "Noetherian ring",
       "kind": "Definition",
       "cardType": "statement",
@@ -11530,6 +12109,9 @@
     {
       "id": "note-rings-proposition-2-65-hilbert-basis-theorem--recall",
       "sourceId": "note-rings-proposition-2-65-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-proposition-2-65-hilbert-basis-theorem"
+      ],
       "title": "Proposition about Hilbert basis theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11591,6 +12173,9 @@
     {
       "id": "note-rings-proposition-2-65-hilbert-basis-theorem--proof",
       "sourceId": "note-rings-proposition-2-65-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-proposition-2-65-hilbert-basis-theorem"
+      ],
       "title": "Proposition about Hilbert basis theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11653,6 +12238,9 @@
     {
       "id": "note-rings-theorem-2-66-hilbert-s-basis-theorem--recall",
       "sourceId": "note-rings-theorem-2-66-hilbert-s-basis-theorem",
+      "sourceIds": [
+        "note-rings-theorem-2-66-hilbert-s-basis-theorem"
+      ],
       "title": "Hilbert’s basis theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -11714,6 +12302,9 @@
     {
       "id": "note-rings-theorem-2-66-hilbert-s-basis-theorem--proof",
       "sourceId": "note-rings-theorem-2-66-hilbert-s-basis-theorem",
+      "sourceIds": [
+        "note-rings-theorem-2-66-hilbert-s-basis-theorem"
+      ],
       "title": "Hilbert’s basis theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -11776,6 +12367,9 @@
     {
       "id": "note-rings-remark-8-hilbert-basis-theorem--recall",
       "sourceId": "note-rings-remark-8-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-remark-8-hilbert-basis-theorem"
+      ],
       "title": "Remark about Hilbert basis theorem",
       "kind": "Remark",
       "cardType": "statement",
@@ -11837,6 +12431,9 @@
     {
       "id": "note-rings-corollary-2-67-hilbert-basis-theorem--recall",
       "sourceId": "note-rings-corollary-2-67-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-corollary-2-67-hilbert-basis-theorem"
+      ],
       "title": "Corollary about Hilbert basis theorem",
       "kind": "Corollary",
       "cardType": "statement",
@@ -11898,6 +12495,9 @@
     {
       "id": "note-rings-corollary-2-67-hilbert-basis-theorem--proof",
       "sourceId": "note-rings-corollary-2-67-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-corollary-2-67-hilbert-basis-theorem"
+      ],
       "title": "Corollary about Hilbert basis theorem",
       "kind": "Corollary",
       "cardType": "proof",
@@ -11960,6 +12560,9 @@
     {
       "id": "note-rings-proposition-2-68-hilbert-basis-theorem--recall",
       "sourceId": "note-rings-proposition-2-68-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-proposition-2-68-hilbert-basis-theorem"
+      ],
       "title": "Proposition about Hilbert basis theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12021,6 +12624,9 @@
     {
       "id": "note-rings-proposition-2-68-hilbert-basis-theorem--proof",
       "sourceId": "note-rings-proposition-2-68-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-proposition-2-68-hilbert-basis-theorem"
+      ],
       "title": "Proposition about Hilbert basis theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12083,6 +12689,9 @@
     {
       "id": "note-modules-definition-3-1-module--recall",
       "sourceId": "note-modules-definition-3-1-module",
+      "sourceIds": [
+        "note-modules-definition-3-1-module"
+      ],
       "title": "Module",
       "kind": "Definition",
       "cardType": "statement",
@@ -12143,6 +12752,9 @@
     {
       "id": "note-modules-definition-3-2-submodule--recall",
       "sourceId": "note-modules-definition-3-2-submodule",
+      "sourceIds": [
+        "note-modules-definition-3-2-submodule"
+      ],
       "title": "Submodule",
       "kind": "Definition",
       "cardType": "statement",
@@ -12203,6 +12815,9 @@
     {
       "id": "note-modules-definition-3-3-quotient-module--recall",
       "sourceId": "note-modules-definition-3-3-quotient-module",
+      "sourceIds": [
+        "note-modules-definition-3-3-quotient-module"
+      ],
       "title": "Quotient module",
       "kind": "Definition",
       "cardType": "statement",
@@ -12263,6 +12878,9 @@
     {
       "id": "note-modules-definition-3-4-r-module-homomorphism--recall",
       "sourceId": "note-modules-definition-3-4-r-module-homomorphism",
+      "sourceIds": [
+        "note-modules-definition-3-4-r-module-homomorphism"
+      ],
       "title": "R-module homomorphism",
       "kind": "Definition",
       "cardType": "statement",
@@ -12323,6 +12941,9 @@
     {
       "id": "note-modules-theorem-3-5-first-isomorphism-theorem--recall",
       "sourceId": "note-modules-theorem-3-5-first-isomorphism-theorem",
+      "sourceIds": [
+        "note-modules-theorem-3-5-first-isomorphism-theorem"
+      ],
       "title": "First isomorphism theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12384,6 +13005,9 @@
     {
       "id": "note-modules-theorem-3-5-first-isomorphism-theorem--proof",
       "sourceId": "note-modules-theorem-3-5-first-isomorphism-theorem",
+      "sourceIds": [
+        "note-modules-theorem-3-5-first-isomorphism-theorem"
+      ],
       "title": "First isomorphism theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12446,6 +13070,9 @@
     {
       "id": "note-modules-theorem-3-6-second-isomorphism-theorem--recall",
       "sourceId": "note-modules-theorem-3-6-second-isomorphism-theorem",
+      "sourceIds": [
+        "note-modules-theorem-3-6-second-isomorphism-theorem"
+      ],
       "title": "Second isomorphism theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12507,6 +13134,9 @@
     {
       "id": "note-modules-theorem-3-6-second-isomorphism-theorem--proof",
       "sourceId": "note-modules-theorem-3-6-second-isomorphism-theorem",
+      "sourceIds": [
+        "note-modules-theorem-3-6-second-isomorphism-theorem"
+      ],
       "title": "Second isomorphism theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12569,6 +13199,9 @@
     {
       "id": "note-modules-theorem-3-7-third-isomorphism-theorem--recall",
       "sourceId": "note-modules-theorem-3-7-third-isomorphism-theorem",
+      "sourceIds": [
+        "note-modules-theorem-3-7-third-isomorphism-theorem"
+      ],
       "title": "Third isomorphism theorem",
       "kind": "Theorem",
       "cardType": "statement",
@@ -12630,6 +13263,9 @@
     {
       "id": "note-modules-theorem-3-7-third-isomorphism-theorem--proof",
       "sourceId": "note-modules-theorem-3-7-third-isomorphism-theorem",
+      "sourceIds": [
+        "note-modules-theorem-3-7-third-isomorphism-theorem"
+      ],
       "title": "Third isomorphism theorem",
       "kind": "Theorem",
       "cardType": "proof",
@@ -12692,6 +13328,9 @@
     {
       "id": "note-modules-definition-3-8-annihilator--recall",
       "sourceId": "note-modules-definition-3-8-annihilator",
+      "sourceIds": [
+        "note-modules-definition-3-8-annihilator"
+      ],
       "title": "Annihilator",
       "kind": "Definition",
       "cardType": "statement",
@@ -12752,6 +13391,9 @@
     {
       "id": "note-modules-proposition-3-9-modules--recall",
       "sourceId": "note-modules-proposition-3-9-modules",
+      "sourceIds": [
+        "note-modules-proposition-3-9-modules"
+      ],
       "title": "Proposition about Modules",
       "kind": "Proposition",
       "cardType": "statement",
@@ -12813,6 +13455,9 @@
     {
       "id": "note-modules-proposition-3-9-modules--proof",
       "sourceId": "note-modules-proposition-3-9-modules",
+      "sourceIds": [
+        "note-modules-proposition-3-9-modules"
+      ],
       "title": "Proposition about Modules",
       "kind": "Proposition",
       "cardType": "proof",
@@ -12875,6 +13520,9 @@
     {
       "id": "note-modules-definition-3-10-modules--recall",
       "sourceId": "note-modules-definition-3-10-modules",
+      "sourceIds": [
+        "note-modules-definition-3-10-modules"
+      ],
       "title": "Definition about Modules",
       "kind": "Definition",
       "cardType": "statement",
@@ -12935,6 +13583,9 @@
     {
       "id": "note-modules-lemma-3-11-modules--recall",
       "sourceId": "note-modules-lemma-3-11-modules",
+      "sourceIds": [
+        "note-modules-lemma-3-11-modules"
+      ],
       "title": "Lemma about Modules",
       "kind": "Lemma",
       "cardType": "statement",
@@ -12996,6 +13647,9 @@
     {
       "id": "note-modules-lemma-3-11-modules--proof",
       "sourceId": "note-modules-lemma-3-11-modules",
+      "sourceIds": [
+        "note-modules-lemma-3-11-modules"
+      ],
       "title": "Lemma about Modules",
       "kind": "Lemma",
       "cardType": "proof",
@@ -13058,6 +13712,9 @@
     {
       "id": "note-modules-corollary-3-12-modules--recall",
       "sourceId": "note-modules-corollary-3-12-modules",
+      "sourceIds": [
+        "note-modules-corollary-3-12-modules"
+      ],
       "title": "Corollary about Modules",
       "kind": "Corollary",
       "cardType": "statement",
@@ -13119,6 +13776,9 @@
     {
       "id": "note-modules-corollary-3-12-modules--proof",
       "sourceId": "note-modules-corollary-3-12-modules",
+      "sourceIds": [
+        "note-modules-corollary-3-12-modules"
+      ],
       "title": "Corollary about Modules",
       "kind": "Corollary",
       "cardType": "proof",
@@ -13181,6 +13841,9 @@
     {
       "id": "note-modules-definition-3-13-direct-sum--recall",
       "sourceId": "note-modules-definition-3-13-direct-sum",
+      "sourceIds": [
+        "note-modules-definition-3-13-direct-sum"
+      ],
       "title": "Direct sum",
       "kind": "Definition",
       "cardType": "statement",
@@ -13241,6 +13904,9 @@
     {
       "id": "note-modules-definition-3-14-linear-independence--recall",
       "sourceId": "note-modules-definition-3-14-linear-independence",
+      "sourceIds": [
+        "note-modules-definition-3-14-linear-independence"
+      ],
       "title": "Linear independence",
       "kind": "Definition",
       "cardType": "statement",
@@ -13301,6 +13967,9 @@
     {
       "id": "note-modules-definition-3-15-free-generator--recall",
       "sourceId": "note-modules-definition-3-15-free-generator",
+      "sourceIds": [
+        "note-modules-definition-3-15-free-generator"
+      ],
       "title": "Free generator",
       "kind": "Definition",
       "cardType": "statement",
@@ -13361,6 +14030,9 @@
     {
       "id": "note-modules-remark-9-direct-sums-and-free-modules--recall",
       "sourceId": "note-modules-remark-9-direct-sums-and-free-modules",
+      "sourceIds": [
+        "note-modules-remark-9-direct-sums-and-free-modules"
+      ],
       "title": "Remark about Direct sums and free modules",
       "kind": "Remark",
       "cardType": "statement",
@@ -13422,6 +14094,9 @@
     {
       "id": "note-modules-proposition-3-16-direct-sums-and-free-modules--recall",
       "sourceId": "note-modules-proposition-3-16-direct-sums-and-free-modules",
+      "sourceIds": [
+        "note-modules-proposition-3-16-direct-sums-and-free-modules"
+      ],
       "title": "Proposition about Direct sums and free modules",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13483,6 +14158,9 @@
     {
       "id": "note-modules-proposition-3-16-direct-sums-and-free-modules--proof",
       "sourceId": "note-modules-proposition-3-16-direct-sums-and-free-modules",
+      "sourceIds": [
+        "note-modules-proposition-3-16-direct-sums-and-free-modules"
+      ],
       "title": "Proposition about Direct sums and free modules",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13545,6 +14223,9 @@
     {
       "id": "note-modules-definition-3-17-direct-sums-and-free-modules--recall",
       "sourceId": "note-modules-definition-3-17-direct-sums-and-free-modules",
+      "sourceIds": [
+        "note-modules-definition-3-17-direct-sums-and-free-modules"
+      ],
       "title": "Definition about Direct sums and free modules",
       "kind": "Definition",
       "cardType": "statement",
@@ -13605,6 +14286,9 @@
     {
       "id": "note-modules-proposition-3-18-direct-sums-and-free-modules--recall",
       "sourceId": "note-modules-proposition-3-18-direct-sums-and-free-modules",
+      "sourceIds": [
+        "note-modules-proposition-3-18-direct-sums-and-free-modules"
+      ],
       "title": "Proposition about Direct sums and free modules",
       "kind": "Proposition",
       "cardType": "statement",
@@ -13666,6 +14350,9 @@
     {
       "id": "note-modules-proposition-3-18-direct-sums-and-free-modules--proof",
       "sourceId": "note-modules-proposition-3-18-direct-sums-and-free-modules",
+      "sourceIds": [
+        "note-modules-proposition-3-18-direct-sums-and-free-modules"
+      ],
       "title": "Proposition about Direct sums and free modules",
       "kind": "Proposition",
       "cardType": "proof",
@@ -13728,6 +14415,9 @@
     {
       "id": "note-modules-definition-3-19-elementary-row-column-operations--recall",
       "sourceId": "note-modules-definition-3-19-elementary-row-column-operations",
+      "sourceIds": [
+        "note-modules-definition-3-19-elementary-row-column-operations"
+      ],
       "title": "Elementary row/column operations",
       "kind": "Definition",
       "cardType": "statement",
@@ -13788,6 +14478,9 @@
     {
       "id": "note-modules-definition-3-20-equivalent-matrices--recall",
       "sourceId": "note-modules-definition-3-20-equivalent-matrices",
+      "sourceIds": [
+        "note-modules-definition-3-20-equivalent-matrices"
+      ],
       "title": "Equivalent matrices",
       "kind": "Definition",
       "cardType": "statement",
@@ -13848,6 +14541,9 @@
     {
       "id": "note-modules-theorem-3-21-smith-normal-form--recall",
       "sourceId": "note-modules-theorem-3-21-smith-normal-form",
+      "sourceIds": [
+        "note-modules-theorem-3-21-smith-normal-form"
+      ],
       "title": "Smith normal form",
       "kind": "Theorem",
       "cardType": "statement",
@@ -13909,6 +14605,9 @@
     {
       "id": "note-modules-theorem-3-21-smith-normal-form--proof",
       "sourceId": "note-modules-theorem-3-21-smith-normal-form",
+      "sourceIds": [
+        "note-modules-theorem-3-21-smith-normal-form"
+      ],
       "title": "Smith normal form",
       "kind": "Theorem",
       "cardType": "proof",
@@ -13971,6 +14670,9 @@
     {
       "id": "note-modules-definition-3-22-fitting-ideal--recall",
       "sourceId": "note-modules-definition-3-22-fitting-ideal",
+      "sourceIds": [
+        "note-modules-definition-3-22-fitting-ideal"
+      ],
       "title": "Fitting ideal",
       "kind": "Definition",
       "cardType": "statement",
@@ -14031,6 +14733,9 @@
     {
       "id": "note-modules-proposition-3-23-matrices-over-euclidean-domains--recall",
       "sourceId": "note-modules-proposition-3-23-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-proposition-3-23-matrices-over-euclidean-domains"
+      ],
       "title": "Proposition about Matrices over Euclidean domains",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14092,6 +14797,9 @@
     {
       "id": "note-modules-proposition-3-23-matrices-over-euclidean-domains--proof",
       "sourceId": "note-modules-proposition-3-23-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-proposition-3-23-matrices-over-euclidean-domains"
+      ],
       "title": "Proposition about Matrices over Euclidean domains",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14154,6 +14862,9 @@
     {
       "id": "note-modules-corollary-3-24-matrices-over-euclidean-domains--recall",
       "sourceId": "note-modules-corollary-3-24-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-corollary-3-24-matrices-over-euclidean-domains"
+      ],
       "title": "Corollary about Matrices over Euclidean domains",
       "kind": "Corollary",
       "cardType": "statement",
@@ -14215,6 +14926,9 @@
     {
       "id": "note-modules-corollary-3-24-matrices-over-euclidean-domains--proof",
       "sourceId": "note-modules-corollary-3-24-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-corollary-3-24-matrices-over-euclidean-domains"
+      ],
       "title": "Corollary about Matrices over Euclidean domains",
       "kind": "Corollary",
       "cardType": "proof",
@@ -14277,6 +14991,9 @@
     {
       "id": "note-modules-proposition-3-25-matrices-over-euclidean-domains--recall",
       "sourceId": "note-modules-proposition-3-25-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-proposition-3-25-matrices-over-euclidean-domains"
+      ],
       "title": "Proposition about Matrices over Euclidean domains",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14338,6 +15055,9 @@
     {
       "id": "note-modules-proposition-3-25-matrices-over-euclidean-domains--proof",
       "sourceId": "note-modules-proposition-3-25-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-proposition-3-25-matrices-over-euclidean-domains"
+      ],
       "title": "Proposition about Matrices over Euclidean domains",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14400,6 +15120,9 @@
     {
       "id": "note-modules-theorem-3-26-matrices-over-euclidean-domains--recall",
       "sourceId": "note-modules-theorem-3-26-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-theorem-3-26-matrices-over-euclidean-domains"
+      ],
       "title": "Theorem about Matrices over Euclidean domains",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14461,6 +15184,9 @@
     {
       "id": "note-modules-theorem-3-26-matrices-over-euclidean-domains--proof",
       "sourceId": "note-modules-theorem-3-26-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-theorem-3-26-matrices-over-euclidean-domains"
+      ],
       "title": "Theorem about Matrices over Euclidean domains",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14523,6 +15249,9 @@
     {
       "id": "note-modules-theorem-3-27-matrices-over-euclidean-domains--recall",
       "sourceId": "note-modules-theorem-3-27-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-theorem-3-27-matrices-over-euclidean-domains"
+      ],
       "title": "Theorem about Matrices over Euclidean domains",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14584,6 +15313,9 @@
     {
       "id": "note-modules-theorem-3-27-matrices-over-euclidean-domains--proof",
       "sourceId": "note-modules-theorem-3-27-matrices-over-euclidean-domains",
+      "sourceIds": [
+        "note-modules-theorem-3-27-matrices-over-euclidean-domains"
+      ],
       "title": "Theorem about Matrices over Euclidean domains",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14646,6 +15378,9 @@
     {
       "id": "note-modules-theorem-3-28-invariant-factor-decomposition--recall",
       "sourceId": "note-modules-theorem-3-28-invariant-factor-decomposition",
+      "sourceIds": [
+        "note-modules-theorem-3-28-invariant-factor-decomposition"
+      ],
       "title": "Invariant factor decomposition",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14707,6 +15442,9 @@
     {
       "id": "note-modules-theorem-3-28-invariant-factor-decomposition--proof",
       "sourceId": "note-modules-theorem-3-28-invariant-factor-decomposition",
+      "sourceIds": [
+        "note-modules-theorem-3-28-invariant-factor-decomposition"
+      ],
       "title": "Invariant factor decomposition",
       "kind": "Theorem",
       "cardType": "proof",
@@ -14769,6 +15507,9 @@
     {
       "id": "note-modules-proposition-3-29-modules-over-f-x-and-forms-of-matrices--recall",
       "sourceId": "note-modules-proposition-3-29-modules-over-f-x-and-forms-of-matrices",
+      "sourceIds": [
+        "note-modules-proposition-3-29-modules-over-f-x-and-forms-of-matrices"
+      ],
       "title": "Proposition about Modules over F[X] and forms of matrices",
       "kind": "Proposition",
       "cardType": "statement",
@@ -14830,6 +15571,9 @@
     {
       "id": "note-modules-proposition-3-29-modules-over-f-x-and-forms-of-matrices--proof",
       "sourceId": "note-modules-proposition-3-29-modules-over-f-x-and-forms-of-matrices",
+      "sourceIds": [
+        "note-modules-proposition-3-29-modules-over-f-x-and-forms-of-matrices"
+      ],
       "title": "Proposition about Modules over F[X] and forms of matrices",
       "kind": "Proposition",
       "cardType": "proof",
@@ -14892,6 +15636,9 @@
     {
       "id": "note-modules-theorem-3-30-primary-decomposition--recall",
       "sourceId": "note-modules-theorem-3-30-primary-decomposition",
+      "sourceIds": [
+        "note-modules-theorem-3-30-primary-decomposition"
+      ],
       "title": "Primary decomposition",
       "kind": "Theorem",
       "cardType": "statement",
@@ -14953,6 +15700,9 @@
     {
       "id": "note-modules-theorem-3-30-primary-decomposition--proof",
       "sourceId": "note-modules-theorem-3-30-primary-decomposition",
+      "sourceIds": [
+        "note-modules-theorem-3-30-primary-decomposition"
+      ],
       "title": "Primary decomposition",
       "kind": "Theorem",
       "cardType": "proof",
@@ -15015,6 +15765,9 @@
     {
       "id": "note-modules-theorem-3-31-rational-canonical-form--recall",
       "sourceId": "note-modules-theorem-3-31-rational-canonical-form",
+      "sourceIds": [
+        "note-modules-theorem-3-31-rational-canonical-form"
+      ],
       "title": "Rational canonical form",
       "kind": "Theorem",
       "cardType": "statement",
@@ -15076,6 +15829,9 @@
     {
       "id": "note-modules-theorem-3-31-rational-canonical-form--proof",
       "sourceId": "note-modules-theorem-3-31-rational-canonical-form",
+      "sourceIds": [
+        "note-modules-theorem-3-31-rational-canonical-form"
+      ],
       "title": "Rational canonical form",
       "kind": "Theorem",
       "cardType": "proof",
@@ -15138,6 +15894,9 @@
     {
       "id": "note-modules-remark-10-modules-over-f-x-and-forms-of-matrices--recall",
       "sourceId": "note-modules-remark-10-modules-over-f-x-and-forms-of-matrices",
+      "sourceIds": [
+        "note-modules-remark-10-modules-over-f-x-and-forms-of-matrices"
+      ],
       "title": "Remark about Modules over F[X] and forms of matrices",
       "kind": "Remark",
       "cardType": "statement",
@@ -15199,6 +15958,9 @@
     {
       "id": "note-modules-lemma-3-32-modules-over-f-x-and-forms-of-matrices--recall",
       "sourceId": "note-modules-lemma-3-32-modules-over-f-x-and-forms-of-matrices",
+      "sourceIds": [
+        "note-modules-lemma-3-32-modules-over-f-x-and-forms-of-matrices"
+      ],
       "title": "Lemma about Modules over F[X] and forms of matrices",
       "kind": "Lemma",
       "cardType": "statement",
@@ -15260,6 +16022,9 @@
     {
       "id": "note-modules-lemma-3-32-modules-over-f-x-and-forms-of-matrices--proof",
       "sourceId": "note-modules-lemma-3-32-modules-over-f-x-and-forms-of-matrices",
+      "sourceIds": [
+        "note-modules-lemma-3-32-modules-over-f-x-and-forms-of-matrices"
+      ],
       "title": "Lemma about Modules over F[X] and forms of matrices",
       "kind": "Lemma",
       "cardType": "proof",
@@ -15322,6 +16087,9 @@
     {
       "id": "note-modules-theorem-3-33-jordan-canonical-form--recall",
       "sourceId": "note-modules-theorem-3-33-jordan-canonical-form",
+      "sourceIds": [
+        "note-modules-theorem-3-33-jordan-canonical-form"
+      ],
       "title": "Jordan canonical form",
       "kind": "Theorem",
       "cardType": "statement",
@@ -15383,6 +16151,9 @@
     {
       "id": "note-modules-theorem-3-33-jordan-canonical-form--proof",
       "sourceId": "note-modules-theorem-3-33-jordan-canonical-form",
+      "sourceIds": [
+        "note-modules-theorem-3-33-jordan-canonical-form"
+      ],
       "title": "Jordan canonical form",
       "kind": "Theorem",
       "cardType": "proof",
@@ -15445,6 +16216,9 @@
     {
       "id": "note-groups-example-1-reminders--recall",
       "sourceId": "note-groups-example-1-reminders",
+      "sourceIds": [
+        "note-groups-example-1-reminders"
+      ],
       "title": "Example about Reminders",
       "kind": "Example",
       "cardType": "statement",
@@ -15504,6 +16278,9 @@
     {
       "id": "note-groups-example-2-reminders--recall",
       "sourceId": "note-groups-example-2-reminders",
+      "sourceIds": [
+        "note-groups-example-2-reminders"
+      ],
       "title": "Example about Reminders",
       "kind": "Example",
       "cardType": "statement",
@@ -15563,6 +16340,9 @@
     {
       "id": "note-groups-example-3-reminders--recall",
       "sourceId": "note-groups-example-3-reminders",
+      "sourceIds": [
+        "note-groups-example-3-reminders"
+      ],
       "title": "Example about Reminders",
       "kind": "Example",
       "cardType": "statement",
@@ -15622,6 +16402,9 @@
     {
       "id": "note-groups-example-4-normal-subgroups-quotients-and-homomorphisms--recall",
       "sourceId": "note-groups-example-4-normal-subgroups-quotients-and-homomorphisms",
+      "sourceIds": [
+        "note-groups-example-4-normal-subgroups-quotients-and-homomorphisms"
+      ],
       "title": "Example about Normal subgroups, quotients, and homomorphisms",
       "kind": "Example",
       "cardType": "statement",
@@ -15681,6 +16464,9 @@
     {
       "id": "note-groups-example-5-group-actions-and-permutations--recall",
       "sourceId": "note-groups-example-5-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-example-5-group-actions-and-permutations"
+      ],
       "title": "Example about Group actions and permutations",
       "kind": "Example",
       "cardType": "statement",
@@ -15740,6 +16526,9 @@
     {
       "id": "note-groups-example-6-group-actions-and-permutations--recall",
       "sourceId": "note-groups-example-6-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-example-6-group-actions-and-permutations"
+      ],
       "title": "Example about Group actions and permutations",
       "kind": "Example",
       "cardType": "statement",
@@ -15799,6 +16588,9 @@
     {
       "id": "note-groups-example-7-group-actions-and-permutations--recall",
       "sourceId": "note-groups-example-7-group-actions-and-permutations",
+      "sourceIds": [
+        "note-groups-example-7-group-actions-and-permutations"
+      ],
       "title": "Example about Group actions and permutations",
       "kind": "Example",
       "cardType": "statement",
@@ -15858,6 +16650,9 @@
     {
       "id": "note-groups-example-8-conjugacy-centralisers-normalisers-etc--recall",
       "sourceId": "note-groups-example-8-conjugacy-centralisers-normalisers-etc",
+      "sourceIds": [
+        "note-groups-example-8-conjugacy-centralisers-normalisers-etc"
+      ],
       "title": "Example about Conjugacy, centralisers, normalisers, etc",
       "kind": "Example",
       "cardType": "statement",
@@ -15917,6 +16712,9 @@
     {
       "id": "note-groups-example-9-sylow-theorems--recall",
       "sourceId": "note-groups-example-9-sylow-theorems",
+      "sourceIds": [
+        "note-groups-example-9-sylow-theorems"
+      ],
       "title": "Example about Sylow theorems",
       "kind": "Example",
       "cardType": "statement",
@@ -15976,6 +16774,9 @@
     {
       "id": "note-groups-example-10-sylow-theorems--recall",
       "sourceId": "note-groups-example-10-sylow-theorems",
+      "sourceIds": [
+        "note-groups-example-10-sylow-theorems"
+      ],
       "title": "Example about Sylow theorems",
       "kind": "Example",
       "cardType": "statement",
@@ -16035,6 +16836,9 @@
     {
       "id": "note-groups-example-10-sylow-theorems--counterexample",
       "sourceId": "note-groups-example-10-sylow-theorems",
+      "sourceIds": [
+        "note-groups-example-10-sylow-theorems"
+      ],
       "title": "Example about Sylow theorems",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16094,6 +16898,9 @@
     {
       "id": "note-rings-example-11-rings--recall",
       "sourceId": "note-rings-example-11-rings",
+      "sourceIds": [
+        "note-rings-example-11-rings"
+      ],
       "title": "Example about Rings",
       "kind": "Example",
       "cardType": "statement",
@@ -16155,6 +16962,9 @@
     {
       "id": "note-rings-example-11-rings--counterexample",
       "sourceId": "note-rings-example-11-rings",
+      "sourceIds": [
+        "note-rings-example-11-rings"
+      ],
       "title": "Example about Rings",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16216,6 +17026,9 @@
     {
       "id": "note-rings-example-12-rings--recall",
       "sourceId": "note-rings-example-12-rings",
+      "sourceIds": [
+        "note-rings-example-12-rings"
+      ],
       "title": "Example about Rings",
       "kind": "Example",
       "cardType": "statement",
@@ -16277,6 +17090,9 @@
     {
       "id": "note-rings-example-13-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-example-13-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-example-13-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Example about Homomorphisms, ideals, quotients, etc",
       "kind": "Example",
       "cardType": "statement",
@@ -16338,6 +17154,9 @@
     {
       "id": "note-rings-example-14-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-example-14-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-example-14-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Example about Homomorphisms, ideals, quotients, etc",
       "kind": "Example",
       "cardType": "statement",
@@ -16399,6 +17218,9 @@
     {
       "id": "note-rings-example-15-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-example-15-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-example-15-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Example about Homomorphisms, ideals, quotients, etc",
       "kind": "Example",
       "cardType": "statement",
@@ -16460,6 +17282,9 @@
     {
       "id": "note-rings-example-16-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-example-16-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-example-16-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Example about Homomorphisms, ideals, quotients, etc",
       "kind": "Example",
       "cardType": "statement",
@@ -16521,6 +17346,9 @@
     {
       "id": "note-rings-example-17-homomorphisms-ideals-quotients-etc--recall",
       "sourceId": "note-rings-example-17-homomorphisms-ideals-quotients-etc",
+      "sourceIds": [
+        "note-rings-example-17-homomorphisms-ideals-quotients-etc"
+      ],
       "title": "Example about Homomorphisms, ideals, quotients, etc",
       "kind": "Example",
       "cardType": "statement",
@@ -16582,6 +17410,9 @@
     {
       "id": "note-rings-example-18-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-example-18-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-example-18-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Example about Integral domains, fields of fractions, prime ideals",
       "kind": "Example",
       "cardType": "statement",
@@ -16643,6 +17474,9 @@
     {
       "id": "note-rings-example-19-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-example-19-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-example-19-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Example about Integral domains, fields of fractions, prime ideals",
       "kind": "Example",
       "cardType": "statement",
@@ -16704,6 +17538,9 @@
     {
       "id": "note-rings-example-20-integral-domains-fields-of-fractions-prime-ideals--recall",
       "sourceId": "note-rings-example-20-integral-domains-fields-of-fractions-prime-ideals",
+      "sourceIds": [
+        "note-rings-example-20-integral-domains-fields-of-fractions-prime-ideals"
+      ],
       "title": "Example about Integral domains, fields of fractions, prime ideals",
       "kind": "Example",
       "cardType": "statement",
@@ -16765,6 +17602,9 @@
     {
       "id": "note-rings-example-21-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-example-21-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-example-21-factorisation-in-integral-domains"
+      ],
       "title": "Example about Factorisation in integral domains",
       "kind": "Example",
       "cardType": "statement",
@@ -16826,6 +17666,9 @@
     {
       "id": "note-rings-example-21-factorisation-in-integral-domains--counterexample",
       "sourceId": "note-rings-example-21-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-example-21-factorisation-in-integral-domains"
+      ],
       "title": "Example about Factorisation in integral domains",
       "kind": "Example",
       "cardType": "counterexample",
@@ -16887,6 +17730,9 @@
     {
       "id": "note-rings-example-22-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-example-22-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-example-22-factorisation-in-integral-domains"
+      ],
       "title": "Example about Factorisation in integral domains",
       "kind": "Example",
       "cardType": "statement",
@@ -16948,6 +17794,9 @@
     {
       "id": "note-rings-example-23-gaussian-integers-are-a-euclidean-domain--recall",
       "sourceId": "note-rings-example-23-gaussian-integers-are-a-euclidean-domain",
+      "sourceIds": [
+        "note-rings-example-23-gaussian-integers-are-a-euclidean-domain"
+      ],
       "title": "Gaussian integers are a Euclidean domain",
       "kind": "Example",
       "cardType": "statement",
@@ -17009,6 +17858,9 @@
     {
       "id": "note-rings-example-24-factorisation-in-integral-domains--recall",
       "sourceId": "note-rings-example-24-factorisation-in-integral-domains",
+      "sourceIds": [
+        "note-rings-example-24-factorisation-in-integral-domains"
+      ],
       "title": "Example about Factorisation in integral domains",
       "kind": "Example",
       "cardType": "statement",
@@ -17070,6 +17922,9 @@
     {
       "id": "note-rings-example-25-factorisation-in-polynomial-rings--recall",
       "sourceId": "note-rings-example-25-factorisation-in-polynomial-rings",
+      "sourceIds": [
+        "note-rings-example-25-factorisation-in-polynomial-rings"
+      ],
       "title": "Example about Factorisation in polynomial rings",
       "kind": "Example",
       "cardType": "statement",
@@ -17131,6 +17986,9 @@
     {
       "id": "note-rings-example-26-gaussian-integers--recall",
       "sourceId": "note-rings-example-26-gaussian-integers",
+      "sourceIds": [
+        "note-rings-example-26-gaussian-integers"
+      ],
       "title": "Example about Gaussian integers",
       "kind": "Example",
       "cardType": "statement",
@@ -17192,6 +18050,9 @@
     {
       "id": "note-rings-example-27-gaussian-integers--recall",
       "sourceId": "note-rings-example-27-gaussian-integers",
+      "sourceIds": [
+        "note-rings-example-27-gaussian-integers"
+      ],
       "title": "Example about Gaussian integers",
       "kind": "Example",
       "cardType": "statement",
@@ -17253,6 +18114,9 @@
     {
       "id": "note-rings-example-28-gaussian-integers--recall",
       "sourceId": "note-rings-example-28-gaussian-integers",
+      "sourceIds": [
+        "note-rings-example-28-gaussian-integers"
+      ],
       "title": "Example about Gaussian integers",
       "kind": "Example",
       "cardType": "statement",
@@ -17314,6 +18178,9 @@
     {
       "id": "note-rings-example-29-algebraic-integers--recall",
       "sourceId": "note-rings-example-29-algebraic-integers",
+      "sourceIds": [
+        "note-rings-example-29-algebraic-integers"
+      ],
       "title": "Example about Algebraic integers",
       "kind": "Example",
       "cardType": "statement",
@@ -17375,6 +18242,9 @@
     {
       "id": "note-rings-example-30-hilbert-basis-theorem--recall",
       "sourceId": "note-rings-example-30-hilbert-basis-theorem",
+      "sourceIds": [
+        "note-rings-example-30-hilbert-basis-theorem"
+      ],
       "title": "Example about Hilbert basis theorem",
       "kind": "Example",
       "cardType": "statement",
@@ -17436,6 +18306,9 @@
     {
       "id": "note-modules-example-31-modules--recall",
       "sourceId": "note-modules-example-31-modules",
+      "sourceIds": [
+        "note-modules-example-31-modules"
+      ],
       "title": "Example about Modules",
       "kind": "Example",
       "cardType": "statement",
@@ -17497,6 +18370,9 @@
     {
       "id": "note-modules-example-32-modules--recall",
       "sourceId": "note-modules-example-32-modules",
+      "sourceIds": [
+        "note-modules-example-32-modules"
+      ],
       "title": "Example about Modules",
       "kind": "Example",
       "cardType": "statement",
@@ -17558,6 +18434,9 @@
     {
       "id": "note-modules-example-33-modules--recall",
       "sourceId": "note-modules-example-33-modules",
+      "sourceIds": [
+        "note-modules-example-33-modules"
+      ],
       "title": "Example about Modules",
       "kind": "Example",
       "cardType": "statement",
@@ -17619,6 +18498,9 @@
     {
       "id": "note-modules-example-34-modules-over-f-x-and-forms-of-matrices--recall",
       "sourceId": "note-modules-example-34-modules-over-f-x-and-forms-of-matrices",
+      "sourceIds": [
+        "note-modules-example-34-modules-over-f-x-and-forms-of-matrices"
+      ],
       "title": "Example about Modules over F[X] and forms of matrices",
       "kind": "Example",
       "cardType": "statement",
@@ -17680,6 +18562,9 @@
     {
       "id": "note-modules-example-35-modules-over-f-x-and-forms-of-matrices--recall",
       "sourceId": "note-modules-example-35-modules-over-f-x-and-forms-of-matrices",
+      "sourceIds": [
+        "note-modules-example-35-modules-over-f-x-and-forms-of-matrices"
+      ],
       "title": "Example about Modules over F[X] and forms of matrices",
       "kind": "Example",
       "cardType": "statement",
@@ -17741,6 +18626,9 @@
     {
       "id": "note-modules-example-36-modules-over-f-x-and-forms-of-matrices--recall",
       "sourceId": "note-modules-example-36-modules-over-f-x-and-forms-of-matrices",
+      "sourceIds": [
+        "note-modules-example-36-modules-over-f-x-and-forms-of-matrices"
+      ],
       "title": "Example about Modules over F[X] and forms of matrices",
       "kind": "Example",
       "cardType": "statement",
@@ -17802,6 +18690,9 @@
     {
       "id": "note-modules-example-37-modules-over-f-x-and-forms-of-matrices--recall",
       "sourceId": "note-modules-example-37-modules-over-f-x-and-forms-of-matrices",
+      "sourceIds": [
+        "note-modules-example-37-modules-over-f-x-and-forms-of-matrices"
+      ],
       "title": "Example about Modules over F[X] and forms of matrices",
       "kind": "Example",
       "cardType": "statement",
@@ -17863,6 +18754,9 @@
     {
       "id": "section-groups-simplicity-of-the-alternating-groups-an-n-5-6--recall",
       "sourceId": "section-groups-simplicity-of-the-alternating-groups-an-n-5-6",
+      "sourceIds": [
+        "section-groups-simplicity-of-the-alternating-groups-an-n-5-6"
+      ],
       "title": "Simplicity of the alternating groups An (n≥5)",
       "kind": "Example",
       "cardType": "statement",
@@ -17922,6 +18816,9 @@
     {
       "id": "section-modules-matrices-over-euclidean-domains-20--recall",
       "sourceId": "section-modules-matrices-over-euclidean-domains-20",
+      "sourceIds": [
+        "section-modules-matrices-over-euclidean-domains-20"
+      ],
       "title": "Matrices over Euclidean domains",
       "kind": "Example",
       "cardType": "statement",
@@ -17983,6 +18880,9 @@
     {
       "id": "section-modules-matrices-over-euclidean-domains-20--counterexample",
       "sourceId": "section-modules-matrices-over-euclidean-domains-20",
+      "sourceIds": [
+        "section-modules-matrices-over-euclidean-domains-20"
+      ],
       "title": "Matrices over Euclidean domains",
       "kind": "Example",
       "cardType": "counterexample",

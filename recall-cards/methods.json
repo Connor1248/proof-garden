@@ -6,6 +6,9 @@
     {
       "id": "formal-definition-1-1--recall",
       "sourceId": "formal-definition-1-1",
+      "sourceIds": [
+        "formal-definition-1-1"
+      ],
       "title": "Complex Fourier Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -18,211 +21,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For an L-periodic function f : "
-            },
-            {
-              "kind": "math",
-              "latex": "R \\to \\mathbb{C}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi><mo>→</mo><mi mathvariant=\"double-struck\">C</mi></mrow><annotation encoding=\"application/x-tex\">R \\to \\mathbb{C}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", we define its complex Fourier series as:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\sum  ˆfne2\\pi in\\theta /L",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>∑</mo><mtext>ˆ</mtext><mi>f</mi><mi>n</mi><mi>e</mi><mn>2</mn><mi>π</mi><mi>i</mi><mi>n</mi><mi>θ</mi><mi mathvariant=\"normal\">/</mi><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">\\sum  ˆfne2\\pi in\\theta /L</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "n\\in Z",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>∈</mo><mi>Z</mi></mrow><annotation encoding=\"application/x-tex\">n\\in Z</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " where: ˆ L 1"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ˆfn = f(\\theta )e-2\\pi in\\theta /L d\\theta",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>ˆ</mtext><mi>f</mi><mi>n</mi><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mi>e</mi><mo>−</mo><mn>2</mn><mi>π</mi><mi>i</mi><mi>n</mi><mi>θ</mi><mi mathvariant=\"normal\">/</mi><mi>L</mi><mi>d</mi><mi>θ</mi></mrow><annotation encoding=\"application/x-tex\">ˆfn = f(\\theta )e-2\\pi in\\theta /L d\\theta</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "L 0 are called the complex Fourier coefficients. Notation: For an L-periodic f we write: f(θ) ∼ ∑︂ ˆfne2πinθ/L "
-            },
-            {
-              "kind": "math",
-              "latex": "n\\in Z",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>∈</mo><mi>Z</mi></mrow><annotation encoding=\"application/x-tex\">n\\in Z</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " to mean that the series on the right hand side is the Fourier series of the function f on the left hand side. We would like to replace ∼"
-            },
-            {
-              "kind": "math",
-              "latex": "with = but",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>w</mi><mi>i</mi><mi>t</mi><mi>h</mi><mo>=</mo><mi>b</mi><mi>u</mi><mi>t</mi></mrow><annotation encoding=\"application/x-tex\">with = but</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " cannot always do this. We can also write the Fourier series as sums of sines and cosines. We split the sum into"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "three sets of indices Z = {n = 0} \\cup{n > 0} \\cup{n < 0}:",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>t</mi><mi>h</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>s</mi><mi>e</mi><mi>t</mi><mi>s</mi><mi>o</mi><mi>f</mi><mi>i</mi><mi>n</mi><mi>d</mi><mi>i</mi><mi>c</mi><mi>e</mi><mi>s</mi><mi>Z</mi><mo>=</mo><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><mo>∪</mo><mrow><mi>n</mi><mo>&gt;</mo><mn>0</mn></mrow><mo>∪</mo><mrow><mi>n</mi><mo>&lt;</mo><mn>0</mn></mrow><mo>:</mo></mrow><annotation encoding=\"application/x-tex\">three sets of indices Z = {n = 0} \\cup{n &gt; 0} \\cup{n &lt; 0}:</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "\\in fty \\in fty",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">\\in fty \\in fty</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "\\sum  ˆfne2\\pi in\\theta /L = ˆf0 + \\sum  ˆfne2\\pi in\\theta /L + \\sum  ˆf-ne-2\\pi in\\theta /L",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>∑</mo><mtext>ˆ</mtext><mi>f</mi><mi>n</mi><mi>e</mi><mn>2</mn><mi>π</mi><mi>i</mi><mi>n</mi><mi>θ</mi><mi mathvariant=\"normal\">/</mi><mi>L</mi><mo>=</mo><mtext>ˆ</mtext><mi>f</mi><mn>0</mn><mo>+</mo><mo>∑</mo><mtext>ˆ</mtext><mi>f</mi><mi>n</mi><mi>e</mi><mn>2</mn><mi>π</mi><mi>i</mi><mi>n</mi><mi>θ</mi><mi mathvariant=\"normal\">/</mi><mi>L</mi><mo>+</mo><mo>∑</mo><mtext>ˆ</mtext><mi>f</mi><mo>−</mo><mi>n</mi><mi>e</mi><mo>−</mo><mn>2</mn><mi>π</mi><mi>i</mi><mi>n</mi><mi>θ</mi><mi mathvariant=\"normal\">/</mi><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">\\sum  ˆfne2\\pi in\\theta /L = ˆf0 + \\sum  ˆfne2\\pi in\\theta /L + \\sum  ˆf-ne-2\\pi in\\theta /L</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "n\\in Z n=1 n=1",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>n</mi><mo>∈</mo><mi>Z</mi><mi>n</mi><mo>=</mo><mn>1</mn><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n\\in Z n=1 n=1</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "∞ [︃ (︃2πnθ )︃ (︃2πnθ )︃]︃"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= ˆf0 + \\sum  ˆfn cos + i sin",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mtext>ˆ</mtext><mi>f</mi><mn>0</mn><mo>+</mo><mo>∑</mo><mtext>ˆ</mtext><mi>f</mi><mi>n</mi><mi>c</mi><mi>o</mi><mi>s</mi><mo>+</mo><mi>i</mi><mi>s</mi><mi>i</mi><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">= ˆf0 + \\sum  ˆfn cos + i sin</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "L L "
-            },
-            {
-              "kind": "math",
-              "latex": "n=1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n=1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ∞ [︃ (︃2πnθ )︃ (︃2πnθ )︃]︃"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "+ \\sum  ˆf-n cos -i sin",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>+</mo><mo>∑</mo><mtext>ˆ</mtext><mi>f</mi><mo>−</mo><mi>n</mi><mi>c</mi><mi>o</mi><mi>s</mi><mo>−</mo><mi>i</mi><mi>s</mi><mi>i</mi><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">+ \\sum  ˆf-n cos -i sin</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "L L "
-            },
-            {
-              "kind": "math",
-              "latex": "n=1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n=1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ∞ [︃ (︃2πnθ )︃ (︃2πnθ )︃]︃"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= ˆf0 + \\sum  (ˆfn + ˆf-n) cos + i(ˆfn -ˆf-n) sin",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mtext>ˆ</mtext><mi>f</mi><mn>0</mn><mo>+</mo><mo>∑</mo><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>f</mi><mi>n</mi><mo>+</mo><mtext>ˆ</mtext><mi>f</mi><mo>−</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mi>c</mi><mi>o</mi><mi>s</mi><mo>+</mo><mi>i</mi><mo stretchy=\"false\">(</mo><mtext>ˆ</mtext><mi>f</mi><mi>n</mi><mo>−</mo><mtext>ˆ</mtext><mi>f</mi><mo>−</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mi>s</mi><mi>i</mi><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">= ˆf0 + \\sum  (ˆfn + ˆf-n) cos + i(ˆfn -ˆf-n) sin</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "L L "
-            },
-            {
-              "kind": "math",
-              "latex": "n=1",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n=1</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " We can then then define an = ˆ"
-            },
-            {
-              "kind": "math",
-              "latex": "f_{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">f_{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " + ˆf−n and "
-            },
-            {
-              "kind": "math",
-              "latex": "bn = i",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>b</mi><mi>n</mi><mo>=</mo><mi>i</mi></mrow><annotation encoding=\"application/x-tex\">bn = i</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(ˆ"
-            },
-            {
-              "kind": "math",
-              "latex": "f_{n}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub></mrow><annotation encoding=\"application/x-tex\">f_{n}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " −ˆf−n)"
+              "text": "For an L-periodic function f : R →C, we define its complex Fourier series as:\n\n                       ∑︂ ˆfne2πinθ/L\n                                 n∈Z\n\n  where:                               ˆ L                                1\n                                         ˆfn =       f(θ)e−2πinθ/L dθ\n                        L  0\n  are called the complex Fourier coefficients.\n\n\n\n\n                                       4\n\n  Notation: For an L-periodic f we write:\n\n                                  f(θ) ∼ ∑︂ ˆfne2πinθ/L\n                                      n∈Z\n\n   to mean that the series on the right hand side is the Fourier series of the function f on\n   the left hand side.\n\n  We would like to replace ∼with = but cannot always do this.\n\nWe can also write the Fourier series as sums of sines and cosines. We split the sum into\nthree sets of indices Z = {n = 0} ∪{n > 0} ∪{n < 0}:\n\n                ∞        ∞\n    ∑︂ ˆfne2πinθ/L = ˆf0 + ∑︂ ˆfne2πinθ/L + ∑︂ ˆf−ne−2πinθ/L\n     n∈Z                n=1            n=1\n                ∞\n                                                         [︃   (︃2πnθ )︃      (︃2πnθ )︃]︃\n            = ˆf0 + ∑︂ ˆfn  cos      + i sin\n                            L         L\n                        n=1\n              ∞\n                                                       [︃   (︃2πnθ )︃      (︃2πnθ )︃]︃\n             + ∑︂ ˆf−n  cos      −i sin\n                           L         L\n                      n=1\n                ∞\n                                                     [︃             (︃2πnθ )︃               (︃2πnθ )︃]︃\n            = ˆf0 + ∑︂  (ˆfn + ˆf−n) cos      + i(ˆfn −ˆf−n) sin\n                                 L                L\n                        n=1\n\nWe can then then define an = ˆfn + ˆf−n and bn = i(ˆfn −ˆf−n)"
             }
           ]
         }
@@ -268,6 +67,9 @@
     {
       "id": "formal-definition-1-2--recall",
       "sourceId": "formal-definition-1-2",
+      "sourceIds": [
+        "formal-definition-1-2"
+      ],
       "title": "Fourier Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -426,6 +228,9 @@
     {
       "id": "formal-definition-1-3--recall",
       "sourceId": "formal-definition-1-3",
+      "sourceIds": [
+        "formal-definition-1-3"
+      ],
       "title": "Partial Fourier Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -438,124 +243,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For an L-periodic function f : "
-            },
-            {
-              "kind": "math",
-              "latex": "R \\to \\mathbb{C}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>R</mi><mo>→</mo><mi mathvariant=\"double-struck\">C</mi></mrow><annotation encoding=\"application/x-tex\">R \\to \\mathbb{C}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " we define the partial Fourier series of f as the finite sum:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "(SNf)(\\theta ) = \\sum  ˆfne2\\pi n\\theta /L",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"false\">(</mo><mi>S</mi><mi>N</mi><mi>f</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mo>=</mo><mo>∑</mo><mtext>ˆ</mtext><mi>f</mi><mi>n</mi><mi>e</mi><mn>2</mn><mi>π</mi><mi>n</mi><mi>θ</mi><mi mathvariant=\"normal\">/</mi><mi>L</mi></mrow><annotation encoding=\"application/x-tex\">(SNf)(\\theta ) = \\sum  ˆfne2\\pi n\\theta /L</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "|n|\\le N",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">∣</mi><mi>n</mi><mi mathvariant=\"normal\">∣</mi><mo>≤</mo><mi>N</mi></mrow><annotation encoding=\"application/x-tex\">|n|\\le N</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "where: ˆ L 1"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ˆfn = f(\\theta )e-2\\pi in\\theta /L d\\theta",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>ˆ</mtext><mi>f</mi><mi>n</mi><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mi>e</mi><mo>−</mo><mn>2</mn><mi>π</mi><mi>i</mi><mi>n</mi><mi>θ</mi><mi mathvariant=\"normal\">/</mi><mi>L</mi><mi>d</mi><mi>θ</mi></mrow><annotation encoding=\"application/x-tex\">ˆfn = f(\\theta )e-2\\pi in\\theta /L d\\theta</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "L 0 We would like to figure out if "
-            },
-            {
-              "kind": "math",
-              "latex": "SNf \\to f",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi><mi>N</mi><mi>f</mi><mo>→</mo><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">SNf \\to f</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " as "
-            },
-            {
-              "kind": "math",
-              "latex": "N \\to \\in fty",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>N</mi><mo>→</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">N \\to \\in fty</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". But in what way do we want the sequence of functions SNf to converge to f? • Pointwise Convergence:"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "N\\to \\in fty|SNf(\\theta )lim -f(\\theta )| = 0 \\forall \\theta  \\in [0, L)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>N</mi><mo>→</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mi mathvariant=\"normal\">∣</mi><mi>S</mi><mi>N</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mi>l</mi><mi>i</mi><mi>m</mi><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mn>0</mn><mi mathvariant=\"normal\">∀</mi><mi>θ</mi><mo>∈</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo separator=\"true\">,</mo><mi>L</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">N\\to \\in fty|SNf(\\theta )lim -f(\\theta )| = 0 \\forall \\theta  \\in [0, L)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "• Uniform Convergence: [︄ ]︄"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "lim sup |SNf(\\theta ) -f(\\theta )| = 0",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>l</mi><mi>i</mi><mi>m</mi><mi>s</mi><mi>u</mi><mi>p</mi><mi mathvariant=\"normal\">∣</mi><mi>S</mi><mi>N</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">lim sup |SNf(\\theta ) -f(\\theta )| = 0</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "math",
-          "latex": "N\\to \\in fty x\\in [0,L)",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>N</mi><mo>→</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mi>x</mi><mo>∈</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo separator=\"true\">,</mo><mi>L</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">N\\to \\in fty x\\in [0,L)</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "• Convergence in Norm: Using the norm we defined earlier in equation (1.2), con- vergence in norm is: ˆ L"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "N\\to \\in fty\\|SNflim -f\\|2 = N\\to \\in fty lim 0 |SNf(\\theta ) -f(\\theta )|2 d\\theta  = 0",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>N</mi><mo>→</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mi mathvariant=\"normal\">∥</mi><mi>S</mi><mi>N</mi><mi>f</mi><mi>l</mi><mi>i</mi><mi>m</mi><mo>−</mo><mi>f</mi><mi mathvariant=\"normal\">∥</mi><mn>2</mn><mo>=</mo><mi>N</mi><mo>→</mo><mo>∈</mo><mi>f</mi><mi>t</mi><mi>y</mi><mi>l</mi><mi>i</mi><mi>m</mi><mn>0</mn><mi mathvariant=\"normal\">∣</mi><mi>S</mi><mi>N</mi><mi>f</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mo>−</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mn>2</mn><mi>d</mi><mi>θ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">N\\to \\in fty\\|SNflim -f\\|2 = N\\to \\in fty lim 0 |SNf(\\theta ) -f(\\theta )|2 d\\theta  = 0</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "Convergence in norm is the nicest to show, however we would like to be able to show pointwise convergence."
+              "text": "6\n\n  For an L-periodic function f  : R →C we define the partial Fourier series of f as the\n  finite sum:\n                           (SNf)(θ) = ∑︂ ˆfne2πnθ/L\n\n                                           |n|≤N\n\n  where:                               ˆ L                                1\n                                         ˆfn =       f(θ)e−2πinθ/L dθ\n                        L  0\n\n\nWe would like to figure out if SNf →f as N →∞. But in what way do we want the\nsequence of functions SNf to converge to f?\n  • Pointwise Convergence:\n\n                      N→∞|SNf(θ)lim        −f(θ)| = 0 ∀θ ∈[0, L)\n\n  • Uniform Convergence:\n\n                                                      [︄                                  ]︄\n                              lim    sup  |SNf(θ) −f(θ)| = 0\n                 N→∞  x∈[0,L)\n\n  • Convergence in Norm: Using the norm we defined earlier in equation (1.2), con-\n     vergence in norm is:\n                                     ˆ L\n             N→∞∥SNflim     −f∥2 = N→∞lim   0  |SNf(θ) −f(θ)|2 dθ = 0\n\nConvergence in norm is the nicest to show, however we would like to be able to show\npointwise convergence."
             }
           ]
         }
@@ -601,6 +289,9 @@
     {
       "id": "formal-theorem-1-1--recall",
       "sourceId": "formal-theorem-1-1",
+      "sourceIds": [
+        "formal-theorem-1-1"
+      ],
       "title": "Convergence of Fourier Series",
       "kind": "Theorem",
       "cardType": "statement",
@@ -721,6 +412,9 @@
     {
       "id": "formal-theorem-1-1--proof",
       "sourceId": "formal-theorem-1-1",
+      "sourceIds": [
+        "formal-theorem-1-1"
+      ],
       "title": "Convergence of Fourier Series",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1109,6 +803,9 @@
     {
       "id": "formal-definition-1-4--recall",
       "sourceId": "formal-definition-1-4",
+      "sourceIds": [
+        "formal-definition-1-4"
+      ],
       "title": "Cosine and Sine Series",
       "kind": "Definition",
       "cardType": "statement",
@@ -1217,6 +914,9 @@
     {
       "id": "formal-theorem-1-2--recall",
       "sourceId": "formal-theorem-1-2",
+      "sourceIds": [
+        "formal-theorem-1-2"
+      ],
       "title": "Riemann Lebesgue Lemma",
       "kind": "Theorem",
       "cardType": "statement",
@@ -1282,6 +982,9 @@
     {
       "id": "formal-theorem-1-2--proof",
       "sourceId": "formal-theorem-1-2",
+      "sourceIds": [
+        "formal-theorem-1-2"
+      ],
       "title": "Riemann Lebesgue Lemma",
       "kind": "Theorem",
       "cardType": "proof",
@@ -1323,6 +1026,9 @@
     {
       "id": "formal-definition-2-1--recall",
       "sourceId": "formal-definition-2-1",
+      "sourceIds": [
+        "formal-definition-2-1"
+      ],
       "title": "Self-Adjoint Operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -1395,6 +1101,9 @@
     {
       "id": "formal-definition-2-2--recall",
       "sourceId": "formal-definition-2-2",
+      "sourceIds": [
+        "formal-definition-2-2"
+      ],
       "title": "Eigenvalue and Eigenfunction",
       "kind": "Definition",
       "cardType": "statement",
@@ -1407,7 +1116,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For a linear operator L on V , we say that (λ, y) ∈C × (V \\ {0}) is an eigenvalue- eigenfunction pair for L if Ly = λy."
+              "text": "For a linear operator L on V , we say that (λ, y) ∈C × (V \\ {0}) is an eigenvalue-\n  eigenfunction pair for L if Ly = λy."
             }
           ]
         }
@@ -1455,6 +1164,9 @@
     {
       "id": "formal-proposition-2-1--recall",
       "sourceId": "formal-proposition-2-1",
+      "sourceIds": [
+        "formal-proposition-2-1"
+      ],
       "title": "Proposition 2.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1563,6 +1275,9 @@
     {
       "id": "formal-proposition-2-1--proof",
       "sourceId": "formal-proposition-2-1",
+      "sourceIds": [
+        "formal-proposition-2-1"
+      ],
       "title": "Proposition 2.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -1658,6 +1373,9 @@
     {
       "id": "formal-definition-2-3--recall",
       "sourceId": "formal-definition-2-3",
+      "sourceIds": [
+        "formal-definition-2-3"
+      ],
       "title": "Sturm-Liouville operator",
       "kind": "Definition",
       "cardType": "statement",
@@ -1764,6 +1482,9 @@
     {
       "id": "formal-definition-2-4--recall",
       "sourceId": "formal-definition-2-4",
+      "sourceIds": [
+        "formal-definition-2-4"
+      ],
       "title": "Singular and non-singular endpoints",
       "kind": "Definition",
       "cardType": "statement",
@@ -1888,6 +1609,9 @@
     {
       "id": "formal-proposition-2-2--recall",
       "sourceId": "formal-proposition-2-2",
+      "sourceIds": [
+        "formal-proposition-2-2"
+      ],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -1900,7 +1624,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "If V is a vector space associated with Sturm-Liouville operator L, then L is self-adjoint on (V, ⟨·, ·⟩w) where w is the weight function corresponding to L."
+              "text": "17\n\n   If V  is a vector space associated with Sturm-Liouville operator L, then L is self-adjoint\n  on (V, ⟨·, ·⟩w) where w is the weight function corresponding to L."
             }
           ]
         }
@@ -1949,6 +1673,9 @@
     {
       "id": "formal-proposition-2-2--proof",
       "sourceId": "formal-proposition-2-2",
+      "sourceIds": [
+        "formal-proposition-2-2"
+      ],
       "title": "Proposition 2.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2336,6 +2063,9 @@
     {
       "id": "formal-proposition-2-3--recall",
       "sourceId": "formal-proposition-2-3",
+      "sourceIds": [
+        "formal-proposition-2-3"
+      ],
       "title": "Proposition 2.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2412,6 +2142,9 @@
     {
       "id": "formal-proposition-2-3--proof",
       "sourceId": "formal-proposition-2-3",
+      "sourceIds": [
+        "formal-proposition-2-3"
+      ],
       "title": "Proposition 2.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2516,6 +2249,9 @@
     {
       "id": "formal-definition-3-1--recall",
       "sourceId": "formal-definition-3-1",
+      "sourceIds": [
+        "formal-definition-3-1"
+      ],
       "title": "Laplace’s Equation",
       "kind": "Definition",
       "cardType": "statement",
@@ -2601,6 +2337,9 @@
     {
       "id": "formal-definition-3-2--recall",
       "sourceId": "formal-definition-3-2",
+      "sourceIds": [
+        "formal-definition-3-2"
+      ],
       "title": "Harmonic function",
       "kind": "Definition",
       "cardType": "statement",
@@ -2613,7 +2352,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "We say that φ is harmonic if ∆φ = 0 on its entire domain."
+              "text": "28\n\n We say that φ is harmonic if ∆φ = 0 on its entire domain."
             }
           ]
         }
@@ -2661,6 +2400,9 @@
     {
       "id": "formal-proposition-3-1--recall",
       "sourceId": "formal-proposition-3-1",
+      "sourceIds": [
+        "formal-proposition-3-1"
+      ],
       "title": "Uniqueness of solutions",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2722,6 +2464,9 @@
     {
       "id": "formal-proposition-3-1--proof",
       "sourceId": "formal-proposition-3-1",
+      "sourceIds": [
+        "formal-proposition-3-1"
+      ],
       "title": "Uniqueness of solutions",
       "kind": "Proposition",
       "cardType": "proof",
@@ -2830,6 +2575,9 @@
     {
       "id": "formal-proposition-4-1--recall",
       "sourceId": "formal-proposition-4-1",
+      "sourceIds": [
+        "formal-proposition-4-1"
+      ],
       "title": "Dirichlet Green’s function for L",
       "kind": "Proposition",
       "cardType": "statement",
@@ -2842,177 +2590,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For the operator L defined as: d2 d L = α(x) + β(x) + γ(x) dx2 dx If "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " are linearly independent and satisfy "
-            },
-            {
-              "kind": "math",
-              "latex": "Ly1 = 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi><mi>y</mi><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">Ly1 = 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", "
-            },
-            {
-              "kind": "math",
-              "latex": "Ly2 = 0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>L</mi><mi>y</mi><mn>2</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">Ly2 = 0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", and "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(a) = "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(b) = 0, then the function defined as: 1 {︄"
-            },
-            {
-              "kind": "math",
-              "latex": "y_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(x)"
-            },
-            {
-              "kind": "math",
-              "latex": "y_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(ξ) for x ∈(a, ξ) G(x, ξ) = α(ξ)W("
-            },
-            {
-              "kind": "math",
-              "latex": "y_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ")(ξ) "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(ξ)"
-            },
-            {
-              "kind": "math",
-              "latex": "y_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(x) for x ∈(ξ, b) is the Dirichlet Green’s function for L where W("
-            },
-            {
-              "kind": "math",
-              "latex": "y_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ", "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ") = y1y′2 −y′1"
-            },
-            {
-              "kind": "math",
-              "latex": "y_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " is the Wronskian of "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{1}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{1}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " and "
-            },
-            {
-              "kind": "math",
-              "latex": "y_{2}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">y_{2}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": ". That is, it satisfies: LG(x, ξ) = δ(x −ξ) and G(a, ξ) = G(b, ξ) = 0"
+              "text": "For the operator L defined as:\n\n                                    d2       d\n                   L = α(x)   + β(x)  + γ(x)\n                                  dx2      dx\n\n   If y1, y2 are linearly independent and satisfy Ly1 = 0, Ly2 = 0, and y1(a) = y2(b) = 0,\n  then the function defined as:\n\n                               1         {︄y1(x)y2(ξ)   for x ∈(a, ξ)\n               G(x, ξ) =\n                        α(ξ)W(y1, y2)(ξ)  y1(ξ)y2(x)   for x ∈(ξ, b)\n\n   is the Dirichlet Green’s function for L where W(y1, y2) = y1y′2 −y′1y2 is the Wronskian\n  of y1 and y2. That is, it satisfies:\n\n                  LG(x, ξ) = δ(x −ξ) and G(a, ξ) = G(b, ξ) = 0"
             }
           ]
         }
@@ -3061,6 +2639,9 @@
     {
       "id": "formal-proposition-4-1--proof",
       "sourceId": "formal-proposition-4-1",
+      "sourceIds": [
+        "formal-proposition-4-1"
+      ],
       "title": "Dirichlet Green’s function for L",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3180,6 +2761,9 @@
     {
       "id": "formal-proposition-4-2--recall",
       "sourceId": "formal-proposition-4-2",
+      "sourceIds": [
+        "formal-proposition-4-2"
+      ],
       "title": "Dirichlet Green’s function for SL operators",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3301,6 +2885,9 @@
     {
       "id": "formal-proposition-4-2--proof",
       "sourceId": "formal-proposition-4-2",
+      "sourceIds": [
+        "formal-proposition-4-2"
+      ],
       "title": "Dirichlet Green’s function for SL operators",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3478,6 +3065,9 @@
     {
       "id": "formal-proposition-4-3--recall",
       "sourceId": "formal-proposition-4-3",
+      "sourceIds": [
+        "formal-proposition-4-3"
+      ],
       "title": "Proposition 4.3",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3594,6 +3184,9 @@
     {
       "id": "formal-proposition-4-3--proof",
       "sourceId": "formal-proposition-4-3",
+      "sourceIds": [
+        "formal-proposition-4-3"
+      ],
       "title": "Proposition 4.3",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3762,6 +3355,9 @@
     {
       "id": "formal-proposition-4-4--recall",
       "sourceId": "formal-proposition-4-4",
+      "sourceIds": [
+        "formal-proposition-4-4"
+      ],
       "title": "Dirichlet Green’s functions for IVPs",
       "kind": "Proposition",
       "cardType": "statement",
@@ -3844,6 +3440,9 @@
     {
       "id": "formal-proposition-4-4--proof",
       "sourceId": "formal-proposition-4-4",
+      "sourceIds": [
+        "formal-proposition-4-4"
+      ],
       "title": "Dirichlet Green’s functions for IVPs",
       "kind": "Proposition",
       "cardType": "proof",
@@ -3906,6 +3505,9 @@
     {
       "id": "formal-definition-5-1--recall",
       "sourceId": "formal-definition-5-1",
+      "sourceIds": [
+        "formal-definition-5-1"
+      ],
       "title": "Fourier Transform",
       "kind": "Definition",
       "cardType": "statement",
@@ -4028,6 +3630,9 @@
     {
       "id": "formal-proposition-5-1--recall",
       "sourceId": "formal-proposition-5-1",
+      "sourceIds": [
+        "formal-proposition-5-1"
+      ],
       "title": "Properties of F",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4150,6 +3755,9 @@
     {
       "id": "formal-proposition-5-1--proof",
       "sourceId": "formal-proposition-5-1",
+      "sourceIds": [
+        "formal-proposition-5-1"
+      ],
       "title": "Properties of F",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4254,6 +3862,9 @@
     {
       "id": "formal-proposition-5-2--recall",
       "sourceId": "formal-proposition-5-2",
+      "sourceIds": [
+        "formal-proposition-5-2"
+      ],
       "title": "Inverting Fourier transforms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4337,6 +3948,9 @@
     {
       "id": "formal-proposition-5-2--proof",
       "sourceId": "formal-proposition-5-2",
+      "sourceIds": [
+        "formal-proposition-5-2"
+      ],
       "title": "Inverting Fourier transforms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4593,6 +4207,9 @@
     {
       "id": "formal-proposition-5-3--recall",
       "sourceId": "formal-proposition-5-3",
+      "sourceIds": [
+        "formal-proposition-5-3"
+      ],
       "title": "Parseval’s theorem for Fourier transform",
       "kind": "Proposition",
       "cardType": "statement",
@@ -4685,6 +4302,9 @@
     {
       "id": "formal-proposition-5-3--proof",
       "sourceId": "formal-proposition-5-3",
+      "sourceIds": [
+        "formal-proposition-5-3"
+      ],
       "title": "Parseval’s theorem for Fourier transform",
       "kind": "Proposition",
       "cardType": "proof",
@@ -4801,6 +4421,9 @@
     {
       "id": "formal-definition-5-2--recall",
       "sourceId": "formal-definition-5-2",
+      "sourceIds": [
+        "formal-definition-5-2"
+      ],
       "title": "Convolution",
       "kind": "Definition",
       "cardType": "statement",
@@ -4883,6 +4506,9 @@
     {
       "id": "formal-lemma-5-4--recall",
       "sourceId": "formal-lemma-5-4",
+      "sourceIds": [
+        "formal-lemma-5-4"
+      ],
       "title": "Lemma 5.4",
       "kind": "Lemma",
       "cardType": "statement",
@@ -4941,6 +4567,9 @@
     {
       "id": "formal-lemma-5-4--proof",
       "sourceId": "formal-lemma-5-4",
+      "sourceIds": [
+        "formal-lemma-5-4"
+      ],
       "title": "Lemma 5.4",
       "kind": "Lemma",
       "cardType": "proof",
@@ -5052,6 +4681,9 @@
     {
       "id": "formal-proposition-5-5--recall",
       "sourceId": "formal-proposition-5-5",
+      "sourceIds": [
+        "formal-proposition-5-5"
+      ],
       "title": "Convolution Theorem",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5123,6 +4755,9 @@
     {
       "id": "formal-proposition-5-5--proof",
       "sourceId": "formal-proposition-5-5",
+      "sourceIds": [
+        "formal-proposition-5-5"
+      ],
       "title": "Convolution Theorem",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5266,6 +4901,9 @@
     {
       "id": "formal-proposition-5-6--recall",
       "sourceId": "formal-proposition-5-6",
+      "sourceIds": [
+        "formal-proposition-5-6"
+      ],
       "title": "Poisson summation formula",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5349,6 +4987,9 @@
     {
       "id": "formal-proposition-5-6--proof",
       "sourceId": "formal-proposition-5-6",
+      "sourceIds": [
+        "formal-proposition-5-6"
+      ],
       "title": "Poisson summation formula",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5505,6 +5146,9 @@
     {
       "id": "formal-proposition-5-7--recall",
       "sourceId": "formal-proposition-5-7",
+      "sourceIds": [
+        "formal-proposition-5-7"
+      ],
       "title": "Proposition 5.7",
       "kind": "Proposition",
       "cardType": "statement",
@@ -5584,6 +5228,9 @@
     {
       "id": "formal-proposition-5-7--proof",
       "sourceId": "formal-proposition-5-7",
+      "sourceIds": [
+        "formal-proposition-5-7"
+      ],
       "title": "Proposition 5.7",
       "kind": "Proposition",
       "cardType": "proof",
@@ -5799,6 +5446,9 @@
     {
       "id": "formal-definition-5-3--recall",
       "sourceId": "formal-definition-5-3",
+      "sourceIds": [
+        "formal-definition-5-3"
+      ],
       "title": "Discrete Fourier transform",
       "kind": "Definition",
       "cardType": "statement",
@@ -5811,175 +5461,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "Given a sequence of complex numbers {Xn}N−1n=0 , we define its discrete Fourier transform (abbreviated DFT) as the sequence {ˆXk}N−1k=0 given by: N−1"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ˆXk = \\sum  Xne-i(2\\pi n/N)k",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>ˆ</mtext><mi>X</mi><mi>k</mi><mo>=</mo><mo>∑</mo><mi>X</mi><mi>n</mi><mi>e</mi><mo>−</mo><mi>i</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mi>π</mi><mi>n</mi><mi mathvariant=\"normal\">/</mi><mi>N</mi><mo stretchy=\"false\">)</mo><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">ˆXk = \\sum  Xne-i(2\\pi n/N)k</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "n=0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n=0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " It would be useful to be able to invert the discrete Fourier transform like we can with the continuous Fourier transform. Suppose that {Xn}N−1n=0 is the result of evaluating a 2π-periodic function at the points "
-            },
-            {
-              "kind": "math",
-              "latex": "xn = 2",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">xn = 2</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "πnN , i.e.: "
-            },
-            {
-              "kind": "math",
-              "latex": "Xn = f",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>X</mi><mi>n</mi><mo>=</mo><mi>f</mi></mrow><annotation encoding=\"application/x-tex\">Xn = f</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "(xn) for a 2π-periodic function f. If we define δx = xn+1 −"
-            },
-            {
-              "kind": "math",
-              "latex": "xn = 2",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">xn = 2</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": "π/N, then we can write: 1 N−1"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ˆXk = N \\cdot \\sum  f(xn)e-ikxn\\delta x",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>ˆ</mtext><mi>X</mi><mi>k</mi><mo>=</mo><mi>N</mi><mo>⋅</mo><mo>∑</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mi>n</mi><mo stretchy=\"false\">)</mo><mi>e</mi><mo>−</mo><mi>i</mi><mi>k</mi><mi>x</mi><mi>n</mi><mi>δ</mi><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">ˆXk = N \\cdot \\sum  f(xn)e-ikxn\\delta x</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "2π "
-            },
-            {
-              "kind": "math",
-              "latex": "n=0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n=0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " Since xn ∈[0, 2π) for n ∈{0, . . . , N −1} with xn running from 0 to approximately 2π as n increases, for sufficiently large N, we can approximate the above us: ˆ 2π 1"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "ˆXk \\approx N \\cdot f(x)e-ikx dx",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mtext>ˆ</mtext><mi>X</mi><mi>k</mi><mo>≈</mo><mi>N</mi><mo>⋅</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mi>e</mi><mo>−</mo><mi>i</mi><mi>k</mi><mi>x</mi><mi>d</mi><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">ˆXk \\approx N \\cdot f(x)e-ikx dx</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "2π 0"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "= N ˆfk",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>=</mo><mi>N</mi><mtext>ˆ</mtext><mi>f</mi><mi>k</mi></mrow><annotation encoding=\"application/x-tex\">= N ˆfk</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "where ˆ"
-            },
-            {
-              "kind": "math",
-              "latex": "f_{k}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mi>k</mi></msub></mrow><annotation encoding=\"application/x-tex\">f_{k}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " are the Fourier coefficients of the 2π-periodic f. So for N ≫1, we have: ˆXk ˆ"
-            },
-            {
-              "kind": "math",
-              "latex": "f_{k}",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>f</mi><mi>k</mi></msub></mrow><annotation encoding=\"application/x-tex\">f_{k}</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " ≈ N This might lead us to hope that might hope that we can reconstruct f as a Fourier series, that is: N−1"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "Xn = f(xn) \\approx  \\sum  ˆfkeikxn",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>X</mi><mi>n</mi><mo>=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mi>n</mi><mo stretchy=\"false\">)</mo><mo>≈</mo><mo>∑</mo><mtext>ˆ</mtext><mi>f</mi><mi>k</mi><mi>e</mi><mi>i</mi><mi>k</mi><mi>x</mi><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">Xn = f(xn) \\approx  \\sum  ˆfkeikxn</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "math",
-              "latex": "k=0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">k=0</annotation></semantics></math></span>"
-            }
-          ]
-        },
-        {
-          "kind": "math",
-          "latex": "\\approx 1 N-1\\sum  ˆXkei(2\\pi k/N)n",
-          "display": true,
-          "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>≈</mo><mn>1</mn><mi>N</mi><mo>−</mo><mn>1</mn><mo>∑</mo><mtext>ˆ</mtext><mi>X</mi><mi>k</mi><mi>e</mi><mi>i</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mi>π</mi><mi>k</mi><mi mathvariant=\"normal\">/</mi><mi>N</mi><mo stretchy=\"false\">)</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">\\approx 1 N-1\\sum  ˆXkei(2\\pi k/N)n</annotation></semantics></math></span>"
-        },
-        {
-          "kind": "paragraph",
-          "parts": [
-            {
-              "kind": "text",
-              "text": "N "
-            },
-            {
-              "kind": "math",
-              "latex": "k=0",
-              "display": false,
-              "html": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">k=0</annotation></semantics></math></span>"
-            },
-            {
-              "kind": "text",
-              "text": " Although this has just given us a heuristic guess of how we can invert the discrete Fourier transform, it turns out that this works to exactly recover the original sequence from its discrete Fourier transform."
+              "text": "Given a sequence of complex numbers {Xn}N−1n=0 , we define its discrete Fourier transform\n  (abbreviated DFT) as the sequence {ˆXk}N−1k=0 given by:\n\n                             N−1\n                                  ˆXk = ∑︂ Xne−i(2πn/N)k\n                                  n=0\n\n\n\nIt would be useful to be able to invert the discrete Fourier transform like we can with the\ncontinuous Fourier transform.\nSuppose that {Xn}N−1n=0  is the result of evaluating a 2π-periodic function at the points\nxn = 2πnN  , i.e.:\n                          Xn = f(xn)\nfor a 2π-periodic function f.\nIf we define δx = xn+1 −xn = 2π/N, then we can write:\n\n                                   1 N−1\n                              ˆXk = N ·   ∑︂ f(xn)e−ikxnδx\n                                2π\n                                     n=0\n\nSince xn ∈[0, 2π) for n ∈{0, . . . , N −1} with xn running from 0 to approximately 2π as n\nincreases, for sufficiently large N, we can approximate the above us:\n                                  ˆ 2π                                   1\n                               ˆXk ≈N ·        f(x)e−ikx dx\n                                 2π  0\n                   = N ˆfk\n\nwhere ˆfk are the Fourier coefficients of the 2π-periodic f. So for N ≫1, we have:\n                                                ˆXk                                                          ˆfk ≈\n                         N\nThis might lead us to hope that might hope that we can reconstruct f as a Fourier series,\nthat is:\n\n                                N−1\n                  Xn = f(xn) ≈ ∑︂ ˆfkeikxn\n\n                                       k=0\n                   ≈1 N−1∑︂ ˆXkei(2πk/N)n\n                       N\n                                         k=0\n\n\n                                       71\n\nAlthough this has just given us a heuristic guess of how we can invert the discrete Fourier\ntransform, it turns out that this works to exactly recover the original sequence from its\ndiscrete Fourier transform."
             }
           ]
         }
@@ -6027,6 +5509,9 @@
     {
       "id": "formal-proposition-5-8--recall",
       "sourceId": "formal-proposition-5-8",
+      "sourceIds": [
+        "formal-proposition-5-8"
+      ],
       "title": "Inverting the discrete Fourier transform",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6115,6 +5600,9 @@
     {
       "id": "formal-proposition-5-8--proof",
       "sourceId": "formal-proposition-5-8",
+      "sourceIds": [
+        "formal-proposition-5-8"
+      ],
       "title": "Inverting the discrete Fourier transform",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6355,6 +5843,9 @@
     {
       "id": "formal-proposition-5-9--recall",
       "sourceId": "formal-proposition-5-9",
+      "sourceIds": [
+        "formal-proposition-5-9"
+      ],
       "title": "Parseval’s theorem for discrete Fourier transforms",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6470,6 +5961,9 @@
     {
       "id": "formal-proposition-5-9--proof",
       "sourceId": "formal-proposition-5-9",
+      "sourceIds": [
+        "formal-proposition-5-9"
+      ],
       "title": "Parseval’s theorem for discrete Fourier transforms",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6610,6 +6104,9 @@
     {
       "id": "formal-definition-5-4--recall",
       "sourceId": "formal-definition-5-4",
+      "sourceIds": [
+        "formal-definition-5-4"
+      ],
       "title": "Convolution of sequences",
       "kind": "Definition",
       "cardType": "statement",
@@ -6691,6 +6188,9 @@
     {
       "id": "formal-proposition-5-10--recall",
       "sourceId": "formal-proposition-5-10",
+      "sourceIds": [
+        "formal-proposition-5-10"
+      ],
       "title": "Convolution theorem for the discrete Fourier transform",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6703,7 +6203,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "For a pair of sequences {Xn}N−1n=0 and {Yn}N−1n=0 , we have: F[X ∗Y ]k = ˆXk ˆYk"
+              "text": "For a pair of sequences {Xn}N−1n=0 and {Yn}N−1n=0 , we have:\n\n                        F[X ∗Y ]k = ˆXk ˆYk\n\n\n\n\n\n                                       74"
             }
           ]
         }
@@ -6752,6 +6252,9 @@
     {
       "id": "formal-proposition-5-10--proof",
       "sourceId": "formal-proposition-5-10",
+      "sourceIds": [
+        "formal-proposition-5-10"
+      ],
       "title": "Convolution theorem for the discrete Fourier transform",
       "kind": "Proposition",
       "cardType": "proof",
@@ -6904,6 +6407,9 @@
     {
       "id": "formal-proposition-6-1--recall",
       "sourceId": "formal-proposition-6-1",
+      "sourceIds": [
+        "formal-proposition-6-1"
+      ],
       "title": "Proposition 6.1",
       "kind": "Proposition",
       "cardType": "statement",
@@ -6996,6 +6502,9 @@
     {
       "id": "formal-proposition-6-1--proof",
       "sourceId": "formal-proposition-6-1",
+      "sourceIds": [
+        "formal-proposition-6-1"
+      ],
       "title": "Proposition 6.1",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7083,6 +6592,9 @@
     {
       "id": "formal-definition-6-1--recall",
       "sourceId": "formal-definition-6-1",
+      "sourceIds": [
+        "formal-definition-6-1"
+      ],
       "title": "Fourier transform in Rn",
       "kind": "Definition",
       "cardType": "statement",
@@ -7149,6 +6661,9 @@
     {
       "id": "formal-proposition-6-2--recall",
       "sourceId": "formal-proposition-6-2",
+      "sourceIds": [
+        "formal-proposition-6-2"
+      ],
       "title": "Proposition 6.2",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7241,6 +6756,9 @@
     {
       "id": "formal-proposition-6-2--proof",
       "sourceId": "formal-proposition-6-2",
+      "sourceIds": [
+        "formal-proposition-6-2"
+      ],
       "title": "Proposition 6.2",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7363,6 +6881,9 @@
     {
       "id": "formal-definition-6-2--recall",
       "sourceId": "formal-definition-6-2",
+      "sourceIds": [
+        "formal-definition-6-2"
+      ],
       "title": "Heat Kernel",
       "kind": "Definition",
       "cardType": "statement",
@@ -7452,6 +6973,9 @@
     {
       "id": "formal-proposition-6-3--recall",
       "sourceId": "formal-proposition-6-3",
+      "sourceIds": [
+        "formal-proposition-6-3"
+      ],
       "title": "Fourier transform of the heat-kernel",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7538,6 +7062,9 @@
     {
       "id": "formal-proposition-6-3--proof",
       "sourceId": "formal-proposition-6-3",
+      "sourceIds": [
+        "formal-proposition-6-3"
+      ],
       "title": "Fourier transform of the heat-kernel",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7700,6 +7227,9 @@
     {
       "id": "formal-proposition-6-4--recall",
       "sourceId": "formal-proposition-6-4",
+      "sourceIds": [
+        "formal-proposition-6-4"
+      ],
       "title": "Proposition 6.4",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7712,7 +7242,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The solution to (A) is the following convolution: u(x, t) = (Kt ∗f)(x)"
+              "text": "The solution to (A) is the following convolution:\n\n                                 u(x, t) = (Kt ∗f)(x)"
             }
           ]
         }
@@ -7761,6 +7291,9 @@
     {
       "id": "formal-proposition-6-4--proof",
       "sourceId": "formal-proposition-6-4",
+      "sourceIds": [
+        "formal-proposition-6-4"
+      ],
       "title": "Proposition 6.4",
       "kind": "Proposition",
       "cardType": "proof",
@@ -7901,6 +7434,9 @@
     {
       "id": "formal-proposition-6-5--recall",
       "sourceId": "formal-proposition-6-5",
+      "sourceIds": [
+        "formal-proposition-6-5"
+      ],
       "title": "Proposition 6.5",
       "kind": "Proposition",
       "cardType": "statement",
@@ -7977,6 +7513,9 @@
     {
       "id": "formal-proposition-6-5--proof",
       "sourceId": "formal-proposition-6-5",
+      "sourceIds": [
+        "formal-proposition-6-5"
+      ],
       "title": "Proposition 6.5",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8159,6 +7698,9 @@
     {
       "id": "formal-proposition-6-6--recall",
       "sourceId": "formal-proposition-6-6",
+      "sourceIds": [
+        "formal-proposition-6-6"
+      ],
       "title": "Proposition 6.6",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8235,6 +7777,9 @@
     {
       "id": "formal-proposition-6-6--proof",
       "sourceId": "formal-proposition-6-6",
+      "sourceIds": [
+        "formal-proposition-6-6"
+      ],
       "title": "Proposition 6.6",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8483,6 +8028,9 @@
     {
       "id": "formal-proposition-6-7--recall",
       "sourceId": "formal-proposition-6-7",
+      "sourceIds": [
+        "formal-proposition-6-7"
+      ],
       "title": "Proposition 6.7",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8585,6 +8133,9 @@
     {
       "id": "formal-proposition-6-7--proof",
       "sourceId": "formal-proposition-6-7",
+      "sourceIds": [
+        "formal-proposition-6-7"
+      ],
       "title": "Proposition 6.7",
       "kind": "Proposition",
       "cardType": "proof",
@@ -8852,6 +8403,9 @@
     {
       "id": "formal-proposition-6-8--recall",
       "sourceId": "formal-proposition-6-8",
+      "sourceIds": [
+        "formal-proposition-6-8"
+      ],
       "title": "Proposition 6.8",
       "kind": "Proposition",
       "cardType": "statement",
@@ -8928,6 +8482,9 @@
     {
       "id": "formal-proposition-6-8--proof",
       "sourceId": "formal-proposition-6-8",
+      "sourceIds": [
+        "formal-proposition-6-8"
+      ],
       "title": "Proposition 6.8",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9113,6 +8670,9 @@
     {
       "id": "formal-proposition-6-9--recall",
       "sourceId": "formal-proposition-6-9",
+      "sourceIds": [
+        "formal-proposition-6-9"
+      ],
       "title": "Proposition 6.9",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9199,6 +8759,9 @@
     {
       "id": "formal-proposition-6-9--proof",
       "sourceId": "formal-proposition-6-9",
+      "sourceIds": [
+        "formal-proposition-6-9"
+      ],
       "title": "Proposition 6.9",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9373,6 +8936,9 @@
     {
       "id": "formal-proposition-6-10--recall",
       "sourceId": "formal-proposition-6-10",
+      "sourceIds": [
+        "formal-proposition-6-10"
+      ],
       "title": "Proposition 6.10",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9450,6 +9016,9 @@
     {
       "id": "formal-proposition-6-10--proof",
       "sourceId": "formal-proposition-6-10",
+      "sourceIds": [
+        "formal-proposition-6-10"
+      ],
       "title": "Proposition 6.10",
       "kind": "Proposition",
       "cardType": "proof",
@@ -9825,6 +9394,9 @@
     {
       "id": "formal-proposition-6-11--recall",
       "sourceId": "formal-proposition-6-11",
+      "sourceIds": [
+        "formal-proposition-6-11"
+      ],
       "title": "Proposition 6.11",
       "kind": "Proposition",
       "cardType": "statement",
@@ -9837,7 +9409,7 @@
           "parts": [
             {
               "kind": "text",
-              "text": "The solution to (A) is: ∂ u(x, t) = Φt ∗g(x) + ∂t[Φt ∗f(x)]"
+              "text": "The solution to (A) is:\n\n                                         ∂\n                          u(x, t) = Φt ∗g(x) + ∂t[Φt ∗f(x)]"
             }
           ]
         }
@@ -9886,6 +9458,9 @@
     {
       "id": "formal-proposition-6-11--proof",
       "sourceId": "formal-proposition-6-11",
+      "sourceIds": [
+        "formal-proposition-6-11"
+      ],
       "title": "Proposition 6.11",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10065,6 +9640,9 @@
     {
       "id": "formal-proposition-6-12--recall",
       "sourceId": "formal-proposition-6-12",
+      "sourceIds": [
+        "formal-proposition-6-12"
+      ],
       "title": "Proposition 6.12",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10141,6 +9719,9 @@
     {
       "id": "formal-proposition-6-12--proof",
       "sourceId": "formal-proposition-6-12",
+      "sourceIds": [
+        "formal-proposition-6-12"
+      ],
       "title": "Proposition 6.12",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10353,6 +9934,9 @@
     {
       "id": "formal-proposition-6-13--recall",
       "sourceId": "formal-proposition-6-13",
+      "sourceIds": [
+        "formal-proposition-6-13"
+      ],
       "title": "Proposition 6.13",
       "kind": "Proposition",
       "cardType": "statement",
@@ -10457,6 +10041,9 @@
     {
       "id": "formal-proposition-6-13--proof",
       "sourceId": "formal-proposition-6-13",
+      "sourceIds": [
+        "formal-proposition-6-13"
+      ],
       "title": "Proposition 6.13",
       "kind": "Proposition",
       "cardType": "proof",
@@ -10845,6 +10432,9 @@
     {
       "id": "formal-lemma-6-14--recall",
       "sourceId": "formal-lemma-6-14",
+      "sourceIds": [
+        "formal-lemma-6-14"
+      ],
       "title": "Lemma 6.14",
       "kind": "Lemma",
       "cardType": "statement",
@@ -10953,6 +10543,9 @@
     {
       "id": "formal-lemma-6-14--proof",
       "sourceId": "formal-lemma-6-14",
+      "sourceIds": [
+        "formal-lemma-6-14"
+      ],
       "title": "Lemma 6.14",
       "kind": "Lemma",
       "cardType": "proof",
@@ -11045,6 +10638,9 @@
     {
       "id": "formal-corollary-6-14-1--recall",
       "sourceId": "formal-corollary-6-14-1",
+      "sourceIds": [
+        "formal-corollary-6-14-1"
+      ],
       "title": "Parity of Fourier transforms",
       "kind": "Corollary",
       "cardType": "statement",
@@ -11116,6 +10712,9 @@
     {
       "id": "formal-corollary-6-14-1--proof",
       "sourceId": "formal-corollary-6-14-1",
+      "sourceIds": [
+        "formal-corollary-6-14-1"
+      ],
       "title": "Parity of Fourier transforms",
       "kind": "Corollary",
       "cardType": "proof",
@@ -11214,6 +10813,9 @@
     {
       "id": "formal-proposition-6-15--recall",
       "sourceId": "formal-proposition-6-15",
+      "sourceIds": [
+        "formal-proposition-6-15"
+      ],
       "title": "Proposition 6.15",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11281,6 +10883,9 @@
     {
       "id": "formal-proposition-6-15--proof",
       "sourceId": "formal-proposition-6-15",
+      "sourceIds": [
+        "formal-proposition-6-15"
+      ],
       "title": "Proposition 6.15",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11525,6 +11130,9 @@
     {
       "id": "formal-proposition-6-16--recall",
       "sourceId": "formal-proposition-6-16",
+      "sourceIds": [
+        "formal-proposition-6-16"
+      ],
       "title": "Proposition 6.16",
       "kind": "Proposition",
       "cardType": "statement",
@@ -11643,6 +11251,9 @@
     {
       "id": "formal-proposition-6-16--proof",
       "sourceId": "formal-proposition-6-16",
+      "sourceIds": [
+        "formal-proposition-6-16"
+      ],
       "title": "Proposition 6.16",
       "kind": "Proposition",
       "cardType": "proof",
@@ -11883,6 +11494,9 @@
     {
       "id": "example-1-1--recall",
       "sourceId": "example-1-1",
+      "sourceIds": [
+        "example-1-1"
+      ],
       "title": "Example 1.1",
       "kind": "Example",
       "cardType": "statement",
@@ -12082,6 +11696,9 @@
     {
       "id": "example-1-2--recall",
       "sourceId": "example-1-2",
+      "sourceIds": [
+        "example-1-2"
+      ],
       "title": "Example 1.2",
       "kind": "Example",
       "cardType": "statement",
@@ -12272,6 +11889,9 @@
     {
       "id": "example-1-3--recall",
       "sourceId": "example-1-3",
+      "sourceIds": [
+        "example-1-3"
+      ],
       "title": "Example 1.3",
       "kind": "Example",
       "cardType": "statement",
@@ -12426,6 +12046,9 @@
     {
       "id": "example-1-4--recall",
       "sourceId": "example-1-4",
+      "sourceIds": [
+        "example-1-4"
+      ],
       "title": "Example 1.4",
       "kind": "Example",
       "cardType": "statement",
@@ -12638,6 +12261,9 @@
     {
       "id": "example-2-1--recall",
       "sourceId": "example-2-1",
+      "sourceIds": [
+        "example-2-1"
+      ],
       "title": "Example 2.1",
       "kind": "Example",
       "cardType": "statement",
@@ -12729,6 +12355,9 @@
     {
       "id": "example-2-2--recall",
       "sourceId": "example-2-2",
+      "sourceIds": [
+        "example-2-2"
+      ],
       "title": "Example 2.2",
       "kind": "Example",
       "cardType": "statement",
@@ -12967,6 +12596,9 @@
     {
       "id": "example-2-3--recall",
       "sourceId": "example-2-3",
+      "sourceIds": [
+        "example-2-3"
+      ],
       "title": "Example 2.3",
       "kind": "Example",
       "cardType": "statement",
@@ -13290,6 +12922,9 @@
     {
       "id": "example-3-1--recall",
       "sourceId": "example-3-1",
+      "sourceIds": [
+        "example-3-1"
+      ],
       "title": "Example 3.1",
       "kind": "Example",
       "cardType": "statement",
@@ -13446,6 +13081,9 @@
     {
       "id": "example-3-2--recall",
       "sourceId": "example-3-2",
+      "sourceIds": [
+        "example-3-2"
+      ],
       "title": "Imcompressible and irrotational flow",
       "kind": "Example",
       "cardType": "statement",
@@ -13552,6 +13190,9 @@
     {
       "id": "example-3-3--recall",
       "sourceId": "example-3-3",
+      "sourceIds": [
+        "example-3-3"
+      ],
       "title": "Example 3.3",
       "kind": "Example",
       "cardType": "statement",
@@ -13803,6 +13444,9 @@
     {
       "id": "example-3-4--recall",
       "sourceId": "example-3-4",
+      "sourceIds": [
+        "example-3-4"
+      ],
       "title": "Example 3.4",
       "kind": "Example",
       "cardType": "statement",
@@ -13958,6 +13602,9 @@
     {
       "id": "example-4-1--recall",
       "sourceId": "example-4-1",
+      "sourceIds": [
+        "example-4-1"
+      ],
       "title": "Example 4.1",
       "kind": "Example",
       "cardType": "statement",
@@ -14154,6 +13801,9 @@
     {
       "id": "example-4-2--recall",
       "sourceId": "example-4-2",
+      "sourceIds": [
+        "example-4-2"
+      ],
       "title": "Example 4.2",
       "kind": "Example",
       "cardType": "statement",
@@ -14307,6 +13957,9 @@
     {
       "id": "example-4-3--recall",
       "sourceId": "example-4-3",
+      "sourceIds": [
+        "example-4-3"
+      ],
       "title": "Example 4.3",
       "kind": "Example",
       "cardType": "statement",
@@ -14420,6 +14073,9 @@
     {
       "id": "example-4-4--recall",
       "sourceId": "example-4-4",
+      "sourceIds": [
+        "example-4-4"
+      ],
       "title": "Example 4.4",
       "kind": "Example",
       "cardType": "statement",
@@ -14577,6 +14233,9 @@
     {
       "id": "example-5-1--recall",
       "sourceId": "example-5-1",
+      "sourceIds": [
+        "example-5-1"
+      ],
       "title": "Example 5.1",
       "kind": "Example",
       "cardType": "statement",
@@ -14838,6 +14497,9 @@
     {
       "id": "example-5-2--recall",
       "sourceId": "example-5-2",
+      "sourceIds": [
+        "example-5-2"
+      ],
       "title": "Example 5.2",
       "kind": "Example",
       "cardType": "statement",
@@ -14955,6 +14617,9 @@
     {
       "id": "example-5-3--recall",
       "sourceId": "example-5-3",
+      "sourceIds": [
+        "example-5-3"
+      ],
       "title": "Example 5.3",
       "kind": "Example",
       "cardType": "statement",
@@ -15044,6 +14709,9 @@
     {
       "id": "example-5-4--recall",
       "sourceId": "example-5-4",
+      "sourceIds": [
+        "example-5-4"
+      ],
       "title": "Example 5.4",
       "kind": "Example",
       "cardType": "statement",
@@ -15287,6 +14955,9 @@
     {
       "id": "example-6-1--recall",
       "sourceId": "example-6-1",
+      "sourceIds": [
+        "example-6-1"
+      ],
       "title": "IVP",
       "kind": "Example",
       "cardType": "statement",
@@ -15446,6 +15117,9 @@
     {
       "id": "example-6-2--recall",
       "sourceId": "example-6-2",
+      "sourceIds": [
+        "example-6-2"
+      ],
       "title": "IBVP – Backward heat equation",
       "kind": "Example",
       "cardType": "statement",
@@ -15619,6 +15293,9 @@
     {
       "id": "example-6-3--recall",
       "sourceId": "example-6-3",
+      "sourceIds": [
+        "example-6-3"
+      ],
       "title": "Example 6.3",
       "kind": "Example",
       "cardType": "statement",
@@ -15846,6 +15523,9 @@
     {
       "id": "example-6-4--recall",
       "sourceId": "example-6-4",
+      "sourceIds": [
+        "example-6-4"
+      ],
       "title": "Classification Examples",
       "kind": "Example",
       "cardType": "statement",
@@ -15887,6 +15567,9 @@
     {
       "id": "example-6-5--recall",
       "sourceId": "example-6-5",
+      "sourceIds": [
+        "example-6-5"
+      ],
       "title": "Wave equation",
       "kind": "Example",
       "cardType": "statement",
@@ -16149,6 +15832,9 @@
     {
       "id": "example-6-6--recall",
       "sourceId": "example-6-6",
+      "sourceIds": [
+        "example-6-6"
+      ],
       "title": "Example 6.6",
       "kind": "Example",
       "cardType": "statement",
@@ -16360,6 +16046,9 @@
     {
       "id": "example-6-7--recall",
       "sourceId": "example-6-7",
+      "sourceIds": [
+        "example-6-7"
+      ],
       "title": "Fourier transform of the Laplacian",
       "kind": "Example",
       "cardType": "statement",
@@ -16487,6 +16176,9 @@
     {
       "id": "example-6-8--recall",
       "sourceId": "example-6-8",
+      "sourceIds": [
+        "example-6-8"
+      ],
       "title": "Example 6.8",
       "kind": "Example",
       "cardType": "statement",
@@ -16746,6 +16438,9 @@
     {
       "id": "method-1--recall",
       "sourceId": "method-1",
+      "sourceIds": [
+        "method-1"
+      ],
       "title": "Fourier coefficients from orthogonality",
       "kind": "Method",
       "cardType": "statement",
@@ -16804,6 +16499,9 @@
     {
       "id": "method-2--recall",
       "sourceId": "method-2",
+      "sourceIds": [
+        "method-2"
+      ],
       "title": "Build a half-range sine or cosine series",
       "kind": "Method",
       "cardType": "statement",
@@ -16862,6 +16560,9 @@
     {
       "id": "method-3--recall",
       "sourceId": "method-3",
+      "sourceIds": [
+        "method-3"
+      ],
       "title": "Check pointwise convergence of a Fourier series",
       "kind": "Method",
       "cardType": "statement",
@@ -16920,6 +16621,9 @@
     {
       "id": "method-4--recall",
       "sourceId": "method-4",
+      "sourceIds": [
+        "method-4"
+      ],
       "title": "Set up a Sturm–Liouville eigenvalue problem",
       "kind": "Method",
       "cardType": "statement",
@@ -16980,6 +16684,9 @@
     {
       "id": "method-5--recall",
       "sourceId": "method-5",
+      "sourceIds": [
+        "method-5"
+      ],
       "title": "Convert a second-order ODE to Sturm–Liouville form",
       "kind": "Method",
       "cardType": "statement",
@@ -17040,6 +16747,9 @@
     {
       "id": "method-6--recall",
       "sourceId": "method-6",
+      "sourceIds": [
+        "method-6"
+      ],
       "title": "Solve a regular Sturm–Liouville eigenvalue problem",
       "kind": "Method",
       "cardType": "statement",
@@ -17100,6 +16810,9 @@
     {
       "id": "method-7--recall",
       "sourceId": "method-7",
+      "sourceIds": [
+        "method-7"
+      ],
       "title": "Use separation of variables for a rectangular boundary problem",
       "kind": "Method",
       "cardType": "statement",
@@ -17160,6 +16873,9 @@
     {
       "id": "method-8--recall",
       "sourceId": "method-8",
+      "sourceIds": [
+        "method-8"
+      ],
       "title": "Separate Laplace’s equation in polar or spherical coordinates",
       "kind": "Method",
       "cardType": "statement",
@@ -17230,6 +16946,9 @@
     {
       "id": "method-9--recall",
       "sourceId": "method-9",
+      "sourceIds": [
+        "method-9"
+      ],
       "title": "Solve wave and heat equations on bounded domains",
       "kind": "Method",
       "cardType": "statement",
@@ -17290,6 +17009,9 @@
     {
       "id": "method-10--recall",
       "sourceId": "method-10",
+      "sourceIds": [
+        "method-10"
+      ],
       "title": "Construct a Green’s function for a second-order boundary problem",
       "kind": "Method",
       "cardType": "statement",
@@ -17350,6 +17072,9 @@
     {
       "id": "method-11--recall",
       "sourceId": "method-11",
+      "sourceIds": [
+        "method-11"
+      ],
       "title": "Solve a forced problem with an eigenfunction expansion",
       "kind": "Method",
       "cardType": "statement",
@@ -17410,6 +17135,9 @@
     {
       "id": "method-12--recall",
       "sourceId": "method-12",
+      "sourceIds": [
+        "method-12"
+      ],
       "title": "Build the causal Green’s function for an initial-value problem",
       "kind": "Method",
       "cardType": "statement",
@@ -17470,6 +17198,9 @@
     {
       "id": "method-13--recall",
       "sourceId": "method-13",
+      "sourceIds": [
+        "method-13"
+      ],
       "title": "Solve a constant-coefficient IVP with the Fourier transform",
       "kind": "Method",
       "cardType": "statement",
@@ -17530,6 +17261,9 @@
     {
       "id": "method-14--recall",
       "sourceId": "method-14",
+      "sourceIds": [
+        "method-14"
+      ],
       "title": "Use the convolution theorem efficiently",
       "kind": "Method",
       "cardType": "statement",
@@ -17590,6 +17324,9 @@
     {
       "id": "method-15--recall",
       "sourceId": "method-15",
+      "sourceIds": [
+        "method-15"
+      ],
       "title": "Apply Poisson summation",
       "kind": "Method",
       "cardType": "statement",
@@ -17650,6 +17387,9 @@
     {
       "id": "method-16--recall",
       "sourceId": "method-16",
+      "sourceIds": [
+        "method-16"
+      ],
       "title": "Compute a discrete Fourier transform",
       "kind": "Method",
       "cardType": "statement",
@@ -17710,6 +17450,9 @@
     {
       "id": "method-17--recall",
       "sourceId": "method-17",
+      "sourceIds": [
+        "method-17"
+      ],
       "title": "Reduce the DFT cost with the fast Fourier transform",
       "kind": "Method",
       "cardType": "statement",
@@ -17780,6 +17523,9 @@
     {
       "id": "method-18--recall",
       "sourceId": "method-18",
+      "sourceIds": [
+        "method-18"
+      ],
       "title": "Solve a first-order PDE by characteristics",
       "kind": "Method",
       "cardType": "statement",
@@ -17870,6 +17616,9 @@
     {
       "id": "method-19--recall",
       "sourceId": "method-19",
+      "sourceIds": [
+        "method-19"
+      ],
       "title": "Classify a second-order linear PDE",
       "kind": "Method",
       "cardType": "statement",
@@ -17930,6 +17679,9 @@
     {
       "id": "method-20--recall",
       "sourceId": "method-20",
+      "sourceIds": [
+        "method-20"
+      ],
       "title": "Solve the heat equation with the heat kernel",
       "kind": "Method",
       "cardType": "statement",
@@ -18040,6 +17792,9 @@
     {
       "id": "method-21--recall",
       "sourceId": "method-21",
+      "sourceIds": [
+        "method-21"
+      ],
       "title": "Find the free-space Green’s function for the Laplacian",
       "kind": "Method",
       "cardType": "statement",
@@ -18120,6 +17875,9 @@
     {
       "id": "method-22--recall",
       "sourceId": "method-22",
+      "sourceIds": [
+        "method-22"
+      ],
       "title": "Use the wave equation fundamental solution",
       "kind": "Method",
       "cardType": "statement",
@@ -18180,6 +17938,9 @@
     {
       "id": "method-23--recall",
       "sourceId": "method-23",
+      "sourceIds": [
+        "method-23"
+      ],
       "title": "Solve the wave equation on a half-line by odd extension",
       "kind": "Method",
       "cardType": "statement",
@@ -18270,6 +18031,9 @@
     {
       "id": "derivation-1--recall",
       "sourceId": "derivation-1",
+      "sourceIds": [
+        "derivation-1"
+      ],
       "title": "Derive the Fourier coefficient formula",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18328,6 +18092,9 @@
     {
       "id": "derivation-2--recall",
       "sourceId": "derivation-2",
+      "sourceIds": [
+        "derivation-2"
+      ],
       "title": "Derive half-range sine and cosine expansions",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18386,6 +18153,9 @@
     {
       "id": "derivation-3--recall",
       "sourceId": "derivation-3",
+      "sourceIds": [
+        "derivation-3"
+      ],
       "title": "Derive the integrating-factor form of a Sturm–Liouville operator",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18446,6 +18216,9 @@
     {
       "id": "derivation-4--recall",
       "sourceId": "derivation-4",
+      "sourceIds": [
+        "derivation-4"
+      ],
       "title": "Derive the separation equations on a square",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18506,6 +18279,9 @@
     {
       "id": "derivation-5--recall",
       "sourceId": "derivation-5",
+      "sourceIds": [
+        "derivation-5"
+      ],
       "title": "Derive the jump condition for a Green’s function",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18566,6 +18342,9 @@
     {
       "id": "derivation-6--recall",
       "sourceId": "derivation-6",
+      "sourceIds": [
+        "derivation-6"
+      ],
       "title": "Derive the Green-function eigenfunction expansion",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18626,6 +18405,9 @@
     {
       "id": "derivation-7--recall",
       "sourceId": "derivation-7",
+      "sourceIds": [
+        "derivation-7"
+      ],
       "title": "Derive the Fourier-transform solution of a damped oscillator IVP",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18686,6 +18468,9 @@
     {
       "id": "derivation-8--recall",
       "sourceId": "derivation-8",
+      "sourceIds": [
+        "derivation-8"
+      ],
       "title": "Derive the heat kernel from the Fourier multiplier",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18786,6 +18571,9 @@
     {
       "id": "derivation-9--recall",
       "sourceId": "derivation-9",
+      "sourceIds": [
+        "derivation-9"
+      ],
       "title": "Derive the radial fundamental solution for the Laplacian",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18876,6 +18664,9 @@
     {
       "id": "derivation-10--recall",
       "sourceId": "derivation-10",
+      "sourceIds": [
+        "derivation-10"
+      ],
       "title": "Derive the full-line wave solution from its Fourier transform",
       "kind": "Derivation",
       "cardType": "statement",
@@ -18976,6 +18767,9 @@
     {
       "id": "derivation-11--recall",
       "sourceId": "derivation-11",
+      "sourceIds": [
+        "derivation-11"
+      ],
       "title": "Derive the odd-reflection solution on a half-line",
       "kind": "Derivation",
       "cardType": "statement",
