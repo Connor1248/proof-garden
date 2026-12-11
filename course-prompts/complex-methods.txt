@@ -14,19 +14,42 @@ VALID CHAPTER MAP:
 - transform-theory | Transform theory | pages 34-43
 
 TASK:
-Read only the attached notes PDF and past-question material. Build your own source index from the notes while reading them. Return one complete JSON manifest containing all exam-relevant recall cards for this course. Do not request or assume any original course JSON. Do not return one card at a time or explanatory prose.
+Read only the attached notes PDF and past-question material. In a first pass, scan the entire PDF and build a coverage checklist of every labelled or explicitly stated definition, theorem, claim, lemma, proposition, corollary, example, counterexample, method, proof, derivation, formula and important misconception. Use the past questions to identify exam demand and populate supported exam links, but do not use them to invent syllabus content.
+
+In a second pass, create every useful exam-preparation card from that checklist in one batch. Do not omit an item because it seems easy, repetitive or unlikely to be examined. Do not request or assume any original course JSON. Return exactly one valid JSON object and nothing else: no Markdown fences, comments, explanatory prose or one-card-at-a-time output.
 
 OUTPUT RULES:
-The root object must contain version 4, source "pdf-and-past-questions", courseId "complex-methods", and cards. Create a deterministic sourceId for each notes item using its page and a short slug, for example source-page-12-fundamental-theorem. Also include sourceTitle and sourceKind on every card. Use an exact chapterId from the map above and set outcomeId to complex-methods:<chapterId>. Keep sourcePage, sourceTitle and sourceKind consistent across cards referring to the same notes item.
+The root object must contain version 4, source "pdf-and-past-questions", courseId "complex-methods", and cards. Create a deterministic sourceId for each distinct notes item using its page and a short slug, for example source-page-12-fundamental-theorem. Also include sourceTitle and sourceKind on every card. Use an exact chapterId from the map above and set outcomeId to complex-methods:<chapterId>. Keep sourcePage, sourceTitle and sourceKind consistent across cards referring to the same notes item. The output must be directly suitable for saving as recall-cards/complex-methods.json after the website source-resolution step.
 
-Each card must contain: id, sourceId, sourceIds, parentResultIds, title, kind, cardType, recallRole, responseType, prompt, answerBlocks, answerFormat, formalResultKey, proofNote, rubric, commonErrorTags, difficulty, expectedSeconds, outcomeId, outcomeLabel, prerequisiteIds, examQuestionLinks, sourcePage and chapterId.
+Return exactly one JSON object with this shape:
+{
+  "version": 4,
+  "source": "pdf-and-past-questions",
+  "courseId": "complex-methods",
+  "cards": []
+}
+
+Do not use Markdown fences, comments, trailing commas or invalid JSON.
+
+Every card must contain: id, sourceId, sourceIds, parentResultIds, title, kind, cardType, recallRole, responseType, prompt, answerBlocks, answerFormat, formalResultKey, proofNote, rubric, commonErrorTags, difficulty, expectedSeconds, outcomeId, outcomeLabel, prerequisiteIds, examQuestionLinks, sourcePage, sourceTitle, sourceKind and chapterId. Include proofStatus and editorialReview when a proof is absent, reconstructed or ambiguous.
 
 Use only these recallRole values: definition, theorem-use, proof, derivation, method, worked-example, counterexample, misconception, exam-application. Use only these responseType values: short-answer, formula, proof-outline, worked-method. Use cardType statement, proof or counterexample.
 
-Cards must be atomic and exam-shaped. Split long source passages into multiple cards. Definitions and theorem cards must include hypotheses. Proof cards must be concise skeletons showing the decisive step and where hypotheses are used. Model answers must directly answer the prompt, not reproduce notes.
+For kind, preserve the exact label used in the notes when it is one of Definition, Theorem, Claim, Lemma, Proposition, Corollary, Example, Counterexample, Method, Proof, Derivation, Formula, Misconception, Remark, Observation or Exercise. For a proof card belonging to a formal result, keep the formal result's kind and set cardType to proof; do not change a Theorem proof card's kind to Proof. Use formalResultKey consistently for the statement/proof pair.
 
-Use answerFormat "latex-mixed". Put all mathematics in valid LaTeX inside answerBlocks using latex fields. Use concise answers: definitions 1-3 sentences, proof skeletons 3-8 steps, derivations only for decisive transformations, and methods 4-8 steps.
+CARD COVERAGE REQUIREMENTS:
+Create at least one card for every distinct item in the coverage checklist. This includes every definition, theorem, claim, lemma, proposition, corollary, example, counterexample, method, proof, derivation and formula explicitly present in the notes, plus important misconceptions exposed by the notes or past questions. Do not silently skip labelled items.
 
-Every card needs a 2-5 point rubric, relevant error tags, difficulty 1-5, expectedSeconds, prerequisiteIds and an examQuestionLinks entry when supported by the attached past questions. Never invent past-paper links. Derive question links only from the attached material. If the PDF is ambiguous, mark editorialReview true rather than guessing. This is a source-resolvable draft manifest: the website import step will map sourcePage/sourceTitle/sourceKind to its internal source IDs.
+For each formal result (definition, theorem, claim, lemma, proposition or corollary), create an individual statement card. For every theorem-like result, create a separate proof card when the source contains a proof. If the source gives no proof, still create the proof card with proofStatus "source-proof-missing" and editorialReview true; never invent a proof. For every example, create a worked-example card. For every counterexample, create a counterexample card. For every named method, algorithm, procedure or technique, create a method card. For every explicitly labelled proof, create a proof card.
 
-Before returning the JSON, check that IDs are unique, source links resolve, sourcePage falls inside chapterId, every source has a statement card, every formal result has an individual statement card and proof card where appropriate, and no model answer is a page extract. If the response limit is too small, return numbered JSON parts with the same root metadata and non-overlapping cards.
+Cards must be atomic and exam-shaped. Split long source passages into multiple cards, but do not merge distinct labelled items into one card. Definitions and theorem cards must include hypotheses and conditions. Proof cards must be concise skeletons showing the starting facts, decisive step and where hypotheses are used. Model answers must directly answer the prompt, not reproduce notes.
+
+Use answerFormat "latex-mixed". Put all mathematics in valid LaTeX inside answerBlocks using latex fields. Use concise answers: definitions 1-3 sentences; formulas one formula plus essential conditions; theorem statements hypotheses plus conclusion; proof skeletons 3-8 numbered steps; derivations only for decisive transformations; worked examples only the setup, decisive steps and conclusion; and methods 4-8 concise steps. Never return a full page of notes as a model answer.
+
+PROOF AND SOURCE RULES:
+Every card needs a 2-5 point rubric, relevant error tags, difficulty 1-5, expectedSeconds and prerequisiteIds. Use examQuestionLinks only when supported by the attached past questions; never invent past-paper links. Derive sourcePage, sourceTitle, sourceKind and all card content only from the attached notes and past questions. If the PDF is ambiguous, mark editorialReview true rather than guessing. This is a source-resolvable draft manifest: the website import step will map sourcePage/sourceTitle/sourceKind to its internal source IDs.
+
+For a formal result, use the same formalResultKey on its statement and proof cards. For a corollary, link the result it depends on through parentResultIds. For a proof card, include the starting definitions or known results, the decisive intermediate claim, the main proof steps, where hypotheses are used and the conclusion. If no source proof is available, use proofStatus "source-proof-missing" and provide no invented proof.
+
+VALIDATION RULES:
+Before returning the JSON, check that the coverage checklist is fully represented; IDs are unique; every source link is internally consistent; sourcePage falls inside chapterId; every card has answerBlocks and a rubric; every formal result has an individual statement card; every theorem-like result has a proof card or an explicit source-proof-missing status; every example, counterexample, method and explicitly labelled proof has its required card; every formula is readable LaTeX; every exam link is supported by the attached exam data; and no answer is an unrelated source extract. If the response limit is too small, return numbered JSON parts with identical root metadata and non-overlapping cards. Do not replace the JSON with prose.
