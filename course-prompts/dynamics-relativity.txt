@@ -14,6 +14,21 @@ VALID CHAPTER MAP:
 - rotating-reference-frames | Rotating Reference Frames | pages 54-60
 - special-relativity | Special Relativity | pages 61-86
 
+MANDATORY SOURCE-INVENTORY COUNTS:
+- Definition: 43
+- Theorem: 0
+- Lemma: 4
+- Proposition: 3
+- Claim: 0
+- Corollary: 0
+- Example: 90
+- Counterexample: 0
+- Method: 27
+
+These total exactly 167 statement cards. In addition, create exactly 7 proof cards, for exactly 174 cards in total. The attached PDF is authoritative: if its contents contradict these precomputed counts, recount the source items from the PDF and update every total before returning JSON.
+
+For this course, the Method count is semantic: count every distinct reusable procedure, algorithm, test, solution strategy or calculation workflow in the notes, including methods embedded in examples, tables and explanatory prose even when the word “method” never appears.
+
 TASK:
 Read only the attached notes PDF and past-question material. In a first pass, scan the entire PDF and build a coverage checklist of every labelled or explicitly stated definition, theorem, claim, lemma, proposition, corollary, example, counterexample, method, proof, derivation, formula and important misconception. Use the past questions to identify exam demand and populate supported exam links, but do not use them to invent syllabus content.
 
@@ -39,11 +54,36 @@ Use only these recallRole values: definition, theorem-use, proof, derivation, me
 For kind, preserve the exact label used in the notes when it is one of Definition, Theorem, Claim, Lemma, Proposition, Corollary, Example, Counterexample, Method, Proof, Derivation, Formula, Misconception, Remark, Observation or Exercise. For a proof card belonging to a formal result, keep the formal result's kind and set cardType to proof; do not change a Theorem proof card's kind to Proof. Use formalResultKey consistently for the statement/proof pair.
 
 CARD COVERAGE REQUIREMENTS:
-Create at least one card for every distinct item in the coverage checklist. This includes every definition, theorem, claim, lemma, proposition, corollary, example, counterexample, method, proof, derivation and formula explicitly present in the notes, plus important misconceptions exposed by the notes or past questions. Do not silently skip labelled items.
+The final manifest must contain exactly these distinct source-item statement cards:
 
-For each formal result (definition, theorem, claim, lemma, proposition or corollary), create an individual statement card. For every theorem-like result, create a separate proof card when the source contains a proof. If the source gives no proof, still create the proof card with proofStatus "source-proof-missing" and editorialReview true; never invent a proof. For every example, create a worked-example card. For every counterexample, create a counterexample card. For every named method, algorithm, procedure or technique, create a method card. For every explicitly labelled proof, create a proof card.
+- Definition: 43
+- Theorem: 0
+- Lemma: 4
+- Proposition: 3
+- Claim: 0
+- Corollary: 0
+- Example: 90
+- Counterexample: 0
+- Method: 27
 
-Cards must be atomic and exam-shaped. Split long source passages into multiple cards, but do not merge distinct labelled items into one card. Definitions and theorem cards must include hypotheses and conditions. Proof cards must be concise skeletons showing the starting facts, decisive step and where hypotheses are used. Model answers must directly answer the prompt, not reproduce notes.
+These total exactly 167 statement cards.
+
+In addition, the final manifest must contain exactly 7 proof cards.
+
+Therefore:
+- total cards must be exactly 174;
+- statement cards must total exactly 167;
+- proof cards must total exactly 7;
+- no other standalone card types may be added.
+
+COUNTING RULES:
+Count source-item cards only where cardType is "statement". Count proof cards only where cardType is "proof". For source-item cards, preserve the exact notes label in kind. Deduplicate each distinct source item by its label, kind and source page; do not count repeated mentions, continuation text or table-of-contents entries. Do not generate a card until it is assigned to exactly one checklist entry.
+
+For this course, the Method count is semantic: count every distinct reusable procedure, algorithm, test, solution strategy or calculation workflow in the notes, including methods embedded in examples, tables and explanatory prose even when the word “method” never appears.
+
+Every method checklist entry must produce exactly one statement card with kind "Method", recallRole "method", responseType "worked-method" and a concise 4-8 step answer. A method may be discovered from an example or prose rather than a heading; count it when the notes teach a repeatable input-to-output procedure or solution strategy. Do not merge two methods with different inputs, assumptions or decisive steps.
+
+For formal results, create the counted statement card and pair it with a proof card only according to the fixed proof total. Preserve the result kind on proof cards, set cardType to "proof", reuse formalResultKey and mark source-proof-missing plus editorialReview when the source contains no proof. Do not invent additional proof cards.
 
 Use answerFormat "latex-mixed". Put all mathematics in valid LaTeX inside answerBlocks using latex fields. Use concise answers: definitions 1-3 sentences; formulas one formula plus essential conditions; theorem statements hypotheses plus conclusion; proof skeletons 3-8 numbered steps; derivations only for decisive transformations; worked examples only the setup, decisive steps and conclusion; and methods 4-8 concise steps. Never return a full page of notes as a model answer.
 
@@ -53,4 +93,15 @@ Every card needs a 2-5 point rubric, relevant error tags, difficulty 1-5, expect
 For a formal result, use the same formalResultKey on its statement and proof cards. For a corollary, link the result it depends on through parentResultIds. For a proof card, include the starting definitions or known results, the decisive intermediate claim, the main proof steps, where hypotheses are used and the conclusion. If no source proof is available, use proofStatus "source-proof-missing" and provide no invented proof.
 
 VALIDATION RULES:
-Before returning the JSON, check that the coverage checklist is fully represented; IDs are unique; every source link is internally consistent; sourcePage falls inside chapterId; every card has answerBlocks and a rubric; every formal result has an individual statement card; every theorem-like result has a proof card or an explicit source-proof-missing status; every example, counterexample, method and explicitly labelled proof has its required card; every formula is readable LaTeX; every exam link is supported by the attached exam data; and no answer is an unrelated source extract. If the response limit is too small, return numbered JSON parts with identical root metadata and non-overlapping cards. Do not replace the JSON with prose.
+Before returning the JSON, perform all checks internally and repair the manifest until they pass:
+1. The root metadata is exact and the JSON parses.
+2. Total cards equal exactly 174; statement cards equal exactly 167; proof cards equal exactly 7.
+3. Statement counts by kind equal exactly the nine counts above.
+4. Every checklist entry maps to exactly one card and no extra card exists outside the checklist.
+5. Every card has all required fields, unique IDs, a valid chapterId, deterministic source metadata and a sourcePage inside the chapter range.
+6. Formal result statement/proof relationships, corollary parentResultIds and proofStatus values are consistent.
+7. Every method card represents a distinct reusable workflow found in the attached notes, including unlabelled methods.
+8. Every rubric has 2-5 criteria, every formula is readable LaTeX, and every exam link is supported by the attached past-question material.
+9. No answer is a page extract and no Markdown, comments, explanatory prose, trailing commas or invalid JSON are returned.
+If any check fails, do not return the JSON yet.
+If the response limit is too small, return numbered JSON parts with identical root metadata and non-overlapping cards; do not replace the JSON with prose.
