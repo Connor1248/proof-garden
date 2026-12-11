@@ -189,10 +189,10 @@ function examPlanCourseIds() {
 function courseDisplayName(id) { return state.catalog.find(course => course.id === id)?.title || id; }
 function questionMarksAvailable(row) { return Number(row.marks) || (pastQuestionSection(row) === 'long' ? 30 : 15); }
 function examAwareIntervals() {
-  const days = examDaysRemaining();
-  if (days !== null && days >= 0 && days <= 14) return [900000, 21600000, 86400000, 172800000, 345600000, 604800000];
-  if (days !== null && days >= 0 && days <= 45) return [1800000, 86400000, 172800000, 432000000, 864000000, 1728000000];
-  return [1800000, 86400000, 172800000, 604800000, 1209600000, 2592000000];
+  return [172800000, 604800000, 2419200000, 5184000000];
+}
+function againIntervals() {
+  return [3600000, 14400000, 172800000, 604800000, 2419200000, 5184000000];
 }
 function reviewCalibration() {
   const records = Object.values(schedule).flatMap(record => Array.isArray(record?.confidenceHistory) ? record.confidenceHistory : []);
@@ -329,8 +329,8 @@ function chapterCards(ch) { return entries().filter(item => item.page >= ch.rang
 function reviewStage(item) {
   const record = schedule[item.id];
   if (!record) return -1;
-  if (Number.isInteger(record?.stage)) return record.stage;
-  return Math.max(0, Math.min(5, Number(record?.streak || 0) - 1));
+  if (Number.isInteger(record?.stage)) return Math.max(0, Math.min(examAwareIntervals().length - 1, record.stage));
+  return Math.max(0, Math.min(examAwareIntervals().length - 1, Number(record?.streak || 0) - 1));
 }
 function pickRecallSet(ready) {
   const now = Date.now();
@@ -1324,8 +1324,8 @@ function saveReviewStore(courseId, store) {
 function reviewStageFor(item, storeSchedule = {}) {
   const record = asRecord(storeSchedule)[item.id];
   if (!record) return -1;
-  if (Number.isInteger(record.stage)) return record.stage;
-  return Math.max(0, Math.min(5, Number(record.streak || 0) - 1));
+  if (Number.isInteger(record.stage)) return Math.max(0, Math.min(examAwareIntervals().length - 1, record.stage));
+  return Math.max(0, Math.min(examAwareIntervals().length - 1, Number(record.streak || 0) - 1));
 }
 function courseDataForCard(item) {
   return item.courseData || state.allCourseData[item.courseId] || state.data;
@@ -1386,9 +1386,12 @@ function review() {
   const owner = itemData.chapters?.find(ch => item.page >= ch.range[0] && item.page <= ch.range[1]);
   const store = state.crossCourseMode ? reviewStore(itemCourseId) : {progress, schedule, mistakes, history: state.reviewHistory};
   const stage = reviewStageFor(item, store.schedule);
-  const finalIntervals = final14Mode();
-  const intervalNames = finalIntervals ? ['15 minutes','6 hours','1 day','2 days','4 days','7 days'] : ['30 minutes','1 day','2 days','7 days','14 days','1 month'];
-  const againStage = Math.max(0, stage - 1), gotStage = Math.min(stage + 1, intervalNames.length - 1);
+  const intervalNames = ['2 days','7 days','28 days','2 months'];
+  const againIntervalNames = ['1 hour','4 hours','2 days','7 days','28 days','2 months'];
+  const previous = store.schedule[item.id] || {};
+  const previousAgainStage = Number.isInteger(previous.againStage) ? previous.againStage : -1;
+  const againStage = Math.min(previousAgainStage + 1, againIntervalNames.length - 1);
+  const gotStage = Math.min(stage + 1, intervalNames.length - 1);
   const blocks = item.answerBlocks?.length ? item.answerBlocks : item.cardType === 'proof' ? ((item.proofBlocks || []).length ? item.proofBlocks : (item.blocks || item.statementBlocks || [])) : ['method','derivation','worked-example','counterexample'].includes(item.recallRole) || ['Method','Example','Derivation'].includes(item.kind) ? (item.blocks || []) : (item.statementBlocks || item.blocks || []);
   const hasProof = item.cardType !== 'proof' && ['Definition','Theorem','Lemma','Proposition','Corollary','Claim'].includes(item.kind) && (item.proofBlocks || []).length > 0;
   const title = item.title || item.recallCue || 'Recall card';
@@ -1403,7 +1406,7 @@ function review() {
   const links = (item.examQuestionLinks || []).length ? `<div class="recall-links"><span class="eyebrow">EXAM CONNECTIONS</span><a class="text-button" href="${esc(routeHash('past-questions', itemCourseId))}">Review linked past-paper questions (${item.examQuestionLinks.length}) →</a></div>` : '';
   const prerequisiteLinks = (item.prerequisiteIds || []).map(id => id.split(':').slice(1).join(':')).filter(Boolean).map(id => `<button class="text-button" data-review-prereq="${esc(id)}">Prerequisite notes →</button>`).join('');
   const parentLinks = (item.parentResultIds || []).map(id => { const parent = (itemData.recallCards || []).find(card => card.sourceId === id && card.cardType === 'statement'); return parent ? `<button class="text-button" data-review-parent="${esc(id)}">Parent result: ${esc(parent.title)} →</button>` : ''; }).join('');
-  root.innerHTML = `<div class="recall-wrap ${state.crossCourseMode ? 'mixed-review-wrap' : ''}"><div class="recall-intro"><span class="eyebrow green">${state.crossCourseMode ? 'MIXED FOUNDATION REVIEW' : 'ACTIVE RECALL'} · ${esc(itemCourse.title.toUpperCase())}</span><h1>${state.crossCourseMode ? 'Build transferable fluency.' : 'Build mathematical fluency.'}</h1><p>${state.recall.length - state.recallIndex} card${state.recall.length - state.recallIndex === 1 ? '' : 's'} remain · ${esc(item.outcomeLabel || owner?.name || 'Course foundation')} · ${esc(item.recallRole || item.kind)} · about ${item.expectedSeconds || 60}s</p></div><article class="recall-card reform-recall-card"><div class="reform-card-meta"><span class="recall-progress">CARD ${state.recallIndex + 1} OF ${state.recall.length}</span><span class="recall-kind">${esc(item.responseType || 'short-answer')} · DIFFICULTY ${item.difficulty || 3}/5</span></div><h2>${esc(title)}</h2><p class="reform-prompt">${esc(prompt)}</p>${state.showAnswer ? answerMarkup : `<label class="typed-response-label" for="review-response"><span>Type your response before revealing the model answer.</span><textarea id="review-response" rows="${item.responseType === 'proof-outline' || item.responseType === 'worked-method' ? 7 : 4}" placeholder="Write the answer, proof skeleton, formula, or method…">${esc(state.reviewResponse)}</textarea></label>`}<div class="recall-controls">${state.showAnswer ? `<div class="rating-row"><button data-rate="again">Again · ${intervalNames[againStage]} <small>Needs repair</small></button><button data-rate="hard">Unsure · ${intervalNames[Math.max(0,stage)]} <small>Keep interval</small></button><button data-rate="got">Got it · ${intervalNames[gotStage]}</button></div>` : `<label class="confidence-prompt" for="review-confidence">Before revealing, confidence<select id="review-confidence">${[1,2,3,4,5].map(value => `<option value="${value}" ${Number(state.confidenceRating) === value ? 'selected' : ''}>${value}/5</option>`).join('')}</select></label><button class="show-answer" id="submit-review">Submit attempt · reveal answer</button>`}</div><div class="recall-support-links">${prerequisiteLinks}${parentLinks}${links}<button class="text-button" id="revisit-topic">Open source notes →</button></div></article><p class="review-footnote">Self-checking is intentional: compare your typed work with the rubric, then record the error type that should shape your next repair session.</p></div>`;
+  root.innerHTML = `<div class="recall-wrap ${state.crossCourseMode ? 'mixed-review-wrap' : ''}"><div class="recall-intro"><span class="eyebrow green">${state.crossCourseMode ? 'MIXED FOUNDATION REVIEW' : 'ACTIVE RECALL'} · ${esc(itemCourse.title.toUpperCase())}</span><h1>${state.crossCourseMode ? 'Build transferable fluency.' : 'Build mathematical fluency.'}</h1><p>${state.recall.length - state.recallIndex} card${state.recall.length - state.recallIndex === 1 ? '' : 's'} remain · ${esc(item.outcomeLabel || owner?.name || 'Course foundation')} · ${esc(item.recallRole || item.kind)} · about ${item.expectedSeconds || 60}s</p></div><article class="recall-card reform-recall-card"><div class="reform-card-meta"><span class="recall-progress">CARD ${state.recallIndex + 1} OF ${state.recall.length}</span><span class="recall-kind">${esc(item.responseType || 'short-answer')} · DIFFICULTY ${item.difficulty || 3}/5</span></div><h2>${esc(title)}</h2><p class="reform-prompt">${esc(prompt)}</p>${state.showAnswer ? answerMarkup : `<label class="typed-response-label" for="review-response"><span>Type your response before revealing the model answer.</span><textarea id="review-response" rows="${item.responseType === 'proof-outline' || item.responseType === 'worked-method' ? 7 : 4}" placeholder="Write the answer, proof skeleton, formula, or method…">${esc(state.reviewResponse)}</textarea></label>`}<div class="recall-controls">${state.showAnswer ? `<div class="rating-row"><button data-rate="again">Again · ${againIntervalNames[againStage]} <small>Needs repair</small></button><button data-rate="hard">Unsure · ${intervalNames[Math.max(0,stage)]} <small>Keep interval</small></button><button data-rate="got">Got it · ${intervalNames[gotStage]}</button></div>` : `<label class="confidence-prompt" for="review-confidence">Before revealing, confidence<select id="review-confidence">${[1,2,3,4,5].map(value => `<option value="${value}" ${Number(state.confidenceRating) === value ? 'selected' : ''}>${value}/5</option>`).join('')}</select></label><button class="show-answer" id="submit-review">Submit attempt · reveal answer</button>`}</div><div class="recall-support-links">${prerequisiteLinks}${parentLinks}${links}<button class="text-button" id="revisit-topic">Open source notes →</button></div></article><p class="review-footnote">Self-checking is intentional: compare your typed work with the rubric, then record the error type that should shape your next repair session.</p></div>`;
   $('#review-response')?.addEventListener('input', event => { state.reviewResponse = event.target.value; });
   $('#review-confidence')?.addEventListener('change', event => { state.confidenceRating = Number(event.target.value) || 3; });
   $('#submit-review')?.addEventListener('click', () => { state.reviewResponse = $('#review-response')?.value || ''; state.showAnswer = true; awardXP(5, 'practice', itemCourseId, item.id, true); review(); });
@@ -1419,12 +1422,23 @@ function review() {
     const rubricComplete = !item.rubric?.length || rubric.length === item.rubric.length;
     const confidence = Number(state.confidenceRating) || 3;
     const effectiveCorrect = correct && rubricComplete && confidence >= 3;
+    const isAgain = button.dataset.rate === 'again' || (correct && !effectiveCorrect);
     const record = {...previous, confidenceHistory: Array.isArray(previous.confidenceHistory) ? previous.confidenceHistory : [], errorTags: unique([...(previous.errorTags || []), ...errors]), lastReviewed: now, lastResponse: state.reviewResponse, lastRubricScore: rubric.length, rubricTotal: item.rubric?.length || 0};
     record.confidenceHistory.push({confidence, correct: effectiveCorrect, at: now});
     record.confidenceHistory = record.confidenceHistory.slice(-30);
-    if (effectiveCorrect) { current.progress[item.id] = true; record.stage = Math.min(oldStage + 1, examAwareIntervals().length - 1); }
-    else { record.stage = button.dataset.rate === 'hard' ? Math.max(0, oldStage) : Math.max(0, oldStage - 1); current.mistakes[item.id] = {...(current.mistakes[item.id] || {}), count: Number(current.mistakes[item.id]?.count || current.mistakes[item.id] || 0) + 1, lastAt: now, tags: unique([...(current.mistakes[item.id]?.tags || []), ...errors])}; }
-    record.due = now + examAwareIntervals()[record.stage];
+    if (effectiveCorrect) {
+      current.progress[item.id] = true;
+      delete record.againStage;
+      record.stage = Math.min(oldStage + 1, examAwareIntervals().length - 1);
+    } else {
+      if (isAgain) {
+        const previousAgainStage = Number.isInteger(previous.againStage) ? previous.againStage : -1;
+        record.againStage = Math.min(previousAgainStage + 1, againIntervals().length - 1);
+        record.stage = Math.max(0, oldStage - 1);
+      } else record.stage = Math.max(0, oldStage);
+      current.mistakes[item.id] = {...(current.mistakes[item.id] || {}), count: Number(current.mistakes[item.id]?.count || current.mistakes[item.id] || 0) + 1, lastAt: now, tags: unique([...(current.mistakes[item.id]?.tags || []), ...errors])};
+    }
+    record.due = now + (isAgain ? againIntervals()[record.againStage] : examAwareIntervals()[record.stage]);
     current.schedule[item.id] = record;
     current.history.push({cardId:item.id, courseId:itemCourseId, outcomeId:item.outcomeId, correct:effectiveCorrect, confidence, rubricScore:rubric.length, rubricTotal:item.rubric?.length || 0, errors, at:now});
     saveReviewStore(itemCourseId, current);
