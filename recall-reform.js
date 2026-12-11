@@ -51,15 +51,17 @@ export function normalizeCourseData(data, catalogItem, pastRows = [], authoredCa
   const chapters = data.chapters || [];
   const sources = sourceById(data);
   const recallCards = authoredCards.map(authored => {
-    const source = sources.get(authored.sourceId);
-    if (!source) throw new Error(`${catalogItem.id}: authored card ${authored.id} references missing source ${authored.sourceId}`);
+    // Older authored manifests can be self-contained and use source-page IDs
+    // that are not present in the current course catalog. Keep those cards
+    // usable by treating their own metadata as the source record.
+    const source = sources.get(authored.sourceId) || authored;
     const page = authored.sourcePage || source.page;
     const chapter = chapterFor(chapters, page);
     return {
       ...source,
       ...authored,
       id: authored.id,
-      sourceId: source.id,
+      sourceId: source.id || authored.sourceId,
       page,
       endPage: source.endPage || authored.endPage || page,
       chapterId: chapter?.id || null,
